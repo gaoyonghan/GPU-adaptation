@@ -1,0 +1,37 @@
+{
+  "samples": [
+    "ILSVRC2012_val_00021531_n07734744.JPEG",
+    "ILSVRC2012_val_00019552_n02841315.JPEG",
+    "ILSVRC2012_val_00000775_n02514041.JPEG"
+  ],
+  "max_abs_logit_difference": 7.0035457611083984e-06,
+  "cpu_top1": [
+    992,
+    447,
+    389
+  ],
+  "musa_top1": [
+    992,
+    447,
+    389
+  ],
+  "passed": true,
+  "processor_configuration": {
+    "_processor_class": null,
+    "image_processor_type": "MobileViTImageProcessor",
+    "do_resize": true,
+    "size": {
+      "shortest_edge": 288
+    },
+    "resample": 2,
+    "do_rescale": true,
+    "rescale_factor": 0.00392156862745098,
+    "do_center_crop": true,
+    "crop_size": {
+      "height": 256,
+      "width": 256
+    },
+    "do_flip_channel_order": true,
+    "do_reduce_labels": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "model_id": "apple/mobileclip_s0_timm",
+  "required_weights": [
+    "pytorch_model.bin",
+    "config.json",
+    "mobileclip_s0.pt"
+  ],
+  "dataset_name": "ImageNet2012",
+  "dataset_required": [
+    "val",
+    "meta"
+  ],
+  "task": "classification"
+}

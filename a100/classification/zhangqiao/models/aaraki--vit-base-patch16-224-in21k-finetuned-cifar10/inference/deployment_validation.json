@@ -1,0 +1,48 @@
+{
+  "state": "completed",
+  "model": "aaraki/vit-base-patch16-224-in21k-finetuned-cifar10",
+  "dataset": "CIFAR-10",
+  "split": "test",
+  "samples": 10000,
+  "classes": 10,
+  "batch_size": 32,
+  "result": "/home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/aaraki_vit-base-patch16-224-in21k-finetuned-cifar10/result/run_001",
+  "metrics": {
+    "accuracy": 0.9788,
+    "top1_accuracy": 0.9788,
+    "top5_accuracy": 1.0,
+    "balanced_accuracy": 0.9787999999999999,
+    "macro_precision_over_evaluated_target_classes": 0.9788744745455205,
+    "macro_recall_over_evaluated_target_classes": 0.9787999999999999,
+    "macro_f1_over_evaluated_target_classes": 0.9787901924800975,
+    "weighted_f1": 0.9787901924800976
+  },
+  "timing": {
+    "forward_seconds": 20.72934286110103,
+    "forward_ms_per_image": 2.072934286110103,
+    "mean_forward_ms_per_image": 2.072934286110103,
+    "measured_batches": 313,
+    "timed_images": 10000,
+    "unit": "ms/image",
+    "averaging": "Total measured forward seconds * 1000 / evaluated image count; includes the final partial batch, excludes warmup.",
+    "forward_scope": "Wall time per model forward with MUSA synchronization immediately before the timer and after the forward; excludes input transfer, decode, preprocessing, postprocessing and result writes."
+  },
+  "original_labels_verified": true,
+  "class_order_verified": true,
+  "weight_loading": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "scorer_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5",
+  "environment": {
+    "python": "3.10.22",
+    "platform": "Linux-5.15.0-105-generic-x86_64-with-glibc2.35",
+    "torch": "2.11.0.post2+musa5.2.0",
+    "torch_musa": "2.11.0.post2+musa5.2.0",
+    "transformers": "4.57.6",
+    "numpy": "1.26.4",
+    "pillow": "12.3.0"
+  }
+}

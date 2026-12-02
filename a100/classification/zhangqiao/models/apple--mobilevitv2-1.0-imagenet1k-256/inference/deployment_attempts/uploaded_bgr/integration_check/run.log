@@ -1,0 +1,7 @@
+[2026-11-17T10:47:57.176721+08:00] Output directory: /home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/apple_mobilevitv2-1.0-imagenet1k-256/result/integration_check
+[2026-11-17T10:48:01.763494+08:00] Validated 50000 labeled images; selected 64; mapping and model hashes verified.
+[2026-11-17T10:48:06.156253+08:00] Host: ecs-ee681bdb; PID: 2640975; Python: /home/ecs-user/workspace/shared/miniconda3/envs/wangxu_musa/bin/python
+[2026-11-17T10:48:06.156313+08:00] GPU: MTT S5000 (musa:2); FP32, eager, batch size 32
+[2026-11-17T10:48:14.925815+08:00] Progress 64/64; top1_so_far=64.062%; top5_so_far=84.375%; elapsed=4.1s; ETA=0.0s
+[2026-11-17T10:48:15.597594+08:00] Completed: Top-1=64.0625%; Top-5=84.3750%; mean_forward=0.7186 ms/image
+[2026-11-17T10:48:15.608970+08:00] Summary: /home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/apple_mobilevitv2-1.0-imagenet1k-256/result/integration_check/summary.json

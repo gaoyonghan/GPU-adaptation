@@ -1,0 +1,9 @@
+{
+  "source_sha256": "9df1072cd3f947e2d1bbeeb154fdc96ab58911e63f6a74b676719150bf5cac7f",
+  "artifacts_sha256": {
+    "dataset_manifest.json": "d2511e26efd93ac0daf4e43acc343f5ab94c72958b3786c84d14606433c0de4d",
+    "splits/train.json": "21c26534f80821a73eaa5c22552c9084e5ca0d8a9307904db3bf9511b2d9c2c5",
+    "splits/eval.json": "19b3b0fcf787b568526fcc3e7e953cb283607affe047c22d99efb16e52d2976c"
+  },
+  "purpose": "Fixed MLU590/A100 comparison subset; not the author's original held-out partition; training overlap unverified."
+}

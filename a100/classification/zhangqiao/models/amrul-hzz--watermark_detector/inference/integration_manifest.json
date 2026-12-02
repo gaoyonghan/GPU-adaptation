@@ -1,0 +1,75 @@
+{
+  "model": "amrul-hzz/watermark_detector",
+  "status": "completed",
+  "hardware": "MLU590-M9D",
+  "physical_card": 1,
+  "logical_device": "mlu:0",
+  "completed_images": 22762,
+  "correct_images": 18989,
+  "dataset": "qwertyforce/scenery_watermarks",
+  "qualification": "replacement_dataset_full_evaluation",
+  "result": "result/run_001",
+  "evaluator": "/root/Image_Classification1/evaluate.py",
+  "evaluator_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5",
+  "validation": "actual_full_mlu_inference_and_independent_company_evaluation_passed",
+  "a100_validation": "prepared_not_hardware_validated",
+  "metrics": {
+    "accuracy": 0.8342412793251911,
+    "top1_accuracy": 0.8342412793251911,
+    "top5_accuracy": null,
+    "balanced_accuracy": 0.8344688788061545,
+    "macro_precision_over_evaluated_target_classes": 0.8314628482972136,
+    "macro_recall_over_evaluated_target_classes": 0.8344688788061545,
+    "macro_f1_over_evaluated_target_classes": 0.832544881262256,
+    "weighted_f1": 0.8346152125516347
+  },
+  "timing": {
+    "definition": "synchronized forward total / actual timed images * 1000; excludes preprocessing, H2D, D2H and scoring; includes first forward",
+    "phase": "full",
+    "batch_size": 32,
+    "dtype": "torch.float32",
+    "device": "MLU590-M9D",
+    "forward_seconds": 23.156562320888042,
+    "timed_images": 22762,
+    "mean_forward_ms_per_image": 1.017334255376858,
+    "inference_pipeline_wall_seconds": 152.02523095719516
+  },
+  "dataset_binding": {
+    "dataset_id": "qwertyforce/scenery_watermarks",
+    "source_split": "train",
+    "evaluation_split": "all_uploaded_train_rows_external_evaluation",
+    "expected_images": 22762,
+    "files": [
+      {
+        "file": "train-00000-of-00003-ab1be11dcc36e61f.parquet",
+        "rows": 7588,
+        "sha256": "261c3a04f2b2eefcb4d9473cf8b37ec35c4a3acf8513aff2c0d32ce6fa645d9b"
+      },
+      {
+        "file": "train-00001-of-00003-54a652031b967a2d.parquet",
+        "rows": 7587,
+        "sha256": "11f402adfc64342b3be9cec37bd7e851f00a758a4d7332ceb1b0837fd3e7f5f3"
+      },
+      {
+        "file": "train-00002-of-00003-f13ee07c1a9991d0.parquet",
+        "rows": 7587,
+        "sha256": "faeed95e8da5829eeb6be024feca95b0b99011645ab09f3bbb4061681eb99bba"
+      }
+    ],
+    "labels": {
+      "0": "no_watermark",
+      "1": "watermark"
+    },
+    "class_counts": {
+      "0": 12779,
+      "1": 9983
+    },
+    "label_source": "https://huggingface.co/datasets/qwertyforce/scenery_watermarks/blob/main/README.md",
+    "license": "CC-BY-NC-4.0",
+    "sample_order": "sorted Parquet filename, then original row order; no random split",
+    "limitations": [
+      "This is a replacement evaluation dataset, not the model author benchmark.",
+      "The original model training data is undisclosed; overlap with this dataset is unknown."
+    ]
+  }
+}

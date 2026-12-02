@@ -1,0 +1,171 @@
+{
+  "source_root": "/root/Image_Classification/apple_coreml-FastViT-MA36",
+  "copied_files": [
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/fastvit_ma36_reparam.pth.tar",
+      "destination": "weights/fastvit_ma36_reparam.pth.tar",
+      "sha256": "c5c081ac2e58d72c49e5c86d595fc23b4b58945a2565e4ba138134c5eb754924"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/.gitignore",
+      "destination": "inference/ml-fastvit-main/.gitignore",
+      "sha256": "4c2c81a7761a822473b93e2024a2d9033a2a0b88b0b2aa4e0d2a337972957ce8"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/ACKNOWLEDGEMENTS",
+      "destination": "inference/ml-fastvit-main/ACKNOWLEDGEMENTS",
+      "sha256": "f2347dec17946d74f6269a6fa429032f76c9e5e6389af15ad42a66978f031d95"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/LICENSE",
+      "destination": "inference/ml-fastvit-main/LICENSE",
+      "sha256": "b621c8500147987044c1ce3f7c524f09e804e3ec4dbdb3d06db16cfbd4c60697"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/README.md",
+      "destination": "inference/ml-fastvit-main/README.md",
+      "sha256": "ab68612aa67507f46457ced47d752adecfbf9039cef34ec27f2e185231fd1bef"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/docs/intro/acc_vs_latency.png",
+      "destination": "inference/ml-fastvit-main/docs/intro/acc_vs_latency.png",
+      "sha256": "41082c75966e6d7c459e5cac8d552f80350d9d665e85e6f7c7b6477ae88f569b"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/docs/latency/ma36.PNG",
+      "destination": "inference/ml-fastvit-main/docs/latency/ma36.PNG",
+      "sha256": "bde5adaed0f9dff11de4992fd6d3fec7d6ac3d2379fe4854ed83a79974da05c0"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/docs/latency/s12.PNG",
+      "destination": "inference/ml-fastvit-main/docs/latency/s12.PNG",
+      "sha256": "57409a6e855f59ead66884db3eabd698fd763bf317897c736aa3a238171541c8"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/docs/latency/sa12.PNG",
+      "destination": "inference/ml-fastvit-main/docs/latency/sa12.PNG",
+      "sha256": "0d5bf61493e92da42baea30b0349fe273eed1a7e435b06f218dc4ed81702e682"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/docs/latency/sa24.PNG",
+      "destination": "inference/ml-fastvit-main/docs/latency/sa24.PNG",
+      "sha256": "a3e840aaacdded323e61b48147fa196d7fb0bcb2595f81d1a920038c5cde4ebc"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/docs/latency/sa36.PNG",
+      "destination": "inference/ml-fastvit-main/docs/latency/sa36.PNG",
+      "sha256": "761d3de343c6b4e6da1f1fc8200f13ff809cdd59557e16fb2575299afe051950"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/docs/latency/t12.PNG",
+      "destination": "inference/ml-fastvit-main/docs/latency/t12.PNG",
+      "sha256": "339c4e5e86f67ef9d5d658c84f36139905133b5bf462b9dafcd362738aa6b59e"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/docs/latency/t8.PNG",
+      "destination": "inference/ml-fastvit-main/docs/latency/t8.PNG",
+      "sha256": "a67cfbcfa952a8f23d6744bd5796cbc066dfe6d658bf3e5576a32530866a0f9c"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/export_model.py",
+      "destination": "inference/ml-fastvit-main/export_model.py",
+      "sha256": "4fd2021585d7a2a05c02cdef16a9e1fa7d12d5afbf8cf5062dd339a4e0751d33"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/misc/__init__.py",
+      "destination": "inference/ml-fastvit-main/misc/__init__.py",
+      "sha256": "0f09f6d62290abfb072d2d87965148050676f54b9dd5d6f068b45037ebb18c2a"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/misc/cosine_annealing.py",
+      "destination": "inference/ml-fastvit-main/misc/cosine_annealing.py",
+      "sha256": "a7c2c73318aa5c77c67e5fc4646779ff0aabdda9f7224b29580b8b1f502772e4"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/misc/distillation_loss.py",
+      "destination": "inference/ml-fastvit-main/misc/distillation_loss.py",
+      "sha256": "4de09550997a236b2ca7718d8d522b1904dd1e31475ea2bfbd0129dca86f7998"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/models/__init__.py",
+      "destination": "inference/ml-fastvit-main/models/__init__.py",
+      "sha256": "5bad4be791a30e066fc794b04176fc15366725126eb2727589801a3984149989"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/models/fastvit.py",
+      "destination": "inference/ml-fastvit-main/models/fastvit.py",
+      "sha256": "80f602b9ad14a8738a6b7f0915b86f64ea325ae61d9034ac59c270be28927740"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/models/modules/__init__.py",
+      "destination": "inference/ml-fastvit-main/models/modules/__init__.py",
+      "sha256": "0f09f6d62290abfb072d2d87965148050676f54b9dd5d6f068b45037ebb18c2a"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/models/modules/mobileone.py",
+      "destination": "inference/ml-fastvit-main/models/modules/mobileone.py",
+      "sha256": "e881b6c921fddf6b44acf0230d585460c7d443931aa4984cbdf1015ac7d71b3a"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/models/modules/replknet.py",
+      "destination": "inference/ml-fastvit-main/models/modules/replknet.py",
+      "sha256": "6a85668cf1c9870bac04149040f0e4198f5408b49f355cf688f4d4c7838c3da7"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/requirements.txt",
+      "destination": "inference/ml-fastvit-main/requirements.txt",
+      "sha256": "f208aaaff0ff6a75a4b17ed0c05a7793289eb9ba832be0ca90218fd8fa8c5e9e"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/train.py",
+      "destination": "inference/ml-fastvit-main/train.py",
+      "sha256": "cb8b94a61b40bcca91c5bac6a7090eedfadf3e8a09adbee861dcc4b64e4f1345"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/ml-fastvit-main/validate.py",
+      "destination": "inference/ml-fastvit-main/validate.py",
+      "sha256": "90fc67ba4e15db15575b6ea1f1bc3c18faf0f7d21cd51033c9ef376de71645b6"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/runs/mlu590-full/annotations.json",
+      "destination": "result/annotations.json",
+      "sha256": "171af34303334bbeab10981be04fd434fdbf0f0b5448eedfaef73a772e1ffb67"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/runs/mlu590-full/forward_timing.json",
+      "destination": "result/forward_timing.json",
+      "sha256": "2214197122547cc1503d881db4d3e0832a1796fd68c9e0646cc1ca8754a00bf7"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/runs/mlu590-full/metrics.json",
+      "destination": "result/metrics.json",
+      "sha256": "4878e04ce7e070276e090c418f3ec338ffd13772daec372d8a729711bb704c90"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/runs/mlu590-full/predictions.json",
+      "destination": "result/predictions.json",
+      "sha256": "24621b33b87a98b31c5d081a942501f12c042cd646544a5fdd24d4af33a315a9"
+    },
+    {
+      "source": "/root/Image_Classification/apple_coreml-FastViT-MA36/runs/mlu590-full/protocol.json",
+      "destination": "result/protocol.json",
+      "sha256": "73573fb565bc09e33c7c47706e455de3fb2b41f7b6857dceeafb15ac5767dcad"
+    }
+  ],
+  "historical_full_results_copied": true,
+  "full_inference_rerun": false,
+  "inference_entry_sha256": "301e609f51bfe1cbbd0fdf79fbd44790a72f688c32cec6f7dad2a3cd7c1216e1",
+  "worker_sha256": "4a8d3a94444c92508c8d100800ddd2c3c13b6a2e750cc5ed2e4bc9afca5c127a",
+  "fresh_mlu_validation": {
+    "images": 33,
+    "device": "mlu:0",
+    "successful": true,
+    "top1": 0.7878787878787878,
+    "top5": 0.9696969696969697,
+    "same_top1_as_historical_for_all_smoke_samples": true,
+    "production_full_results_preserved": true,
+    "full_inference_rerun": false,
+    "note": "Smoke ran in isolated project clone with new entrypoint and copied native sources; temporary files removed"
+  },
+  "historical_full_metrics_exactly_equal": true
+}

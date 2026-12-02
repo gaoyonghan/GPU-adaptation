@@ -1,0 +1,17 @@
+{
+  "model_id": "rvv-karma/Human-Action-Recognition-VIT-Base-patch16-224",
+  "required_weights": [
+    "model.safetensors",
+    "config.json",
+    "preprocessor_config.json"
+  ],
+  "dataset_name": "Human_Action_Recognition",
+  "dataset_required": [
+    "prepared/fingerprints.json",
+    "prepared/dataset_manifest.json",
+    "prepared/splits/eval.json",
+    "prepared/splits/train.json",
+    "prepared/images"
+  ],
+  "task": "classification"
+}
