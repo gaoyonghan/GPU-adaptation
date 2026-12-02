@@ -33,33 +33,34 @@ model inference for GPU adaptation/
 
 分类评测包由推理程序写在相应模型的 `result/` 内，采用 ImageNet 风格的类别/预测记录。公共 `evaluate.py` 直接读取该包，不需要单独的图片缓存，也不需要每个模型私有的评测脚本。
 
-## 环境准备
+## 启动分类项目
 
-58 个模型共用服务器上的一套 Python 环境 `/opt/venvs/classification-eval`。下面是 A100 服务器上的实际命令；项目目录名包含空格，`cd` 时要保留引号。
-
+分类的 58 个模型共用服务器环境 `/opt/venvs/classification-eval`。按下面顺序执行即可：恢复器会在环境不存在时从 `classification/lirongfu/environment/classification-eval.tar.gz` 解压；环境已存在时自动跳过，不覆盖。随后在当前终端激活环境和任务设置，并进入分类目录。
 
 ```bash
-# 1、进入服务器项目根目录
+# 1、进入服务器上的项目根目录
 cd "/data/model inference for GPU adaptation"
 
-# 2、恢复器读取本目录中的 environment/classification-eval.tar.gz，
-#    并解压到 /opt/venvs/classification-eval；已有环境不会被覆盖。
+# 2、恢复环境；目标环境已存在时只检查并跳过解压
 /usr/bin/python3.10 classification/lirongfu/environment/activate_venv.py venv
 
-# 3、在当前终端手动激活 Python venv 和分类任务设置
+# 3、激活共享 Python 环境及分类任务设置
 source /opt/venvs/classification-eval/bin/activate
 source classification/lirongfu/environment/activate.sh
 
-# 4、确认解释器及 GPU
+# 4、进入分类任务目录
+cd classification
+
+# 5、确认当前 Python 和 GPU 可用
 which python
 python -c 'import torch, tensorflow as tf; print("torch:", torch.__version__, "CUDA:", torch.cuda.is_available()); print("TensorFlow GPU:", tf.config.list_physical_devices("GPU"))'
-python -m pip check
 ```
 
+恢复命令只解压，不会另开终端，也不替代后面的 `source` 激活命令。每次新开终端都从第 1 步执行；模型之间不需要重新安装或切换环境。环境包、依赖版本和恢复脚本说明见 [分类环境 README](lirongfu/environment/README.md)。
 
 ## 单模型完整推理和评测
 
-以下以犬只情绪模型为例。完成日常启动后，确认终端当前位于项目的 `classification/` 目录：
+以下以犬只情绪模型为例。完成“启动分类项目”后，确认当前目录为项目中的 `classification/`：
 
 ```bash
 python -u lirongfu/models/Dewa__dog_emotion_v3/inference.py --device cuda --batch-size 64 --evaluate
@@ -106,6 +107,4 @@ lirongfu/models/Dewa__dog_emotion_v3/result/
 ```
 
 主分类指标为 Top-1 Accuracy。计时只统计模型前向计算及必要的设备同步，不包括权重加载、数据读取、预处理、评测包导出或指标计算。各模型的任务和数据不同，解读结果时请同时查看对应 README 与包内 `protocol.json`。
-
-
 
