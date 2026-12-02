@@ -37,7 +37,6 @@ model inference for GPU adaptation/
 
 58 个模型共用服务器上的一套 Python 环境 `/opt/venvs/classification-eval`。下面是 A100 服务器上的实际命令；项目目录名包含空格，`cd` 时要保留引号。
 
-### 首次部署或 `/opt` 环境丢失后恢复
 
 ```bash
 # 1、进入服务器项目根目录
@@ -57,18 +56,6 @@ python -c 'import torch, tensorflow as tf; print("torch:", torch.__version__, "C
 python -m pip check
 ```
 
-恢复器只解压，运行结束后不会自动激活当前 shell。每个新终端从第 1 步进入项目根目录，再执行第 3 步即可；环境仍在 `/opt` 时无需再次解压。模型共用此环境，不用逐个安装依赖。
-
-### 环境已存在时的日常启动
-
-```bash
-cd "/data/model inference for GPU adaptation"
-source /opt/venvs/classification-eval/bin/activate
-source classification/lirongfu/environment/activate.sh
-cd classification
-```
-
-此时当前目录为项目中的 `classification/`，后文的模型和评测命令均从这里执行。依赖和恢复说明见 [分类环境 README](lirongfu/environment/README.md)。
 
 ## 单模型完整推理和评测
 
