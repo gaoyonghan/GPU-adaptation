@@ -53,7 +53,7 @@ export PATH="/opt/node-v20.19.5/bin:$PATH"
 export MASK_NODE_BINARY=/opt/node-v20.19.5/bin/node
 export MODEL_CACHE_ROOT=/data/lirongfu/model-cache/mask
 export TMPDIR=/data/lirongfu/runtime-tmp/mask
-mkdir -p "$TMPDIR"
+
 source mask-generation/lirongfu/environment/activate.sh
 
 # 4、确认环境和设备。
