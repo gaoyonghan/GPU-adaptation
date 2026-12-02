@@ -35,37 +35,50 @@ model inference for GPU adaptation/
 
 ## 环境准备
 
-每个模型共用一套 `classification-eval` 环境。首次部署或环境丢失时，恢复器校验本目录 `lirongfu/environment/` 中的归档并解压到 `/opt/venvs/classification-eval`；目标环境已存在时会跳过，不覆盖。该恢复器只解压，不会替当前终端激活环境。
+58 个模型共用服务器上的一套 Python 环境 `/opt/venvs/classification-eval`。下面是 A100 服务器上的实际命令；项目目录名包含空格，`cd` 时要保留引号。
 
-从项目上一级目录执行：
+### 首次部署或 `/opt` 环境丢失后恢复
 
 ```bash
-cd "/home/ubuntu/横向"
+# 1、进入服务器项目根目录
+cd "/data/model inference for GPU adaptation"
 
-# 仅首次恢复/环境丢失时运行
+# 2、恢复器读取本目录中的 environment/classification-eval.tar.gz，
+#    并解压到 /opt/venvs/classification-eval；已有环境不会被覆盖。
 /usr/bin/python3.10 classification/lirongfu/environment/activate_venv.py venv
 
-# 每个新终端都执行这两条
+# 3、在当前终端手动激活 Python venv 和分类任务设置
 source /opt/venvs/classification-eval/bin/activate
 source classification/lirongfu/environment/activate.sh
 
-# 进入分类项目目录
-cd classification
-python -c 'import torch, tensorflow; print(torch.cuda.is_available(), tensorflow.config.list_physical_devices("GPU"))'
+# 4、确认解释器及 GPU
+which python
+python -c 'import torch, tensorflow as tf; print("torch:", torch.__version__, "CUDA:", torch.cuda.is_available()); print("TensorFlow GPU:", tf.config.list_physical_devices("GPU"))'
+python -m pip check
 ```
 
-详细依赖、环境备份和故障处理见 [分类环境说明](lirongfu/environment/README.md)。模型共用这套环境，不需要逐模型安装依赖。
+恢复器只解压，运行结束后不会自动激活当前 shell。每个新终端从第 1 步进入项目根目录，再执行第 3 步即可；环境仍在 `/opt` 时无需再次解压。模型共用此环境，不用逐个安装依赖。
+
+### 环境已存在时的日常启动
+
+```bash
+cd "/data/model inference for GPU adaptation"
+source /opt/venvs/classification-eval/bin/activate
+source classification/lirongfu/environment/activate.sh
+cd classification
+```
+
+此时当前目录为项目中的 `classification/`，后文的模型和评测命令均从这里执行。依赖和恢复说明见 [分类环境 README](lirongfu/environment/README.md)。
 
 ## 单模型完整推理和评测
 
-以下以犬只情绪模型为例。完成上面的环境激活后，从 `classification/` 目录执行：
+以下以犬只情绪模型为例。完成日常启动后，确认终端当前位于项目的 `classification/` 目录：
 
 ```bash
-python -u lirongfu/models/Dewa__dog_emotion_v3/inference.py \
-  --device cuda --batch-size 64 --evaluate
+python -u lirongfu/models/Dewa__dog_emotion_v3/inference.py --device cuda --batch-size 64 --evaluate
 ```
 
-这条命令会按模型配置读取固定测试数据，加载权重并推理，保存预测包及本次运行信息，然后调用公共 `evaluate.py` 计算指标。完整运行会更新该模型 `result/results.json` 和 `result/inference_time.json`。模型数据集、划分和类别映射见对应模型 README 及 [数据协议](lirongfu/docs/datasets.md)。
+该命令按模型配置读取固定测试数据和类别映射，加载 `weights/` 中的模型权重并推理，随后生成评测包、计时及运行日志，并调用唯一公共脚本 `classification/evaluate.py` 评分。全量成功后会更新该模型 `result/results.json`、`result/inference_time.json` 和最新评测包索引。模型实际使用的数据集、划分及类别映射见对应模型 README 和[数据协议](lirongfu/docs/datasets.md)。
 
 也可以分两步操作：
 
@@ -79,7 +92,11 @@ python evaluate.py \
   --run-dir lirongfu/models/Dewa__dog_emotion_v3/result/dewa_dog_emotion_Dewa__dog_emotion_v3_imagenet
 ```
 
-独立评分不重新推理、不改推理计时；它在评测包内保存 `metrics.json`，并写入该包的 `evaluation_summary.json`。如果需要指定一个历史运行，可将 `--run-dir` 指向包下实际存在的 `runs/<运行编号>/` 目录。
+第一条命令只生成预测包，不计算指标。第二条命令不会加载模型或重新推理；公共 `evaluate.py` 根据包根目录的 `inference_output.json` 找到已完成的运行，核验评测包后计算指标。评测结果写在该包的 `runs/<运行编号>/metrics.json` 和包根目录的 `evaluation_summary.json`；该独立评分命令不更新模型顶层 `result/results.json`，也不改前向计时。需要评分历史运行时，可将 `--run-dir` 改为包根目录下实际存在的 `runs/<运行编号>/`。查看支持的参数：
+
+```bash
+python evaluate.py --help
+```
 
 ## 结果和日志
 
