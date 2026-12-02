@@ -1,0 +1,7 @@
+{
+  "repository": "https://github.com/fpgaminer/joytag",
+  "commit": "ce0c4a451e31b69a92df24c8bcd1c0418e3e4feb",
+  "upstream_sha256": "920fd06f66aa5115cd345ea893a2107b49b1198eeebc3140ab9974858ff9d977",
+  "adapted_sha256": "3b624104636aa1beba2aba60c79748cadcf04808d6b375f96c1b5ec19e684783",
+  "changes": "Replaced two CUDA SDPA-only attention calls with explicit eager attention; model and weights unchanged."
+}

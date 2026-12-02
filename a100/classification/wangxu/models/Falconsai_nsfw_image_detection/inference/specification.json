@@ -1,0 +1,83 @@
+{
+  "model_id": "Falconsai/nsfw_image_detection",
+  "revision": "96cb0d0342c7afb80cab76ecc58b265fa44da256",
+  "image_size": 224,
+  "native_labels": [
+    "normal",
+    "nsfw"
+  ],
+  "native_to_target": [
+    0,
+    1
+  ],
+  "files": [
+    {
+      "path": "config.json",
+      "size": 724,
+      "sha256": "cd8c0a19566f199b5c64da402f1d6a9daf80d094fe6536befb060a2cc59449c2",
+      "label": null
+    },
+    {
+      "path": "preprocessor_config.json",
+      "size": 325,
+      "sha256": "a34861a24e781942424ad790b82bc99348404a2e64ea882de88c40905851698d",
+      "label": null
+    },
+    {
+      "path": "model.safetensors",
+      "size": 343223968,
+      "sha256": "97b2ce64ec146884b37f98ee7944ca4891aa72f6827dc0cb10684a1cbecd5830",
+      "label": null
+    }
+  ],
+  "dataset": {
+    "id": "SamoXXX/MV-VDB-photos-small",
+    "directory": "MV-VDB-photos-small",
+    "revision": "1613c1bc51ea769c91ebc13dfa276377c4f513f3",
+    "labels": [
+      "sfw",
+      "nsfw"
+    ],
+    "counts": [
+      10000,
+      1000
+    ],
+    "files": [
+      {
+        "path": "data/sfw-00000-of-00004.parquet",
+        "size": 361591699,
+        "sha256": "1eebcd17ba7090f19f35d119954ff7f03646250a0f88028210b2e29c6bfc7d8a",
+        "label": 0
+      },
+      {
+        "path": "data/sfw-00001-of-00004.parquet",
+        "size": 432121534,
+        "sha256": "cbc0a2b7ed8699b4544f173f0e1a04ec7e34475a94f557edb5cba28359f44575",
+        "label": 0
+      },
+      {
+        "path": "data/sfw-00002-of-00004.parquet",
+        "size": 561833293,
+        "sha256": "3e6f1b87d027fa4236ba9a41a0de9e0568c113becbf18d19303995ded1f2a00f",
+        "label": 0
+      },
+      {
+        "path": "data/sfw-00003-of-00004.parquet",
+        "size": 533209736,
+        "sha256": "82ac22ee22e256b9e16d0c8f787025a084541a10ffaca38a7fc690514ec97169",
+        "label": 0
+      },
+      {
+        "path": "data/x_nsfw-00000-of-00001.parquet",
+        "size": 199663502,
+        "sha256": "b7f233016b4281d39d35f42be9e31b8206170fa655f796675978f48f41a150a7",
+        "label": 1
+      }
+    ],
+    "qualification": "公开数据完整 SFW 和 x_nsfw 分片，跨数据集评测",
+    "limitations": [
+      "SFW/NSFW 为 10:1，两类的图片来源有差异。数据卡列出的许可证为 unknown。"
+    ]
+  },
+  "backend": "transformers"
+}
