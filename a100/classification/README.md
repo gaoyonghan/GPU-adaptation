@@ -107,26 +107,5 @@ lirongfu/models/Dewa__dog_emotion_v3/result/
 
 主分类指标为 Top-1 Accuracy。计时只统计模型前向计算及必要的设备同步，不包括权重加载、数据读取、预处理、评测包导出或指标计算。各模型的任务和数据不同，解读结果时请同时查看对应 README 与包内 `protocol.json`。
 
-## 运行单张图片
 
-用户图片预测不等于基准评测，因为没有对应真值标签：
 
-```bash
-python -u lirongfu/models/Dewa__dog_emotion_v3/inference.py \
-  --image dataset/example.jpg --device cuda
-```
-
-将示例路径替换为实际图片。单图预测不计算准确率，不要添加 `--evaluate`。
-
-## 运行前保护已有结果
-
-默认全量 `--evaluate` 会更新该模型顶层 `results.json`、`inference_time.json` 和最新包索引。要做小样本检查或避免写入原结果，可将结果根目录重定向到项目外：
-
-```bash
-export CLASSIFICATION_RESULT_ROOT=/tmp/classification-check
-python -u lirongfu/models/Dewa__dog_emotion_v3/inference.py \
-  --device cuda --batch-size 64 --max-samples 2 --evaluate
-unset CLASSIFICATION_RESULT_ROOT
-```
-
-受限样本运行不会覆盖完整范围结果；测试输出将放在指定的新结果根目录。批量运行命令、全部参数和日志说明见 [分类模型运行教程](lirongfu/README.md)。
