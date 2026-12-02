@@ -9,7 +9,6 @@ result remains diagnostic-only regardless of performance.
 from __future__ import annotations
 
 import gc
-import hashlib
 import io
 import json
 import math
@@ -58,14 +57,6 @@ def atomic_json(path: Path, value: dict) -> None:
     temporary = path.with_suffix(path.suffix + ".tmp")
     temporary.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temporary.replace(path)
-
-
-def sha256_file(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as stream:
-        for chunk in iter(lambda: stream.read(8 * 1024 * 1024), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
 
 
 def receipt_revision(model_id: str) -> str | None:
@@ -220,7 +211,7 @@ def build_manifest() -> dict:
         "metadata_source": {
             "file": str(METADATA_TAIL),
             "selection": "last 256 MiB HTTP byte range of revision-pinned metadata/posts.json",
-            "sha256": sha256_file(METADATA_TAIL),
+            
         },
         "image_archive_count": len(IMAGE_ARCHIVES),
         "image_member_count": len(members),

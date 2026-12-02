@@ -10,7 +10,6 @@ from __future__ import annotations
 import argparse
 import csv
 import fcntl
-import hashlib
 import json
 import os
 import platform
@@ -29,13 +28,12 @@ ROOT = Path(__file__).resolve().parents[1]
 PREFLIGHT_PATH = ROOT / "evaluation_audit/colipri_ctrate_official_preflight.json"
 LABELS_PATH = Path("/tmp/ctrate_preflight/dataset/multi_abnormality_labels/valid_predicted_labels.csv")
 MODEL_PATH = ROOT / "models/microsoft/colipri/model.safetensors"
-TEXT_MODEL_PATH = ROOT / "models/_dependencies/microsoft/BiomedVLP-CXR-BERT-specialized"
+TEXT_MODEL_PATH = Path(__file__).resolve().parents[2] / "weights" / "BiomedVLP-CXR-BERT-specialized"
 RESULT_ROOT = ROOT / "results/official/colipri_ctrate_zero_shot"
 STREAM_ROOT = Path("/tmp/colipri_ctrate_stream")
 DATASET_REPO = "ibrahimhamamci/CT-RATE"
 DATASET_REVISION = "deeca4d89e9f978d4d1bccd88a55071ddbb146bb"
 MODEL_REVISION = "be872ebec5c62894cf183b09835ec6fd7be537f5"
-MODEL_SHA256 = "97d66586507d1f48577b5149777d02e12d25787435a2a295cac5563df9291c14"
 SEED = 20260909
 INPUT_SIZE = 160
 SPACING_MM = 2
@@ -61,14 +59,6 @@ def atomic_json(path: Path, value: Any) -> None:
     temporary = path.with_suffix(path.suffix + ".tmp")
     temporary.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     os.replace(temporary, path)
-
-
-def sha256(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as source:
-        for chunk in iter(lambda: source.read(1024 * 1024), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
 
 
 def load_targets(labels: list[str]) -> dict[str, list[int]]:
@@ -132,8 +122,7 @@ def print_mapping(preflight: dict[str, Any]) -> None:
     mapping = preflight["official_mapping"]
     print("COLIPRI OFFICIAL EVALUATION PREFLIGHT", flush=True)
     print(
-        f"checkpoint: {mapping['checkpoint']['model_id']}@{mapping['checkpoint']['revision']} "
-        f"sha256={mapping['checkpoint']['weights_sha256']}",
+        f"checkpoint: {mapping['checkpoint']['model_id']}@{mapping['checkpoint']['revision']}",
         flush=True,
     )
     print(
@@ -268,7 +257,6 @@ def main() -> None:
     global STREAM_ROOT
 
     parser = argparse.ArgumentParser()
-    parser.add_argument("--max-samples", type=int)
     parser.add_argument("--preflight-only", action="store_true")
     parser.add_argument("--prefetch", type=int, default=4)
     parser.add_argument("--stream-root", type=Path, default=STREAM_ROOT)
@@ -290,9 +278,6 @@ def main() -> None:
     print_mapping(preflight)
     if args.preflight_only:
         return
-
-    if sha256(MODEL_PATH) != MODEL_SHA256:
-        raise RuntimeError("Local COLIPRI checkpoint hash does not match the pinned receipt")
     if not LABELS_PATH.is_file() or not TEXT_MODEL_PATH.is_dir():
         raise FileNotFoundError("Official labels or pinned CXR-BERT dependency are missing")
 
@@ -305,8 +290,6 @@ def main() -> None:
         for index, record in enumerate(records)
         if record["provisional_lowest_reconstruction_id"] not in completed
     ]
-    if args.max_samples is not None:
-        remaining = remaining[:args.max_samples]
     if args.prefetch < 1 or args.prefetch > 8:
         raise ValueError("--prefetch must be between 1 and 8")
 

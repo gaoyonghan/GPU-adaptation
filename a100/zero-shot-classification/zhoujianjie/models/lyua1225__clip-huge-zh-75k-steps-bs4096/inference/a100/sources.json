@@ -1,0 +1,72 @@
+{
+  "model_id": "lyua1225/clip-huge-zh-75k-steps-bs4096",
+  "baseline_commit": "147bd8985184ad8db8ca19052e20587baf78c409",
+  "runs": [
+    {
+      "task": "ImageNet-1K 零样本分类（工程补测）",
+      "script": "inference/a100/imagenet_supplement.py",
+      "result_path": "../../.maintenance/result_reorganization/originals/lyua1225__clip-huge-zh-75k-steps-bs4096/result/a100_classification_supplement/20261129T071031/metrics.json",
+      "run_status": "completed",
+      "summary_path": "result/results.json"
+    }
+  ],
+  "sources": [
+    {
+      "file": "inference/a100/imagenet_supplement.py",
+      "original_a100_path": "/data/zhoujianjie/archive/runs/classification_top1_supplement_20261127/worker.py"
+    },
+    {
+      "file": "inference/a100/imagenet_native_a100.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/imagenet_native_a100.py"
+    },
+    {
+      "file": "inference/a100/evaluate_b01.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/evaluate_b01.py"
+    },
+    {
+      "file": "inference/a100/evaluate_downloaded_imagenet_robustness.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/evaluate_downloaded_imagenet_robustness.py"
+    },
+    {
+      "file": "inference/a100/evaluate_xtd10_clip.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/evaluate_xtd10_clip.py"
+    },
+    {
+      "file": "inference/a100/imagenet1k_official_spec.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/imagenet1k_official_spec.py"
+    },
+    {
+      "file": "inference/native/official_22_models.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/official_22_models.py"
+    },
+    {
+      "file": "inference/a100/prepare_siglip_mteb_flickr30k_official.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/prepare_siglip_mteb_flickr30k_official.py"
+    },
+    {
+      "file": "inference/a100/LICENSE",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/big_vision/LICENSE",
+      "provenance": "License from the local copy of the Big Vision source repository."
+    },
+    {
+      "file": "inference/a100/class_names.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/big_vision/big_vision/datasets/imagenet/class_names.py"
+    },
+    {
+      "file": "inference/a100/prompt_engineering_constants.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/big_vision/big_vision/evaluators/proj/image_text/prompt_engineering_constants.py"
+    },
+    {
+      "file": "inference/a100/run_model.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/run_model.py"
+    },
+    {
+      "file": "inference/a100/siglip_native_a100.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/siglip_native_a100.py"
+    },
+    {
+      "file": "inference/a100/three_native_a100.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/three_native_a100.py"
+    }
+  ]
+}

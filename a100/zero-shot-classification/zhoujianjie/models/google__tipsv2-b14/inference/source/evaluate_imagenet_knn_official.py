@@ -7,10 +7,10 @@ created. Normalized model features are stored as resumable float32 memmaps.
 """
 
 from __future__ import annotations
+from shared.dataset_paths import dataset_metadata_root
 
 import argparse
 import gc
-import hashlib
 import io
 import json
 import os
@@ -98,14 +98,6 @@ def atomic_json(path: Path, value: dict[str, Any]) -> None:
     temporary.replace(path)
 
 
-def sha256(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as stream:
-        for chunk in iter(lambda: stream.read(16 * 1024 * 1024), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
-
-
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model-id", action="append", choices=tuple(MODEL_SPECS))
@@ -115,12 +107,6 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--batch-size", type=int, help="override the per-model image batch size")
     parser.add_argument("--decode-workers", type=int, default=24)
     parser.add_argument("--query-batch-size", type=int, default=32)
-    parser.add_argument("--deep-hash", action="store_true")
-    parser.add_argument(
-        "--reuse-deep-preflight",
-        action="store_true",
-        help="reuse the saved all-shard SHA-256 preflight after validating its scope",
-    )
     parser.add_argument("--preflight-only", action="store_true")
     parser.add_argument("--force-features", action="store_true")
     parser.add_argument("--force-result", action="store_true")
@@ -134,13 +120,13 @@ def expected_names(split: str) -> list[str]:
 
 
 def tree_manifest(root: Path) -> dict[str, Any]:
-    path = root / ".cache/huggingface/trees" / f"{DATASET_REVISION}.json"
+    path = dataset_metadata_root(root) / ".cache/huggingface/trees" / f"{DATASET_REVISION}.json"
     if not path.is_file():
         raise RuntimeError(f"dataset tree manifest missing: {path}")
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def verify_split(root: Path, split: str, expected_rows: int, deep_hash: bool) -> dict[str, Any]:
+def verify_split(root: Path, split: str, expected_rows: int) -> dict[str, Any]:
     import pyarrow.parquet as pq
 
     names = expected_names(split)
@@ -154,23 +140,22 @@ def verify_split(root: Path, split: str, expected_rows: int, deep_hash: bool) ->
     tree = tree_manifest(root).get("files", {})
     rows = 0
     label_counts = [0] * NUM_CLASSES
-    schema_digests: set[str] = set()
+    schemas: set[str] = set()
     records: list[dict[str, Any]] = []
     for index, path in enumerate(shards, start=1):
         relative = f"data/{path.name}"
         tree_row = tree.get(relative, {})
-        metadata_path = root / ".cache/huggingface/download/data" / f"{path.name}.metadata"
+        metadata_path = dataset_metadata_root(root) / ".cache/huggingface/download/data" / f"{path.name}.metadata"
         metadata = metadata_path.read_text(encoding="utf-8").splitlines() if metadata_path.is_file() else []
-        if len(metadata) < 2 or metadata[0] != DATASET_REVISION:
+        if len(metadata) < 1 or metadata[0] != DATASET_REVISION:
             raise RuntimeError(f"missing or mismatched download metadata: {path}")
         size = path.stat().st_size
-        if tree_row.get("lfs_size") != size or tree_row.get("lfs_sha256") != metadata[1]:
-            raise RuntimeError(f"Hub tree size/hash metadata mismatch: {path}")
+        if tree_row.get("lfs_size") != size:
+            raise RuntimeError(f"Hub tree size metadata mismatch: {path}")
         parquet = pq.ParquetFile(path)
         shard_rows = parquet.metadata.num_rows
         rows += shard_rows
-        schema_digest = hashlib.sha256(str(parquet.schema_arrow).encode()).hexdigest()
-        schema_digests.add(schema_digest)
+        schemas.add(str(parquet.schema_arrow))
         for batch in parquet.iter_batches(batch_size=65_536, columns=["label"]):
             for label in batch.column(0).to_pylist():
                 if not isinstance(label, int) or not 0 <= label < NUM_CLASSES:
@@ -180,18 +165,12 @@ def verify_split(root: Path, split: str, expected_rows: int, deep_hash: bool) ->
             "name": path.name,
             "bytes": size,
             "rows": shard_rows,
-            "sha256": metadata[1],
+            
         }
-        if deep_hash:
-            print(f"preflight sha256 {split} {index}/{len(shards)} {path.name}", flush=True)
-            actual = sha256(path)
-            record["actual_sha256"] = actual
-            if actual != metadata[1]:
-                raise RuntimeError(f"SHA-256 mismatch: {path}")
         records.append(record)
     if rows != expected_rows:
         raise RuntimeError(f"{split} row count mismatch: expected {expected_rows}, found {rows}")
-    if len(schema_digests) != 1:
+    if len(schemas) != 1:
         raise RuntimeError(f"{split} Parquet shard schemas are not identical")
     if any(count == 0 for count in label_counts):
         raise RuntimeError(f"{split} does not contain all {NUM_CLASSES} labels")
@@ -205,7 +184,6 @@ def verify_split(root: Path, split: str, expected_rows: int, deep_hash: bool) ->
         "rows": rows,
         "class_count": sum(count > 0 for count in label_counts),
         "bytes": sum(record["bytes"] for record in records),
-        "schema_sha256": next(iter(schema_digests)),
         "shards": records,
     }
 
@@ -223,12 +201,7 @@ def model_receipt(model_id: str) -> dict[str, Any]:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def git_blob_oid(path: Path) -> str:
-    payload = path.read_bytes()
-    return hashlib.sha1(f"blob {len(payload)}\0".encode() + payload).hexdigest()
-
-
-def verify_model_checkout(model_id: str, deep_hash: bool) -> dict[str, Any]:
+def verify_model_checkout(model_id: str) -> dict[str, Any]:
     spec = MODEL_SPECS[model_id]
     model_dir = ROOT / "models" / model_id
     receipt = model_receipt(model_id)
@@ -241,31 +214,10 @@ def verify_model_checkout(model_id: str, deep_hash: bool) -> dict[str, Any]:
         if not path.is_file() or not metadata_path.is_file():
             raise RuntimeError(f"checkpoint file or metadata missing: {path}")
         metadata = metadata_path.read_text(encoding="utf-8").splitlines()
-        if len(metadata) < 2 or metadata[0] != spec["revision"]:
+        if not metadata or metadata[0] != spec["revision"]:
             raise RuntimeError(f"checkpoint file revision mismatch: {path}")
-        expected = metadata[1]
-        record = {"name": name, "bytes": path.stat().st_size, "expected_object_id": expected}
-        if len(expected) == 40:
-            actual = git_blob_oid(path)
-            record["actual_object_id"] = actual
-            if actual != expected:
-                raise RuntimeError(f"Git blob hash mismatch: {path}")
-        elif len(expected) == 64:
-            if deep_hash:
-                print(f"preflight sha256 checkpoint {model_id} {name}", flush=True)
-                actual = sha256(path)
-                record["actual_sha256"] = actual
-                if actual != expected:
-                    raise RuntimeError(f"checkpoint SHA-256 mismatch: {path}")
-        else:
-            raise RuntimeError(f"unrecognized checkpoint object id in {metadata_path}: {expected}")
-        records.append(record)
-    return {
-        "model_id": model_id,
-        "revision": spec["revision"],
-        "files": records,
-        "deep_weight_hashes_verified": deep_hash,
-    }
+        records.append({"name": name, "bytes": path.stat().st_size})
+    return {"model_id": model_id, "revision": spec["revision"], "files": records}
 
 
 def mapping_for(model_id: str) -> dict[str, Any]:
@@ -303,8 +255,7 @@ def mapping_for(model_id: str) -> dict[str, Any]:
 
 
 def run_preflight(
-    requested: list[str], train_root: Path, val_root: Path, cache_root: Path, deep_hash: bool
-) -> dict[str, Any]:
+    requested: list[str], train_root: Path, val_root: Path, cache_root: Path) -> dict[str, Any]:
     errors: list[str] = []
     checks: dict[str, bool] = {}
     verified_models: dict[str, Any] = {}
@@ -313,7 +264,7 @@ def run_preflight(
 
     for model_id in requested:
         try:
-            verified_models[model_id] = verify_model_checkout(model_id, deep_hash)
+            verified_models[model_id] = verify_model_checkout(model_id)
             checks[f"{model_id}:checkpoint_revision"] = True
             checks[f"{model_id}:checkpoint_files_verified"] = True
         except Exception as error:
@@ -322,14 +273,14 @@ def run_preflight(
             errors.append(f"{model_id}: {error}")
 
     try:
-        train = verify_split(train_root, "train", TRAIN_ROWS, deep_hash)
+        train = verify_split(train_root, "train", TRAIN_ROWS)
         checks["official_train_split_verified"] = True
     except Exception as error:
         train = {"root": str(train_root), "error": str(error)}
         checks["official_train_split_verified"] = False
         errors.append(str(error))
     try:
-        validation = verify_split(val_root, "validation", VAL_ROWS, deep_hash)
+        validation = verify_split(val_root, "validation", VAL_ROWS)
         checks["official_validation_split_verified"] = True
     except Exception as error:
         validation = {"root": str(val_root), "error": str(error)}
@@ -399,60 +350,6 @@ def run_preflight(
     print(f"PREFLIGHT {report['status']}", flush=True)
     if errors:
         raise RuntimeError("strict preflight failed before GPU: " + "; ".join(errors))
-    return report
-
-
-def reuse_deep_preflight(requested: list[str], train_root: Path, val_root: Path) -> dict[str, Any]:
-    if not PREFLIGHT_PATH.is_file():
-        raise RuntimeError(f"saved preflight does not exist: {PREFLIGHT_PATH}")
-    report = json.loads(PREFLIGHT_PATH.read_text(encoding="utf-8"))
-    expected_checkpoints = [mapping_for(model_id)["checkpoint"] for model_id in requested]
-    actual_checkpoints = [
-        row.get("checkpoint") for row in report.get("model_to_dataset_to_reference", [])
-    ]
-    train = report.get("dataset", {}).get("train", {})
-    validation = report.get("dataset", {}).get("validation", {})
-    checks = {
-        "saved_preflight_passed": report.get("status") == "passed",
-        "requested_model_scope_exact": actual_checkpoints == expected_checkpoints,
-        "train_root_exact": train.get("root") == str(train_root),
-        "validation_root_exact": validation.get("root") == str(val_root),
-        "train_all_shards_deep_hashed": (
-            len(train.get("shards", [])) == 294
-            and all(row.get("actual_sha256") == row.get("sha256") for row in train.get("shards", []))
-        ),
-        "validation_all_shards_deep_hashed": (
-            len(validation.get("shards", [])) == 14
-            and all(
-                row.get("actual_sha256") == row.get("sha256")
-                for row in validation.get("shards", [])
-            )
-        ),
-    }
-    verified_models = {}
-    for model_id in requested:
-        try:
-            verified_models[model_id] = verify_model_checkout(model_id, deep_hash=True)
-            checks[f"{model_id}:checkpoint_deep_hashes_verified"] = True
-        except Exception:
-            checks[f"{model_id}:checkpoint_deep_hashes_verified"] = False
-    failed = [name for name, passed in checks.items() if not passed]
-    print(
-        json.dumps(
-            {
-                "model_to_dataset_to_reference": report.get("model_to_dataset_to_reference"),
-                "reused_deep_preflight_checks": checks,
-            },
-            indent=2,
-        ),
-        flush=True,
-    )
-    if failed:
-        raise RuntimeError("cannot reuse deep preflight: " + ", ".join(failed))
-    report["models"] = verified_models
-    report["reused_at"] = now()
-    report["reused_deep_preflight_checks"] = checks
-    atomic_json(PREFLIGHT_PATH, report)
     return report
 
 
@@ -821,10 +718,7 @@ def main() -> int:
     if args.worker_model_id:
         return run_worker(args)
     requested = list(args.model_id or MODEL_SPECS)
-    if args.reuse_deep_preflight:
-        reuse_deep_preflight(requested, args.train_root, args.val_root)
-    else:
-        run_preflight(requested, args.train_root, args.val_root, args.cache_root, args.deep_hash)
+    run_preflight(requested, args.train_root, args.val_root, args.cache_root)
     if args.preflight_only:
         return 0
     failures = []

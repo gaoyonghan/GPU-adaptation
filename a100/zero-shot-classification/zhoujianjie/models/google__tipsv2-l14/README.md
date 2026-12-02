@@ -1,14 +1,28 @@
 # google/tipsv2-l14
 
-原生评测入口保存在 [evaluate_imagenet_knn_official.py](inference/source/evaluate_imagenet_knn_official.py)。
-历史启动信息见 [native_launch.json](inference/native_launch.json)，依赖见 [环境清单](../../environments/zeroshot-main.txt)。
+本目录集中存放该模型的 A100 运行代码、结果和来源索引。
 
-ImageNet-1k train 特征参考库或匹配的冻结特征缓存，原 validation 划分、对应权重及 TIPS 原始实现。
+运行入口为 `inference/a100/run_tipsv2_restored_a100.py`。最新结果为 `result/a100_final_six/summary.json`。
+`inference/a100/sources.json` 将任务、脚本与结果逐项对应，路径以当前模型目录为基准。
 
-可用以下命令检查资源路径。独立推理入口仍待接入，原生脚本保留了原评测工程的布局及依赖。
+任务为 ImageNet-1K 20-NN，使用完整训练集作参考库、50,000 张验证图像作查询。
+原始特征修复与复评分脚本为 `inference/a100/repair_imagenet_features.py`。
+当前目录内的两个入口均只处理当前模型。
+特征缓存入口为 `cache/imagenet1k_20nn/original_features`，修复补丁入口为 `cache/imagenet1k_20nn/repair_patches`，实际文件保存在 A100 的 `final_six` 运行区。
+`original_preflight.json`、`original_summary.json` 记录原始特征运行，`repair_preflight.json`、`summary.json`、`top1_predictions.npy` 记录后续修复与评分。
+完整入口的新结果写入 `result/imagenet1k_20nn_full/`，修复入口的新结果默认写入 `result/imagenet1k_20nn_repair/`。
+
+## A100 环境中的运行方式
+
+在已配置的 A100 环境中，使用 `/data/zhoujianjie` 作为工作目录。
+脚本使用该机器的 `.venvs/` 和 `environment_setup/` 共享环境，数据集统一位于主项目的 `dataset/raw/`。
 
 ```bash
-python inference.py --check-inputs --weights /实际权重目录 --dataset-root /实际dataset目录
+cd /data/zhoujianjie
+python model_inference_for_GPU_adaptation/zero-shot-classification/zhoujianjie/models/google__tipsv2-l14/inference/a100/run_tipsv2_restored_a100.py
 ```
 
-评测与代码交付状态见 [模型状态表](../../environments/delivery77_status.csv)。
+运行入口保留 checkpoint、数据集、协议与参考值的预检。本次归并完成文件对应、路径和 Python 语法检查，运行验证状态为 `static_checks_only`。
+
+`result/a100_final_six/` 保存已有运行的指标、预测及原始证据。其中原始证据里的路径记录执行时的位置，当前入口和结果对应关系以 `inference/a100/sources.json` 为准。
+通用 `inference.py` 的交付状态可在 `model_config.json` 查看，本次归并的专用入口记录在 `a100_delivery` 字段。

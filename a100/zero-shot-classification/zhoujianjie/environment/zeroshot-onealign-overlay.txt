@@ -1,0 +1,14 @@
+# A100 installed overlay snapshot. Not a complete standalone environment.
+# Uses shared system Python/PyTorch; package pins must be reconciled before standalone installation.
+asttokens==3.0.2
+colorama==0.4.6
+et_xmlfile==2.0.0
+executing==2.2.1
+icecream==2.2.0
+numpy==1.26.4
+openpyxl==3.1.5
+pip==22.0.2
+Pygments==2.21.0
+setuptools==59.6.0
+tokenizers==0.15.2
+transformers==4.36.1

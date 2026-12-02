@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Canonical scope for the 22 B01-smoked non-specialty dual encoders."""
+"""Canonical scope for the 22 non-specialty dual encoders."""
 
 from __future__ import annotations
 

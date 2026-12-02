@@ -1,24 +1,26 @@
 # facebook/metaclip-2-worldwide-huge-quickgelu
 
-原 A100 全量评测：completed；本提交副本验证状态见 ../../environments/delivery65_status.csv。
-原生任务：classification。独立入口和所需源码位于本模型目录，不调用旧工程中央启动器。
+本目录集中存放该模型的 A100 运行代码、结果和来源索引。
 
-依赖：../../environments/zeroshot-metaclip2.txt；权重和固定测试数据不随代码提交。
+运行入口为 `inference/a100/imagenet_top1.py`。最新结果为 `result/a100_final_six/metrics.json`。
+`inference/a100/sources.json` 将任务、脚本与结果逐项对应，路径以当前模型目录为基准。
 
-从仓库 a100/ 运行（实际资源路径由使用者指定）：
+任务为 ImageNet-1K validation 全量零样本分类，50,000 张图像，历史 Top-1 为 81.29%。
+预测明细为 `result/a100_final_six/predictions.jsonl`，运行预检为同目录 `preflight.json`。
+兼容运行库入口为 `cache/torch_runtime`，实际文件保存在 A100 的 `final_six` 运行区。
+新运行默认输出到 `result/imagenet1k_top1_run/`，可通过 `A100_RUN_DIR` 设置输出目录。
+
+## A100 环境中的运行方式
+
+在已配置的 A100 环境中，使用 `/data/zhoujianjie` 作为工作目录。
+脚本使用该机器的 `.venvs/` 和 `environment_setup/` 共享环境，数据集统一位于主项目的 `dataset/raw/`。
 
 ```bash
-python zero-shot-classification/zhoujianjie/models/facebook__metaclip-2-worldwide-huge-quickgelu/inference.py --help
-ZERO_SHOT_WEIGHTS_ROOT=/实际共享模型目录 python zero-shot-classification/zhoujianjie/models/facebook__metaclip-2-worldwide-huge-quickgelu/inference.py --smoke --max-images 8 --weights /实际权重目录 --dataset-root /实际dataset目录 --output-root result/delivery_smoke_001
+cd /data/zhoujianjie
+python model_inference_for_GPU_adaptation/zero-shot-classification/zhoujianjie/models/facebook__metaclip-2-worldwide-huge-quickgelu/inference/a100/imagenet_top1.py
 ```
 
-少量样本只验证交付链路，不能当作官方精度验证。默认不传 --smoke 时保留原全量流程；本轮没有重新执行全量评测。
-多模型共用的辅助权重可通过 ZERO_SHOT_WEIGHTS_ROOT 指定包含组织__模型/weights 的目录。
-分类输出在运行目录的 inference_output.json 与其 bundles 下；公共评测命令：
+运行入口保留 checkpoint、数据集、协议与参考值的预检。本次归并完成文件对应、路径和 Python 语法检查，运行验证状态为 `static_checks_only`。
 
-```bash
-python zero-shot-classification/zhoujianjie/evaluate.py --run-dir models/facebook__metaclip-2-worldwide-huge-quickgelu/result/delivery_smoke_001
-```
-
-Top-5 只在原生代码输出有序排名时提供，不从 Top-1 伪造。
-配置、Prompt、类别映射与预处理沿用原生代码；环境重建尚未验证全新安装。
+`result/a100_final_six/` 保存已有运行的指标、预测及原始证据。其中原始证据里的路径记录执行时的位置，当前入口和结果对应关系以 `inference/a100/sources.json` 为准。
+通用 `inference.py` 的交付状态可在 `model_config.json` 查看，本次归并的专用入口记录在 `a100_delivery` 字段。

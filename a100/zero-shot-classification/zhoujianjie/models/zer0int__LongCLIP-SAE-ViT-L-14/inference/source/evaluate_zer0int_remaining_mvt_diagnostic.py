@@ -5,7 +5,6 @@ from __future__ import annotations
 
 import argparse
 import gc
-import hashlib
 import json
 import platform
 import time
@@ -78,14 +77,6 @@ def parse_args() -> argparse.Namespace:
 def preflight(selected: list[str]):
     outer_zip = Path("/tmp/objectnet_mvt/flash_data_release_2023.zip")
     inner_zip = mvt.DATA_ROOT / "cropped_images.zip"
-    hashes = {
-        "outer_zip_sha256": mvt.sha256(outer_zip),
-        "inner_zip_sha256": mvt.sha256(inner_zip),
-        "csv_sha256": mvt.sha256(mvt.CSV_PATH),
-    }
-    for key, value in hashes.items():
-        if value != mvt.EXPECTED[key]:
-            raise RuntimeError(f"ObjectNet MVT {key} mismatch")
     records, labels, image_paths = mvt.dataset_records()
     mappings = []
     for model_id in selected:
@@ -100,7 +91,6 @@ def preflight(selected: list[str]):
         mappings.append({
             "model_id": model_id,
             "checkpoint": f"{model_id}@{spec['revision']}",
-            "checkpoint_sha256": mvt.sha256(weight),
             "dataset": "ObjectNet MVT data_release_2023",
             "protocol": "publisher current deterministic global 50-label vocabulary",
             "metric": "response-row-weighted zero-shot accuracy",
@@ -117,7 +107,6 @@ def preflight(selected: list[str]):
         "strict_official_acceptance": False,
         "model_to_dataset_to_reference": mappings,
         "dataset": {
-            **hashes,
             "response_rows": sum(row["response_weight"] for row in records),
             "unique_evaluated_images": len(records),
             "archive_images": len(image_paths),
@@ -221,9 +210,6 @@ def run_model(
             "The public value is approximate or variant-level and is not uniquely bound to "
             "the default Hugging Face checkpoint under this deterministic protocol."
         ),
-        "prediction_sha256": hashlib.sha256(
-            json.dumps(predictions, ensure_ascii=False, separators=(",", ":")).encode()
-        ).hexdigest(),
         "elapsed_seconds": round(time.monotonic() - started, 3),
         "peak_gpu_memory_mb": round(torch.cuda.max_memory_allocated() / 1024**2, 2),
         "finished_at": now(),

@@ -1,24 +1,14 @@
 # OFA-Sys/chinese-clip-vit-large-patch14
 
-原 A100 全量评测：completed；本提交副本验证状态见 ../../environments/delivery65_status.csv。
-原生任务：classification。独立入口和所需源码位于本模型目录，不调用旧工程中央启动器。
+权重：本目录 weights/，实际文件，无外部挂载依赖。
+数据：项目根 dataset/；索引：原生协议待迁移。
+状态：catalogued_native_protocol_port_pending。入口已通过路径与语法检查，迁移后的完整 GPU 推理待验证。
 
-依赖：../../environments/zeroshot-main.txt；权重和固定测试数据不随代码提交。
-
-从仓库 a100/ 运行（实际资源路径由使用者指定）：
-
+从项目父目录 /data/model inference for GPU adaptation 执行：
 ```bash
-python zero-shot-classification/zhoujianjie/models/OFA-Sys__chinese-clip-vit-large-patch14/inference.py --help
-ZERO_SHOT_WEIGHTS_ROOT=/实际共享模型目录 python zero-shot-classification/zhoujianjie/models/OFA-Sys__chinese-clip-vit-large-patch14/inference.py --smoke --max-images 8 --weights /实际权重目录 --dataset-root /实际dataset目录 --output-root result/delivery_smoke_001
+python zero-shot-classification/zhoujianjie/models/OFA-Sys__chinese-clip-vit-large-patch14/inference.py
+python zero-shot-classification/zhoujianjie/models/OFA-Sys__chinese-clip-vit-large-patch14/inference.py --check-inputs
 ```
-
-少量样本只验证交付链路，不能当作官方精度验证。默认不传 --smoke 时保留原全量流程；本轮没有重新执行全量评测。
-多模型共用的辅助权重可通过 ZERO_SHOT_WEIGHTS_ROOT 指定包含组织__模型/weights 的目录。
-分类输出在运行目录的 inference_output.json 与其 bundles 下；公共评测命令：
-
-```bash
-python zero-shot-classification/zhoujianjie/evaluate.py --run-dir models/OFA-Sys__chinese-clip-vit-large-patch14/result/delivery_smoke_001
-```
-
-Top-5 只在原生代码输出有序排名时提供，不从 Top-1 伪造。
-配置、Prompt、类别映射与预处理沿用原生代码；环境重建尚未验证全新安装。
+默认命令运行模型配置中的评测路线。使用 --check-inputs 查看入口、依赖及历史结果映射。
+输出：result/<时间戳>/ 下的预测、真值、运行信息、评分包和指标；历史证据在result/history/。
+环境：../../environment/model_environment.csv；A100兼容性尚未验证。

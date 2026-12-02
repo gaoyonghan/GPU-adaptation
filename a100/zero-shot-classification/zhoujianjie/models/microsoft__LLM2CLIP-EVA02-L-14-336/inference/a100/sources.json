@@ -1,0 +1,54 @@
+{
+  "model_id": "microsoft/LLM2CLIP-EVA02-L-14-336",
+  "baseline_commit": "147bd8985184ad8db8ca19052e20587baf78c409",
+  "runs": [
+    {
+      "task": "Urban1K 图文检索",
+      "script": "inference/a100/run_urban1k.py",
+      "result_path": "../../.maintenance/result_reorganization/originals/microsoft__LLM2CLIP-EVA02-L-14-336/result/native_apex_fallback_20261129T075853Z/metrics.json",
+      "run_status": "accepted",
+      "summary_path": "result/results.json"
+    },
+    {
+      "task": "ImageNet-1K 分类工程基线",
+      "script": "inference/a100/run_llm2clip_imagenet_a100.py",
+      "result_path": "../../.maintenance/result_reorganization/originals/microsoft__LLM2CLIP-EVA02-L-14-336/result/a100_final_six/metrics.json",
+      "run_status": "completed",
+      "evaluation_kind": "engineering_baseline",
+      "strict_official_acceptance": false,
+      "summary_path": "result/results.json"
+    }
+  ],
+  "sources": [
+    {
+      "file": "inference/source/evaluate_llm2clip_original_urban1k.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/evaluate_llm2clip_original_urban1k.py"
+    },
+    {
+      "file": "inference/source/bootstrap.py",
+      "original_a100_path": "/data/zhoujianjie/model_inference_for_GPU_adaptation/classification/zhoujianjie/models/microsoft__LLM2CLIP-EVA02-L-14-336/inference/bootstrap.py"
+    },
+    {
+      "file": "inference/source/llm2clip_native.py",
+      "original_a100_path": "/data/zhoujianjie/model_inference_for_GPU_adaptation/classification/zhoujianjie/models/microsoft__LLM2CLIP-EVA02-L-14-336/inference/llm2clip_native.py"
+    },
+    {
+      "file": "inference/a100/run_urban1k.py",
+      "original_a100_path": "/data/zhoujianjie/model_inference_for_GPU_adaptation/classification/zhoujianjie/models/microsoft__LLM2CLIP-EVA02-L-14-336/result/native_apex_fallback_20261129T075853Z/run.py",
+      "integration_changes": "模型目录内路径适配，结果归属当前模型；保留原始运行证据。"
+    },
+    {
+      "file": "inference/a100/configuration_evaclip.py",
+      "original_a100_path": "/data/zhoujianjie/model_inference_for_GPU_adaptation/classification/zhoujianjie/models/microsoft__LLM2CLIP-EVA02-L-14-336/weights/configuration_evaclip.py"
+    },
+    {
+      "file": "inference/a100/modeling_evaclip.py",
+      "original_a100_path": "/data/zhoujianjie/model_inference_for_GPU_adaptation/classification/zhoujianjie/models/microsoft__LLM2CLIP-EVA02-L-14-336/weights/modeling_evaclip.py"
+    },
+    {
+      "file": "inference/a100/run_llm2clip_imagenet_a100.py",
+      "integration_changes": "模型目录内路径适配，结果归属当前模型；保留原始运行证据。"
+    }
+  ],
+  "path_base": "model_directory"
+}

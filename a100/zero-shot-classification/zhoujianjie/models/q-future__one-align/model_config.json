@@ -5,58 +5,79 @@
   "historical_task": "OneAlign官方评测器",
   "backend": "Transformers One-Align scorer + audited local code",
   "runtime_backend": "Transformers One-Align scorer + audited local code",
-  "handoff_status": "catalogued_native_protocol_port_pending",
+  "handoff_status": "native_entry_integrated",
   "historical_acceptance": "严格官方指标对齐",
   "official_datasets": "AGIQA-3K; CSIQ; LIVE; LIVE-Challenge official unseen tests",
   "native_evaluator": "evaluation_audit/evaluate_onealign_unseen_official.py",
-  "native_evaluator_sha256": "249eae2a69e6d80660770d01ebe94be41c6530b531578e83537d01bc33cd59f6",
-  "weight_reference": "classification/zhoujianjie/models/q-future__one-align/weights",
+  "weight_reference": "weights",
   "evidence": [
     {
       "source": "evaluation_audit/results/onealign_unseen_official/summary.json",
-      "snapshot": "history/evidence_01.json",
-      "sha256": "904ab22d470850f6ce0b5d3eed8bf8e97de3e1c55445ec31f37674ccb7881428"
+      "snapshot": "../../.maintenance/result_reorganization/originals/q-future__one-align/result/history/evidence_01.json"
     }
   ],
+  "remaining_work": [],
+  "a100_validated": false,
   "official_dataset": null,
   "standard_dataset": null,
   "primary_metrics": [
     "top1_accuracy"
   ],
   "metric_unit": "fraction",
-  "classification_protocol_status": "requires_native_protocol_review_before_top1",
+  "classification_protocol_status": "native_protocol_and_historical_result_indexed",
   "official_claim": null,
-  "model_asset_sha256": {
-    "config.json": "4c403a6eb4d1fa73d5378fcdf4344dd73593ecc154da4dcf9ca99c5098f224c0",
-    "download_receipt.json": "bf53ef22365b746a922526ccde407820a26b1b574eb8d07c5f04fda92caf07b4",
-    "generation_config.json": "2b4818acc825ace1ce4a9daed9838645d103990a451adba4bc90696e38d3fc1f",
-    "preprocessor_config.json": "7eeb54e111e0c96d1629ac07a798fd5a7782658ed6468bc018fb16c4410358d1",
-    "pytorch_model.bin.index.json": "27e335bb35b03f3dcb235a2f28d4acfef3f17031e1abe81e175f304bbd4c9d09",
-    "special_tokens_map.json": "719833ff26ac897a3ec8ed946028a135de2a351470af59b4008744ab1f0ee9b7",
-    "tokenizer_config.json": "cf01145c6de57f061991ff871e85d0402c38481f968daea8874c431cd0c7740f",
-    "trainer_state.json": "d9f814d17ad4d5ef4e239bb09e62d326aeba65623b63aef4e490b9fff86515c1"
-  },
-  "framework_sha256": {
-    "zero-shot-classification/zhoujianjie/shared/__init__.py": "ac530da703ede9365e51055357b2227002a9de0097e365da28ac1cd002680710",
-    "zero-shot-classification/zhoujianjie/shared/classification_contract.py": "a4c1f76d0d476ad5a51ba8e66dab28ba94903b62391cfd5addd762a59d53ab0b",
-    "zero-shot-classification/zhoujianjie/shared/handoff_runtime.py": "691077a04b3d8ff962f59255d4771dcbf3f13818828f587ea979c9491a7e755c",
-    "zero-shot-classification/zhoujianjie/shared/classification_metrics.py": "623580d4254977e67cbfcce6c45a6e9f8eedab927e4ec692d26d63f474f49bbb",
-    "zero-shot-classification/zhoujianjie/shared/standard_scoring.py": "b47dfa18dec99f68e0dd35965aee27f116a5ca48f8925bb1ea0847d8cd6c29e8",
-    "zero-shot-classification/zhoujianjie/shared/standard_dataset.py": "9ef01e01d024a5e3897e14e51fe099238701ab6a9c7623946411db892e278098",
-    "zero-shot-classification/zhoujianjie/shared/legacy/evaluate_imagenet1k_official.py": "ee2b1d5af45da948549b811d911325bc94bc8be656be9ed0f9163bd96e2c3a01",
-    "zero-shot-classification/zhoujianjie/shared/legacy/evaluate_b01.py": "7d71c5d270ef59a17d9148b200b6b32e0943cd10c82686b87692fd0211056ab8",
-    "zero-shot-classification/zhoujianjie/shared/legacy/official_22_models.py": "4cec0a47a0479e2c4ae9634e5c58af1979a84340d3fa96e4fcf33de9f1fcc3b8",
-    "zero-shot-classification/zhoujianjie/shared/legacy/imagenet1k_official_spec.py": "3aeb7f0134ee4b55a4a8b2e3aed4d176f76bc892ef1e908bb2fe209e045a43bb",
-    "zero-shot-classification/zhoujianjie/shared/legacy/validate_stage2_models.py": "a4436f1e241f2bc98ec48661fdcee76369b2c73e1bc7b16b14a01cb84a65532a",
-    "zero-shot-classification/zhoujianjie/shared/legacy/prompt_engineering_constants.py": "08b6bfd94da4ad774a87246c615bae191ecf7db47477c4b98e8b7a759aff00d2",
-    "zero-shot-classification/zhoujianjie/shared/legacy/class_names.py": "314a107b4fe15bc163030517d1191d8e6eef4d474fbaf09472323ced989cd46a",
-    "zero-shot-classification/zhoujianjie/Dataset_Coco/coco_bundle.py": "965397e6f697e414bca59d987660d394af5e5cad0be145cdd5d9224cfcc06263",
-    "zero-shot-classification/zhoujianjie/Dataset_Coco/__init__.py": "bc5bb4e4e38cf7a2445eb919778d69361ca2f0cb10db241651d80a217bcf6b85"
-  },
   "weight_reference_before_packaging": "models/q-future/one-align",
-  "a100_historical_status": "completed",
-  "submission_gpu_retested": false,
-  "remaining_work": [
-    "本模型的原生入口尚依赖旧工程路径/外部源码，需完成独立化和标准输出接入。"
+  "current_evaluation": {
+    "evaluations": [
+      {
+        "dataset": "LIVE-C",
+        "metric": "top1_accuracy",
+        "value": 0.6253207869974337,
+        "metric_unit": "fraction",
+        "sample_count": 1169,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_01",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      }
+    ],
+    "evaluator": "inference/a100/run_onealign_livec_five_class.py",
+    "source_evaluator": "evaluation_audit/evaluate_onealign_unseen_official.py",
+    "weight_directory": "weights",
+    "default_entry_status": "native_entry_static_checks_passed",
+    "full_gpu_rerun_verified_in_current_layout": false,
+    "entrypoint": "inference.py"
+  },
+  "native_entry": {
+    "runner": "direct",
+    "arguments": [
+      "{output}"
+    ],
+    "required_paths": [
+      "weights/download_receipt.json",
+      "inference/a100/run_onealign_livec_five_class.py",
+      "/data/zhoujianjie/environment_setup/run_model.py",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
+      "/data/model inference for GPU adaptation/dataset/onealign/test_jsons/livec.json",
+      "/data/zhoujianjie/environment_setup/original_metadata/onealign_unseen_official_spec.json",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/Q-Align"
+    ],
+    "default_output": "result/a100_<UTC timestamp>"
+  },
+  "required_model_files": [
+    "config.json",
+    "download_receipt.json",
+    "generation_config.json",
+    "preprocessor_config.json",
+    "pytorch_model.bin.index.json",
+    "special_tokens_map.json",
+    "tokenizer_config.json",
+    "trainer_state.json"
   ]
 }

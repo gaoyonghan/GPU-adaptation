@@ -1,0 +1,75 @@
+{
+  "model_id": "flaviagiammarino/pubmed-clip-vit-base-patch32",
+  "baseline_commit": "147bd8985184ad8db8ca19052e20587baf78c409",
+  "runs": [
+    {
+      "task": "ImageNet-1K 零样本分类（工程补测）",
+      "script": "inference/a100/run_two_imagenet_top1_a100.py",
+      "result_path": "../../.maintenance/result_reorganization/originals/flaviagiammarino__pubmed-clip-vit-base-patch32/result/imagenet1k_classification_top1_20261129/metrics.json",
+      "run_status": "completed",
+      "summary_path": "result/results.json"
+    },
+    {
+      "task": "ROCO 图文匹配诊断",
+      "script": "inference/a100/run_frozen_retrieval_a100.py",
+      "result_path": "/data/zhoujianjie/final_six/retrieval.Tdu0Fk8K/pubmed_summary.json",
+      "run_status": "completed_diagnostic_only"
+    }
+  ],
+  "sources": [
+    {
+      "file": "inference/a100/imagenet_native_a100.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/imagenet_native_a100.py"
+    },
+    {
+      "file": "inference/a100/evaluate_b01.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/evaluate_b01.py"
+    },
+    {
+      "file": "inference/source/evaluate_pubmedclip_roco_seeded_diagnostic.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/evaluate_pubmedclip_roco_seeded_diagnostic.py"
+    },
+    {
+      "file": "inference/a100/imagenet1k_official_spec.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/imagenet1k_official_spec.py"
+    },
+    {
+      "file": "inference/a100/official_22_models.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/official_22_models.py"
+    },
+    {
+      "file": "inference/a100/LICENSE",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/big_vision/LICENSE",
+      "provenance": "License from the local copy of the Big Vision source repository."
+    },
+    {
+      "file": "inference/a100/class_names.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/big_vision/big_vision/datasets/imagenet/class_names.py"
+    },
+    {
+      "file": "inference/a100/prompt_engineering_constants.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/big_vision/big_vision/evaluators/proj/image_text/prompt_engineering_constants.py"
+    },
+    {
+      "file": "inference/a100/run_model.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/run_model.py"
+    },
+    {
+      "file": "inference/a100/measure_missing_latency_a100.py",
+      "original_a100_path": "/data/zhoujianjie/final_six/retrieval.Tdu0Fk8K/measure_missing_latency_a100.py"
+    },
+    {
+      "file": "inference/a100/run_frozen_retrieval_a100.py",
+      "original_a100_path": "/data/zhoujianjie/final_six/retrieval.Tdu0Fk8K/run_frozen_retrieval_a100.py"
+    },
+    {
+      "file": "inference/a100/run_restored_top1_a100.py",
+      "original_a100_path": "/data/zhoujianjie/final_six/retrieval.Tdu0Fk8K/run_restored_top1_a100.py",
+      "changes": "A100 evaluation retained. Local SSH launcher omitted."
+    },
+    {
+      "file": "inference/a100/run_two_imagenet_top1_a100.py",
+      "original_a100_path": "/data/zhoujianjie/final_six/retrieval.Tdu0Fk8K/run_two_imagenet_top1_a100.py"
+    }
+  ]
+}

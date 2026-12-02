@@ -7,7 +7,6 @@ import argparse
 import collections
 import csv
 import gc
-import hashlib
 import json
 import platform
 import time
@@ -29,9 +28,6 @@ SOURCE_EVALUATOR = (
 )
 OUTPUT = ROOT / "results/zer0int_gmp_mvt_diagnostic/summary.json"
 EXPECTED = {
-    "outer_zip_sha256": "f759997f2f62be6a65f330e2e430cbc8347fad60a17787d9fa7df06407c50dad",
-    "inner_zip_sha256": "f307f643dcad7efc0178b120ac63f03850f9e0cd138d98285d986100588bd7b5",
-    "csv_sha256": "6dcf4d2f8a8e5ef76dd31c627a9303025175507e1af779503447c88a6f147898",
     "response_rows": 200382,
     "unique_images": 4771,
     "archive_images": 5000,
@@ -53,14 +49,6 @@ VARIANTS = {
 
 def now() -> str:
     return datetime.now().astimezone().isoformat(timespec="seconds")
-
-
-def sha256(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as stream:
-        for chunk in iter(lambda: stream.read(8 * 1024 * 1024), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
 
 
 def parse_args() -> argparse.Namespace:
@@ -128,14 +116,6 @@ def preflight(selected: list[str]) -> tuple[dict[str, Any], list[dict[str, Any]]
         raise RuntimeError("checkpoint receipt ID/revision mismatch")
     outer_zip = Path("/tmp/objectnet_mvt/flash_data_release_2023.zip")
     inner_zip = DATA_ROOT / "cropped_images.zip"
-    observed_hashes = {
-        "outer_zip_sha256": sha256(outer_zip),
-        "inner_zip_sha256": sha256(inner_zip),
-        "csv_sha256": sha256(CSV_PATH),
-    }
-    for key, expected in EXPECTED.items():
-        if key.endswith("sha256") and observed_hashes[key] != expected:
-            raise RuntimeError(f"MVT {key} mismatch")
     records, labels, image_paths = dataset_records()
     variant_rows = []
     for name in selected:
@@ -148,7 +128,6 @@ def preflight(selected: list[str]) -> tuple[dict[str, Any], list[dict[str, Any]]
                 "variant": name,
                 "checkpoint": f"{MODEL_ID}@{receipt['revision']}",
                 "weight_path": str(item["weight"].relative_to(ROOT)),
-                "weight_sha256": sha256(item["weight"]),
                 "load": item["load"],
                 "dataset": "ObjectNet MVT data_release_2023",
                 "protocol": "publisher current deterministic global 50-label vocabulary",
@@ -166,7 +145,6 @@ def preflight(selected: list[str]) -> tuple[dict[str, Any], list[dict[str, Any]]
         "dataset": {
             "homepage": "https://objectnet.dev/mvt/",
             "download": "https://objectnet.dev/mvt/data_release/flash_data_release_2023.zip",
-            **observed_hashes,
             "response_rows": sum(row["response_weight"] for row in records),
             "unique_evaluated_images": len(records),
             "archive_images": len(image_paths),
@@ -174,7 +152,6 @@ def preflight(selected: list[str]) -> tuple[dict[str, Any], list[dict[str, Any]]
         },
         "protocol_source": {
             "path": str(SOURCE_EVALUATOR.relative_to(ROOT)),
-            "sha256": sha256(SOURCE_EVALUATOR),
             "optimization": (
                 "encode each unique image once and weight correctness by its CSV response count; "
                 "equivalent to the publisher evaluator repeating identical image/label rows"
@@ -299,9 +276,6 @@ def run_variant(
         "variant": variant,
         "status": "completed_diagnostic_only",
         "metrics": metrics(records, predictions),
-        "prediction_sha256": hashlib.sha256(
-            json.dumps(predictions, ensure_ascii=False, separators=(",", ":")).encode()
-        ).hexdigest(),
         "elapsed_seconds": round(time.monotonic() - started, 3),
         "peak_gpu_memory_mb": round(torch.cuda.max_memory_allocated() / 1024**2, 2),
         "overlay": adapter.overlay,

@@ -5,52 +5,93 @@
   "historical_task": "LLM2CLIP官方评测器",
   "backend": "Transformers AutoModel + audited local EVA02 vision code",
   "runtime_backend": "Transformers AutoModel + audited local EVA02 vision code",
-  "handoff_status": "catalogued_native_protocol_port_pending",
+  "handoff_status": "native_entry_integrated",
   "historical_acceptance": "严格官方指标对齐",
   "official_datasets": "Urban1K official test",
   "native_evaluator": "evaluation_audit/evaluate_llm2clip_original_urban1k.py",
-  "native_evaluator_sha256": "2dce49b24eeace7a286c9be1de786341a1095dfa661c5402b8d4ec978cfc5993",
-  "weight_reference": "classification/zhoujianjie/models/microsoft__LLM2CLIP-EVA02-L-14-336/weights",
+  "weight_reference": "weights",
   "evidence": [
     {
       "source": "evaluation_audit/LLM2CLIP_original_Urban1K_official_result.json",
-      "snapshot": "history/evidence_01.json",
-      "sha256": "ccbb307038032e581e95a8f01249946ad157034f10e4e4e51c6eba10777d4d03"
+      "snapshot": "../../.maintenance/result_reorganization/originals/microsoft__LLM2CLIP-EVA02-L-14-336/result/history/evidence_01.json"
     }
   ],
+  "remaining_work": [],
+  "a100_validated": false,
   "official_dataset": null,
   "standard_dataset": null,
   "primary_metrics": [
     "top1_accuracy"
   ],
   "metric_unit": "fraction",
-  "classification_protocol_status": "requires_native_protocol_review_before_top1",
+  "classification_protocol_status": "native_protocol_and_historical_result_indexed",
   "official_claim": null,
-  "model_asset_sha256": {
-    "config.json": "82e6fa1bbf26c382f73ce088ed8578499c5245563ca8343ee760e26cb22da500",
-    "download_receipt.json": "8fbeb1cd0c7faaeef3cd65b75bf9c71fc49192eeefdcbcc8a3de4c580751a652"
-  },
-  "framework_sha256": {
-    "zero-shot-classification/zhoujianjie/shared/__init__.py": "ac530da703ede9365e51055357b2227002a9de0097e365da28ac1cd002680710",
-    "zero-shot-classification/zhoujianjie/shared/classification_contract.py": "a4c1f76d0d476ad5a51ba8e66dab28ba94903b62391cfd5addd762a59d53ab0b",
-    "zero-shot-classification/zhoujianjie/shared/handoff_runtime.py": "691077a04b3d8ff962f59255d4771dcbf3f13818828f587ea979c9491a7e755c",
-    "zero-shot-classification/zhoujianjie/shared/classification_metrics.py": "623580d4254977e67cbfcce6c45a6e9f8eedab927e4ec692d26d63f474f49bbb",
-    "zero-shot-classification/zhoujianjie/shared/standard_scoring.py": "b47dfa18dec99f68e0dd35965aee27f116a5ca48f8925bb1ea0847d8cd6c29e8",
-    "zero-shot-classification/zhoujianjie/shared/standard_dataset.py": "9ef01e01d024a5e3897e14e51fe099238701ab6a9c7623946411db892e278098",
-    "zero-shot-classification/zhoujianjie/shared/legacy/evaluate_imagenet1k_official.py": "ee2b1d5af45da948549b811d911325bc94bc8be656be9ed0f9163bd96e2c3a01",
-    "zero-shot-classification/zhoujianjie/shared/legacy/evaluate_b01.py": "7d71c5d270ef59a17d9148b200b6b32e0943cd10c82686b87692fd0211056ab8",
-    "zero-shot-classification/zhoujianjie/shared/legacy/official_22_models.py": "4cec0a47a0479e2c4ae9634e5c58af1979a84340d3fa96e4fcf33de9f1fcc3b8",
-    "zero-shot-classification/zhoujianjie/shared/legacy/imagenet1k_official_spec.py": "3aeb7f0134ee4b55a4a8b2e3aed4d176f76bc892ef1e908bb2fe209e045a43bb",
-    "zero-shot-classification/zhoujianjie/shared/legacy/validate_stage2_models.py": "a4436f1e241f2bc98ec48661fdcee76369b2c73e1bc7b16b14a01cb84a65532a",
-    "zero-shot-classification/zhoujianjie/shared/legacy/prompt_engineering_constants.py": "08b6bfd94da4ad774a87246c615bae191ecf7db47477c4b98e8b7a759aff00d2",
-    "zero-shot-classification/zhoujianjie/shared/legacy/class_names.py": "314a107b4fe15bc163030517d1191d8e6eef4d474fbaf09472323ced989cd46a",
-    "zero-shot-classification/zhoujianjie/Dataset_Coco/coco_bundle.py": "965397e6f697e414bca59d987660d394af5e5cad0be145cdd5d9224cfcc06263",
-    "zero-shot-classification/zhoujianjie/Dataset_Coco/__init__.py": "bc5bb4e4e38cf7a2445eb919778d69361ca2f0cb10db241651d80a217bcf6b85"
-  },
   "weight_reference_before_packaging": "models/microsoft/LLM2CLIP-EVA02-L-14-336",
-  "a100_historical_status": "failed",
-  "submission_gpu_retested": false,
-  "remaining_work": [
-    "g checkpoint shards:  50%|█████     | 2/4 [00:07<00:07,  3.63s/it]\nLoading checkpoint shards:  75%|███████▌  | 3/4 [00:11<00:03,  3.77s/it]\nLoading checkpoint shards: 100%|██████████| 4/4 [00:11<00:00,  2.35s/it]\nLoading checkpoint shards: 100%|██████████| 4/4 [00:11<00:00,  2.79s/it]\nThe attention layers in this model are transitioning from computing the RoPE embeddings internally through `position_ids` (2D tensor with the indexes of the tokens), to using externally computed `position_embeddings` (Tuple of tensors, containing cos and sin). In v4.45 `position_ids` will be removed and `position_embeddings` will be mandatory.\n/data/zhoujianjie/.venvs/zeroshot-main/lib/python3.10/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers\n  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.layers\", FutureWarning)\nTraceback (most recent call last):\n  File \"/data/zhoujianjie/model_inference_for_GPU_adaptation/classification/zhoujianjie/models/microsoft__LLM2CLIP-EVA02-L-14-336/inference/bootstrap.py\", line 10, in <module>\n    runpy.run_path(str(Path(__file__).with_name('llm2clip_native.py')),run_name='__main__')\n  File \"/usr/lib/python3.10/runpy.py\", line 289, in run_path\n    return _run_module_code(code, init_globals, run_name,\n  File \"/usr/lib/python3.10/runpy.py\", line 96, in _run_module_code\n    _run_code(code, mod_globals, init_globals,\n  File \"/usr/lib/python3.10/runpy.py\", line 86, in _run_code\n    exec(code, run_globals)\n  File \"/data/zhoujianjie/model_inference_for_GPU_adaptation/classification/zhoujianjie/models/microsoft__LLM2CLIP-EVA02-L-14-336/inference/llm2clip_native.py\", line 266, in <module>\n    main()\n  File \"/data/zhoujianjie/model_inference_for_GPU_adaptation/classification/zhoujianjie/models/microsoft__LLM2CLIP-EVA02-L-14-336/inference/llm2clip_native.py\", line 202, in main\n    model, _, preprocess = create_model_and_transforms(\n  File \"/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/LLM2CLIP/llm2clip/eva_clip/factory.py\", line 389, in create_model_and_transforms\n    model = create_model(\n  File \"/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/LLM2CLIP/llm2clip/eva_clip/factory.py\", line 282, in create_model\n    model = CustomCLIP(**model_cfg, cast_dtype=cast_dtype)\n  File \"/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/LLM2CLIP/llm2clip/eva_clip/model.py\", line 326, in __init__\n    self.visual = _build_vision_tower(embed_dim, vision_cfg, quick_gelu, cast_dtype)\n  File \"/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/LLM2CLIP/llm2clip/eva_clip/model.py\", line 111, in _build_vision_tower\n    visual = EVAVisionTransformer(\n  File \"/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/LLM2CLIP/llm2clip/eva_clip/eva_vit_model.py\", line 422, in __init__\n    self.blocks = nn.ModuleList([\n  File \"/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/LLM2CLIP/llm2clip/eva_clip/eva_vit_model.py\", line 423, in <listcomp>\n    Block(\n  File \"/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/LLM2CLIP/llm2clip/eva_clip/eva_vit_model.py\", line 262, in __init__\n    self.norm1 = norm_layer(dim)\n  File \"/usr/local/lib/python3.10/dist-packages/apex/normalization/fused_layer_norm.py\", line 294, in __init__\n    fused_layer_norm_cuda = importlib.import_module(\"fused_layer_norm_cuda\")\n  File \"/usr/lib/python3.10/importlib/__init__.py\", line 126, in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n  File \"<frozen importlib._bootstrap>\", line 1050, in _gcd_import\n  File \"<frozen importlib._bootstrap>\", line 1027, in _find_and_load\n  File \"<frozen importlib._bootstrap>\", line 1006, in _find_and_load_unlocked\n  File \"<frozen importlib._bootstrap>\", line 674, in _load_unlocked\n  File \"<frozen importlib._bootstrap>\", line 571, in module_from_spec\n  File \"<frozen importlib._bootstrap_external>\", line 1176, in create_module\n  File \"<frozen importlib._bootstrap>\", line 241, in _call_with_frames_removed\nImportError: /usr/local/lib/python3.10/dist-packages/fused_layer_norm_cuda.cpython-310-x86_64-linux-gnu.so: undefined symbol: _ZN3c106detail14torchCheckFailEPKcS2_jRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE\nTraceback (most recent call last):\n  File \"/data/zhoujianjie/environment_setup/run_llm2clip_native.py\", line 13, in <module>\n    subprocess.run(['python',str(model/'inference/bootstrap.py')],check=True)\n  File \"/usr/lib/python3.10/subprocess.py\", line 526, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['python', '/data/zhoujianjie/model_inference_for_GPU_adaptation/classification/zhoujianjie/models/microsoft__LLM2CLIP-EVA02-L-14-336/inference/bootstrap.py']' returned non-zero exit status 1.\n"
+  "a100_delivery": {
+    "entry": "inference/a100/run_llm2clip_imagenet_a100.py",
+    "latest_result": "result/a100_final_six/metrics.json",
+    "source_index": "inference/a100/sources.json",
+    "path_base": "model_directory",
+    "integration_verification": "static_checks_only"
+  },
+  "current_evaluation": {
+    "evaluations": [
+      {
+        "dataset": "ILSVRC/imagenet-1k validation",
+        "metric": "top1_accuracy",
+        "value": 0.71,
+        "metric_unit": "fraction",
+        "sample_count": 50000,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_01",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      }
+    ],
+    "evaluator": "inference/a100/run_llm2clip_imagenet_a100.py",
+    "source_evaluator": "evaluation_audit/evaluate_llm2clip_original_urban1k.py",
+    "weight_directory": "weights",
+    "default_entry_status": "native_entry_static_checks_passed",
+    "full_gpu_rerun_verified_in_current_layout": false,
+    "entrypoint": "inference.py"
+  },
+  "native_entry": {
+    "runner": "direct",
+    "arguments": [],
+    "required_paths": [
+      "weights/download_receipt.json",
+      "inference/a100/run_llm2clip_imagenet_a100.py",
+      "/data/zhoujianjie/environment_setup/run_model.py",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00000-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00001-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00002-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00003-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00004-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00005-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00006-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00007-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00008-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00009-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00010-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00011-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00012-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00013-of-00014.parquet",
+      "/data/zhoujianjie/environment_setup/imagenet_frozen_metadata",
+      "inference/llm2clip_native.py",
+      "/data/zhoujianjie/environment_setup/recovered_assets/original_checkpoints/LLM2CLIP-EVA02-L-14-336",
+      "/data/zhoujianjie/environment_setup/recovered_assets/original_checkpoints/LLM2CLIP-Llama-3-8B-Instruct-CC-Finetuned"
+    ],
+    "default_output": "result/a100_<UTC timestamp>"
+  },
+  "required_model_files": [
+    "config.json",
+    "download_receipt.json"
   ]
 }

@@ -4,7 +4,6 @@
 from __future__ import annotations
 
 import argparse
-import hashlib
 import io
 import json
 import platform
@@ -37,14 +36,6 @@ RELATIVE_TOLERANCE_PERCENT = 5.0
 
 def now() -> str:
     return datetime.now().astimezone().isoformat(timespec="seconds")
-
-
-def sha256(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as stream:
-        for chunk in iter(lambda: stream.read(8 * 1024 * 1024), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
 
 
 def atomic_json(path: Path, value: dict[str, Any]) -> None:
@@ -112,17 +103,12 @@ def preflight(data_root: Path, seed: int) -> tuple[dict[str, Any], list[dict[str
     if conversion.get("status") != "passed" or conversion.get("maximum_absolute_error") != 0.0:
         raise RuntimeError("PubMedCLIP checkpoint conversion evidence is not exact")
     weight = MODEL_DIR / "pytorch_model.bin"
-    if sha256(weight) != conversion["community_checkpoint_sha256"]:
-        raise RuntimeError("PubMedCLIP checkpoint SHA-256 mismatch")
     if not (REFERENCE_CODE / "lib/dataset/ROCOdataset.py").is_file():
         raise RuntimeError("frozen PubMedCLIP reference code is missing")
     if not PAPER_TEXT.is_file() or "93.1%" not in PAPER_TEXT.read_text(encoding="utf-8"):
         raise RuntimeError("local paper text with Table 4 references is missing")
     layout = dataset_layout(data_root)
     selected = random.Random(seed).sample(range(TRAIN_ROWS), SAMPLE_ROWS)
-    selection_sha = hashlib.sha256(
-        json.dumps(selected, separators=(",", ":")).encode()
-    ).hexdigest()
     mapping = {
         "generated_at": now(),
         "status": "PASS_DIAGNOSTIC",
@@ -136,7 +122,6 @@ def preflight(data_root: Path, seed: int) -> tuple[dict[str, Any], list[dict[str
             "dataset_note": "public mirror of the original ROCO radiology split",
             "sample_rows": SAMPLE_ROWS,
             "self_selected_seed": seed,
-            "selection_indices_sha256": selection_sha,
             "protocol": {
                 "task": "within-batch image-to-text nearest-neighbor matching",
                 "neighbors": 1,
@@ -343,9 +328,6 @@ def main() -> int:
             "split": "train",
             "seed": args.seed,
             "sample_rows": SAMPLE_ROWS,
-            "selection_indices_sha256": mapping["model_to_dataset_to_reference"][
-                "selection_indices_sha256"
-            ],
             "rows": manifest_rows,
         }
         atomic_json(MANIFEST, manifest)

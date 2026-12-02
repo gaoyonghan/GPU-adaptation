@@ -9,6 +9,7 @@
 .env
 .ssh/
 .venvs/
-
-# Build-time provenance duplicates; executable sources are in inference/native.
-**/inference/original_sources/
+**/.maintenance/
+**/cache/
+**/dataset_indexes/
+**/dataset_index/

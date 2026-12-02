@@ -1,0 +1,36 @@
+{
+  "model_id": "woweenie/open-clip-vit-h-nsfw-finetune",
+  "baseline_commit": "147bd8985184ad8db8ca19052e20587baf78c409",
+  "runs": [
+    {
+      "task": "Cashbox v6 分类诊断",
+      "script": "inference/a100/run_restored_top1_a100.py",
+      "result_path": "../../.maintenance/result_reorganization/originals/woweenie__open-clip-vit-h-nsfw-finetune/result/recovered_classification_top1/summary.json",
+      "run_status": "completed_diagnostic_only",
+      "summary_path": "result/results.json"
+    }
+  ],
+  "sources": [
+    {
+      "file": "inference/source/evaluate_b01.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/evaluate_b01.py"
+    },
+    {
+      "file": "inference/source/evaluate_nsfw_cashbox_diagnostic.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/evaluate_nsfw_cashbox_diagnostic.py"
+    },
+    {
+      "file": "inference/source/evaluate_nsfw_full_test_diagnostic.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/evaluate_nsfw_full_test_diagnostic.py"
+    },
+    {
+      "file": "inference/a100/run_model.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/run_model.py"
+    },
+    {
+      "file": "inference/a100/run_restored_top1_a100.py",
+      "original_a100_path": "/data/zhoujianjie/final_six/retrieval.Tdu0Fk8K/run_restored_top1_a100.py",
+      "changes": "A100 evaluation retained. Local SSH launcher omitted."
+    }
+  ]
+}

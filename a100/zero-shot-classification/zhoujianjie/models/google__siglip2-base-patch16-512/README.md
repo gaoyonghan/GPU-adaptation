@@ -1,24 +1,31 @@
 # google/siglip2-base-patch16-512
 
-原 A100 全量评测：completed；本提交副本验证状态见 ../../environments/delivery65_status.csv。
-原生任务：classification。独立入口和所需源码位于本模型目录，不调用旧工程中央启动器。
+## 文件与入口
 
-依赖：../../environments/zeroshot-main.txt；权重和固定测试数据不随代码提交。
+`inference.py` 是完整验证集推理入口。`inference/runtime.py` 组织输入检查、推理、结果导出和 Top-1 评分。`inference/adapters.py` 加载本模型权重，`inference/imagenet_protocol.py` 实现固定的提示词和预处理。类别名称、提示词以及参考协议在同目录的 Python 文件中。
 
-从仓库 a100/ 运行（实际资源路径由使用者指定）：
+权重位于本模型的 `weights/`，版本由 `model_config.json` 和下载凭证记录。历史结果及指标映射在 `result/` 和 `model_config.json` 的 `current_evaluation.evaluations` 中。
+
+## 环境与数据
+
+在项目父目录 `/data/model inference for GPU adaptation` 执行命令。依赖与环境映射参见 `../../environment/model_environment.csv`。当前 A100 既有环境由 `../../runtime_paths.json` 中的资源根目录读取。
+
+默认测试集为项目父目录下 `dataset/imagenet-1k/data/` 的完整 14 个验证分片，共 50,000 张图像。统一数据索引及版本凭证仍读取配置中的 `legacy_dataset_root`。可通过 `ZERO_SHOT_DATASET_ROOT`、`ZERO_SHOT_LEGACY_DATASET_ROOT` 和 `ZERO_SHOT_ASSET_ROOT` 指定其他资源位置，完整路径含空格时使用引号。
+
+## 执行
+
+从项目父目录运行完整推理和评分。
 
 ```bash
-python zero-shot-classification/zhoujianjie/models/google__siglip2-base-patch16-512/inference.py --help
-ZERO_SHOT_WEIGHTS_ROOT=/实际共享模型目录 python zero-shot-classification/zhoujianjie/models/google__siglip2-base-patch16-512/inference.py --smoke --max-images 8 --weights /实际权重目录 --dataset-root /实际dataset目录 --output-root result/delivery_smoke_001
+python "zero-shot-classification/zhoujianjie/models/google__siglip2-base-patch16-512/inference.py"
 ```
 
-少量样本只验证交付链路，不能当作官方精度验证。默认不传 --smoke 时保留原全量流程；本轮没有重新执行全量评测。
-多模型共用的辅助权重可通过 ZERO_SHOT_WEIGHTS_ROOT 指定包含组织__模型/weights 的目录。
-分类输出在运行目录的 inference_output.json 与其 bundles 下；公共评测命令：
+也可进入本模型目录执行 `python inference.py`。可选的 `--check-inputs` 只检查完整数据与权重的版本、文件和评测协议。正式运行前会输出 checkpoint、数据集及官方参考值的对应关系，检查通过后执行完整推理。
+
+新结果写入本模型 `result/<时间戳>/`，包括 `predictions.jsonl`、`ground_truth.jsonl`、`run_metadata.json`、`scoring/` 和 `metrics.json`。本次运行的前向耗时记在 `run_metadata.json` 中。完成评分后更新本模型的 `result/results.json`。
+
+需要对已完成的本模型运行重新评分时，在项目父目录执行以下命令，并替换实际运行目录名。
 
 ```bash
-python zero-shot-classification/zhoujianjie/evaluate.py --run-dir models/google__siglip2-base-patch16-512/result/delivery_smoke_001
+python "zero-shot-classification/evaluate.py" --run-dir "zero-shot-classification/zhoujianjie/models/google__siglip2-base-patch16-512/result/<时间戳>"
 ```
-
-Top-5 只在原生代码输出有序排名时提供，不从 Top-1 伪造。
-配置、Prompt、类别映射与预处理沿用原生代码；环境重建尚未验证全新安装。

@@ -1,14 +1,14 @@
 # zer0int/LongCLIP-GmP-ViT-L-14
 
-原生评测入口保存在 [evaluate_zer0int_remaining_mvt_diagnostic.py](inference/source/evaluate_zer0int_remaining_mvt_diagnostic.py)。
-历史启动信息见 [native_launch.json](inference/native_launch.json)，依赖见 [环境清单](../../environments/zeroshot-main.txt)。
+权重：本目录 weights/，实际文件，无外部挂载依赖。
+数据：项目根 dataset/；索引：原生协议待迁移。
+状态：catalogued_native_protocol_port_pending。入口已通过路径与语法检查，迁移后的完整 GPU 推理待验证。
 
-ObjectNet-MVT 2023 的原固定图像、human_responses.csv、同一权重变体和原始评测辅助文件。原 A100 已有对应诊断结果。
-
-可用以下命令检查资源路径。独立推理入口仍待接入，原生脚本保留了原评测工程的布局及依赖。
-
+从项目父目录 /data/model inference for GPU adaptation 执行：
 ```bash
-python inference.py --check-inputs --weights /实际权重目录 --dataset-root /实际dataset目录
+python zero-shot-classification/zhoujianjie/models/zer0int__LongCLIP-GmP-ViT-L-14/inference.py
+python zero-shot-classification/zhoujianjie/models/zer0int__LongCLIP-GmP-ViT-L-14/inference.py --check-inputs
 ```
-
-评测与代码交付状态见 [模型状态表](../../environments/delivery77_status.csv)。
+默认命令运行模型配置中的评测路线。使用 --check-inputs 查看入口、依赖及历史结果映射。
+输出：result/<时间戳>/ 下的预测、真值、运行信息、评分包和指标；历史证据在result/history/。
+环境：../../environment/model_environment.csv；A100兼容性尚未验证。
