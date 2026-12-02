@@ -1,8 +1,38 @@
 {
-  "model": "tiiuae__Falcon-Perception",
   "backend": "falcon",
   "dataset": "PBench",
-  "batch_policy": "native_runner_default",
-  "prompt_batch_size": null,
-  "batch_note": "保留原生入口的逐图、逐帧或引擎批量设置，不由总入口覆盖"
+  "count": 1930,
+  "repo": "Falcon-Perception",
+  "environment": "mask-eval",
+  "weights": [
+    "model.safetensors"
+  ],
+  "key": "tiiuae__Falcon-Perception",
+  "cpu_threads": 4,
+  "execution_profile": {
+    "name": "falcon-fixed-v1",
+    "engine": {
+      "n_pages": 512,
+      "page_size": 128,
+      "max_batch_size": 32,
+      "prefill_length_limit": 8192,
+      "enable_hr_cache": true,
+      "max_hr_cache_entries": 8,
+      "max_image_size": 1024
+    },
+    "inference": {
+      "dtype": "bfloat16",
+      "max_new_tokens": 2048,
+      "min_dimension": 256,
+      "max_dimension": 1024,
+      "hr_upsample_ratio": 8,
+      "shrink_image": true,
+      "compile": true,
+      "cudagraph": true
+    }
+  },
+  "data_revision": "imported-benchmark-v1",
+  "data_identity_files": [
+    "data/level_0-*.parquet"
+  ]
 }

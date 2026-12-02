@@ -1,8 +1,21 @@
 {
-  "model": "wanglab__medsam-vit-base",
   "backend": "medical",
   "dataset": "FLARE22Train",
-  "batch_policy": "native_runner_default",
-  "prompt_batch_size": null,
-  "batch_note": "保留原生入口的逐图、逐帧或引擎批量设置，不由总入口覆盖"
+  "count": 65,
+  "cases": [
+    "FLARE22_Tr_0022.nii.gz",
+    "FLARE22_Tr_0025.nii.gz",
+    "FLARE22_Tr_0029.nii.gz",
+    "FLARE22_Tr_0040.nii.gz",
+    "FLARE22_Tr_0050.nii.gz"
+  ],
+  "weights": [
+    "pytorch_model.bin"
+  ],
+  "key": "wanglab__medsam-vit-base",
+  "cpu_threads": 4,
+  "data_revision": "imported-benchmark-v1",
+  "data_identity_files": [
+    "FLARE22Train/labels/*.nii.gz"
+  ]
 }

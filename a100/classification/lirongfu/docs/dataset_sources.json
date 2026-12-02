@@ -1,0 +1,1155 @@
+{
+  "elpv": {
+    "directory": "dataset/elpv",
+    "name": "bardroh/elpv-el-defects",
+    "source": "https://huggingface.co/datasets/bardroh/elpv-el-defects",
+    "year": 2018,
+    "year_kind": "原始 ELPV 基准论文",
+    "year_evidence": "https://github.com/zae-bayern/elpv-dataset",
+    "selection_reason": "电致发光太阳能电池图像带缺陷标签，直接覆盖光伏缺陷识别；使用发布版 test 的 512 张图像。",
+    "used_scope": [
+      {
+        "model": "Bazaar/cv_solar_panel_defect_detection",
+        "samples": 512,
+        "input_samples": 512,
+        "split": "test"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "bardroh/elpv-el-defects",
+      "created_at": "2026-08-01T09:41:52.000Z",
+      "checked_revision": "074053edfa10e9db1ede90bd0418e0883cb655a9",
+      "published_splits": {
+        "default": {
+          "train": 1846,
+          "validation": 266,
+          "test": 512
+        }
+      },
+      "metadata_url": "https://huggingface.co/api/datasets/bardroh/elpv-el-defects"
+    }
+  },
+  "dewa_dog_emotion": {
+    "directory": "dataset/dewa_dog_emotion",
+    "name": "Dewa/Dog_Emotion_Dataset_v2",
+    "source": "https://huggingface.co/datasets/Dewa/Dog_Emotion_Dataset_v2",
+    "year": 2023,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/Dewa/Dog_Emotion_Dataset_v2",
+    "selection_reason": "犬只情绪图像具有对应的四类标签，使用发布者划出的 800 张 test，避免重新随机划分。",
+    "used_scope": [
+      {
+        "model": "Dewa/dog_emotion_v3",
+        "samples": 800,
+        "input_samples": 800,
+        "split": "test"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "Dewa/Dog_Emotion_Dataset_v2",
+      "created_at": "2023-07-28T15:02:25.000Z",
+      "checked_revision": "67aaeb1a7ef00ff82a5ee99559cdd871a426937d",
+      "published_splits": {
+        "default": {
+          "train": 3200,
+          "test": 800
+        }
+      },
+      "metadata_url": "https://huggingface.co/api/datasets/Dewa/Dog_Emotion_Dataset_v2"
+    }
+  },
+  "kaggle_celebrity_face": {
+    "directory": "dataset/kaggle_celebrity_face",
+    "name": "Kaggle Celebrity Face Recognition Dataset",
+    "source": "https://www.kaggle.com/datasets/bhaveshmittal/celebrity-face-recognition-dataset",
+    "year": "n.d.",
+    "year_kind": "所查发布材料无可核实的首次发布日期",
+    "year_evidence": "https://www.kaggle.com/datasets/bhaveshmittal/celebrity-face-recognition-dataset",
+    "selection_reason": "人脸身份目录可映射模型的 19 个身份类别；沿用此前分层划出的 360 张清单，评估闭集身份识别。",
+    "used_scope": [
+      {
+        "model": "Ganesh-KSV/vit-face-recognition-1",
+        "samples": 360,
+        "input_samples": 360,
+        "split": "本项目固定分层20%清单（seed=42），360张"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "source_note": "Kaggle 发布页可定位；本轮 API/HTML 抓取未返回可用日期。未将模型评测笔记的发表日期充当数据首次发布日期。"
+  },
+  "infobay_mri": {
+    "directory": "dataset/infobay_mri",
+    "name": "InfoBayAI/mri_clinical_reports_without_findings_medical_nlp",
+    "source": "https://huggingface.co/datasets/InfoBayAI/mri_clinical_reports_without_findings_medical_nlp",
+    "year": 2026,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/InfoBayAI/mri_clinical_reports_without_findings_medical_nlp",
+    "selection_reason": "MRI 图像及检查部位信息用于器官/解剖部位分类；仅保留现有 21 条可映射标注，属于小规模任务验证。",
+    "used_scope": [
+      {
+        "model": "InfoBayAI/resnet18-mri-anatomy-classifier",
+        "samples": 21,
+        "input_samples": 21,
+        "split": "train"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "InfoBayAI/mri_clinical_reports_without_findings_medical_nlp",
+      "created_at": "2026-02-05T09:58:12.000Z",
+      "checked_revision": "c69bb606e25c3bd8dd31de6a25b5238b0b0c8a90",
+      "published_splits": {},
+      "metadata_url": "https://huggingface.co/api/datasets/InfoBayAI/mri_clinical_reports_without_findings_medical_nlp"
+    }
+  },
+  "indoor_scene": {
+    "directory": "dataset/indoor_scene",
+    "name": "keremberke/indoor-scene-classification",
+    "source": "https://huggingface.co/datasets/keremberke/indoor-scene-classification",
+    "year": 2023,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/keremberke/indoor-scene-classification",
+    "selection_reason": "室内场景图片对应房间类型；两个模型分别使用可映射到其类别表的固定 test 记录，避免强行补造类别。",
+    "used_scope": [
+      {
+        "model": "JuanMa360/room-classification",
+        "samples": 1558,
+        "input_samples": 1558,
+        "split": "test"
+      },
+      {
+        "model": "gxl97714/real-estate-classifier-Gab",
+        "samples": 140,
+        "input_samples": 140,
+        "split": "test"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "keremberke/indoor-scene-classification",
+      "created_at": "2023-01-16T20:56:17.000Z",
+      "checked_revision": "030dcb9ec61c436299b1df10d90ae1cbe1d1b401",
+      "published_splits": {},
+      "metadata_url": "https://huggingface.co/api/datasets/keremberke/indoor-scene-classification"
+    }
+  },
+  "animal15": {
+    "directory": "dataset/animal15",
+    "name": "monikasengar/animal_image_classification",
+    "source": "https://huggingface.co/datasets/monikasengar/animal_image_classification",
+    "year": 2025,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/monikasengar/animal_image_classification",
+    "selection_reason": "动物照片用于动物类别识别；从发布版 train 中按各模型已有标签映射选取记录，检测模型按原适配规则转换为图像级类别。",
+    "used_scope": [
+      {
+        "model": "OSCF/TrapperAI-v02.2024",
+        "samples": 382,
+        "input_samples": 382,
+        "split": "train"
+      },
+      {
+        "model": "ashduino101/furry-species-classification",
+        "samples": 1417,
+        "input_samples": 1417,
+        "split": "train"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "monikasengar/animal_image_classification",
+      "created_at": "2025-04-01T16:00:40.000Z",
+      "checked_revision": "80762d0ccc15e8eaa7e060b319610a0de69b3a8e",
+      "published_splits": {},
+      "metadata_url": "https://huggingface.co/api/datasets/monikasengar/animal_image_classification"
+    }
+  },
+  "breast_external_benchmark": {
+    "directory": "dataset/breast_external_benchmark",
+    "name": "as-cle-bert/breastcanc-ultrasound-class",
+    "source": "https://huggingface.co/datasets/as-cle-bert/breastcanc-ultrasound-class",
+    "year": 2024,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/as-cle-bert/breastcanc-ultrasound-class",
+    "selection_reason": "乳腺超声良恶性标签用于二分类；实际输入为发布train全647张。沿用原评分规则忽略预测label=2，历史644张参与评分，3张被排除。",
+    "used_scope": [
+      {
+        "model": "Parveshiiii/breast-cancer-detector",
+        "samples": 644,
+        "input_samples": 647,
+        "split": "HF train全647张输入；历史评分排除3个预测label=2，分母644"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "as-cle-bert/breastcanc-ultrasound-class",
+      "created_at": "2024-03-29T15:38:03.000Z",
+      "checked_revision": "5533ccea94bcdbf8a5bf551a5f3378421d9d7a3d",
+      "published_splits": {
+        "default": {
+          "train": 647
+        }
+      },
+      "metadata_url": "https://huggingface.co/api/datasets/as-cle-bert/breastcanc-ultrasound-class"
+    }
+  },
+  "brain_tumor_binary": {
+    "directory": "dataset/brain_tumor_binary",
+    "name": "Cayanaaa/BrainTumorDatasets",
+    "source": "https://huggingface.co/datasets/Cayanaaa/BrainTumorDatasets",
+    "year": 2025,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/Cayanaaa/BrainTumorDatasets",
+    "selection_reason": "采用 MRI 肿瘤/无肿瘤二分类配置，发布者 binary/test 的 810 张与模型输出语义一致。",
+    "used_scope": [
+      {
+        "model": "ShimaGh/Brain-Tumor-Detection",
+        "samples": 810,
+        "input_samples": 810,
+        "split": "test"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "Cayanaaa/BrainTumorDatasets",
+      "created_at": "2025-06-22T16:00:08.000Z",
+      "checked_revision": "1589784ca1ef945ec738482d3f3f4ce9e7e3fb94",
+      "published_splits": {
+        "binary": {
+          "train": 5712,
+          "test": 810
+        },
+        "multiclass": {
+          "train": 5712,
+          "test": 1311
+        }
+      },
+      "metadata_url": "https://huggingface.co/api/datasets/Cayanaaa/BrainTumorDatasets"
+    }
+  },
+  "imagenet_1k_val": {
+    "directory": "dataset/imagenet_1k_val",
+    "name": "ImageNet-1K，validation，50,000张",
+    "source": "https://www.image-net.org/challenges/LSVRC/2012/2012-downloads.php",
+    "year": 2012,
+    "year_kind": "ILSVRC2012 数据版本",
+    "year_evidence": "https://www.image-net.org/challenges/LSVRC/2012/2012-downloads.php",
+    "selection_reason": "ILSVRC2012 的 1000 类、50000 张验证集用于通用视觉分类骨干比较；九个模型复用相同图像和类别顺序。",
+    "used_scope": [
+      {
+        "model": "SixAILab/nepa-base-patch14-224-sft",
+        "samples": 50000,
+        "input_samples": 50000,
+        "split": "ImageNet-1K validation，50,000 张，原类别顺序"
+      },
+      {
+        "model": "apple/AIM-3B",
+        "samples": 50000,
+        "input_samples": 50000,
+        "split": "ImageNet-1K validation，50,000 张，原类别顺序"
+      },
+      {
+        "model": "jameslahm/lsnet_b",
+        "samples": 50000,
+        "input_samples": 50000,
+        "split": "ImageNet-1K validation，50,000 张，原类别顺序"
+      },
+      {
+        "model": "nvidia/MambaVision-L2-512-21K",
+        "samples": 50000,
+        "input_samples": 50000,
+        "split": "ImageNet-1K validation，50,000 张，原类别顺序"
+      },
+      {
+        "model": "timm/inception_v4.tf_in1k",
+        "samples": 50000,
+        "input_samples": 50000,
+        "split": "ImageNet-1K validation，50,000 张，原类别顺序"
+      },
+      {
+        "model": "timm/mobilenetv4_conv_aa_large.e230_r448_in12k_ft_in1k",
+        "samples": 50000,
+        "input_samples": 50000,
+        "split": "ImageNet-1K validation，50,000 张，原类别顺序"
+      },
+      {
+        "model": "timm/naflexvit_base_patch16_par_gap.e300_s576_in1k",
+        "samples": 50000,
+        "input_samples": 50000,
+        "split": "ImageNet-1K validation，50,000 张，原类别顺序"
+      },
+      {
+        "model": "timm/vit_base_patch16_rope_reg1_gap_256.sbb_in1k",
+        "samples": 50000,
+        "input_samples": 50000,
+        "split": "ImageNet-1K validation，50,000 张，原类别顺序"
+      },
+      {
+        "model": "timm/vit_mediumd_patch16_reg4_gap_384.sbb2_e200_in12k_ft_in1k",
+        "samples": 50000,
+        "input_samples": 50000,
+        "split": "ImageNet-1K validation，50,000 张，原类别顺序"
+      }
+    ],
+    "verified_on": "2026-12-01"
+  },
+  "sd_faces": {
+    "directory": "dataset/sd_faces",
+    "name": "Kaggle SD Faces（faces-dataset-using-stable-diffusion-v14）",
+    "source": "https://www.kaggle.com/datasets/bwandowando/faces-dataset-using-stable-diffusion-v14",
+    "year": "n.d.",
+    "year_kind": "所查发布材料无可核实的首次发布日期",
+    "year_evidence": "https://www.kaggle.com/datasets/bwandowando/faces-dataset-using-stable-diffusion-v14",
+    "selection_reason": "Stable Diffusion 生成人脸用于检验合成人脸检出能力；2536 张记录均属合成类，该准确率仅是此类检出比例。",
+    "used_scope": [
+      {
+        "model": "Sumsub/Sumsub-ffs-synthetic-1.0_sd_5",
+        "samples": 2536,
+        "input_samples": 2536,
+        "split": "合成人脸目录固定2536张，单一AI类"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "source_note": "Kaggle 发布页可定位；本轮 API/HTML 抓取未返回可用日期。未将模型评测笔记的发表日期充当数据首次发布日期。"
+  },
+  "indian_food": {
+    "directory": "dataset/indian_food",
+    "name": "rajistics/indian_food_images",
+    "source": "https://huggingface.co/datasets/rajistics/indian_food_images",
+    "year": 2022,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/rajistics/indian_food_images",
+    "selection_reason": "印度菜品照片具有菜品标签，与食物分类任务匹配；使用已固定 test 的 941 张图像。",
+    "used_scope": [
+      {
+        "model": "Vishaltiwari2019/food_classifier_one",
+        "samples": 941,
+        "input_samples": 941,
+        "split": "test"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "rajistics/indian_food_images",
+      "created_at": "2022-07-15T14:40:09.000Z",
+      "checked_revision": "7d5c188c0bb71619f3966f8ba8f99df333f04168",
+      "published_splits": {},
+      "metadata_url": "https://huggingface.co/api/datasets/rajistics/indian_food_images"
+    }
+  },
+  "deepfake-and-real-images": {
+    "directory": "dataset/deepfake-and-real-images",
+    "name": "manjilkarki/deepfake-and-real-images，Dataset/Test，10,905张（官方现成Test划分）",
+    "source": "https://www.kaggle.com/datasets/manjilkarki/deepfake-and-real-images",
+    "year": "n.d.",
+    "year_kind": "所查发布材料无可核实的首次发布日期",
+    "year_evidence": "https://www.kaggle.com/datasets/manjilkarki/deepfake-and-real-images",
+    "selection_reason": "真假人脸图像匹配深伪二分类任务；使用发布压缩包 Dataset/Test 的 10905 张清单。",
+    "used_scope": [
+      {
+        "model": "ashish-001/deepfake-detection-using-ViT",
+        "samples": 10905,
+        "input_samples": 10905,
+        "split": "发布压缩包 Dataset/Test，10905张"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "source_note": "Kaggle 发布页可定位；本轮 API/HTML 抓取未返回可用日期。未将模型评测笔记的发表日期充当数据首次发布日期。"
+  },
+  "ahcd": {
+    "directory": "dataset/ahcd",
+    "name": "AHCD / mloey1/ahcd1，官方csvTestImages/csvTestLabel测试文件，3,360张",
+    "source": "https://www.kaggle.com/datasets/mloey1/ahcd1",
+    "year": "n.d.",
+    "year_kind": "所查发布材料无可核实的首次发布日期",
+    "year_evidence": "https://www.kaggle.com/datasets/mloey1/ahcd1",
+    "selection_reason": "28 类阿拉伯手写字符与字符分类输出匹配；使用 csvTestImages/csvTestLabel 中 3360 张测试图，不混入训练文件。",
+    "used_scope": [
+      {
+        "model": "asyafalni/arabichar-v3",
+        "samples": 3360,
+        "input_samples": 3360,
+        "split": "csvTestImages 及 csvTestLabel，3360张"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "source_note": "Kaggle 发布页可定位；本轮 API/HTML 抓取未返回可用日期。未将模型评测笔记的发表日期充当数据首次发布日期。"
+  },
+  "cifake": {
+    "directory": "dataset/cifake",
+    "name": "batgre/CIFAKE",
+    "source": "https://huggingface.co/datasets/batgre/CIFAKE",
+    "year": 2023,
+    "year_kind": "数据论文首次预印本",
+    "year_evidence": "https://arxiv.org/abs/2303.14126",
+    "selection_reason": "真实 CIFAR 风格图像与生成图像形成真假二分类；现有 test 清单为 19996 张，指标仅用于此数据分布。",
+    "used_scope": [
+      {
+        "model": "boluobobo/ItsNotAI-ai-detector-v2",
+        "samples": 19996,
+        "input_samples": 19996,
+        "split": "test"
+      },
+      {
+        "model": "capcheck/ai-image-detection",
+        "samples": 19996,
+        "input_samples": 19996,
+        "split": "test"
+      },
+      {
+        "model": "imatag/stable-signature-bzh-detector-resnet18",
+        "samples": 19996,
+        "input_samples": 19996,
+        "split": "test"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "batgre/CIFAKE",
+      "created_at": "2025-11-13T20:37:24.000Z",
+      "checked_revision": "f7c10159fb15f0deb2a4e302c7916a0f9cae4a4d",
+      "published_splits": {},
+      "metadata_url": "https://huggingface.co/api/datasets/batgre/CIFAKE"
+    }
+  },
+  "cledoux_gender": {
+    "directory": "dataset/cledoux_gender",
+    "name": "cledoux42/GenderClassify",
+    "source": "https://huggingface.co/datasets/cledoux42/GenderClassify",
+    "year": 2023,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/cledoux42/GenderClassify",
+    "selection_reason": "由模型发布者提供的性别图像分类数据，沿用固定 test 的 1554 条和原标签约定。",
+    "used_scope": [
+      {
+        "model": "cledoux42/GenderNew_v002",
+        "samples": 1554,
+        "input_samples": 1554,
+        "split": "test"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "cledoux42/GenderClassify",
+      "created_at": "2023-04-17T18:27:30.000Z",
+      "checked_revision": "7b04e00e66860887ae1938dca0f2030eb03c881a",
+      "published_splits": {},
+      "metadata_url": "https://huggingface.co/api/datasets/cledoux42/GenderClassify"
+    }
+  },
+  "animals141": {
+    "directory": "dataset/animals141",
+    "name": "sharansmenon/animals141",
+    "source": "https://www.kaggle.com/datasets/sharansmenon/animals141",
+    "year": "n.d.",
+    "year_kind": "所查发布材料无可核实的首次发布日期",
+    "year_evidence": "https://www.kaggle.com/datasets/sharansmenon/animals141",
+    "selection_reason": "动物类别目录与作者 Animals151 评测代码对应；保留作者过采样及分层切分得到的 1812 条测试记录。",
+    "used_scope": [
+      {
+        "model": "dima806/animal_151_types_image_detection",
+        "samples": 1812,
+        "input_samples": 1812,
+        "split": "作者过采样（random_state=83）后分层test_size=0.2；冻结1812条"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "source_note": "Kaggle 发布页可定位；本轮 API/HTML 抓取未返回可用日期。未将模型评测笔记的发表日期充当数据首次发布日期。"
+  },
+  "dangerous_insects": {
+    "directory": "dataset/dangerous_insects",
+    "name": "tarundalal/dangerous-insects-dataset",
+    "source": "https://www.kaggle.com/datasets/tarundalal/dangerous-insects-dataset",
+    "year": "n.d.",
+    "year_kind": "所查发布材料无可核实的首次发布日期",
+    "year_evidence": "https://www.kaggle.com/datasets/tarundalal/dangerous-insects-dataset",
+    "selection_reason": "农田害虫图像及种类标签与模型的昆虫识别目标一致；保留作者协议中的 714 条测试记录。",
+    "used_scope": [
+      {
+        "model": "dima806/farm_insects_image_detection",
+        "samples": 714,
+        "input_samples": 714,
+        "split": "作者过采样（random_state=83）后分层test_size=0.4；冻结714条"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "source_note": "Kaggle 发布页可定位；本轮 API/HTML 抓取未返回可用日期。未将模型评测笔记的发表日期充当数据首次发布日期。"
+  },
+  "smoking": {
+    "directory": "dataset/smoking",
+    "name": "sujaykapadnis/smoking",
+    "source": "https://www.kaggle.com/datasets/sujaykapadnis/smoking",
+    "year": "n.d.",
+    "year_kind": "所查发布材料无可核实的首次发布日期",
+    "year_evidence": "https://www.kaggle.com/datasets/sujaykapadnis/smoking",
+    "selection_reason": "吸烟/非吸烟图像与吸烟识别目标一致；标签来自文件名前缀，沿用作者评测切分的 224 条。",
+    "used_scope": [
+      {
+        "model": "dima806/smoker_image_classification",
+        "samples": 224,
+        "input_samples": 224,
+        "split": "作者过采样（random_state=83）后分层test_size=0.2；冻结224条"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "source_note": "Kaggle 发布页可定位；本轮 API/HTML 抓取未返回可用日期。未将模型评测笔记的发表日期充当数据首次发布日期。"
+  },
+  "vehicle_classification": {
+    "directory": "dataset/vehicle_classification",
+    "name": "marquis03/vehicle-classification",
+    "source": "https://www.kaggle.com/datasets/marquis03/vehicle-classification",
+    "year": "n.d.",
+    "year_kind": "所查发布材料无可核实的首次发布日期",
+    "year_evidence": "https://www.kaggle.com/datasets/marquis03/vehicle-classification",
+    "selection_reason": "十类车辆图片与模型类别表匹配；合并发布 train/val 后按作者协议划出固定 400 条测试记录。",
+    "used_scope": [
+      {
+        "model": "dima806/vehicle_10_types_image_detection",
+        "samples": 400,
+        "input_samples": 400,
+        "split": "合并train/val，作者过采样后分层test_size=0.25；冻结400条"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "source_note": "Kaggle 发布页可定位；本轮 API/HTML 抓取未返回可用日期。未将模型评测笔记的发表日期充当数据首次发布日期。"
+  },
+  "yoga_pose": {
+    "directory": "dataset/yoga_pose",
+    "name": "amohankumar/yoga-pose-classification-dataset",
+    "source": "https://www.kaggle.com/datasets/amohankumar/yoga-pose-classification-dataset",
+    "year": "n.d.",
+    "year_kind": "所查发布材料无可核实的首次发布日期",
+    "year_evidence": "https://www.kaggle.com/datasets/amohankumar/yoga-pose-classification-dataset",
+    "selection_reason": "瑜伽姿态类别目录可匹配姿态图像分类输出；保留作者标签清洗、重采样及切分后的 1203 条测试记录。",
+    "used_scope": [
+      {
+        "model": "dima806/yoga_pose_image_classification",
+        "samples": 1203,
+        "input_samples": 1203,
+        "split": "作者过采样（random_state=83）后分层test_size=0.4；冻结1203条"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "source_note": "Kaggle 发布页可定位；本轮 API/HTML 抓取未返回可用日期。未将模型评测笔记的发表日期充当数据首次发布日期。"
+  },
+  "fruit_vegetable": {
+    "directory": "dataset/fruit_vegetable",
+    "name": "Nattakarn/fruit-and-vegetable-image-recognition",
+    "source": "https://huggingface.co/datasets/Nattakarn/fruit-and-vegetable-image-recognition",
+    "year": 2024,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/Nattakarn/fruit-and-vegetable-image-recognition",
+    "selection_reason": "水果蔬菜类别图像与模型输出匹配；使用发布版 test 的 623 条。",
+    "used_scope": [
+      {
+        "model": "flatmoon102/fruits_and_vegetables_image_classification",
+        "samples": 623,
+        "input_samples": 623,
+        "split": "test"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "Nattakarn/fruit-and-vegetable-image-recognition",
+      "created_at": "2024-05-31T08:20:25.000Z",
+      "checked_revision": "dcd4a762672597eb73c630fc9017e8ae93401dc7",
+      "published_splits": {
+        "default": {
+          "train": 2492,
+          "test": 623
+        }
+      },
+      "metadata_url": "https://huggingface.co/api/datasets/Nattakarn/fruit-and-vegetable-image-recognition"
+    }
+  },
+  "body_shape_v2": {
+    "directory": "dataset/body_shape_v2",
+    "name": "agentlans/flux-studio-personas",
+    "source": "https://huggingface.co/datasets/agentlans/flux-studio-personas",
+    "year": 2026,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/agentlans/flux-studio-personas",
+    "selection_reason": "含人物图像及描述的公开数据用于体型类别代理测试；1293 条标签来自已有映射，合成人物分布不代表真实人群泛化能力。",
+    "used_scope": [
+      {
+        "model": "glazzova/body_complexion",
+        "samples": 1293,
+        "input_samples": 1293,
+        "split": "train"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "agentlans/flux-studio-personas",
+      "created_at": "2026-07-23T08:26:30.000Z",
+      "checked_revision": "6ace62de83ebdcfc546f2f34be1797d06f2858cf",
+      "published_splits": {},
+      "metadata_url": "https://huggingface.co/api/datasets/agentlans/flux-studio-personas"
+    }
+  },
+  "ipo_images_v2": {
+    "directory": "dataset/ipo_images_v2",
+    "name": "gtfintechlab/ipo-images",
+    "source": "https://huggingface.co/datasets/gtfintechlab/ipo-images",
+    "year": 2026,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/gtfintechlab/ipo-images",
+    "selection_reason": "IPO 文件图像对应招股材料图像类型识别；使用已冻结的 5000 条 train 记录检验同一输入上的跨设备一致性。",
+    "used_scope": [
+      {
+        "model": "gtfintechlab/ipomine-yolov8-classifier",
+        "samples": 5000,
+        "input_samples": 5000,
+        "split": "train"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "gtfintechlab/ipo-images",
+      "created_at": "2026-02-08T05:26:52.000Z",
+      "checked_revision": "536997c94a9fab14354f8f620734211e48c8c082",
+      "published_splits": {},
+      "metadata_url": "https://huggingface.co/api/datasets/gtfintechlab/ipo-images"
+    }
+  },
+  "utkface": {
+    "directory": "dataset/utkface",
+    "name": "vtsouval/utkface-cropped",
+    "source": "https://huggingface.co/datasets/vtsouval/utkface-cropped",
+    "year": 2017,
+    "year_kind": "数据作者引用的 CVPR 论文",
+    "year_evidence": "https://susanqq.github.io/UTKFace/",
+    "selection_reason": "人脸图像带年龄和性别标注，可分别映射性别或年龄组模型；23704 条发布单一 train 划分为三个模型共享。",
+    "used_scope": [
+      {
+        "model": "hungdang1610/gender",
+        "samples": 23704,
+        "input_samples": 23704,
+        "split": "train"
+      },
+      {
+        "model": "onnx-community/age-gender-prediction-ONNX",
+        "samples": 23704,
+        "input_samples": 23704,
+        "split": "train"
+      },
+      {
+        "model": "touchtech/fashion-images-gender-age",
+        "samples": 23704,
+        "input_samples": 23704,
+        "split": "train"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "vtsouval/utkface-cropped",
+      "created_at": "2025-10-09T09:57:06.000Z",
+      "checked_revision": "afac20af69219e658f76532d49e3c95bc781c2a0",
+      "published_splits": {
+        "default": {
+          "train": 23704
+        }
+      },
+      "metadata_url": "https://huggingface.co/api/datasets/vtsouval/utkface-cropped"
+    }
+  },
+  "rsna_breast_subset": {
+    "directory": "dataset/rsna_breast_subset",
+    "name": "toufiqmusah/rsna-medcial-imaging-subsets",
+    "source": "https://huggingface.co/datasets/toufiqmusah/rsna-medcial-imaging-subsets",
+    "year": 2026,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/toufiqmusah/rsna-medcial-imaging-subsets",
+    "selection_reason": "乳腺影像及诊断标签对应乳腺风险识别；使用公开镜像中已固定的 291 条子集，不能代表完整 RSNA 比赛测试集。",
+    "used_scope": [
+      {
+        "model": "ianpan/mammoscreen",
+        "samples": 291,
+        "input_samples": 291,
+        "split": "公开影像子集中的固定291条"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "toufiqmusah/rsna-medcial-imaging-subsets",
+      "created_at": "2026-06-08T03:41:42.000Z",
+      "checked_revision": "a39ebf6e9786c9b8b22f75320c34d0ef724f46fe",
+      "published_splits": {},
+      "metadata_url": "https://huggingface.co/api/datasets/toufiqmusah/rsna-medcial-imaging-subsets"
+    }
+  },
+  "anime_aesthetic": {
+    "directory": "dataset/anime_aesthetic",
+    "name": "aipracticecafe/curated-danbooru-2026",
+    "source": "https://huggingface.co/datasets/aipracticecafe/curated-danbooru-2026",
+    "year": 2026,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/aipracticecafe/curated-danbooru-2026",
+    "selection_reason": "动漫图像及其已有分档标签用于美学等级分类的代理测试；固定 2000 条，不等同于连续评分模型的原始相关系数评测。",
+    "used_scope": [
+      {
+        "model": "kawaimasa/kawai-aesthetic-scorer-convnextv2",
+        "samples": 2000,
+        "input_samples": 2000,
+        "split": "train"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "aipracticecafe/curated-danbooru-2026",
+      "created_at": "2026-08-21T05:44:25.000Z",
+      "checked_revision": "47be3c0a1fca0d4d198e4fa28ab7758473a104b1",
+      "published_splits": {},
+      "metadata_url": "https://huggingface.co/api/datasets/aipracticecafe/curated-danbooru-2026"
+    }
+  },
+  "scut_fbp5500": {
+    "directory": "dataset/scut_fbp5500",
+    "name": "MnLgt/scut-fbp5500",
+    "source": "https://huggingface.co/datasets/MnLgt/scut-fbp5500",
+    "year": 2018,
+    "year_kind": "数据作者引用的 ICPR 论文",
+    "year_evidence": "https://github.com/HCIILAB/SCUT-FBP5500-Database-Release",
+    "selection_reason": "人脸美感评分可按现有阈值映射吸引力分类标签；使用发布的 2200 张 test，阈值映射属于本项目分类协议。",
+    "used_scope": [
+      {
+        "model": "ongkn/attraction-classifier",
+        "samples": 2200,
+        "input_samples": 2200,
+        "split": "test"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "MnLgt/scut-fbp5500",
+      "created_at": "2025-03-23T00:42:17.000Z",
+      "checked_revision": "d651c08158804ce2d3d2e1f4f726b643090767ce",
+      "published_splits": {
+        "default": {
+          "train": 3300,
+          "test": 2200
+        }
+      },
+      "metadata_url": "https://huggingface.co/api/datasets/MnLgt/scut-fbp5500"
+    }
+  },
+  "ai_deepfake_real": {
+    "directory": "dataset/ai_deepfake_real",
+    "name": "prithivMLmods/AI-vs-Deepfake-vs-Real",
+    "source": "https://huggingface.co/datasets/prithivMLmods/AI-vs-Deepfake-vs-Real",
+    "year": 2025,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/prithivMLmods/AI-vs-Deepfake-vs-Real",
+    "selection_reason": "AI/深伪/真实三类标注与模型输出匹配；使用已固定的 15980 条 train 记录，不将其解释为独立留出测试。",
+    "used_scope": [
+      {
+        "model": "prithivMLmods/AI-vs-Deepfake-vs-Real-v2.0",
+        "samples": 15980,
+        "input_samples": 15980,
+        "split": "train"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "prithivMLmods/AI-vs-Deepfake-vs-Real",
+      "created_at": "2025-02-22T15:35:57.000Z",
+      "checked_revision": "c3f02b29cf666976b056fd04a4332229ded0477a",
+      "published_splits": {},
+      "metadata_url": "https://huggingface.co/api/datasets/prithivMLmods/AI-vs-Deepfake-vs-Real"
+    }
+  },
+  "aiornot": {
+    "directory": "dataset/aiornot",
+    "name": "competitions/aiornot",
+    "source": "https://huggingface.co/datasets/competitions/aiornot",
+    "year": 2023,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/competitions/aiornot",
+    "selection_reason": "公开有标签的真假图像用于 AI 图像识别；当前采用 train 的 18618 张，隐藏标签的竞赛 test 未参与。",
+    "used_scope": [
+      {
+        "model": "prithivMLmods/AIorNot-SigLIP2",
+        "samples": 18618,
+        "input_samples": 18618,
+        "split": "发布train的有标签18618张"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "competitions/aiornot",
+      "created_at": "2023-01-25T15:22:37.000Z",
+      "checked_revision": "cdf40085b54db16615c767e1c840054a249d7dfb",
+      "published_splits": {
+        "default": {}
+      },
+      "metadata_url": "https://huggingface.co/api/datasets/competitions/aiornot"
+    }
+  },
+  "waste10": {
+    "directory": "dataset/waste10",
+    "name": "omasteam/waste-garbage-management-dataset",
+    "source": "https://huggingface.co/datasets/omasteam/waste-garbage-management-dataset",
+    "year": 2025,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/omasteam/waste-garbage-management-dataset",
+    "selection_reason": "垃圾图像可映射到模型的废弃物类别；当前3000条来自发布train的19762条，是冻结的兼容类别子集。",
+    "used_scope": [
+      {
+        "model": "prithivMLmods/Augmented-Waste-Classifier-SigLIP2",
+        "samples": 3000,
+        "input_samples": 3000,
+        "split": "train"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "omasteam/waste-garbage-management-dataset",
+      "created_at": "2025-08-24T18:10:37.000Z",
+      "checked_revision": "1022529d853bd0b86025876e3c2daee5d2357235",
+      "published_splits": {
+        "default": {
+          "train": 19762
+        }
+      },
+      "metadata_url": "https://huggingface.co/api/datasets/omasteam/waste-garbage-management-dataset"
+    }
+  },
+  "birds525": {
+    "directory": "dataset/birds525",
+    "name": "yashikota/birds-525-species-image-classification",
+    "source": "https://huggingface.co/datasets/yashikota/birds-525-species-image-classification",
+    "year": 2024,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/yashikota/birds-525-species-image-classification",
+    "selection_reason": "鸟类细粒度标签与模型类别体系对应；使用公开 BIRDS525 分发版 test 的 2625 张，类别数以实际映射为准。",
+    "used_scope": [
+      {
+        "model": "prithivMLmods/Bird-Species-Classifier-526",
+        "samples": 2625,
+        "input_samples": 2625,
+        "split": "test"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "yashikota/birds-525-species-image-classification",
+      "created_at": "2024-05-10T00:08:25.000Z",
+      "checked_revision": "6064cca293f31ad3ed9b5dc1267b39e0a0764afd",
+      "published_splits": {
+        "default": {
+          "train": 84635,
+          "validation": 2625,
+          "test": 2625
+        }
+      },
+      "metadata_url": "https://huggingface.co/api/datasets/yashikota/birds-525-species-image-classification"
+    }
+  },
+  "bone_fracture": {
+    "directory": "dataset/bone_fracture",
+    "name": "Hemg/bone-fracture-detection",
+    "source": "https://huggingface.co/datasets/Hemg/bone-fracture-detection",
+    "year": 2024,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/Hemg/bone-fracture-detection",
+    "selection_reason": "骨折/非骨折影像与模型二分类目标一致；使用发布者唯一 train 划分8863张，属于公开训练资料上的测量。",
+    "used_scope": [
+      {
+        "model": "prithivMLmods/Bone-Fracture-Detection",
+        "samples": 8863,
+        "input_samples": 8863,
+        "split": "发布train，8863张"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "Hemg/bone-fracture-detection",
+      "created_at": "2024-03-11T02:33:36.000Z",
+      "checked_revision": "37526119f40bcce49053575bcc0edb0de46701a2",
+      "published_splits": {
+        "default": {
+          "train": 8863
+        }
+      },
+      "metadata_url": "https://huggingface.co/api/datasets/Hemg/bone-fracture-detection"
+    }
+  },
+  "deepfake_vs_real": {
+    "directory": "dataset/deepfake_vs_real",
+    "name": "prithivMLmods/Deepfake-vs-Real",
+    "source": "https://huggingface.co/datasets/prithivMLmods/Deepfake-vs-Real",
+    "year": 2025,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/prithivMLmods/Deepfake-vs-Real",
+    "selection_reason": "模型发布者提供的真假图像用于深伪识别；两个模型共享固定8000条train输入，保留相同的图像解码及标签映射。",
+    "used_scope": [
+      {
+        "model": "prithivMLmods/Deepfake-Detect-Siglip2",
+        "samples": 8000,
+        "input_samples": 8000,
+        "split": "发布train中冻结8000条"
+      },
+      {
+        "model": "prithivMLmods/Deepfake-Detection-Exp-02-22",
+        "samples": 8000,
+        "input_samples": 8000,
+        "split": "发布train中冻结8000条"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "prithivMLmods/Deepfake-vs-Real",
+      "created_at": "2025-02-19T04:35:22.000Z",
+      "checked_revision": "e3b60409f59622e0182bec3550014c0b686217c1",
+      "published_splits": {},
+      "metadata_url": "https://huggingface.co/api/datasets/prithivMLmods/Deepfake-vs-Real"
+    }
+  },
+  "fashion_mnist": {
+    "directory": "dataset/_fashion_mnist",
+    "name": "zalando-datasets/fashion_mnist",
+    "source": "https://huggingface.co/datasets/zalando-datasets/fashion_mnist",
+    "year": 2017,
+    "year_kind": "原始数据发布论文",
+    "year_evidence": "https://github.com/zalandoresearch/fashion-mnist",
+    "selection_reason": "十类灰度服饰图与模型类别一致；当前仍为60000张train记录，10000张test是后续独立评测应采用的划分。",
+    "used_scope": [
+      {
+        "model": "prithivMLmods/Fashion-Mnist-SigLIP2",
+        "samples": 60000,
+        "input_samples": 60000,
+        "split": "train-00000-of-00001.parquet，60,000 个训练样本；不是官方 10,000 张测试划分"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "zalando-datasets/fashion_mnist",
+      "created_at": "2022-03-02T23:29:22.000Z",
+      "checked_revision": "531be5e2ccc9dba0c201ad3ae567a4f3d16ecdd2",
+      "published_splits": {
+        "fashion_mnist": {
+          "train": 60000,
+          "test": 10000
+        }
+      },
+      "metadata_url": "https://huggingface.co/api/datasets/zalando-datasets/fashion_mnist"
+    }
+  },
+  "mnist": {
+    "directory": "dataset/_mnist",
+    "name": "ylecun/mnist",
+    "source": "https://huggingface.co/datasets/ylecun/mnist",
+    "year": 1998,
+    "year_kind": "LeCun 等原始文档识别论文年份",
+    "year_evidence": "https://doi.org/10.1109/5.726791",
+    "selection_reason": "十类手写数字与模型类别一致；当前仍为60000张train记录，10000张test应另建评测协议后使用。",
+    "used_scope": [
+      {
+        "model": "prithivMLmods/Mnist-Digits-SigLIP2",
+        "samples": 60000,
+        "input_samples": 60000,
+        "split": "train-00000-of-00001.parquet，60,000 个训练样本；不是官方 10,000 张测试划分"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "ylecun/mnist",
+      "created_at": "2022-03-02T23:29:22.000Z",
+      "checked_revision": "77f3279092a1c1579b2250db8eafed0ad422088c",
+      "published_splits": {
+        "mnist": {
+          "train": 60000,
+          "test": 10000
+        }
+      },
+      "metadata_url": "https://huggingface.co/api/datasets/ylecun/mnist"
+    }
+  },
+  "multilabel_geoscenenet": {
+    "directory": "dataset/multilabel_geoscenenet",
+    "name": "prithivMLmods/Multilabel-GeoSceneNet-16K",
+    "source": "https://huggingface.co/datasets/prithivMLmods/Multilabel-GeoSceneNet-16K",
+    "year": 2025,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/prithivMLmods/Multilabel-GeoSceneNet-16K",
+    "selection_reason": "自然地理场景图像对应模型场景类别；使用16033条train清单，按已有单标签适配协议计算Top-1，不等同于多标签mAP。",
+    "used_scope": [
+      {
+        "model": "prithivMLmods/Multilabel-GeoSceneNet",
+        "samples": 16033,
+        "input_samples": 16033,
+        "split": "发布train，16033条；沿用单标签适配"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "prithivMLmods/Multilabel-GeoSceneNet-16K",
+      "created_at": "2025-04-22T16:31:40.000Z",
+      "checked_revision": "bd34cc99649e7386420f03bd13fc3c054bad2d08",
+      "published_splits": {},
+      "metadata_url": "https://huggingface.co/api/datasets/prithivMLmods/Multilabel-GeoSceneNet-16K"
+    }
+  },
+  "trashnet": {
+    "directory": "dataset/_trashnet",
+    "name": "garythung/trashnet",
+    "source": "https://github.com/garythung/trashnet",
+    "year": 2016,
+    "year_kind": "作者 CS229 项目年份",
+    "year_evidence": "https://github.com/garythung/trashnet",
+    "selection_reason": "六类垃圾实物照片与分类目标一致；当前5054条由2527张原图及其缩放副本组成，是两个视图的记录数而非5054个独立对象。",
+    "used_scope": [
+      {
+        "model": "prithivMLmods/Trash-Net",
+        "samples": 5054,
+        "input_samples": 5054,
+        "split": "原图与缩放图两个压缩包，固定 5,054 个记录；不等同于目标目录原有 431 张测试子集"
+      }
+    ],
+    "verified_on": "2026-12-01"
+  },
+  "open_scene": {
+    "directory": "dataset/open_scene",
+    "name": "prithivMLmods/OpenScene-Classification",
+    "source": "https://huggingface.co/datasets/prithivMLmods/OpenScene-Classification",
+    "year": 2025,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/prithivMLmods/OpenScene-Classification",
+    "selection_reason": "开放场景分类图像与模型场景类别对应；使用公开train的16345条，未另行抽取新测试集。",
+    "used_scope": [
+      {
+        "model": "prithivMLmods/open-scene-detection",
+        "samples": 16345,
+        "input_samples": 16345,
+        "split": "发布train，16345张"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "prithivMLmods/OpenScene-Classification",
+      "created_at": "2025-05-21T13:10:42.000Z",
+      "checked_revision": "bbf9f337d6c56ce5c4d31fe1ab4f1852af2a8cfe",
+      "published_splits": {},
+      "metadata_url": "https://huggingface.co/api/datasets/prithivMLmods/OpenScene-Classification"
+    }
+  },
+  "chest_ct": {
+    "directory": "dataset/chest_ct",
+    "name": "dorsar/lung-cancer",
+    "source": "https://huggingface.co/datasets/dorsar/lung-cancer",
+    "year": 2024,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/dorsar/lung-cancer",
+    "selection_reason": "肺部CT类别标签对应医学影像分类任务；使用已固定的295张test图像。",
+    "used_scope": [
+      {
+        "model": "subh71/medical",
+        "samples": 295,
+        "input_samples": 295,
+        "split": "test"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "dorsar/lung-cancer",
+      "created_at": "2024-06-30T03:38:23.000Z",
+      "checked_revision": "2b91fe76f18d4463596f8950a8ed36e7e29b82cd",
+      "published_splits": {},
+      "metadata_url": "https://huggingface.co/api/datasets/dorsar/lung-cancer"
+    }
+  },
+  "historical-page-public-sample": {
+    "directory": "dataset/historical-page-public-sample",
+    "name": "UFAL small_data_samples",
+    "source": "https://github.com/ufal/atrium-page-classification/tree/vit/small_data_samples",
+    "year": "n.d.",
+    "year_kind": "所查发布材料无可核实的首次发布日期",
+    "year_evidence": "https://github.com/ufal/atrium-page-classification/tree/vit/small_data_samples",
+    "selection_reason": "作者发布的small_data_samples覆盖历史页面内容类别；当前229张作为公开样例子集，只支持该子集结果比较。",
+    "used_scope": [
+      {
+        "model": "ufal/vit-historical-page",
+        "samples": 229,
+        "input_samples": 229,
+        "split": "公开 small_data_samples 子集，229 张；不是官方完整 5,449 张测试清单"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "source_note": "此处记录已用 small_data_samples；作者后来公开的完整数据与版本不能替换既有229张结果。"
+  },
+  "stanford_dogs": {
+    "directory": "dataset/stanford_dogs",
+    "name": "RMASD/stanford-dogs",
+    "source": "https://huggingface.co/datasets/RMASD/stanford-dogs",
+    "year": 2011,
+    "year_kind": "Stanford Dogs 原始论文",
+    "year_evidence": "https://vision.stanford.edu/aditya86/ImageNetDogs/",
+    "selection_reason": "细粒度犬种标签与犬种分类模型对应；使用标准test的8580张，保持原犬种ID映射。",
+    "used_scope": [
+      {
+        "model": "valentinocc/dog-breed-classifier",
+        "samples": 8580,
+        "input_samples": 8580,
+        "split": "test"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "RMASD/stanford-dogs",
+      "created_at": "2026-03-29T05:34:04.000Z",
+      "checked_revision": "130919b2cb809cc056b1566a4ce095ff309b74a4",
+      "published_splits": {},
+      "metadata_url": "https://huggingface.co/api/datasets/RMASD/stanford-dogs"
+    }
+  },
+  "facial_skin_conditions_v2": {
+    "directory": "dataset/facial_skin_conditions_v2",
+    "name": "UniqueData/dermatology-dataset-acne-redness-and-bags-under-the-eyes",
+    "source": "https://huggingface.co/datasets/UniqueData/dermatology-dataset-acne-redness-and-bags-under-the-eyes",
+    "year": 2023,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/UniqueData/dermatology-dataset-acne-redness-and-bags-under-the-eyes",
+    "selection_reason": "公开皮肤面部图像具有痤疮/泛红/眼袋等类型信息，用于面部特征代理分类；30条只支持小样本功能验证。",
+    "used_scope": [
+      {
+        "model": "varun1505/face-characteristics",
+        "samples": 30,
+        "input_samples": 30,
+        "split": "train"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "UniqueData/dermatology-dataset-acne-redness-and-bags-under-the-eyes",
+      "created_at": "2023-11-17T08:40:20.000Z",
+      "checked_revision": "360be82910c01ed26c9f05fb27a0d447dc990945",
+      "published_splits": {
+        "default": {
+          "train": 30
+        }
+      },
+      "metadata_url": "https://huggingface.co/api/datasets/UniqueData/dermatology-dataset-acne-redness-and-bags-under-the-eyes"
+    }
+  },
+  "decent_scan": {
+    "directory": "dataset/decent_scan",
+    "name": "DamarJati/NSFW-filter-DecentScan",
+    "source": "https://huggingface.co/datasets/DamarJati/NSFW-filter-DecentScan",
+    "year": "n.d.",
+    "year_kind": "所查发布材料无可核实的首次发布日期",
+    "year_evidence": "https://huggingface.co/datasets/DamarJati/NSFW-filter-DecentScan",
+    "selection_reason": "成人内容识别图像与NSFW分类任务对应；保留4000条train清单和已有标签映射，原发布仓库当前需访问权限。",
+    "used_scope": [
+      {
+        "model": "whizystems/NSFW-filterization",
+        "samples": 4000,
+        "input_samples": 4000,
+        "split": "train"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "source_note": "本轮 HF API 返回401；根据归档发布数据卡定位来源，公开页面无可读发布日期。"
+  }
+}

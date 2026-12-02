@@ -1,29 +1,84 @@
-# facebook__sam-vit-large
+# facebook/sam-vit-large
 
-使用 environment/ 中记录的掩码环境。原始数据集：`COCO-2017`。
+[模型主页](https://huggingface.co/facebook/sam-vit-large) · [环境](../../environment/README.md) · [公共运行说明](../../README.md)
 
-在项目根目录运行：
+## 环境恢复与激活
 
-```bash
-python mask-generation/lirongfu/models/facebook__sam-vit-large/inference.py
-```
-
-也可以进入当前模型目录执行 `python inference.py`。ONNX 模型需要 Node.js 20 或更新版本。
-入口加载 `weights/best_model.pth`，使用模型原有预处理和原生推理流程，记录纯前向时延，然后封装 COCO 评测包并自动调用公共 `mask-generation/evaluate.py`。
-批量设置：沿用现有项目提示点批次；不是官方图片 batch size；显存不足时原代码可降低提示点批次。当前提示点批次为 16。
-
-结果与日志：
-
-- `result/results.json`：mIoU，取值 0–1。
-- `result/inference_time.json`：总前向秒数、样本数、平均每样本毫秒数；不包括数据预处理、封装和评分时间。
-- `result/runs/<运行编号>/`：本次日志、状态、指标、计时，以及指向评测包的相对路径。
-- `dataset/COCO-2017_facebook__sam-vit-large_coco/runs/<运行编号>/`：COCO 风格的 GT、预测掩码、协议和评分信息。
-
-只重新评测最近一次成功的完整评测包：
+以下命令从项目根目录执行。首次部署，或 `/opt/venvs` 中该环境丢失时，先运行恢复器；它校验本目录的压缩包并解压到 `/opt/venvs`，目标环境已存在时会跳过，不会覆盖。
 
 ```bash
-python mask-generation/evaluate.py --run-dir dataset/COCO-2017_facebook__sam-vit-large_coco
+cd mask-generation/lirongfu
+/usr/bin/python3.10 environment/activate_venv.py venv
+cd ../..
 ```
 
-默认数据、权重、结果路径均由脚本位置解析。可使用 `MASK_DATASET_ROOT`、`MASK_WEIGHTS_ROOT`、`MASK_RESULT_ROOT` 调整共享根路径；相对值相对于项目根目录。
-公共评测按原协议处理单掩码、实例集合、视频对象分组或医学体积，不将 mIoU 改成 COCO AP。
+恢复器只解压然后退出，不会激活当前终端。每个新终端都要执行以下激活命令，随后再运行本 README 后面的模型命令：
+
+```bash
+source /opt/venvs/mask-eval/bin/activate
+export PATH="/opt/node-v20.19.5/bin:$PATH"
+export MASK_NODE_BINARY=/opt/node-v20.19.5/bin/node
+source /opt/venvs/mask-eval/bin/activate
+export PATH="/opt/node-v20.19.5/bin:$PATH"
+export MASK_NODE_BINARY=/opt/node-v20.19.5/bin/node
+source mask-generation/lirongfu/environment/activate.sh
+```
+
+当前模型的推理包和指标保存在 `result/`；恢复环境不会改动模型权重、数据集或既有结果。完整环境说明见[环境 README](../../environment/README.md)。
+
+
+
+## 数据与配置
+
+| 项目 | 设置 |
+|---|---|
+| 数据集 | [LVIS v1 validation annotations on COCO 2017 images](https://cocodataset.org/#download) |
+| 目录 | `dataset/COCO-2017/` |
+| 划分 | LVIS v1 val，19,809 张图像中的 244,645 个有效实例；真值内单点提示。 |
+| 样本范围 | 244,645 个实例 |
+| 年份 | 2017（COCO 图像版本；LVIS v1 标注另列） |
+| 处理方式 | 每批最多 16 个点提示 |
+
+实例级交互式分割需要真实掩码构造固定提示；保留既有验证实例清单，不是 COCO AP 协议。
+
+## 推理与评分
+
+从项目根目录执行，先激活任务 Python 环境：
+
+```bash
+source /opt/venvs/mask-eval/bin/activate
+export PATH="/opt/node-v20.19.5/bin:$PATH"
+export MASK_NODE_BINARY=/opt/node-v20.19.5/bin/node
+source mask-generation/lirongfu/environment/activate.sh
+python mask-generation/lirongfu/models/facebook__sam-vit-large/inference.py --device cuda
+python mask-generation/evaluate.py --run-dir mask-generation/lirongfu/models/facebook__sam-vit-large/result/COCO-2017_facebook__sam-vit-large_coco
+```
+
+推理命令导出预测包和计时；添加 `--evaluate` 可在同一次运行中评分。历史运行可通过包内 `runs/<运行编号>/` 选择。
+
+权重在 `weights/best_model.pth`，配置和源码清单在 `inference/`。输出保存在本模型 `result/`：运行日志与前向计时位于 `runs/`，标注、预测、协议和包内指标位于 `COCO-2017_facebook__sam-vit-large_coco/`。全量 `--evaluate` 成功后还会更新 `results.json` 和 `inference_time.json`。
+
+主指标为 mIoU，样本聚合和提示规则见[数据协议](../../docs/datasets.md)。
+
+## 自定义输入
+
+将下面内容保存为 `request.json`，替换其中路径和提示：
+
+```json
+{
+  "kind": "image-point",
+  "image": "dataset/example.jpg",
+  "point": [
+    120,
+    80
+  ]
+}
+```
+
+```bash
+python mask-generation/lirongfu/models/facebook__sam-vit-large/inference.py --request request.json --device cuda
+```
+
+路径相对项目根目录，点或框坐标基于原图像素。
+也可使用 `image-box` 请求，以 `box: [x0, y0, x1, y1]` 替换点提示。
+连续请求可使用共用说明中的常驻服务；请求模式不执行基准评分。

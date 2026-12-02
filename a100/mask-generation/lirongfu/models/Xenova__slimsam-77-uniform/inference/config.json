@@ -1,8 +1,16 @@
 {
-  "model": "Xenova__slimsam-77-uniform",
   "backend": "slim_onnx",
   "dataset": "SA-1B-val",
-  "batch_policy": "project_prompt_batch",
-  "prompt_batch_size": 24,
-  "batch_note": "沿用现有项目提示点批次；不是官方图片 batch size；显存不足时原代码可降低提示点批次"
+  "count": 1133700,
+  "batch_size": 24,
+  "weights": [
+    "onnx/vision_encoder.onnx",
+    "onnx/prompt_encoder_mask_decoder.onnx"
+  ],
+  "key": "Xenova__slimsam-77-uniform",
+  "cpu_threads": 4,
+  "data_revision": "imported-benchmark-v1",
+  "data_identity_files": [
+    "sa_*.json"
+  ]
 }

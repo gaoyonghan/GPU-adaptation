@@ -1,8 +1,14 @@
 {
-  "model": "yonigozlan__EdgeTAM-hf",
   "backend": "video",
   "dataset": "DAVIS-2017",
-  "batch_policy": "native_runner_default",
-  "prompt_batch_size": null,
-  "batch_note": "保留原生入口的逐图、逐帧或引擎批量设置，不由总入口覆盖"
+  "repo": "EdgeTAM",
+  "config": "configs/edgetam.yaml",
+  "checkpoint": "edgetam.pt",
+  "weights": [],
+  "key": "yonigozlan__EdgeTAM-hf",
+  "cpu_threads": 4,
+  "data_revision": "imported-benchmark-v1",
+  "data_identity_files": [
+    "DAVIS/ImageSets/2017/val.txt"
+  ]
 }

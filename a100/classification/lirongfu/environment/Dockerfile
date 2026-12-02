@@ -1,0 +1,17 @@
+# Supply an approved CUDA-devel Ubuntu 22.04 image by digest.
+ARG BASE_IMAGE
+FROM ${BASE_IMAGE}
+ARG DEBIAN_FRONTEND=noninteractive
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    python3 python3-venv python3-pip build-essential git libgl1 libglib2.0-0 \
+    && rm -rf /var/lib/apt/lists/*
+RUN python3 -m venv --copies /opt/venvs/classification-eval
+ENV PATH="/opt/venvs/classification-eval/bin:$PATH"
+ENV PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1
+RUN python -m pip install pip setuptools wheel ninja packaging
+RUN python -m pip install torch==2.8.0+cu126 torchvision==0.23.0+cu126 --index-url https://download.pytorch.org/whl/cu126
+COPY classification/lirongfu/environment/classification-eval.txt /tmp/task-requirements.txt
+RUN python -m pip install --no-build-isolation -r /tmp/task-requirements.txt --extra-index-url https://download.pytorch.org/whl/cu126 \
+    && python -m pip check
+WORKDIR /workspace
+CMD ["bash"]

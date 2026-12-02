@@ -1,0 +1,122 @@
+{
+  "levels": {
+    "P1": "优先",
+    "P2": "常规",
+    "P3": "先补评测代表性"
+  },
+  "ranking_type": "项目建议，非官方排名",
+  "models": [
+    {
+      "model": "OpenIXCLab/SeC-4B",
+      "dataset_ref": "SeCVOS",
+      "priority": "P2",
+      "reason": "任务专用公开基准；用于补足商品图、复杂视频或文本分割覆盖。",
+      "next_step": "保持所选公开子集全集，逐项确认实例或视频数量。"
+    },
+    {
+      "model": "Xenova/slimsam-77-uniform",
+      "dataset_ref": "SA-1B-val",
+      "priority": "P3",
+      "reason": "公开训练分片/病例能验证任务，但不等价于作者独立测试清单。",
+      "next_step": "优先获得固定验证图像/病例ID；本次不扩大或替换输入。"
+    },
+    {
+      "model": "Zigeng/SlimSAM-uniform-77",
+      "dataset_ref": "SA-1B-val",
+      "priority": "P3",
+      "reason": "公开训练分片/病例能验证任务，但不等价于作者独立测试清单。",
+      "next_step": "优先获得固定验证图像/病例ID；本次不扩大或替换输入。"
+    },
+    {
+      "model": "facebook/sam-vit-base",
+      "dataset_ref": "COCO-2017",
+      "priority": "P1",
+      "reason": "覆盖通用提示分割、视频传播和概念分割，作为主要后端验证基准。",
+      "next_step": "保持当前公开验证范围与提示协议。"
+    },
+    {
+      "model": "facebook/sam-vit-huge",
+      "dataset_ref": "COCO-2017",
+      "priority": "P1",
+      "reason": "覆盖通用提示分割、视频传播和概念分割，作为主要后端验证基准。",
+      "next_step": "保持当前公开验证范围与提示协议。"
+    },
+    {
+      "model": "facebook/sam-vit-large",
+      "dataset_ref": "COCO-2017",
+      "priority": "P1",
+      "reason": "覆盖通用提示分割、视频传播和概念分割，作为主要后端验证基准。",
+      "next_step": "保持当前公开验证范围与提示协议。"
+    },
+    {
+      "model": "facebook/sam2-hiera-large",
+      "dataset_ref": "DAVIS-2017",
+      "priority": "P1",
+      "reason": "覆盖通用提示分割、视频传播和概念分割，作为主要后端验证基准。",
+      "next_step": "保持当前公开验证范围与提示协议。"
+    },
+    {
+      "model": "facebook/sam2-hiera-tiny",
+      "dataset_ref": "DAVIS-2017",
+      "priority": "P1",
+      "reason": "覆盖通用提示分割、视频传播和概念分割，作为主要后端验证基准。",
+      "next_step": "保持当前公开验证范围与提示协议。"
+    },
+    {
+      "model": "facebook/sam2.1-hiera-large",
+      "dataset_ref": "DAVIS-2017",
+      "priority": "P1",
+      "reason": "覆盖通用提示分割、视频传播和概念分割，作为主要后端验证基准。",
+      "next_step": "保持当前公开验证范围与提示协议。"
+    },
+    {
+      "model": "facebook/sam3",
+      "dataset_ref": "SACo-Gold",
+      "priority": "P1",
+      "reason": "覆盖通用提示分割、视频传播和概念分割，作为主要后端验证基准。",
+      "next_step": "保持当前公开验证范围与提示协议。"
+    },
+    {
+      "model": "facebook/sam3.1",
+      "dataset_ref": "DAVIS-2017",
+      "priority": "P1",
+      "reason": "覆盖通用提示分割、视频传播和概念分割，作为主要后端验证基准。",
+      "next_step": "保持当前公开验证范围与提示协议。"
+    },
+    {
+      "model": "finegrain/finegrain-box-segmenter",
+      "dataset_ref": "finegrain-product-masks-lite",
+      "priority": "P2",
+      "reason": "任务专用公开基准；用于补足商品图、复杂视频或文本分割覆盖。",
+      "next_step": "保持所选公开子集全集，逐项确认实例或视频数量。"
+    },
+    {
+      "model": "onnx-community/sam3-tracker-ONNX",
+      "dataset_ref": "COCO-2017",
+      "priority": "P1",
+      "reason": "覆盖通用提示分割、视频传播和概念分割，作为主要后端验证基准。",
+      "next_step": "保持当前公开验证范围与提示协议。"
+    },
+    {
+      "model": "tiiuae/Falcon-Perception",
+      "dataset_ref": "PBench",
+      "priority": "P2",
+      "reason": "任务专用公开基准；用于补足商品图、复杂视频或文本分割覆盖。",
+      "next_step": "保持所选公开子集全集，逐项确认实例或视频数量。"
+    },
+    {
+      "model": "wanglab/medsam-vit-base",
+      "dataset_ref": "FLARE22Train",
+      "priority": "P3",
+      "reason": "公开训练分片/病例能验证任务，但不等价于作者独立测试清单。",
+      "next_step": "优先获得固定验证图像/病例ID；本次不扩大或替换输入。"
+    },
+    {
+      "model": "yonigozlan/EdgeTAM-hf",
+      "dataset_ref": "DAVIS-2017",
+      "priority": "P1",
+      "reason": "覆盖通用提示分割、视频传播和概念分割，作为主要后端验证基准。",
+      "next_step": "保持当前公开验证范围与提示协议。"
+    }
+  ]
+}

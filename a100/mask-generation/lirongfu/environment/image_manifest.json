@@ -1,0 +1,13 @@
+{
+  "task": "mask-generation",
+  "python": "3.10",
+  "torch": "2.12.0+cu126",
+  "torchvision": "0.27.0+cu126",
+  "cuda_runtime": "12.6",
+  "requirements": "mask-eval.txt",
+  "base_image": "required immutable digest build argument",
+  "node_image": "required Node.js 20+ image by digest",
+  "built_image_digest": null,
+  "build_verified": false,
+  "gpu_inference_verified": false
+}

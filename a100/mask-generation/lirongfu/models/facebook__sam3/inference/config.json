@@ -1,8 +1,14 @@
 {
-  "model": "facebook__sam3",
   "backend": "gold",
   "dataset": "SACo-Gold",
-  "batch_policy": "native_runner_default",
-  "prompt_batch_size": null,
-  "batch_note": "保留原生入口的逐图、逐帧或引擎批量设置，不由总入口覆盖"
+  "repo": "sam3",
+  "weights": [
+    "sam3.pt"
+  ],
+  "key": "facebook__sam3",
+  "cpu_threads": 4,
+  "data_revision": "imported-benchmark-v1",
+  "data_identity_files": [
+    "gt-annotations/*.json"
+  ]
 }

@@ -1,0 +1,229 @@
+{
+  "SeCVOS": {
+    "directory": "dataset/SeCVOS",
+    "name": "OpenIXCLab/SeCVOS",
+    "source": "https://huggingface.co/datasets/OpenIXCLab/SeCVOS",
+    "year": 2025,
+    "year_kind": "数据论文首次预印本",
+    "year_evidence": "https://arxiv.org/abs/2507.15852",
+    "selection_reason": "与语言引导视频对象分割任务一致；记录固定视频和对象清单以便重评分。",
+    "used_scope": [
+      {
+        "model": "OpenIXCLab/SeC-4B",
+        "samples": "历史评分单元 31,514；前向帧计数 28,189",
+        "input_samples": "历史评分单元 31,514；前向帧计数 28,189",
+        "split": "已有固定验证视频清单，逐对象视频分组。"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "OpenIXCLab/SeCVOS",
+      "created_at": "2025-07-17T12:12:02.000Z",
+      "checked_revision": "e9d5cd463fca0905b19ca5f3f05a88737b22b858",
+      "published_splits": {},
+      "metadata_url": "https://huggingface.co/api/datasets/OpenIXCLab/SeCVOS"
+    }
+  },
+  "SA-1B-val": {
+    "directory": "dataset/SA-1B-val",
+    "name": "SA-1B public shard sa_000000",
+    "source": "https://arxiv.org/abs/2304.02643",
+    "year": 2023,
+    "year_kind": "SAM/SA-1B 发布论文",
+    "year_evidence": "https://arxiv.org/abs/2304.02643",
+    "selection_reason": "同任务大规模掩码数据；SlimSAM 论文验证图像 ID 未公开，本分片不能声称严格复现论文划分。",
+    "used_scope": [
+      {
+        "model": "Xenova/slimsam-77-uniform",
+        "samples": "1,133,700 个实例",
+        "input_samples": "1,133,700 个实例",
+        "split": "已下载 sa_000000 分片中的 1,133,700 个实例，固定单点提示。"
+      },
+      {
+        "model": "Zigeng/SlimSAM-uniform-77",
+        "samples": "1,133,700 个实例",
+        "input_samples": "1,133,700 个实例",
+        "split": "已下载 sa_000000 分片中的 1,133,700 个实例，固定单点提示。"
+      }
+    ],
+    "verified_on": "2026-12-01"
+  },
+  "COCO-2017": {
+    "directory": "dataset/COCO-2017",
+    "name": "LVIS v1 validation annotations on COCO 2017 images",
+    "source": "https://cocodataset.org/#download",
+    "year": 2017,
+    "year_kind": "COCO 图像版本；LVIS v1 标注另列",
+    "year_evidence": "https://cocodataset.org/#download",
+    "selection_reason": "实例级交互式分割需要真实掩码构造固定提示；保留既有验证实例清单，不是 COCO AP 协议。",
+    "used_scope": [
+      {
+        "model": "facebook/sam-vit-base",
+        "samples": "244,645 个实例",
+        "input_samples": "244,645 个实例",
+        "split": "LVIS v1 val，19,809 张图像中的 244,645 个有效实例；真值内单点提示。"
+      },
+      {
+        "model": "facebook/sam-vit-huge",
+        "samples": "244,645 个实例",
+        "input_samples": "244,645 个实例",
+        "split": "LVIS v1 val，19,809 张图像中的 244,645 个有效实例；真值内单点提示。"
+      },
+      {
+        "model": "facebook/sam-vit-large",
+        "samples": "244,645 个实例",
+        "input_samples": "244,645 个实例",
+        "split": "LVIS v1 val，19,809 张图像中的 244,645 个有效实例；真值内单点提示。"
+      },
+      {
+        "model": "onnx-community/sam3-tracker-ONNX",
+        "samples": "244,645 个实例",
+        "input_samples": "244,645 个实例",
+        "split": "LVIS v1 val，19,809 张图像中的 244,645 个有效实例；真值内单点提示。"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "source_note": "目录装COCO2017图片及LVIS v1 validation标注，评测是LVIS实例单点分割，不是COCO AP。LVIS API：https://github.com/lvis-dataset/lvis-api"
+  },
+  "DAVIS-2017": {
+    "directory": "dataset/DAVIS-2017",
+    "name": "DAVIS 2017 validation",
+    "source": "https://arxiv.org/abs/1704.00675",
+    "year": 2017,
+    "year_kind": "DAVIS2017 挑战论文",
+    "year_evidence": "https://arxiv.org/abs/1704.00675",
+    "selection_reason": "公开视频对象分割验证集，包含完整掩码，允许本地重复评分。",
+    "used_scope": [
+      {
+        "model": "facebook/sam2-hiera-large",
+        "samples": "30 个视频；实际帧/对象数以包内协议为准",
+        "input_samples": "30 个视频；实际帧/对象数以包内协议为准",
+        "split": "30 个验证视频；每视频首帧或固定初始化提示，逐帧传播。"
+      },
+      {
+        "model": "facebook/sam2-hiera-tiny",
+        "samples": "30 个视频；实际帧/对象数以包内协议为准",
+        "input_samples": "30 个视频；实际帧/对象数以包内协议为准",
+        "split": "30 个验证视频；每视频首帧或固定初始化提示，逐帧传播。"
+      },
+      {
+        "model": "facebook/sam2.1-hiera-large",
+        "samples": "30 个视频；实际帧/对象数以包内协议为准",
+        "input_samples": "30 个视频；实际帧/对象数以包内协议为准",
+        "split": "30 个验证视频；每视频首帧或固定初始化提示，逐帧传播。"
+      },
+      {
+        "model": "facebook/sam3.1",
+        "samples": "30 个视频；实际帧/对象数以包内协议为准",
+        "input_samples": "30 个视频；实际帧/对象数以包内协议为准",
+        "split": "30 个验证视频；每视频首帧或固定初始化提示，逐帧传播。"
+      },
+      {
+        "model": "yonigozlan/EdgeTAM-hf",
+        "samples": "30 个视频；实际帧/对象数以包内协议为准",
+        "input_samples": "30 个视频；实际帧/对象数以包内协议为准",
+        "split": "30 个验证视频；每视频首帧或固定初始化提示，逐帧传播。"
+      }
+    ],
+    "verified_on": "2026-12-01"
+  },
+  "SACo-Gold": {
+    "directory": "dataset/SACo-Gold",
+    "name": "SA-Co Gold released image evaluation subsets",
+    "source": "https://github.com/facebookresearch/sam3#citing-sam-3",
+    "year": 2025,
+    "year_kind": "SAM3/SA-Co 发布论文",
+    "year_evidence": "https://github.com/facebookresearch/sam3#citing-sam-3",
+    "selection_reason": "采用官方发布的图像评测数据；本项目统一 mIoU 与官方 cgF1 等不同，不能直接比较异名指标。",
+    "used_scope": [
+      {
+        "model": "facebook/sam3",
+        "samples": "历史前向查询数 168,202；评分单元见 protocol.json",
+        "input_samples": "历史前向查询数 168,202；评分单元见 protocol.json",
+        "split": "公开的 7 个图像子集；查询/标注记录按已发布清单执行。"
+      }
+    ],
+    "verified_on": "2026-12-01"
+  },
+  "finegrain-product-masks-lite": {
+    "directory": "dataset/finegrain-product-masks-lite",
+    "name": "finegrain/finegrain-product-masks-lite",
+    "source": "https://huggingface.co/datasets/finegrain/finegrain-product-masks-lite",
+    "year": 2024,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/finegrain/finegrain-product-masks-lite",
+    "selection_reason": "产品图框提示分割与模型用途对应，提供真实掩码用于本地评测。",
+    "used_scope": [
+      {
+        "model": "finegrain/finegrain-box-segmenter",
+        "samples": "120 个样本",
+        "input_samples": "120 个样本",
+        "split": "公开轻量产品图掩码评测集。"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "finegrain/finegrain-product-masks-lite",
+      "created_at": "2024-08-29T09:30:37.000Z",
+      "checked_revision": "17c618f809f87091e35533e0c4dacda065448d7d",
+      "published_splits": {
+        "default": {
+          "test": 120
+        }
+      },
+      "metadata_url": "https://huggingface.co/api/datasets/finegrain/finegrain-product-masks-lite"
+    }
+  },
+  "PBench": {
+    "directory": "dataset/PBench",
+    "name": "tiiuae/PBench",
+    "source": "https://huggingface.co/datasets/tiiuae/PBench",
+    "year": 2026,
+    "year_kind": "HF 分发仓库创建年份",
+    "year_evidence": "https://huggingface.co/api/datasets/tiiuae/PBench",
+    "selection_reason": "模型官方公开的分割基准之一；本项目选择 level_0 全集，统一 mIoU，原生 F1 不混作 mIoU。",
+    "used_scope": [
+      {
+        "model": "tiiuae/Falcon-Perception",
+        "samples": "1,930 个样本",
+        "input_samples": "1,930 个样本",
+        "split": "仅 level_0，完整 1,930 个样本，最长边 1024。"
+      }
+    ],
+    "verified_on": "2026-12-01",
+    "distribution": {
+      "repo": "tiiuae/PBench",
+      "created_at": "2026-02-16T07:59:16.000Z",
+      "checked_revision": "ec850fd5d36039b0882901af7fd89933eaa2865c",
+      "published_splits": {
+        "default": {
+          "level_0": 1930,
+          "level_1": 1108,
+          "level_2": 969,
+          "level_3": 1089,
+          "level_4": 861,
+          "dense": 381
+        }
+      },
+      "metadata_url": "https://huggingface.co/api/datasets/tiiuae/PBench"
+    }
+  },
+  "FLARE22Train": {
+    "directory": "dataset/FLARE22Train",
+    "name": "FLARE 2022 training release",
+    "source": "https://github.com/JunMa11/FLARE",
+    "year": 2022,
+    "year_kind": "FLARE2022 挑战数据版本",
+    "year_evidence": "https://github.com/JunMa11/FLARE",
+    "selection_reason": "公开医学器官体积与分割标注，可做任务内验证；这是训练资料上的本地测试，不是官方隐藏测试结果。",
+    "used_scope": [
+      {
+        "model": "wanglab/medsam-vit-base",
+        "samples": "固定5个病例：0022、0025、0029、0040、0050；历史前向切片查询2,345",
+        "input_samples": "病例/切片清单来自模型权重包；历史前向切片查询 2,345",
+        "split": "FLARE2022公开训练资料中的固定5病例，逐切片、逐器官框查询。"
+      }
+    ],
+    "verified_on": "2026-12-01"
+  }
+}

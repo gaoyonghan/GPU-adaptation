@@ -1,0 +1,13 @@
+{
+  "task": "classification",
+  "python": "3.10",
+  "torch": "2.8.0+cu126",
+  "torchvision": "0.23.0+cu126",
+  "cuda_runtime": "12.6",
+  "requirements": "classification-eval.txt",
+  "base_image": "required immutable digest build argument",
+  "node_image": null,
+  "built_image_digest": null,
+  "build_verified": false,
+  "gpu_inference_verified": false
+}

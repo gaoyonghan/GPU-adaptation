@@ -1,179 +1,128 @@
-# 图像分类：模型推理与统一评测
+# 图像分类任务
 
-本目录是图像分类项目的任务目录，包含 `lirongfu` 下 58 个模型的推理入口、环境配置、运行日志和已保存的评测结果。各模型沿用各自的数据集、预处理、类别映射和原生推理流程，将预测转换为统一评测包，使用公共分类评测脚本计算指标。
+本目录是已迁移的分类模型项目，包含 58 个模型。每个模型使用自己的开源权重、预处理和测试数据配置；公共分类评测入口统一为本目录的 `evaluate.py`。模型推理先生成分类评测包，再由公共评测函数读取包内真值和预测计算指标。
 
 ## 目录结构
 
-本 README 位于 `classification/`。完整部署中，`classification/` 与共享数据目录 `dataset/` 同级；放入 GitHub 仓库时，这一层对应 `GPU-adaptation/a100/` 平台根目录。
-
 ```text
-classification/                         # 本 README 所在目录
-├── README.md
-├── evaluate.py                         # 公共分类评测脚本，当前副本未包含
-└── lirongfu/
-    ├── environment/
-    │   ├── README.md                   # 环境说明与部署要求
-    │   ├── classification-eval.txt     # Python 依赖版本清单
-    │   └── model_environment.csv       # 模型与环境的对应关系
-    └── models/<模型名称>/              # 共 58 个模型目录
-        ├── README.md                   # 本模型的数据集、运行方法和限制
-        ├── inference.py                # 单模型入口、日志与状态管理
-        ├── inference/
-        │   ├── native.py               # 权重加载、预处理、原生推理与计时
-        │   ├── bundle.py               # 标准评测包转换与公共评测调用
-        │   └── paths.py                # 数据、权重和结果路径配置
-        ├── weights/                    # 当前副本为空，运行前需准备权重
-        │   └── best_model.pth          # 部署时提供的模型权重包
-        └── result/
-            ├── results.json            # 保存的完整评测指标
-            ├── inference_time.json     # 前向推理时延
-            ├── latest.json             # 最近发布的完整评测包引用
-            ├── smoke_results.json      # 受限样本运行时按需生成
-            └── runs/<RUN_ID>/
-                ├── stdout.log          # 此次运行的终端输出与报错
-                ├── status.json         # 命令、环境、输入范围及运行状态
-                ├── inference_time.json # 此次运行的前向计时
-                └── evaluation_bundle.json
-                                        # 通过相对路径指向此次评测包
+model inference for GPU adaptation/
+├── dataset/                                  # 分类与掩码任务共享的原始数据
+│   ├── dewa_dog_emotion/
+│   ├── imagenet_1k_val/
+│   ├── _fashion_mnist/
+│   └── ...
+└── classification/                           # 本 README 所在位置
+    ├── README.md
+    ├── evaluate.py                            # 所有分类模型共用的评测入口
+    └── lirongfu/
+        ├── README.md                          # 分类项目运行教程
+        ├── environment/                       # 环境归档、恢复脚本、依赖和激活脚本
+        ├── classification_runtime/            # 共享推理、计时和评测包导出代码
+        ├── sources/                            # 模型所需上游源码
+        ├── docs/                               # 数据集、固定划分与评测说明
+        ├── tests/                              # 接口和回归检查
+        ├── serve.py                            # 单模型常驻预测服务
+        └── models/                             # 共 58 个模型目录
+            └── Dewa__dog_emotion_v3/
+                ├── README.md                   # 当前模型的数据和命令示例
+                ├── inference.py                # 当前模型的推理入口
+                ├── inference/                  # 模型配置及其专用源码清单
+                ├── weights/                    # 当前模型权重
+                └── result/                     # 该模型的评测包、指标、计时与日志
 ```
 
-58 个模型均采用上述入口和辅助脚本布局。目录名通常以 `__` 分隔模型发布者与模型名称，例如 `timm__inception_v4.tf_in1k` 对应 `timm/inception_v4.tf_in1k`。
+分类评测包由推理程序写在相应模型的 `result/` 内，采用 ImageNet 风格的类别/预测记录。公共 `evaluate.py` 直接读取该包，不需要单独的图片缓存，也不需要每个模型私有的评测脚本。
 
-当前本地副本包含模型代码和已有结果，58 个 `weights/` 均为空，任务目录内也未包含 `evaluate.py`。实际推理还需准备对应的 `best_model.pth`、共享数据和配套公共评测脚本；仅凭当前副本不能直接完成完整评测。
+## 环境准备
 
-## 依赖与环境
+每个模型共用一套 `classification-eval` 环境。首次部署或环境丢失时，恢复器校验本目录 `lirongfu/environment/` 中的归档并解压到 `/opt/venvs/classification-eval`；目标环境已存在时会跳过，不覆盖。该恢复器只解压，不会替当前终端激活环境。
 
-环境清单记录全部模型共用 `classification-eval`，使用 Python 3.10、PyTorch 2.8.0+cu126、torchvision 0.23.0+cu126、NumPy 1.26.4。完整版本见 [classification-eval.txt](lirongfu/environment/classification-eval.txt)，模型对应关系见 [model_environment.csv](lirongfu/environment/model_environment.csv)。
-
-在已有服务器上激活环境：
+从项目上一级目录执行：
 
 ```bash
+cd "/home/ubuntu/横向"
+
+# 仅首次恢复/环境丢失时运行
+/usr/bin/python3.10 classification/lirongfu/environment/activate_venv.py venv
+
+# 每个新终端都执行这两条
 source /opt/venvs/classification-eval/bin/activate
-export PYTHONNOUSERSITE=1
-unset PYTHONPATH
+source classification/lirongfu/environment/activate.sh
+
+# 进入分类项目目录
+cd classification
+python -c 'import torch, tensorflow; print(torch.cuda.is_available(), tensorflow.config.list_physical_devices("GPU"))'
 ```
 
-新机器需先创建并激活 Python 3.10 环境。以下依赖安装命令从本 README 所在目录执行：
+详细依赖、环境备份和故障处理见 [分类环境说明](lirongfu/environment/README.md)。模型共用这套环境，不需要逐模型安装依赖。
+
+## 单模型完整推理和评测
+
+以下以犬只情绪模型为例。完成上面的环境激活后，从 `classification/` 目录执行：
 
 ```bash
-python -m pip install torch==2.8.0+cu126 torchvision==0.23.0+cu126 \
-  --index-url https://download.pytorch.org/whl/cu126
-python -m pip install --no-build-isolation -r lirongfu/environment/classification-eval.txt
-python -m pip check
+python -u lirongfu/models/Dewa__dog_emotion_v3/inference.py \
+  --device cuda --batch-size 64 --evaluate
 ```
 
-GPU 运行需要匹配的 NVIDIA 驱动；OpenCV 所需的 libGL/libglib 由系统提供。Mamba 相关依赖在没有可用预编译包时需要 CUDA 编译工具链，LSNet 使用的 Triton `ptxas` 需保留执行权限。具体说明见 [环境 README](lirongfu/environment/README.md)。
+这条命令会按模型配置读取固定测试数据，加载权重并推理，保存预测包及本次运行信息，然后调用公共 `evaluate.py` 计算指标。完整运行会更新该模型 `result/results.json` 和 `result/inference_time.json`。模型数据集、划分和类别映射见对应模型 README 及 [数据协议](lirongfu/docs/datasets.md)。
 
-环境 README 和 CSV 中部分路径仍记录为 `classification/lirongfu_recovered/...`，这是历史部署目录名；当前目录为 `classification/lirongfu/...`，使用这些记录时需按实际目录对应。本 README 的命令均使用当前名称。
-
-## 推理与评测流程
-
-单模型入口执行：准备权重和数据 → 预处理 → 原生推理并记录前向时延 → 转换标准评测包 → 调用公共 `classification/evaluate.py` → 保存指标、日志与运行状态。每个模型可以独立启动，无需中央 `main.py` 调度。
-
-以下运行与评测命令用于已准备好数据、权重及配套评测脚本的完整部署，默认从平台根目录执行。在本 README 所在目录执行 `cd ..` 即可到达该层；若位于 `GPU-adaptation` 仓库根目录，则先执行 `cd a100`。
-
-### 运行一个模型
-
-以 `timm__inception_v4.tf_in1k` 为例：
+也可以分两步操作：
 
 ```bash
-python -u classification/lirongfu/models/timm__inception_v4.tf_in1k/inference.py --device cuda
+# 仅推理、计时并导出评测包
+python -u lirongfu/models/Dewa__dog_emotion_v3/inference.py \
+  --device cuda --batch-size 64
+
+# 再调用唯一的公共评测函数；路径指向该模型的评测包根目录
+python evaluate.py \
+  --run-dir lirongfu/models/Dewa__dog_emotion_v3/result/dewa_dog_emotion_Dewa__dog_emotion_v3_imagenet
 ```
 
-也可以进入模型目录后运行：
+独立评分不重新推理、不改推理计时；它在评测包内保存 `metrics.json`，并写入该包的 `evaluation_summary.json`。如果需要指定一个历史运行，可将 `--run-dir` 指向包下实际存在的 `runs/<运行编号>/` 目录。
 
-```bash
-cd classification/lirongfu/models/timm__inception_v4.tf_in1k
-python -u inference.py --device cuda
-```
+## 结果和日志
 
-入口使用当前激活的 Python 环境，默认按模型原有配置处理测试数据。常用参数如下：
-
-| 参数 | 含义 |
-| --- | --- |
-| `--device cuda` / `--device cpu` | 指定设备，默认 CUDA；具体后端的设备支持以模型实现为准 |
-| `--batch-size N` | 覆盖模型原配置的批量大小 |
-| `--max-images N` | 只处理前 N 张图片，0 为全量；也兼容 `--max-samples` |
-| `--checkpoint 路径` | 指定权重包，相对路径按平台根目录解析 |
-| `--output 路径` | 指定指标文件，须位于当前模型的结果目录内 |
-| `--check` | 检查权重包和数据路径，不执行模型推理 |
-
-从平台根目录进行路径检查或少量样本验证：
-
-```bash
-python classification/lirongfu/models/timm__inception_v4.tf_in1k/inference.py --check
-python classification/lirongfu/models/timm__inception_v4.tf_in1k/inference.py --max-images 8
-```
-
-受限样本运行默认写入 `result/smoke_results.json`，不覆盖完整评测的 `result/results.json`。具体数据集、样本范围及模型特有条件见各模型 README。
-
-### 评测包与共享数据
-
-原始数据共享一份，评测包与原始数据集同级，按 `<数据集名>_<模型目录名>_imagenet` 命名。例如：
+以 `Dewa__dog_emotion_v3` 为例：
 
 ```text
-<平台根目录>/
-├── classification/
-│   ├── evaluate.py
-│   └── lirongfu/models/...
-└── dataset/
-    ├── imagenet_1k_val/                 # 原始数据集
-    ├── _decoded_images/                # 按需解码的共享图片
-    └── imagenet_1k_val_timm__inception_v4.tf_in1k_imagenet/
-        ├── inference_output.json       # 最近发布的成功全量运行清单
-        └── runs/<RUN_ID>/
-            ├── annotations.json        # 真实标签
-            ├── predictions.json        # 模型预测及可用的原生排序
-            ├── protocol.json           # 数据范围、类别规则和评测协议
-            ├── inference_output.json   # 此次运行清单
-            └── metrics.json            # 公共评测输出
+lirongfu/models/Dewa__dog_emotion_v3/result/
+├── results.json                         # 最近发布的完整评测结果
+├── inference_time.json                  # 完整前向推理时延汇总
+├── latest.json                          # 最近完整评测包索引
+├── runs/<运行编号>/                     # 本次日志、状态和计时
+└── dewa_dog_emotion_Dewa__dog_emotion_v3_imagenet/
+    ├── inference_output.json            # 评测包完成标记
+    ├── evaluation_summary.json          # 公共评测摘要
+    └── runs/<运行编号>/
+        ├── annotations.json             # 真值类别
+        ├── predictions.json             # 模型预测类别及可用排序
+        ├── protocol.json                # 数据范围和评测规则
+        └── metrics.json                 # 公共评测结果
 ```
 
-图片通过相对路径引用，不为每个评测包重复复制原始图片，也不创建软链接。需要从原始数据中解码的图片按需保存在共享的 `dataset/_decoded_images/`。目录后缀 `_imagenet` 表示统一的图片与标签清单组织方式，不表示所有模型都使用 ImageNet 数据集。
+主分类指标为 Top-1 Accuracy。计时只统计模型前向计算及必要的设备同步，不包括权重加载、数据读取、预处理、评测包导出或指标计算。各模型的任务和数据不同，解读结果时请同时查看对应 README 与包内 `protocol.json`。
 
-### 只重新评测
+## 运行单张图片
 
-准备好公共脚本及完整评测包后，可读取已有预测重新计算指标，无需重新加载模型推理：
+用户图片预测不等于基准评测，因为没有对应真值标签：
 
 ```bash
-python classification/evaluate.py \
-  --run-dir dataset/imagenet_1k_val_timm__inception_v4.tf_in1k_imagenet
+python -u lirongfu/models/Dewa__dog_emotion_v3/inference.py \
+  --image dataset/example.jpg --device cuda
 ```
 
-评测指定历史运行时，将 `--run-dir` 改为该评测包的 `runs/<RUN_ID>/` 路径。公共命令生成包内 `metrics.json` 和评测汇总；正常推理入口还会将指标保存到模型的 `result/results.json`。
+将示例路径替换为实际图片。单图预测不计算准确率，不要添加 `--evaluate`。
 
-## 指标与推理时延
+## 运行前保护已有结果
 
-`result/results.json` 按 `model-eval/score-classification/v1` 协议保存分类指标。当前结果包含 `accuracy`、`top1_accuracy`、`top5_accuracy`、`balanced_accuracy`、宏平均精确率/召回率/F1、加权 F1，以及逐类别统计和评测范围。
+默认全量 `--evaluate` 会更新该模型顶层 `results.json`、`inference_time.json` 和最新包索引。要做小样本检查或避免写入原结果，可将结果根目录重定向到项目外：
 
-指标单位为比例，例如 `0.85` 表示 85%。Top-5 依赖原生预测的类别排序；缺少排序时标记为不可用，少于五类时标记为不适用，应结合 `metric_status` 读取。不同数据集、类别映射和样本筛选规则下的指标，应结合 `protocol.json` 与结果中的 `qualification` 等字段理解。
+```bash
+export CLASSIFICATION_RESULT_ROOT=/tmp/classification-check
+python -u lirongfu/models/Dewa__dog_emotion_v3/inference.py \
+  --device cuda --batch-size 64 --max-samples 2 --evaluate
+unset CLASSIFICATION_RESULT_ROOT
+```
 
-`result/inference_time.json` 以模型目录名为键，包含：
-
-- `total_latency_s`：累计前向推理时间，单位秒。
-- `sample_count`：参与前向计时的样本数。
-- `avg_latency_ms`：累计前向时间除以样本数，换算为毫秒。
-
-这些字段记录前向推理时延，不等同于包含数据读取、预处理、结果转换和指标计算的整次任务耗时。不同设备、批量大小和输入配置下的时延需分别比较。
-
-## 日志、结果与运行状态
-
-每次正常启动会创建独立的 `result/runs/<RUN_ID>/`，将终端输出保存到 `stdout.log`，并在 `status.json` 中记录命令、环境、输入范围、输出目录和退出码。入口使用 `running`、`passed`、`failed`、`interrupted` 等状态；实际推理错误返回非零退出码。
-
-`evaluation_bundle.json` 指向该次运行的评测包；成功发布完整评测后，`result/latest.json` 记录对应的包位置。失败或中断的运行可能只有日志和状态文件，不一定有计时与评测包引用。
-
-当前副本保留了历史指标和运行记录，部分结果中的 `inference_executed` 为 `false`，表示不能将该次指标计算直接当作重新执行模型推理的证明。查看结果时应结合具体运行的日志、状态、输入范围和评测包；下载或整理目录不会自动触发新一轮推理。
-
-## 数据与路径配置
-
-各模型的 `inference/paths.py` 基于脚本位置确定平台根目录，默认使用以下位置：
-
-| 内容 | 默认位置 | 可配置环境变量 |
-| --- | --- | --- |
-| 共享数据 | `<平台根目录>/dataset/` | `CLASSIFICATION_DATASET_ROOT` |
-| 模型权重 | `<模型目录>/weights/best_model.pth` | `CLASSIFICATION_WEIGHTS_ROOT` |
-| 模型结果 | `<模型目录>/result/` | `CLASSIFICATION_RESULT_ROOT` |
-
-设置权重根目录后，程序按 `<权重根目录>/<模型目录名>/best_model.pth` 查找权重；设置结果根目录后，按 `<结果根目录>/<模型目录名>/` 保存结果。环境变量中的相对路径均按平台根目录解析，也可显式指定外部存储的绝对路径。
-
-迁移部署时应一并准备匹配的公共评测脚本、原始数据、权重及所需评测包，并保持路径关系一致。仅复制本任务目录中的 `result/`，不会自动包含位于共享数据目录中的预测、标签和评测协议文件。
+受限样本运行不会覆盖完整范围结果；测试输出将放在指定的新结果根目录。批量运行命令、全部参数和日志说明见 [分类模型运行教程](lirongfu/README.md)。

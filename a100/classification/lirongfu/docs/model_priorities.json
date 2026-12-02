@@ -1,0 +1,416 @@
+{
+  "levels": {
+    "P1": "优先",
+    "P2": "常规",
+    "P3": "先补评测代表性"
+  },
+  "ranking_type": "项目建议，非官方排名",
+  "models": [
+    {
+      "model": "Bazaar/cv_solar_panel_defect_detection",
+      "dataset_ref": "elpv",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "Dewa/dog_emotion_v3",
+      "dataset_ref": "dewa_dog_emotion",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "Ganesh-KSV/vit-face-recognition-1",
+      "dataset_ref": "kaggle_celebrity_face",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "InfoBayAI/resnet18-mri-anatomy-classifier",
+      "dataset_ref": "infobay_mri",
+      "priority": "P3",
+      "reason": "目前为小样本、代理标签、单类或重复视图协议，先补代表性再用于广泛精度比较。",
+      "next_step": "按本行来源和范围补充独立留出集；重测需另立协议。"
+    },
+    {
+      "model": "JuanMa360/room-classification",
+      "dataset_ref": "indoor_scene",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "OSCF/TrapperAI-v02.2024",
+      "dataset_ref": "animal15",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "Parveshiiii/breast-cancer-detector",
+      "dataset_ref": "breast_external_benchmark",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "ShimaGh/Brain-Tumor-Detection",
+      "dataset_ref": "brain_tumor_binary",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "SixAILab/nepa-base-patch14-224-sft",
+      "dataset_ref": "imagenet_1k_val",
+      "priority": "P1",
+      "reason": "通用骨干共同基准，九模型共享完整验证集，优先核对跨设备一致性。",
+      "next_step": "保持50000张全量清单与类别映射。"
+    },
+    {
+      "model": "Sumsub/Sumsub-ffs-synthetic-1.0_sd_5",
+      "dataset_ref": "sd_faces",
+      "priority": "P3",
+      "reason": "目前为小样本、代理标签、单类或重复视图协议，先补代表性再用于广泛精度比较。",
+      "next_step": "按本行来源和范围补充独立留出集；重测需另立协议。"
+    },
+    {
+      "model": "Vishaltiwari2019/food_classifier_one",
+      "dataset_ref": "indian_food",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "apple/AIM-3B",
+      "dataset_ref": "imagenet_1k_val",
+      "priority": "P1",
+      "reason": "通用骨干共同基准，九模型共享完整验证集，优先核对跨设备一致性。",
+      "next_step": "保持50000张全量清单与类别映射。"
+    },
+    {
+      "model": "ashduino101/furry-species-classification",
+      "dataset_ref": "animal15",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "ashish-001/deepfake-detection-using-ViT",
+      "dataset_ref": "deepfake-and-real-images",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "asyafalni/arabichar-v3",
+      "dataset_ref": "ahcd",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "boluobobo/ItsNotAI-ai-detector-v2",
+      "dataset_ref": "cifake",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "capcheck/ai-image-detection",
+      "dataset_ref": "cifake",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "cledoux42/GenderNew_v002",
+      "dataset_ref": "cledoux_gender",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "dima806/animal_151_types_image_detection",
+      "dataset_ref": "animals141",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "dima806/farm_insects_image_detection",
+      "dataset_ref": "dangerous_insects",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "dima806/smoker_image_classification",
+      "dataset_ref": "smoking",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "dima806/vehicle_10_types_image_detection",
+      "dataset_ref": "vehicle_classification",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "dima806/yoga_pose_image_classification",
+      "dataset_ref": "yoga_pose",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "flatmoon102/fruits_and_vegetables_image_classification",
+      "dataset_ref": "fruit_vegetable",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "glazzova/body_complexion",
+      "dataset_ref": "body_shape_v2",
+      "priority": "P3",
+      "reason": "目前为小样本、代理标签、单类或重复视图协议，先补代表性再用于广泛精度比较。",
+      "next_step": "按本行来源和范围补充独立留出集；重测需另立协议。"
+    },
+    {
+      "model": "gtfintechlab/ipomine-yolov8-classifier",
+      "dataset_ref": "ipo_images_v2",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "gxl97714/real-estate-classifier-Gab",
+      "dataset_ref": "indoor_scene",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "hungdang1610/gender",
+      "dataset_ref": "utkface",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "ianpan/mammoscreen",
+      "dataset_ref": "rsna_breast_subset",
+      "priority": "P3",
+      "reason": "目前为小样本、代理标签、单类或重复视图协议，先补代表性再用于广泛精度比较。",
+      "next_step": "按本行来源和范围补充独立留出集；重测需另立协议。"
+    },
+    {
+      "model": "imatag/stable-signature-bzh-detector-resnet18",
+      "dataset_ref": "cifake",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "jameslahm/lsnet_b",
+      "dataset_ref": "imagenet_1k_val",
+      "priority": "P1",
+      "reason": "通用骨干共同基准，九模型共享完整验证集，优先核对跨设备一致性。",
+      "next_step": "保持50000张全量清单与类别映射。"
+    },
+    {
+      "model": "kawaimasa/kawai-aesthetic-scorer-convnextv2",
+      "dataset_ref": "anime_aesthetic",
+      "priority": "P3",
+      "reason": "目前为小样本、代理标签、单类或重复视图协议，先补代表性再用于广泛精度比较。",
+      "next_step": "按本行来源和范围补充独立留出集；重测需另立协议。"
+    },
+    {
+      "model": "nvidia/MambaVision-L2-512-21K",
+      "dataset_ref": "imagenet_1k_val",
+      "priority": "P1",
+      "reason": "通用骨干共同基准，九模型共享完整验证集，优先核对跨设备一致性。",
+      "next_step": "保持50000张全量清单与类别映射。"
+    },
+    {
+      "model": "ongkn/attraction-classifier",
+      "dataset_ref": "scut_fbp5500",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "onnx-community/age-gender-prediction-ONNX",
+      "dataset_ref": "utkface",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "prithivMLmods/AI-vs-Deepfake-vs-Real-v2.0",
+      "dataset_ref": "ai_deepfake_real",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "prithivMLmods/AIorNot-SigLIP2",
+      "dataset_ref": "aiornot",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "prithivMLmods/Augmented-Waste-Classifier-SigLIP2",
+      "dataset_ref": "waste10",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "prithivMLmods/Bird-Species-Classifier-526",
+      "dataset_ref": "birds525",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "prithivMLmods/Bone-Fracture-Detection",
+      "dataset_ref": "bone_fracture",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "prithivMLmods/Deepfake-Detect-Siglip2",
+      "dataset_ref": "deepfake_vs_real",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "prithivMLmods/Deepfake-Detection-Exp-02-22",
+      "dataset_ref": "deepfake_vs_real",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "prithivMLmods/Fashion-Mnist-SigLIP2",
+      "dataset_ref": "fashion_mnist",
+      "priority": "P1",
+      "reason": "有标准公开test，而现有结果使用train，协议纠偏优先。",
+      "next_step": "另立10000张test协议后再运行；本次保留60000张历史结果。"
+    },
+    {
+      "model": "prithivMLmods/Mnist-Digits-SigLIP2",
+      "dataset_ref": "mnist",
+      "priority": "P1",
+      "reason": "有标准公开test，而现有结果使用train，协议纠偏优先。",
+      "next_step": "另立10000张test协议后再运行；本次保留60000张历史结果。"
+    },
+    {
+      "model": "prithivMLmods/Multilabel-GeoSceneNet",
+      "dataset_ref": "multilabel_geoscenenet",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "prithivMLmods/Trash-Net",
+      "dataset_ref": "trashnet",
+      "priority": "P3",
+      "reason": "目前为小样本、代理标签、单类或重复视图协议，先补代表性再用于广泛精度比较。",
+      "next_step": "按本行来源和范围补充独立留出集；重测需另立协议。"
+    },
+    {
+      "model": "prithivMLmods/open-scene-detection",
+      "dataset_ref": "open_scene",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "subh71/medical",
+      "dataset_ref": "chest_ct",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "timm/inception_v4.tf_in1k",
+      "dataset_ref": "imagenet_1k_val",
+      "priority": "P1",
+      "reason": "通用骨干共同基准，九模型共享完整验证集，优先核对跨设备一致性。",
+      "next_step": "保持50000张全量清单与类别映射。"
+    },
+    {
+      "model": "timm/mobilenetv4_conv_aa_large.e230_r448_in12k_ft_in1k",
+      "dataset_ref": "imagenet_1k_val",
+      "priority": "P1",
+      "reason": "通用骨干共同基准，九模型共享完整验证集，优先核对跨设备一致性。",
+      "next_step": "保持50000张全量清单与类别映射。"
+    },
+    {
+      "model": "timm/naflexvit_base_patch16_par_gap.e300_s576_in1k",
+      "dataset_ref": "imagenet_1k_val",
+      "priority": "P1",
+      "reason": "通用骨干共同基准，九模型共享完整验证集，优先核对跨设备一致性。",
+      "next_step": "保持50000张全量清单与类别映射。"
+    },
+    {
+      "model": "timm/vit_base_patch16_rope_reg1_gap_256.sbb_in1k",
+      "dataset_ref": "imagenet_1k_val",
+      "priority": "P1",
+      "reason": "通用骨干共同基准，九模型共享完整验证集，优先核对跨设备一致性。",
+      "next_step": "保持50000张全量清单与类别映射。"
+    },
+    {
+      "model": "timm/vit_mediumd_patch16_reg4_gap_384.sbb2_e200_in12k_ft_in1k",
+      "dataset_ref": "imagenet_1k_val",
+      "priority": "P1",
+      "reason": "通用骨干共同基准，九模型共享完整验证集，优先核对跨设备一致性。",
+      "next_step": "保持50000张全量清单与类别映射。"
+    },
+    {
+      "model": "touchtech/fashion-images-gender-age",
+      "dataset_ref": "utkface",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "ufal/vit-historical-page",
+      "dataset_ref": "historical-page-public-sample",
+      "priority": "P3",
+      "reason": "目前为小样本、代理标签、单类或重复视图协议，先补代表性再用于广泛精度比较。",
+      "next_step": "按本行来源和范围补充独立留出集；重测需另立协议。"
+    },
+    {
+      "model": "valentinocc/dog-breed-classifier",
+      "dataset_ref": "stanford_dogs",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    },
+    {
+      "model": "varun1505/face-characteristics",
+      "dataset_ref": "facial_skin_conditions_v2",
+      "priority": "P3",
+      "reason": "目前为小样本、代理标签、单类或重复视图协议，先补代表性再用于广泛精度比较。",
+      "next_step": "按本行来源和范围补充独立留出集；重测需另立协议。"
+    },
+    {
+      "model": "whizystems/NSFW-filterization",
+      "dataset_ref": "decent_scan",
+      "priority": "P2",
+      "reason": "任务专用模型；已有固定输入可做设备一致性比较。",
+      "next_step": "发布test存在时核对全集；仅train或作者切分时保留清单并单列结果。"
+    }
+  ]
+}

@@ -1,8 +1,15 @@
 {
-  "model": "facebook__sam3.1",
   "backend": "sam31",
   "dataset": "DAVIS-2017",
-  "batch_policy": "native_runner_default",
-  "prompt_batch_size": null,
-  "batch_note": "保留原生入口的逐图、逐帧或引擎批量设置，不由总入口覆盖"
+  "repo": "sam3",
+  "checkpoint": "sam3.1_multiplex.pt",
+  "weights": [
+    "sam3.1_multiplex.pt"
+  ],
+  "key": "facebook__sam3.1",
+  "cpu_threads": 4,
+  "data_revision": "imported-benchmark-v1",
+  "data_identity_files": [
+    "DAVIS/ImageSets/2017/val.txt"
+  ]
 }
