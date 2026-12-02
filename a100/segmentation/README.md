@@ -31,39 +31,40 @@ model inference for GPU adaptation/
 
 ## 运行单个模型
 
-先在 A100 终端进入项目目录并启动主环境。首次运行会把 `environment/segmentation-venvs.tar.gz` 解压到 `/opt/segmentation-env/`。脚本会打开已激活的 Bash，输入 `exit` 可返回原终端。
+先在 A100 终端进入项目目录。首次运行脚本会把 `environment/segmentation-venvs.tar.gz` 解压到 `/opt/segmentation-env/`。完成后直接在当前终端运行后续命令。
 
 ```bash
 cd '/data/model inference for GPU adaptation/segmentation/qiuchuangxin'
-/usr/bin/python3.10 environment/activate_venv.py venv
+/usr/bin/python3.10 environment/activate_venv.py
 ```
 
-在新打开的 Bash 中运行 CLIPSeg 推理、导出和评测。
+在项目根目录运行 CLIPSeg 推理、导出和评测。
 
 ```bash
-cd Model/CIDAS__clipseg-rd64-refined
-python -I -B inference.py --device cuda --environment current --stage full --skip-evaluation
-CUDA_VISIBLE_DEVICES='' python -I -B evaluate.py --environment current
+/usr/bin/python3.10 -I -S -B run_all_inference.py --venv-root /opt/segmentation-env \
+  --model CIDAS__clipseg-rd64-refined --mode full --device cuda --skip-evaluation &&
+/usr/bin/python3.10 -I -S -B run_all_inference.py --venv-root /opt/segmentation-env \
+  --model CIDAS__clipseg-rd64-refined --mode evaluation
 ```
 
-TensorFlow 模型用 `venv_tf` 推理和导出，再切回 `venv` 评测。具体命令见 [环境使用说明](qiuchuangxin/environment/README.md#环境激活与启动)。
+TensorFlow 模型由入口选择 `venv_tf` 推理，独立评分使用 `venv`。具体命令见 [环境使用说明](qiuchuangxin/environment/README.md#解压环境)。
 
 ## 批量运行
 
-按上面的方式启动环境后，在原项目 `qiuchuangxin/` 目录运行。批量入口按模型目录名串行执行。参数 `--venv-root /opt/segmentation-env` 指定环境所在目录，脚本会为 TensorFlow 推理选择 `venv_tf`，为其余推理、独立导出和评分选择 `venv`。
+解压环境后，在原项目 `qiuchuangxin/` 目录运行。批量入口按模型目录名串行执行。参数 `--venv-root /opt/segmentation-env` 指定环境所在目录，脚本会为 TensorFlow 推理选择 `venv_tf`，为其余推理、独立导出和评分选择 `venv`。
 
 ```bash
 cd '/data/model inference for GPU adaptation/segmentation/qiuchuangxin'
-python -I -S -B run_all_inference.py --venv-root /opt/segmentation-env --mode inference --device cuda --force
-python -I -S -B run_all_inference.py --venv-root /opt/segmentation-env --mode export --force
-python -I -S -B run_all_inference.py --venv-root /opt/segmentation-env --mode evaluation
+/usr/bin/python3.10 -I -S -B run_all_inference.py --venv-root /opt/segmentation-env --mode inference --device cuda --force
+/usr/bin/python3.10 -I -S -B run_all_inference.py --venv-root /opt/segmentation-env --mode export --force
+/usr/bin/python3.10 -I -S -B run_all_inference.py --venv-root /opt/segmentation-env --mode evaluation
 ```
 
 也可以合并推理和导出，再用 `venv` 评分。
 
 ```bash
-python -I -S -B run_all_inference.py --venv-root /opt/segmentation-env --mode full --device cuda --skip-evaluation --force
-python -I -S -B run_all_inference.py --venv-root /opt/segmentation-env --mode evaluation
+/usr/bin/python3.10 -I -S -B run_all_inference.py --venv-root /opt/segmentation-env --mode full --device cuda --skip-evaluation --force
+/usr/bin/python3.10 -I -S -B run_all_inference.py --venv-root /opt/segmentation-env --mode evaluation
 ```
 
 批跑结果保存在原项目的 `Model/<模型名>/result/`。新缓存或评测包通过校验后会成为当前结果，被替换的文件保存在各模型的 `result/.history-*/` 下。

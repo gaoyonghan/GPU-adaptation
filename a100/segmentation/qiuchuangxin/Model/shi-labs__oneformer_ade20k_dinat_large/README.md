@@ -15,18 +15,20 @@
 
 ## 使用
 
-先从原项目根目录启动环境。DiNAT 使用 `venv` 的 PyTorch 和同目录下 `venv_tf` 的 Transformers 与 NATTEN。
+先从原项目根目录解压环境。DiNAT 使用 `venv` 的 PyTorch 和同目录下 `venv_tf` 的 Transformers 与 NATTEN。
 
 ```bash
 cd '/data/model inference for GPU adaptation/segmentation/qiuchuangxin' &&
-/usr/bin/python3.10 environment/activate_venv.py venv
+/usr/bin/python3.10 environment/activate_venv.py
 ```
 
-在已激活的 Bash 中运行推理、导出和评测。
+在当前终端运行推理、导出和评测。
 
 ```bash
-python -I -B Model/shi-labs__oneformer_ade20k_dinat_large/inference.py \
-  --environment current --stage full --device cuda --force
+/usr/bin/python3.10 -I -S -B run_all_inference.py --venv-root /opt/segmentation-env \
+  --model shi-labs__oneformer_ade20k_dinat_large --mode full --device cuda --skip-evaluation --force &&
+/usr/bin/python3.10 -I -S -B run_all_inference.py --venv-root /opt/segmentation-env \
+  --model shi-labs__oneformer_ade20k_dinat_large --mode evaluation
 ```
 
 `inference` 生成预测缓存；`export` 使用缓存导出标准化结果；`full` 执行完整流程。也可通过独立的 `evaluate.py` 评测已有结果。

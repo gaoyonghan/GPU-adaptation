@@ -23,29 +23,24 @@
 
 DiNAT 为 `shi-labs__oneformer_ade20k_dinat_large`；IBM flood 为 `ibm-granite__granite-geospatial-uki-flooddetection`。CSV 中的“已安装版本”仅表示历史环境元数据中存在该包，不能据此认定该模型使用这个后端。例如主环境记录包含 TensorFlow，但多数模型实际使用 PyTorch。
 
-## 环境激活与启动
+## 解压环境
 
-在 A100 容器中使用有权写入 `/opt` 的账号运行。脚本需要系统的 `/usr/bin/python3.10`、Bash 和 `tar`，以及同目录下的服务器环境压缩包。
+在 A100 容器中使用有权写入 `/opt` 的账号运行。脚本需要系统的 `/usr/bin/python3.10`、`tar` 和同目录下的服务器环境压缩包。
 
 ```bash
 cd '/data/model inference for GPU adaptation/segmentation/qiuchuangxin'
-python3 environment/activate_venv.py venv
+/usr/bin/python3.10 environment/activate_venv.py
 ```
 
-首次启动会解压两套环境，更新 Bash 激活路径及 Python 入口链接。之后启动会复用现有环境。脚本打开一个已激活的新 Bash，并为选定环境设置 CUDA 动态库搜索路径；在这个 Bash 中运行推理或评测，输入 `exit` 返回原终端。如果容器重建后 `/opt/segmentation-env/` 被清空，重新运行启动脚本即可恢复。
+首次运行会解压两套环境，更新激活路径和 Python 入口链接。环境已就绪时，脚本直接退出。在当前终端继续运行推理或评测。如果容器重建后 `/opt/segmentation-env/` 被清空，重新执行解压命令即可恢复。
 
-需要切换到 TensorFlow 时，在原终端启动 `python3 environment/activate_venv.py venv_tf`。例如，在已激活的 TensorFlow Bash 中运行推理和 COCO 导出。
-
-```bash
-python -I -B Model/Narsil__pet-segmentation/inference.py \
-  --environment current --device cuda --stage full --skip-evaluation
-```
-
-导出完成后，退出 TensorFlow Bash，从项目目录用启动脚本进入 `venv` 评分。
+以 Narsil 为例，运行入口会为推理和 COCO 导出选择 `venv_tf`，为独立评分选择 `venv`。两条命令都从项目根目录执行。
 
 ```bash
-CUDA_VISIBLE_DEVICES='' python -I -B evaluate.py \
-  --environment current --model Narsil__pet-segmentation
+/usr/bin/python3.10 -I -S -B run_all_inference.py --venv-root /opt/segmentation-env \
+  --model Narsil__pet-segmentation --mode full --device cuda --skip-evaluation &&
+/usr/bin/python3.10 -I -S -B run_all_inference.py --venv-root /opt/segmentation-env \
+  --model Narsil__pet-segmentation --mode evaluation
 ```
 
 DiNAT 用 `venv` 启动，并从同级 `venv_tf` 加载兼容的 Transformers 和 NATTEN。批量入口通过 `--venv-root /opt/segmentation-env` 查找两套环境，运行目录为原项目根目录。批量命令见 [项目 README](../../README.md#批量运行)。

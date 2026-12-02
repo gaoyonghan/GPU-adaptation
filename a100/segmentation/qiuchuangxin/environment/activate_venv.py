@@ -1,4 +1,4 @@
-"""Restore the A100 environments and open a Bash session in one of them."""
+"""Restore both A100 Python environments under /opt."""
 
 import argparse
 import errno
@@ -77,33 +77,14 @@ def install_environments(archive: Path, install_dir: Path, base_python: Path) ->
                 raise
 
 
-def launch_shell(env_dir: Path) -> None:
-    packages = env_dir / SITE_PACKAGES
-    libraries = sorted(path for path in (packages / "nvidia").glob("*/lib") if path.is_dir())
-    torch_lib = packages / "torch/lib"
-    if torch_lib.is_dir():
-        libraries.append(torch_lib)
-    shell_env = dict(os.environ)
-    shell_env["LD_LIBRARY_PATH"] = os.pathsep.join(map(str, libraries))
-    shell_env.setdefault("PYDANTIC_DISABLE_PLUGINS", "__all__")
-    bash = "/bin/bash"
-    os.execve(
-        bash,
-        [bash, "--noprofile", "--rcfile", str(env_dir / "bin/activate"), "-i"],
-        shell_env,
-    )
-
-
 def main() -> None:
-    parser = argparse.ArgumentParser(description="解压并启动 A100 项目的虚拟环境")
-    parser.add_argument("environment", nargs="?", choices=ENVIRONMENTS, default="venv")
-    args = parser.parse_args()
+    parser = argparse.ArgumentParser(description="将 A100 项目的两套虚拟环境解压到 /opt/segmentation-env")
+    parser.parse_args()
     archive = Path(__file__).resolve().with_name("segmentation-venvs.tar.gz")
     try:
         install_environments(archive, INSTALL_DIR, BASE_PYTHON)
-        launch_shell(INSTALL_DIR / args.environment)
     except (OSError, RuntimeError, subprocess.CalledProcessError) as error:
-        parser.exit(1, f"环境启动失败：{error}\n")
+        parser.exit(1, f"环境解压失败：{error}\n")
 
 
 if __name__ == "__main__":
