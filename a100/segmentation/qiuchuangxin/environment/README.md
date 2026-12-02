@@ -1,6 +1,6 @@
 # 环境说明与模型对应关系
 
-本目录整理当前 **70 个模型**的运行环境与依赖依据。逐模型对应关系见 [model_environment.csv](model_environment.csv)。`venv/` 和 `venv_tf/` 位于项目根目录，保留各自已安装的依赖包。
+本目录整理当前 **70 个模型**的运行环境与依赖依据。服务器上的 `segmentation-venvs.tar.gz` 保存两套环境。启动脚本将它们恢复到 `/opt/segmentation-env/`。逐模型对应关系见 [model_environment.csv](model_environment.csv)。
 
 复制环境的完整已安装分发包版本记录见 [requirements-main.txt](requirements-main.txt)（235 项）和 [requirements-tensorflow.txt](requirements-tensorflow.txt)（66 项）。这些清单按副本里的包元数据生成，包含传递依赖与额外已装包；它们是存档，不是经过重新安装测试的最小依赖锁，不用于覆盖现有环境。
 
@@ -8,12 +8,12 @@
 
 ## 环境分组
 
-| 用途 | 模型数 | 入口环境参数 | 关键说明 |
+| 用途 | 模型数 | 环境 | 关键说明 |
 | --- | ---: | --- | --- |
-| 常规 PyTorch、ONNX 与 IBM flood 推理 | 66 | `--venv venv` | 主环境；其中 4 个为 ONNX 模型 |
-| TensorFlow 推理 | 3 | `--venv venv_tf` | Narsil、keras-io、SerdarHelli Teeth |
-| DiNAT 推理 | 1 | `--venv venv` | 主环境的 PyTorch，加 `venv_tf` 的 Transformers 4.49.0 与 NATTEN |
-| 全部模型的统一评测 | 70 | `--venv venv` | COCO JSON / 像素计数评测由 CPU 完成，不加载模型权重 |
+| 常规 PyTorch、ONNX 与 IBM flood 推理 | 66 | `venv` | 主环境，其中 4 个为 ONNX 模型 |
+| TensorFlow 推理 | 3 | `venv_tf` | Narsil、keras-io、SerdarHelli Teeth |
+| DiNAT 推理 | 1 | `venv` | 主环境的 PyTorch，加 `venv_tf` 的 Transformers 4.49.0 与 NATTEN |
+| 全部模型的统一评测 | 70 | `venv` | 用 CPU 读取 COCO 评测包并计算指标 |
 
 三个 TensorFlow 模型的完整名称：
 
@@ -25,45 +25,30 @@ DiNAT 为 `shi-labs__oneformer_ade20k_dinat_large`；IBM flood 为 `ibm-granite_
 
 ## 环境激活与启动
 
-两个环境的 `bin/python`、`python3`、`python3.10` 使用指向服务器 `/usr/bin/python3.10` 的标准符号链接；Python 的环境前缀与依赖目录仍分别属于本项目的 `venv/`、`venv_tf/`。激活脚本指向当前项目，并支持目录名中的空格。
+在 A100 容器中使用有权写入 `/opt` 的账号运行。脚本需要系统的 `/usr/bin/python3.10`、Bash 和 `tar`，以及同目录下的服务器环境压缩包。
 
 ```bash
 cd '/data/model inference for GPU adaptation/segmentation/qiuchuangxin'
-source ./venv/bin/activate
-python --version
-python -m pip --version
-deactivate
-
-# TensorFlow 环境
-source ./venv_tf/bin/activate
-python --version
-python -m pip --version
-deactivate
+python3 environment/activate_venv.py venv
 ```
 
-当前 `/data` 为 GeeseFS 挂载，普通文件的执行权限不能通过 `chmod` 持久设置。安装或查询依赖请使用 `python -m pip`，不要直接执行 `./venv/bin/pip`。已激活环境中的 `python` 和完整路径 `./venv/bin/python` 均可启动；命令脚本也可显式交给解释器，例如 `sh ./venv/bin/pip --version`。跨服务器复制环境后，需要目标机器提供兼容的 Python 3.10。
+首次启动会解压两套环境，更新 Bash 激活路径及 Python 入口链接。之后启动会复用现有环境。脚本打开一个已激活的新 Bash，并为选定环境设置 CUDA 动态库搜索路径；在这个 Bash 中运行推理或评测，输入 `exit` 返回原终端。如果容器重建后 `/opt/segmentation-env/` 被清空，重新运行启动脚本即可恢复。
 
-项目推理与评测仍可使用以下方式，由入口选择相应依赖和动态库。批量运行建议保留 `--venv auto` 的环境选择方式；不要把所有 TensorFlow 模型直接放到主环境中运行。
+需要切换到 TensorFlow 时，在原终端启动 `python3 environment/activate_venv.py venv_tf`。例如，在已激活的 TensorFlow Bash 中运行推理和 COCO 导出。
 
 ```bash
-cd '/data/model inference for GPU adaptation/segmentation/qiuchuangxin'
-
-# 常规模型推理；示例明确只生成推理缓存，不重新导出/评测已有结果
-/usr/bin/python3 -I -S -B Model/CIDAS__clipseg-rd64-refined/inference.py \
-  --venv venv --stage inference
-
-# TensorFlow 模型使用同一系统 Python，选择另一套项目包
-/usr/bin/python3 -I -S -B Model/Narsil__pet-segmentation/inference.py \
-  --venv venv_tf --stage inference
-
-# DiNAT 的入口负责混合栈初始化；参数仍是 venv
-/usr/bin/python3 -I -S -B Model/shi-labs__oneformer_ade20k_dinat_large/inference.py \
-  --venv venv --stage inference
+python -I -B Model/Narsil__pet-segmentation/inference.py \
+  --environment current --device cuda --stage full --skip-evaluation
 ```
 
-`-I -S -B` 隔离外部 Python 搜索路径、跳过自动 `site` 初始化及 `.pth` 执行，并禁止生成 `.pyc`。入口需明确定位本项目 `lib/python3.10/site-packages`，不能回退到原项目或用户全局包。系统 Python 的 major/minor 必须与环境一致（3.10）。这些项目启动命令不会改写环境文件。
+导出完成后，退出 TensorFlow Bash，从项目目录用启动脚本进入 `venv` 评分。
 
-新项目路径包含空格，Shell 中包含项目绝对路径的参数必须加引号。动态库目录应由入口构造 `LD_LIBRARY_PATH`；不要把含空格的完整库路径放入 `LD_PRELOAD`。
+```bash
+CUDA_VISIBLE_DEVICES='' python -I -B evaluate.py \
+  --environment current --model Narsil__pet-segmentation
+```
+
+DiNAT 用 `venv` 启动，并从同级 `venv_tf` 加载兼容的 Transformers 和 NATTEN。批量入口通过 `--venv-root /opt/segmentation-env` 查找两套环境，运行目录为原项目根目录。批量命令见 [项目 README](../../README.md#批量运行)。
 
 ## 历史运行记录确认的核心版本
 

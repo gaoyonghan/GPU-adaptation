@@ -2,7 +2,7 @@
 """Run model stages sequentially, with validated model-level resume.
 
 Examples (run from the project directory):
-  /usr/bin/python3 -I -S -B run_all_inference.py --venv auto --dry-run
+  /usr/bin/python3 -I -S -B run_all_inference.py --venv-root /opt/segmentation-env --dry-run
   /usr/bin/python3 -I -S -B run_all_inference.py --mode inference --start-from PramaLLC__BEN2
   /usr/bin/python3 -I -S -B run_all_inference.py --mode export --model Xenova__modnet
   /usr/bin/python3 -I -S -B run_all_inference.py --mode evaluation
@@ -56,6 +56,7 @@ def parser_for():
     p.add_argument('--force', action='store_true', help='Explicitly replace selected stage outputs')
     p.add_argument('--resume', action='store_true', default=True, help='Default: reuse validated completed work')
     p.add_argument('--venv', help='auto, current, or project environment path; defaults to auto with -S, otherwise current')
+    p.add_argument('--venv-root', help='Directory with venv and venv_tf for automatic environment selection')
     p.add_argument('--environment', choices=('auto', 'current'), default='auto', help='current uses the caller interpreter/packages')
     p.add_argument('--python', help='Child Python interpreter; default is the current executable')
     p.add_argument('--dataset')
@@ -393,6 +394,12 @@ def reusable_bundle(model, config, args, result_directory):
             'reuse_basis': 'fresh_run_supersedes_migration' if fresh_cache and proof_exists else 'validated_completion'}
 
 
+def auto_venv_name(model, mode):
+    if mode in ('inference', 'full') and model.name in TF_MODELS:
+        return 'venv_tf'
+    return 'venv'
+
+
 def child_prefix(root, model, mode, args):
     interpreter = args.python or sys.executable
     if args.python:
@@ -407,7 +414,7 @@ def child_prefix(root, model, mode, args):
     if chosen is None:
         chosen = 'auto' if sys.flags.no_site else 'current'
     if chosen == 'auto':
-        chosen = 'venv_tf' if mode in ('inference', 'full') and model.name in TF_MODELS else 'venv'
+        chosen = auto_venv_name(model, mode)
     if chosen == 'current':
         if sys.flags.no_site and not args.python:
             raise ValueError('Current Python was started with -S; select --venv auto or a usable --python')
@@ -420,8 +427,26 @@ def child_prefix(root, model, mode, args):
 
 
 def child_command(root, model, mode, args, result_directory):
-    prefix, runtime = child_prefix(root, model, mode, args)
     environment = os.environ.copy()
+    if args.venv_root:
+        selected = args.venv_root / auto_venv_name(model, mode)
+        python = selected / 'bin/python'
+        if not python.is_file() or not os.access(python, os.X_OK):
+            raise FileNotFoundError(f'Missing executable interpreter: {python}')
+        packages = selected / 'lib/python3.10/site-packages'
+        libraries = sorted(path for path in (packages / 'nvidia').glob('*/lib') if path.is_dir())
+        torch_lib = packages / 'torch/lib'
+        if torch_lib.is_dir():
+            libraries.append(torch_lib)
+        for key in ('PYTHONHOME', 'PYTHONPATH', 'LD_PRELOAD', 'STANDALONE_VENV_READY'):
+            environment.pop(key, None)
+        environment['VIRTUAL_ENV'] = str(selected)
+        environment['LD_LIBRARY_PATH'] = os.pathsep.join(map(str, libraries))
+        environment.setdefault('PYDANTIC_DISABLE_PLUGINS', '__all__')
+        prefix = [str(python), '-I', '-B']
+        runtime = ['--environment', 'current']
+    else:
+        prefix, runtime = child_prefix(root, model, mode, args)
     if mode in ('export', 'evaluation'):
         environment['CUDA_VISIBLE_DEVICES'] = ''
     environment['PYTHONDONTWRITEBYTECODE'] = '1'
@@ -452,6 +477,10 @@ def main(argv=None):
     args = parser.parse_args(argv)
     root = Path(__file__).resolve().parent
     try:
+        if args.venv_root:
+            if args.venv not in (None, 'auto') or args.environment == 'current' or args.python:
+                raise ValueError('--venv-root selects the interpreter automatically; use --venv auto or omit --venv')
+            args.venv_root = project_path(args.venv_root, root).resolve()
         if args.export_mode == 'full' and args.prediction_images not in (None, 'none'):
             raise ValueError('--export-mode full requires --prediction-images none')
         if args.mode in ('inference', 'evaluation') and (args.export_mode is not None or args.prediction_images is not None):

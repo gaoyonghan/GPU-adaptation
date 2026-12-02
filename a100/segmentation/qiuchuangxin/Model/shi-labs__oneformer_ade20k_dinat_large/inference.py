@@ -69,14 +69,17 @@ def _prepare_model_runtime(project_root, model_id, stage='full'):
     if model_id=='shi-labs__oneformer_ade20k_dinat_large':
         if 'transformers' in sys.modules or 'natten' in sys.modules:
             raise RuntimeError('DiNAT compatibility must be configured before Transformers/NATTEN imports')
-        alternate=Path(project_root)/'venv_tf/lib'/('python%d.%d'%sys.version_info[:2])/'site-packages'
+        packages = Path('lib') / f'python{sys.version_info.major}.{sys.version_info.minor}' / 'site-packages'
+        main_site = str(Path(sys.prefix) / packages)
+        alternate = Path(sys.prefix).parent / 'venv_tf' / packages
+        if not alternate.is_dir():
+            alternate = Path(project_root) / 'venv_tf' / packages
         if not alternate.is_dir():raise ValueError('DiNAT requires the documented alternate Transformers/NATTEN environment')
         import numpy
         import torch
         if torch.cuda.is_available():
             torch.cuda.init()
             torch.backends.cudnn.version()
-        main_site=str(Path(project_root)/'venv/lib'/('python%d.%d'%sys.version_info[:2])/'site-packages')
         position=sys.path.index(main_site) if main_site in sys.path else len(sys.path)
         sys.path.insert(position,str(alternate))
 
