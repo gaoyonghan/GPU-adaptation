@@ -1,0 +1,15 @@
+{
+  "model": "Fuyucchi/yolov8_animeface",
+  "bundle_root_name": "fuyucchi-yolov8-animeface-a100",
+  "archive_name": "fuyucchi-yolov8-animeface-a100.tar.gz",
+  "model_path": "model/yolov8x6_animeface.pt",
+  "evaluator": "run_animeface.py",
+  "runtime": "animeface_runtime.py",
+  "annotations": "data/anime_face_v14_raw_valid/annotations.json",
+  "images": "data/anime_face_v14_raw_valid/images",
+  "reference_result": "results/full_deepghs_v14raw_s5000",
+  "validation_images": 1217,
+  "validation_faces": 2947,
+  "input_shape": [1, 3, 1280, 1280],
+  "checkpoint_version": "8.1.9"
+}

@@ -1,0 +1,37 @@
+{
+  "repo": "https://github.com/om-ai-lab/VLM-FO1",
+  "commit": "348c1e8163a8fca5ed621cdfab0c94e3432336bd",
+  "files": {
+    "vlm_fo1/mm_utils.py": "30b38b0253764047545c1e1e97aed1a3e9a051df2e281bf0f1ca40426e12c7a0",
+    "vlm_fo1/task_templates.py": "1a88e046cc9c8d5f76152998d196f3e976565a7168efb8f27027d2d35cb29a7e",
+    "vlm_fo1/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "vlm_fo1/constants.py": "5155b91714c33b11847cfed788a6cf4202c5c98c87b63095c5bc08d9ad8fe7e5",
+    "vlm_fo1/model/builder.py": "4fea0b510c0762c1cb2a04653fb0ea399809c36bed9b471db6674fb5395d46d4",
+    "vlm_fo1/model/__init__.py": "eb15772de71e76e8b3b997ffdeb348de3189bac659b44a237e02f083513f95c1",
+    "vlm_fo1/model/omchat_arch.py": "961109a30832c57e01e87bfee53ef212a96e09e6a7791183a5915a2096e7a49f",
+    "vlm_fo1/model/multimodal_visual_prompt_encoder/hybrid_finegrained_region_encoder.py": "e91f45f342cbc42e7536c43bc7bd65a85a606a0835d9c40b0695d1dba21bfad1",
+    "vlm_fo1/model/multimodal_visual_prompt_encoder/simple_fpn.py": "ad25a8d4a726ae93f1883a23cf1b30245b22112f35ff71b587e85db8e71f1deb",
+    "vlm_fo1/model/multimodal_projector/honeybee.py": "22340bd421042f661d9e3e15fde64cbce73d5cb2cab27d7a6e719a93278ed23c",
+    "vlm_fo1/model/multimodal_projector/builder.py": "c17ca6f18df73c27e620881f4e0f103a074675b57fe2ceb1c570b1a4cabc6d40",
+    "vlm_fo1/model/multimodal_encoder/qwen2_5_vl_encoder.py": "ba0736fb3d034b10142a4652e61f2efa0533cc0c119f8cf260b6c595a9ccf44e",
+    "vlm_fo1/model/multimodal_encoder/builder.py": "08bfc98fe370f162c9fb9a7533bea34de896b44d09da8339d3aab463bde6d970",
+    "vlm_fo1/model/multimodal_encoder/base_encoder.py": "b8d0a1e2a45c5727d4bdd2f64719c557f566bac6c6a9b1e50dc508cb7b07126f",
+    "vlm_fo1/model/multimodal_encoder/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vlm_fo1/model/multimodal_encoder/davit_aux_encoder.py": "662bf20ac0875e0a6d136b5ab2d4ad424798ed50a7f6cfa7ac9bffcca694c132",
+    "vlm_fo1/model/multimodal_encoder/qwen2_5_vl/modeling_qwen2_5_vl.py": "0f33518c2486cd914106e7f26e40c4a989f4693ff9467e79f0cbdc4c599ceecb",
+    "vlm_fo1/model/multimodal_encoder/qwen2_5_vl/configuration_qwen2_5_vl.py": "7335028d3c1a41e54270d6f6a09575015f6997cabda8f3301fe8a4b38123fd03",
+    "vlm_fo1/model/multimodal_encoder/qwen2_5_vl/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vlm_fo1/model/multimodal_encoder/qwen2_5_vl/processing_qwen2_5_vl.py": "3ac9939cc0ab4864af14d8ea3d5b8f597e722783a66ed73c5a1cfb0935ac04d5",
+    "vlm_fo1/model/multimodal_encoder/davit/configuration_davit.py": "2a7a77fde24efec42876e3f63609a4224e15ddac6ddbad3c53d68fdd407415a5",
+    "vlm_fo1/model/multimodal_encoder/davit/image_processing_clip.py": "9e6ad193c5398af7e475fdc4c8e25dc2d902e5ef527e36c44e4c0b2c33739e6a",
+    "vlm_fo1/model/multimodal_encoder/davit/configs.py": "51660d5edfbbf30c900bc8df16261e35bc18f01ff1ca3cb6dac32c5619cbd412",
+    "vlm_fo1/model/multimodal_encoder/davit/modeling_davit.py": "0b313f7b7e14f5f02ef60300ed01c399375610422ec5d8ea0462169a9e929b3c",
+    "vlm_fo1/model/language_model/omchat_qwen2_5_vl.py": "27e19b805d6901caebda3859756bef2f9ea5bd171664e9f0c2b751398248fbd4"
+  },
+  "proposals_path": "inference/inputs/cocoVal2017_with_upn_score_0.3_0.8.jsonl",
+  "proposals_sha256": "0785d22f949734fe8e71e34ee871d050db97158d9064b9868d93e3bd32bdcd00",
+  "adjustments": [
+    "Qwen vision SDPA replaces CUDA FlashAttention",
+    "Disabled prompt display for dataset runs"
+  ]
+}

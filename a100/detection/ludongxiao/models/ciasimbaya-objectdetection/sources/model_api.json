@@ -1,0 +1,58 @@
+{
+  "_id": "64da5985aeec6bc7c89c7147",
+  "id": "ciasimbaya/ObjectDetection",
+  "private": false,
+  "pipeline_tag": "object-detection",
+  "library_name": "transformers",
+  "tags": [
+    "transformers",
+    "pytorch",
+    "detr",
+    "object-detection",
+    "endpoints_compatible",
+    "deploy:azure",
+    "region:us"
+  ],
+  "downloads": 5,
+  "likes": 10,
+  "modelId": "ciasimbaya/ObjectDetection",
+  "author": "ciasimbaya",
+  "sha": "6c6e713f620ab5b653f8426a202eaa1c61feefcf",
+  "lastModified": "2023-08-14T16:45:28Z",
+  "gated": false,
+  "disabled": false,
+  "config": {
+    "architectures": [
+      "DetrForObjectDetection"
+    ],
+    "model_type": "detr"
+  },
+  "transformersInfo": {
+    "auto_model": "AutoModelForObjectDetection",
+    "pipeline_tag": "object-detection",
+    "processor": "AutoImageProcessor"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "config.json"
+    },
+    {
+      "rfilename": "preprocessor_config.json"
+    },
+    {
+      "rfilename": "pytorch_model.bin"
+    }
+  ],
+  "spaces": [
+    "Srujan111/Image",
+    "ajonnavittula/ciasimbaya-ObjectDetection",
+    "woodhalljames/ciasimbaya-ObjectDetection",
+    "hprasath/image-processing",
+    "Image-Processsing/Backend"
+  ],
+  "createdAt": "2023-08-14T16:42:45Z",
+  "usedStorage": 485809159
+}

@@ -1,0 +1,87 @@
+{
+    "version": "0.67.0",
+    "precisions": {
+        "float": {
+            "universal_assets": {
+                "onnx": {
+                    "tool_versions": {
+                        "qairt": "2.51.0.260929181845",
+                        "onnx_runtime": "1.30.0"
+                    },
+                    "download_url": "https://qaihub-public-assets.s3.us-west-2.amazonaws.com/qai-hub-models/models/yolox/releases/v0.67.0/yolox-onnx-float.zip"
+                },
+                "qnn_dlc": {
+                    "tool_versions": {
+                        "qairt": "2.51.0.260929181845"
+                    },
+                    "download_url": "https://qaihub-public-assets.s3.us-west-2.amazonaws.com/qai-hub-models/models/yolox/releases/v0.67.0/yolox-qnn_dlc-float.zip"
+                },
+                "tflite": {
+                    "tool_versions": {
+                        "qairt": "2.51.0.260929181845",
+                        "litert": "1.4.2"
+                    },
+                    "download_url": "https://qaihub-public-assets.s3.us-west-2.amazonaws.com/qai-hub-models/models/yolox/releases/v0.67.0/yolox-tflite-float.zip"
+                }
+            }
+        },
+        "w8a16": {
+            "universal_assets": {
+                "onnx": {
+                    "tool_versions": {
+                        "qairt": "2.51.0.260929181845",
+                        "onnx_runtime": "1.30.0"
+                    },
+                    "download_url": "https://qaihub-public-assets.s3.us-west-2.amazonaws.com/qai-hub-models/models/yolox/releases/v0.67.0/yolox-onnx-w8a16.zip"
+                },
+                "qnn_dlc": {
+                    "tool_versions": {
+                        "qairt": "2.51.0.260929181845"
+                    },
+                    "download_url": "https://qaihub-public-assets.s3.us-west-2.amazonaws.com/qai-hub-models/models/yolox/releases/v0.67.0/yolox-qnn_dlc-w8a16.zip"
+                }
+            }
+        },
+        "w8a8": {
+            "universal_assets": {
+                "onnx": {
+                    "tool_versions": {
+                        "qairt": "2.51.0.260929181845",
+                        "onnx_runtime": "1.30.0"
+                    },
+                    "download_url": "https://qaihub-public-assets.s3.us-west-2.amazonaws.com/qai-hub-models/models/yolox/releases/v0.67.0/yolox-onnx-w8a8.zip"
+                },
+                "qnn_dlc": {
+                    "tool_versions": {
+                        "qairt": "2.51.0.260929181845"
+                    },
+                    "download_url": "https://qaihub-public-assets.s3.us-west-2.amazonaws.com/qai-hub-models/models/yolox/releases/v0.67.0/yolox-qnn_dlc-w8a8.zip"
+                },
+                "tflite": {
+                    "tool_versions": {
+                        "qairt": "2.51.0.260929181845",
+                        "litert": "1.4.2"
+                    },
+                    "download_url": "https://qaihub-public-assets.s3.us-west-2.amazonaws.com/qai-hub-models/models/yolox/releases/v0.67.0/yolox-tflite-w8a8.zip"
+                }
+            }
+        },
+        "w8a8_mixed_int16": {
+            "universal_assets": {
+                "onnx": {
+                    "tool_versions": {
+                        "qairt": "2.51.0.260929181845",
+                        "onnx_runtime": "1.30.0"
+                    },
+                    "download_url": "https://qaihub-public-assets.s3.us-west-2.amazonaws.com/qai-hub-models/models/yolox/releases/v0.67.0/yolox-onnx-w8a8_mixed_int16.zip"
+                },
+                "qnn_dlc": {
+                    "tool_versions": {
+                        "qairt": "2.51.0.260929181845"
+                    },
+                    "download_url": "https://qaihub-public-assets.s3.us-west-2.amazonaws.com/qai-hub-models/models/yolox/releases/v0.67.0/yolox-qnn_dlc-w8a8_mixed_int16.zip"
+                }
+            }
+        }
+    }
+}

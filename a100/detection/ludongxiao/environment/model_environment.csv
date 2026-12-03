@@ -1,0 +1,33 @@
+model_dir,requirements,python,framework,dataset,historical_full_images,environment
+armvectores-yolov8n-handwritten-text-detection,armvectores-yolov8n-handwritten-text-detection.txt,3.10–3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",armvectores-handwritten-text-detection-test,18,cu118
+corzent-yolo11x-watermark-detection,corzent-yolo11x-watermark-detection.txt,3.12,NVIDIA PyTorch 25.06 (CUDA 12.9),sora-watermark-dataset-user-rar,19,ngc-25.06
+keremberke-yolov8n-table-extraction,keremberke-yolov8n-table-extraction.txt,3.10,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",keremberke-table-extraction-val,70,cu118
+microsoft-conditional-detr-resnet-50,microsoft-conditional-detr-resnet-50.txt,3.10–3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",coco2017,5000,cu118
+mshamrai-yolov8x-visdrone,mshamrai-yolov8x-visdrone.txt,3.10–3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",visdrone2019-det-val,548,cu118
+omlab-vlm-fo1-3b-v01,omlab-vlm-fo1-3b-v01.txt,3.10–3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",coco2017,5000,cu118
+onnx-community-yolov10m,onnx-community-yolov10m.txt,3.12,NVIDIA PyTorch 25.06 (CUDA 12.9),coco2017,5000,ngc-25.06
+pekingu-rtdetr-r50vd-coco-o365,pekingu-rtdetr-r50vd-coco-o365.txt,3.10–3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",coco2017,5000,cu118
+pekingu-rtdetr-v2-r101vd,pekingu-rtdetr-v2-r101vd.txt,3.10–3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",coco2017,5000,cu118
+roboflow-rf-detr-large,roboflow-rf-detr-large.txt,3.10–3.12,"torch 2.7.1+cu118, torchvision 0.22.1+cu118",coco2017,5000,cu118
+ryanjames-yolo12l-person-seg,ryanjames-yolo12l-person-seg.txt,3.10–3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",coco2017,5000,cu118
+salesforce-gpa-gui-detector,salesforce-gpa-gui-detector.txt,3.10–3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",targetfinder-legacy,71,cu118
+ustc-community-dfine-xlarge-coco,ustc-community-dfine-xlarge-coco.txt,3.12,NVIDIA PyTorch 25.06 (CUDA 12.9),coco2017,5000,ngc-25.06
+yifeng-liu-rt-detr-finetuned-for-satellite-image-roofs-detection,yifeng-liu-rt-detr-finetuned-for-satellite-image-roofs-detection.txt,3.10–3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",satellite-building-segmentation,1934,cu118
+apple-coreml-YOLOv3,apple-coreml-YOLOv3.txt,3.10–3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",COCO2017,5000,cu118
+armaggheddon-yolo11-document-layout,armaggheddon-yolo11-document-layout.txt,3.10–3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",doclaynet-1.0.0-val,6489,cu118
+ciasimbaya-objectdetection,ciasimbaya-objectdetection.txt,3.10–3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",COCO2017,5000,cu118
+davidsv-courtside-computer-vision-v1,davidsv-courtside-computer-vision-v1.txt,3.10–3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",courtside-original-sources,60,cu118
+dronefreak-visdrone-yolov8s,dronefreak-visdrone-yolov8s.txt,3.10–3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",visdrone2019-det-val-dronefreak,548,cu118
+enos-123-traffic-accident-detection-yolo11x,enos-123-traffic-accident-detection-yolo11x.txt,3.10–3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",roboflow-traffic-accident-detection-v1-val,295,cu118
+enot-autodl-yolov8s-visdrone,enot-autodl-yolov8s-visdrone.txt,3.10–3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",visdrone2019-det-val-enot,548,cu118
+fcakyon-yolov5s-v7.0,fcakyon-yolov5s-v7.0.txt,3.10–3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",COCO2017,5000,cu118
+fuyucchi-yolov8-animeface,fuyucchi-yolov8-animeface.txt,3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",deepghs-anime-face-detection-v1.4-raw-valid,1217,cu118
+keremberke-yolov8m-plane-detection,keremberke-yolov8m-plane-detection.txt,3.10,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",overhead-plane-detector-v4-valid,50,cu118
+qualcomm-yolox,qualcomm-yolox.txt,3.10–3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",COCO2017,5000,cu118
+rfdetr-soccernet,rfdetr-soccernet.txt,3.10–3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",soccernet-tracking-2023-test,36750,cu118
+uisikdag-football-players-detection,uisikdag-football-players-detection.txt,3.10,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",roboflow-football-players-detection-v1,38,cu118
+unity-inference-engine-blaze-face,unity-inference-engine-blaze-face.txt,3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",COCO2017,5000,cu118
+ustc-community-dfine-small-coco,ustc-community-dfine-small-coco.txt,3.10–3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",COCO2017,5000,cu118
+yihong1120-construction-hazard-detection,yihong1120-construction-hazard-detection.txt,3.10–3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",COCO2017,5000,cu118
+yolov5m-smoke,yolov5m-smoke.txt,3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",smoke_v4_valid,4322,cu118
+yolov8n-hard-hat-detection,yolov8n-hard-hat-detection.txt,3.12,"torch 2.6.0+cu118, torchvision 0.21.0+cu118",keremberke-hard-hat-detection-v2-valid,3962,cu118

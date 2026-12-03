@@ -1,0 +1,73 @@
+{
+  "ir_version": 10,
+  "opsets": [
+    {
+      "domain": "",
+      "version": 21
+    }
+  ],
+  "nodes": 295,
+  "initializers": 190,
+  "op_counts": {
+    "ai.onnx::Mul": 78,
+    "ai.onnx::Slice": 4,
+    "ai.onnx::Concat": 20,
+    "ai.onnx::Conv": 83,
+    "ai.onnx::Sigmoid": 80,
+    "ai.onnx::Add": 9,
+    "ai.onnx::MaxPool": 3,
+    "ai.onnx::Resize": 2,
+    "ai.onnx::Reshape": 6,
+    "ai.onnx::Transpose": 2,
+    "ai.onnx::Split": 2,
+    "ai.onnx::Exp": 1,
+    "ai.onnx::Sub": 1,
+    "ai.onnx::ReduceMax": 1,
+    "ai.onnx::ArgMax": 1,
+    "ai.onnx::Squeeze": 1,
+    "ai.onnx::Cast": 1
+  },
+  "inputs": [
+    {
+      "name": "image",
+      "shape": [
+        1,
+        3,
+        640,
+        640
+      ],
+      "dtype": 1
+    }
+  ],
+  "outputs": [
+    {
+      "name": "boxes",
+      "shape": [
+        1,
+        8400,
+        4
+      ],
+      "dtype": 1
+    },
+    {
+      "name": "scores",
+      "shape": [
+        1,
+        8400
+      ],
+      "dtype": 1
+    },
+    {
+      "name": "class_idx",
+      "shape": [
+        1,
+        8400
+      ],
+      "dtype": 2
+    }
+  ],
+  "external_data_initializers": 102,
+  "metadata": {
+    "source_model_type": ".pt2"
+  }
+}

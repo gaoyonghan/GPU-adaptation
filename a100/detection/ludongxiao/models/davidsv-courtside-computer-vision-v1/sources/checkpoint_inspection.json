@@ -1,0 +1,50 @@
+{
+  "checkpoint_version": "8.3.228",
+  "inspection_runtime": "8.4.155",
+  "names": {
+    "0": "racket",
+    "1": "tennis_ball",
+    "2": "bottom-dead-zone",
+    "3": "court",
+    "4": "left-doubles-alley",
+    "5": "left-service-box",
+    "6": "net",
+    "7": "right-doubles-alley",
+    "8": "right-service-box",
+    "9": "top-dead-zone"
+  },
+  "head_type": "Detect",
+  "head_nc": 10,
+  "parameters": 2591790,
+  "train_args": {
+    "imgsz": 640,
+    "iou": 0.7,
+    "conf": null,
+    "max_det": 300,
+    "task": "detect",
+    "model": "training/runs_combined/combined_final/weights/last.pt"
+  },
+  "safe_globals": [
+    "torch.nn.modules.activation.SiLU",
+    "torch.nn.modules.batchnorm.BatchNorm2d",
+    "torch.nn.modules.container.ModuleList",
+    "torch.nn.modules.container.Sequential",
+    "torch.nn.modules.conv.Conv2d",
+    "torch.nn.modules.linear.Identity",
+    "torch.nn.modules.pooling.MaxPool2d",
+    "torch.nn.modules.upsampling.Upsample",
+    "ultralytics.nn.modules.block.Attention",
+    "ultralytics.nn.modules.block.Bottleneck",
+    "ultralytics.nn.modules.block.C2PSA",
+    "ultralytics.nn.modules.block.C3k",
+    "ultralytics.nn.modules.block.C3k2",
+    "ultralytics.nn.modules.block.DFL",
+    "ultralytics.nn.modules.block.PSABlock",
+    "ultralytics.nn.modules.block.SPPF",
+    "ultralytics.nn.modules.conv.Concat",
+    "ultralytics.nn.modules.conv.Conv",
+    "ultralytics.nn.modules.conv.DWConv",
+    "ultralytics.nn.modules.head.Detect",
+    "ultralytics.nn.tasks.DetectionModel"
+  ]
+}

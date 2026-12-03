@@ -1,0 +1,61 @@
+{
+  "model": "uisikdag/yolo-v8-football-players-detection",
+  "revision": "01c4d0e18813ac75a2c73cc35145bc240af85342",
+  "native_labels": [
+    "ball",
+    "goalkeeper",
+    "player",
+    "referee"
+  ],
+  "status": "eligible_explicit_two_class_projection",
+  "reason": "Real football ball and whole-body human-role detections permit a clearly labeled cross-domain projection to COCO sports ball/person; this is not native four-class evaluation.",
+  "proposed_model_label_index_to_coco_category_id": {
+    "0": 37,
+    "1": 1,
+    "2": 1,
+    "3": 1
+  },
+  "weights_downloaded": false,
+  "checkpoint_actual_names_verified": false,
+  "gpu_accessed": false,
+  "sources": {
+    "model_card": "https://huggingface.co/uisikdag/yolo-v8-football-players-detection/blob/01c4d0e18813ac75a2c73cc35145bc240af85342/README.md",
+    "config": "https://huggingface.co/uisikdag/yolo-v8-football-players-detection/blob/01c4d0e18813ac75a2c73cc35145bc240af85342/config.json",
+    "thumbnail": "https://huggingface.co/uisikdag/yolo-v8-football-players-detection/resolve/01c4d0e18813ac75a2c73cc35145bc240af85342/thumbnail.jpg"
+  },
+  "evidence_sha256": {
+    "config.json": "6925f73385681e76e368cb3c3a548377d8b29b0b109ac95bddca4b772f7bf26b",
+    "model_api.json": "4eaacac0effd92cf226af7fd6a383efe50bdfcd62b0612e2d209a9185230360d",
+    "model_tree.json": "f5b1642bba86d228ded876db09c6e13ae2909c4ae06fa291752e975c93acc3ed",
+    "README.md": "a8e3a0892472ff50a03e13e6eb0ade6c4d098a09f7da4208606024ed901ccc26",
+    "thumbnail.jpg": "d1fe183f52f159c288ea76ef96d8106e01ff59ee6484860845841adbb06d47e5"
+  },
+  "published_input_size": 800,
+  "published_ultralytics_version": "8.0.25",
+  "published_ultralyticsplus_version": "0.0.25",
+  "selected_checkpoint": {
+    "type": "file",
+    "oid": "a04924f71c6f92677fa5429018291225f586cac1",
+    "size": 22494328,
+    "lfs": {
+      "oid": "844e9ad1ebafbd0c07f066e45aa87d9b87595dd9092dfee9cac3b10a6a5fa730",
+      "size": 22494328,
+      "pointerSize": 133
+    },
+    "xetHash": "a9c7cdc22e14565bb2c8422505b14dde31d09df9d089850226e104c9af80f925",
+    "path": "best.pt"
+  },
+  "coco_subset_ground_truth_counts": {
+    "1": 11004,
+    "37": 263
+  },
+  "coco_validation_images": 5000,
+  "official_thumbnail_visual_review": "Pinned thumbnail displays real broadcast football images; player/referee/goalkeeper boxes cover visible human bodies, not a head-only task. Ball is the soccer ball.",
+  "dataset_provenance_limit": "The official model card gives no verifiable original dataset URL or training YAML. Do not attribute it to a similar public Roboflow dataset without further evidence.",
+  "loading_validation_required": [
+    "Verify actual checkpoint names exactly ball,goalkeeper,player,referee and metadata/input800 on S5000 after main-agent download.",
+    "Retain full original 4-class model and original class-aware NMS before mapping; do not report projected person/ball metric as COCO80 or native4-class AP.",
+    "Keep all5000 official COCO images, filter only GT categories1 and37 with original IDs/bboxes/areas/iscrowd.",
+    "Do not silently add merged-class NMS, renormalize scores, or drop missed people/ball types from GT."
+  ]
+}
