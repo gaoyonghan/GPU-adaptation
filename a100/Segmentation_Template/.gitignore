@@ -1,0 +1,12 @@
+.venv/
+.runtime/
+/segmentation/qiuchuangxin/environment/*.tar.gz
+/segmentation/qiuchuangxin/environment/venv/
+/segmentation/qiuchuangxin/environment/venv_tf/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+**/weights/*
+!**/weights/model.json
+**/result/

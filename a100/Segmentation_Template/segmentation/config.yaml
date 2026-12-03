@@ -1,0 +1,7 @@
+model_name: nvidia__segformer-b0-finetuned-ade-512-512
+data:
+  root: null  # Set a prepared dataset root or pass --dataset-root.
+  name: null
+  split: null
+device: cpu
+precision: fp32

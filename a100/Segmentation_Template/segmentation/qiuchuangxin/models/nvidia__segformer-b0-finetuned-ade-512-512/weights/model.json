@@ -1,0 +1,17 @@
+{
+  "adapter": "segformer_ade20k",
+  "adapter_group": "ade20k_shared",
+  "weight_path": "checkpoint",
+  "datasets": [
+    {
+      "name": "ADE20K",
+      "split": [
+        "validation"
+      ],
+      "protocol": {}
+    }
+  ],
+  "native_task": "ADE20K 150类语义",
+  "seed": 42,
+  "subclass": "semantic"
+}
