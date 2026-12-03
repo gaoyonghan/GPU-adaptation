@@ -1,0 +1,77 @@
+{
+  "model_id": "Marqo/nsfw-image-detection-384",
+  "revision": "0c26ec22111b83f106d72a55f611ec35962bcb65",
+  "image_size": 384,
+  "native_labels": [
+    "NSFW",
+    "SFW"
+  ],
+  "native_to_target": [
+    1,
+    0
+  ],
+  "files": [
+    {
+      "path": "config.json",
+      "size": 629,
+      "sha256": "ae848d1dca0aeccd38f2ebb4b1bb47219cdc7f34e3ddc50c8d6430abe74d79b4",
+      "label": null
+    },
+    {
+      "path": "model.safetensors",
+      "size": 22404720,
+      "sha256": "6bf2e0f64a1d20169736c2836e3a787b12379fdc08ba87f7d94a7a3d58eeefce",
+      "label": null
+    }
+  ],
+  "dataset": {
+    "id": "SamoXXX/MV-VDB-photos-small",
+    "directory": "MV-VDB-photos-small",
+    "revision": "1613c1bc51ea769c91ebc13dfa276377c4f513f3",
+    "labels": [
+      "sfw",
+      "nsfw"
+    ],
+    "counts": [
+      10000,
+      1000
+    ],
+    "files": [
+      {
+        "path": "data/sfw-00000-of-00004.parquet",
+        "size": 361591699,
+        "sha256": "1eebcd17ba7090f19f35d119954ff7f03646250a0f88028210b2e29c6bfc7d8a",
+        "label": 0
+      },
+      {
+        "path": "data/sfw-00001-of-00004.parquet",
+        "size": 432121534,
+        "sha256": "cbc0a2b7ed8699b4544f173f0e1a04ec7e34475a94f557edb5cba28359f44575",
+        "label": 0
+      },
+      {
+        "path": "data/sfw-00002-of-00004.parquet",
+        "size": 561833293,
+        "sha256": "3e6f1b87d027fa4236ba9a41a0de9e0568c113becbf18d19303995ded1f2a00f",
+        "label": 0
+      },
+      {
+        "path": "data/sfw-00003-of-00004.parquet",
+        "size": 533209736,
+        "sha256": "82ac22ee22e256b9e16d0c8f787025a084541a10ffaca38a7fc690514ec97169",
+        "label": 0
+      },
+      {
+        "path": "data/x_nsfw-00000-of-00001.parquet",
+        "size": 199663502,
+        "sha256": "b7f233016b4281d39d35f42be9e31b8206170fa655f796675978f48f41a150a7",
+        "label": 1
+      }
+    ],
+    "qualification": "公开数据完整 SFW 和 x_nsfw 分片，跨数据集评测",
+    "limitations": [
+      "SFW/NSFW 为 10:1，两类的图片来源有差异。数据卡列出的许可证为 unknown。"
+    ]
+  },
+  "backend": "timm"
+}

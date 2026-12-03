@@ -1,0 +1,32 @@
+model,environment_file,model_dir,python_version,gpu_runtime,known_limits
+AdamCodd_vit-base-nsfw-detector,wangxu_a100.txt,classification/wangxu/models/AdamCodd_vit-base-nsfw-detector,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+Ateeqq_ai-vs-human-image-detector,wangxu_a100.txt,classification/wangxu/models/Ateeqq_ai-vs-human-image-detector,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+Camais03_camie-tagger,wangxu_a100.txt,classification/wangxu/models/Camais03_camie-tagger,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像。推理入口内多标签评分，需本地 /tmp 暂存预测
+Camais03_camie-tagger-v2,wangxu_a100.txt,classification/wangxu/models/Camais03_camie-tagger-v2,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像。推理入口内多标签评分，需本地 /tmp 暂存预测
+Falconsai_nsfw_image_detection,wangxu_a100.txt,classification/wangxu/models/Falconsai_nsfw_image_detection,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+Marqo_nsfw-image-detection-384,wangxu_a100.txt,classification/wangxu/models/Marqo_nsfw-image-detection-384,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+Organika_sdxl-detector,wangxu_a100.txt,classification/wangxu/models/Organika_sdxl-detector,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+apple_mobilevit-small,wangxu_a100.txt,classification/wangxu/models/apple_mobilevit-small,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+cafeai_cafe_aesthetic,wangxu_a100.txt,classification/wangxu/models/cafeai_cafe_aesthetic,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+dima806_facial_emotions_image_detection,wangxu_a100.txt,classification/wangxu/models/dima806_facial_emotions_image_detection,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+dima806_fairface_age_image_detection,wangxu_a100.txt,classification/wangxu/models/dima806_fairface_age_image_detection,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+fancyfeast_joytag,wangxu_a100.txt,classification/wangxu/models/fancyfeast_joytag,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像。推理入口内多标签评分，需本地 /tmp 暂存预测
+giacomoarienti_nsfw-classifier,wangxu_a100.txt,classification/wangxu/models/giacomoarienti_nsfw-classifier,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+google_mobilenet_v2_1.0_224,wangxu_a100.txt,classification/wangxu/models/google_mobilenet_v2_1.0_224,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+microsoft_beit-base-patch16-224-pt22k-ft22k,wangxu_a100.txt,classification/wangxu/models/microsoft_beit-base-patch16-224-pt22k-ft22k,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+microsoft_resnet-18,wangxu_a100.txt,classification/wangxu/models/microsoft_resnet-18,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+microsoft_resnet-50,wangxu_a100.txt,classification/wangxu/models/microsoft_resnet-50,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+microsoft_swin-tiny-patch4-window7-224,wangxu_a100.txt,classification/wangxu/models/microsoft_swin-tiny-patch4-window7-224,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+nateraw_food,wangxu_a100.txt,classification/wangxu/models/nateraw_food,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+nateraw_vit-age-classifier,wangxu_a100.txt,classification/wangxu/models/nateraw_vit-age-classifier,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+nvidia_MambaVision-L3-512-21K,wangxu_a100.txt,classification/wangxu/models/nvidia_MambaVision-L3-512-21K,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+rizvandwiki_gender-classification,wangxu_a100.txt,classification/wangxu/models/rizvandwiki_gender-classification,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+timm_mobilenetv3_small_100.lamb_in1k,wangxu_a100.txt,classification/wangxu/models/timm_mobilenetv3_small_100.lamb_in1k,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+timm_resnet50.a1_in1k,wangxu_a100.txt,classification/wangxu/models/timm_resnet50.a1_in1k,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+trpakov_vit-face-expression,wangxu_a100.txt,classification/wangxu/models/trpakov_vit-face-expression,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+umm-maybe_AI-image-detector,wangxu_a100.txt,classification/wangxu/models/umm-maybe_AI-image-detector,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+vit-base-patch16-224,wangxu_a100.txt,classification/wangxu/models/vit-base-patch16-224,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+vit-base-patch16-384,wangxu_a100.txt,classification/wangxu/models/vit-base-patch16-384,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+vit-base-patch32-384,wangxu_a100.txt,classification/wangxu/models/vit-base-patch32-384,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+vit-large-patch16-224,wangxu_a100.txt,classification/wangxu/models/vit-large-patch16-224,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
+vit-large-patch16-384,wangxu_a100.txt,classification/wangxu/models/vit-large-patch16-384,3.12.3,NVIDIA A100-SXM4-40GB | CUDA 12.9 | PyTorch 2.8.0a0+5228986c39.nv25.06,使用匹配的 NVIDIA 基础镜像
