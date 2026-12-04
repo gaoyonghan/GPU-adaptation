@@ -26,14 +26,14 @@ import pyarrow.parquet as pq
 from datasets import load_from_disk
 
 
-ROOT = Path('/data/zhoujianjie')
+ROOT = (Path(__file__).resolve().parents[4])
 MODEL_ID = "intfloat/mmE5-mllama-11b-instruct"
 MODEL_REVISION = "cbb328b9bf9ff5362c852c3166931903226d46f1"
 DATASET_REVISION = "2f069730be515ea60778413777816b53e2d2a697"
 CODE_REVISION = "4818cdfebe46f761421ae7edff8aaabf1f947bad"
 OFFICIAL_P1_PERCENT = 35.4
 MODEL_DIR = TASK_ROOT / 'zhoujianjie/models/intfloat__mmE5-mllama-11b-instruct/weights'
-DATASET_DIR = ROOT / "environment_setup/mme5_dataset_root"
+DATASET_DIR = raw_dataset("mmeb_country_1")
 RUNTIME_DATASET_DIR = raw_dataset('mmeb_runtime')
 IMAGE_DIR = ROOT / "environment_setup/mme5_image_root"
 CODE_DIR = ROOT / "environment_setup/native_sources/evaluation_audit/reference_code/mmE5_official_4818cdf"
@@ -54,7 +54,7 @@ def preflight() -> dict[str, object]:
     if receipt["revision"] != MODEL_REVISION:
         raise RuntimeError("mmE5 checkpoint revision mismatch")
 
-    parquet = DATASET_DIR / "Country211/test-00000-of-00001.parquet"
+    parquet = DATASET_DIR / "test-00000-of-00001.parquet"
     metadata = DATASET_DIR / ".cache/huggingface/download/Country211/test-00000-of-00001.parquet.metadata"
     revision = metadata.read_text().splitlines()[0]
     if revision != DATASET_REVISION:
@@ -68,7 +68,7 @@ def preflight() -> dict[str, object]:
     if code_revision != CODE_REVISION:
         raise RuntimeError("mmE5 evaluator revision mismatch")
     code_changes = subprocess.check_output(
-        ["git", "-C", str(CODE_DIR), "status", "--porcelain"], text=True
+        ["git", "--no-optional-locks", "-C", str(CODE_DIR), "status", "--porcelain"], text=True
     ).strip()
     if code_changes:
         raise RuntimeError("mmE5 official evaluator worktree is not clean")
@@ -128,8 +128,8 @@ def main() -> None:
     ]
     env = os.environ.copy()
     env["PYTHONPATH"] = "src"
-    env["HF_HOME"] = str(ROOT / ".hf_runtime_cache")
-    command=[sys.executable,"/data/zhoujianjie/environment_setup/native_mme5_python.py"]+command[1:]
+    env["HF_HOME"] = str(OUT_DIR / "hf_cache")
+    command.insert(1, str(ROOT / "environment_setup/native_mme5_python.py"))
     subprocess.run(command, cwd=CODE_DIR, env=env, check=True)
 
     score_path = OUT_DIR / "Country211_score.json"

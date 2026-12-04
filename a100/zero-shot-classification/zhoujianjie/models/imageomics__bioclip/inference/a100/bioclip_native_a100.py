@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 
-ROOT = Path('/data/zhoujianjie/environment_setup/native_workspace')
+ROOT = (Path(__file__).resolve().parents[4] / 'environment_setup/native_workspace')
 SPEC_PATH = ROOT / "evaluation_audit/bioclip_meta_album_official_spec.json"
 MANIFEST_PATH = ROOT / "evaluation_audit/bioclip_meta_album_eval_manifest.json"
 DATA_ROOT = ROOT / "datasets/evaluation/bioclip_meta_album_official"

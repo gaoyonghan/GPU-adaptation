@@ -4,14 +4,14 @@ import sys,runpy
 import os
 original_cwd=os.getcwd()
 args=sys.argv[1:];sys.argv=['bootstrap','--check-imports']
-try:runpy.run_path('/data/zhoujianjie/environment_setup/run_model.py',run_name='__main__')
+try:runpy.run_path('/data/model inference for GPU adaptation/zero-shot-classification/zhoujianjie/environment_setup/run_model.py',run_name='__main__')
 except SystemExit as e:
  if e.code:raise
 import os
-sys.path.insert(0,'/data/zhoujianjie/environment_setup/runtime_overlays/openclip')
+sys.path.insert(0,'/data/model inference for GPU adaptation/zero-shot-classification/zhoujianjie/environment_setup/runtime_overlays/openclip')
 os.chdir(original_cwd)
 sys.path.insert(0,original_cwd)
-os.environ["PYTHONPATH"]=os.pathsep.join([original_cwd,original_cwd+"/src",str(__import__("pathlib").Path("/data/zhoujianjie/.venvs/zeroshot-main/lib/python3.10/site-packages")),os.environ.get("PYTHONPATH","")])
+os.environ["PYTHONPATH"]=os.pathsep.join([original_cwd,original_cwd+"/src",str(__import__("pathlib").Path("/data/model inference for GPU adaptation/zero-shot-classification/zhoujianjie/.venvs/zeroshot-main/lib/python3.10/site-packages")),os.environ.get("PYTHONPATH","")])
 if args[:2]==['-m','clip_benchmark.cli']:
  import open_clip.tokenizer as ot
  old_init=ot.HFTokenizer.__init__

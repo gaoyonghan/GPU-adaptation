@@ -14,11 +14,11 @@ import types
 from pathlib import Path
 
 
-ROOT = Path("/data/zhoujianjie")
+ROOT = (Path(__file__).resolve().parents[4])
 SETUP = ROOT / "environment_setup"
 SOURCES = SETUP / "native_sources/evaluation_audit"
-PROJECT = ROOT / "model_inference_for_GPU_adaptation"
-RAW = PROJECT / "dataset/raw"
+PROJECT = ROOT.parents[1]
+RAW = PROJECT / "dataset"
 MODELS = TASK_ROOT / 'zhoujianjie/models'
 CASHBOX_MODEL = "woweenie/open-clip-vit-h-nsfw-finetune"
 GMP_MODEL = "zer0int/CLIP-GmP-ViT-L-14"

@@ -71,10 +71,10 @@
     "required_paths": [
       "weights/download_receipt.json",
       "inference/a100/score_colipri_binary.py",
-      "/data/zhoujianjie/environment_setup/run_model.py",
-      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
-      "/data/model inference for GPU adaptation/dataset/ctrate/valid_fixed",
-      "/data/model inference for GPU adaptation/dataset/ctrate/multi_abnormality_labels/valid_predicted_labels.csv",
+      "../../environment_setup/run_model.py",
+      "../../environment_setup/native_sources/evaluation_audit",
+      "../../../../dataset/ctrate/valid_fixed",
+      "../../../../dataset/ctrate/multi_abnormality_labels/valid_predicted_labels.csv",
       "weights/BiomedVLP-CXR-BERT-specialized",
       "inference/source/colipri_ctrate_official_preflight.json",
       "inference/a100/run_colipri_restored_a100.py"

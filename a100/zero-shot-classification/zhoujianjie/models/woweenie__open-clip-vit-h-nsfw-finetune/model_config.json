@@ -60,9 +60,9 @@
     "required_paths": [
       "weights/download_receipt.json",
       "inference/a100/run_restored_top1_a100.py",
-      "/data/zhoujianjie/environment_setup/run_model.py",
-      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
-      "/data/model inference for GPU adaptation/dataset/nsfw_cashbox_v6",
+      "../../environment_setup/run_model.py",
+      "../../environment_setup/native_sources/evaluation_audit",
+      "../../../../dataset/nsfw_cashbox_v6",
       "inference/a100/cashbox_shards.json"
     ],
     "default_output": "result/a100_<UTC timestamp>"

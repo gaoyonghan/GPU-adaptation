@@ -2,7 +2,7 @@ from pathlib import Path
 TASK_ROOT = Path(__file__).resolve().parents[5]
 import os,sys,runpy
 from pathlib import Path
-root=Path('/data/zhoujianjie')
+root=(Path(__file__).resolve().parents[4])
 os.chdir(root)
 sys.dont_write_bytecode=True
 sys.path.insert(0,str(root/'.venvs/zeroshot-metaclip2/lib/python3.10/site-packages'))

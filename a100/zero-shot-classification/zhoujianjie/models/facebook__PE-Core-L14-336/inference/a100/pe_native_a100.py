@@ -18,8 +18,8 @@ from datetime import datetime
 from pathlib import Path
 
 
-ROOT = Path('/data/zhoujianjie/model_inference_for_GPU_adaptation')
-REFERENCE = Path('/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/perception_models')
+ROOT = (Path(__file__).resolve().parents[6])
+REFERENCE = (Path(__file__).resolve().parents[4] / 'environment_setup/native_sources/evaluation_audit/reference_code/perception_models')
 DATASET_ROOT = SHARED_DATASET_ROOT / "imagenet_a_1"
 EXTRACTED_ROOT = SHARED_DATASET_ROOT / "imagenet_a_2"
 RESULT_ROOT = ROOT / "results/pe_core_imagenet_a"

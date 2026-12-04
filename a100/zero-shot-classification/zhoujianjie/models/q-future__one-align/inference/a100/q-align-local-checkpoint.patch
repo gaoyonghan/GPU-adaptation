@@ -1,0 +1,9 @@
+diff --git a/q_align/model/modeling_mplug_owl2.py b/q_align/model/modeling_mplug_owl2.py
+index 861b831..7981fb0 100644
+--- a/q_align/model/modeling_mplug_owl2.py
++++ b/q_align/model/modeling_mplug_owl2.py
+@@ -255,2 +255,2 @@ class MPLUGOwl2LlamaForCausalLM(LlamaForCausalLM, MPLUGOwl2MetaForCausalLM):
+-        self.tokenizer = AutoTokenizer.from_pretrained("q-future/one-align")
+-        self.image_processor = CLIPImageProcessor.from_pretrained("q-future/one-align")
++        self.tokenizer = AutoTokenizer.from_pretrained(config.name_or_path, local_files_only=True)
++        self.image_processor = CLIPImageProcessor.from_pretrained(config.name_or_path, local_files_only=True)

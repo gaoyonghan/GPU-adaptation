@@ -18,7 +18,7 @@ import sys
 from pathlib import Path
 
 
-ROOT = Path('/data/zhoujianjie')
+ROOT = (Path(__file__).resolve().parents[4])
 OFFICIAL_REPO = ROOT / "environment_setup/native_sources/evaluation_audit/reference_code/LLM2CLIP"
 OFFICIAL_CODE_COMMIT = "cba3b45ba3d9bdaaf8ad640156dedbdbcb60353a"
 LLM2VEC_DYNAMIC_CODE = (

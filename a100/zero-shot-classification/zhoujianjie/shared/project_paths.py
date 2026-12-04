@@ -7,10 +7,10 @@ TASK_ROOT = Path(__file__).resolve().parents[2]
 CONTRIBUTOR = TASK_ROOT / "zhoujianjie"
 PROJECT_ROOT = TASK_ROOT.parent
 _configuration = json.loads((CONTRIBUTOR / "runtime_paths.json").read_text())
-EXTERNAL_ROOT = Path(os.environ.get("ZERO_SHOT_ASSET_ROOT", _configuration["external_asset_root"])).expanduser()
-LEGACY_DATASET_ROOT = Path(os.environ.get(
+EXTERNAL_ROOT = (CONTRIBUTOR / Path(os.environ.get("ZERO_SHOT_ASSET_ROOT", _configuration["external_asset_root"])).expanduser()).resolve()
+LEGACY_DATASET_ROOT = (CONTRIBUTOR / Path(os.environ.get(
     "ZERO_SHOT_LEGACY_DATASET_ROOT", _configuration["legacy_dataset_root"]
-)).expanduser()
+)).expanduser()).resolve()
 
 
 def legacy_path(relative):

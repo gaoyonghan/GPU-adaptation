@@ -9,8 +9,8 @@ import math
 import sys
 from pathlib import Path
 
-ROOT = Path("/data/zhoujianjie")
-PROJECT = ROOT / "model_inference_for_GPU_adaptation"
+ROOT = (Path(__file__).resolve().parents[4])
+PROJECT = ROOT.parents[1]
 SOURCE = TASK_ROOT / 'zhoujianjie/models/microsoft__colipri/result/native_ctrate_restored'
 LABELS = raw_dataset('ctrate/multi_abnormality_labels/valid_predicted_labels.csv')
 MANIFEST = Path(__file__).resolve().parents[1] / "source/colipri_ctrate_official_preflight.json"

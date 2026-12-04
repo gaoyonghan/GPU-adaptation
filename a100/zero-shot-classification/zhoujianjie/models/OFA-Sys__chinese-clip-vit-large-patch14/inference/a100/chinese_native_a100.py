@@ -23,8 +23,8 @@ from datetime import datetime
 from pathlib import Path
 
 
-ROOT = Path('/data/zhoujianjie/model_inference_for_GPU_adaptation')
-REFERENCE = Path('/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/Chinese-CLIP')
+ROOT = (Path(__file__).resolve().parents[6])
+REFERENCE = (Path(__file__).resolve().parents[4] / 'environment_setup/native_sources/evaluation_audit/reference_code/Chinese-CLIP')
 DATA_ROOT = ROOT / "datasets/evaluation/chinese_clip_eval_official"
 RESULT_ROOT = ROOT / "results/chinese_clip_original_official"
 REFERENCE_REVISION = "31863c707501bf1605d36842f43deb78793dbc5d"

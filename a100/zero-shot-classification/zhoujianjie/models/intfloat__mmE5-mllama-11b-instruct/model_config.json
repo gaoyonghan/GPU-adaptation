@@ -63,13 +63,13 @@
     "required_paths": [
       "weights/download_receipt.json",
       "inference/a100/mme5_native_a100.py",
-      "/data/zhoujianjie/environment_setup/run_model.py",
-      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
-      "/data/model inference for GPU adaptation/dataset/mmeb_runtime",
-      "/data/zhoujianjie/environment_setup/mme5_dataset_root",
-      "/data/zhoujianjie/environment_setup/mme5_image_root",
-      "/data/zhoujianjie/environment_setup/native_mme5_python.py",
-      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/mmE5_official_4818cdf"
+      "../../environment_setup/run_model.py",
+      "../../environment_setup/native_sources/evaluation_audit",
+      "../../../../dataset/mmeb_runtime",
+      "../../environment_setup/mme5_dataset_root",
+      "../../environment_setup/mme5_image_root",
+      "../../environment_setup/native_mme5_python.py",
+      "../../environment_setup/native_sources/evaluation_audit/reference_code/mmE5_official_4818cdf"
     ],
     "default_output": "result/a100_<UTC timestamp>"
   },

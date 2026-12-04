@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 
-ROOT = Path('/data/zhoujianjie')
+ROOT = (Path(__file__).resolve().parents[4])
 SPEC_PATH = ROOT / "evaluation_audit/onealign_unseen_official_spec.json"
 RESULT_ROOT = ROOT / "evaluation_audit/results/onealign_unseen_official"
 

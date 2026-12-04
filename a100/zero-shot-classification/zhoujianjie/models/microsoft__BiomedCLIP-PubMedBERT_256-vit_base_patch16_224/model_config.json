@@ -62,9 +62,9 @@
     "required_paths": [
       "weights/download_receipt.json",
       "inference/a100/run_biomed_paired.py",
-      "/data/zhoujianjie/environment_setup/run_model.py",
-      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
-      "/data/model inference for GPU adaptation/zero-shot-classification/zhoujianjie/dataset_indexes/pcam_test"
+      "../../environment_setup/run_model.py",
+      "../../environment_setup/native_sources/evaluation_audit",
+      "../../dataset_indexes/pcam_test"
     ],
     "default_output": "result/a100_<UTC timestamp>"
   },

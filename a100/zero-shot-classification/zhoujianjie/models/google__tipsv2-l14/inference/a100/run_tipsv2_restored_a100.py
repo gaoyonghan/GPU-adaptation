@@ -24,7 +24,7 @@ def main():
     parser.add_argument("--preflight-only", action="store_true")
     args = parser.parse_args()
     if Path.cwd().resolve() != base.ROOT:
-        parser.error("run from /data/zhoujianjie")
+        parser.error("run from /data/model inference for GPU adaptation/zero-shot-classification/zhoujianjie")
 
     work = base.scoped(MODEL_DIR / "cache/imagenet1k_20nn")
     source = base.scoped(MODEL_DIR / "inference/source/evaluate_imagenet_knn_official.py")

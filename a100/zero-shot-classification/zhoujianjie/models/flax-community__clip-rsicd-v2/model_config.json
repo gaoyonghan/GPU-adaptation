@@ -62,10 +62,10 @@
     "required_paths": [
       "weights/download_receipt.json",
       "inference/a100/evaluate_clip_rsicd_a100.py",
-      "/data/zhoujianjie/environment_setup/run_model.py",
-      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
-      "/data/model inference for GPU adaptation/dataset/rsicd_test_labeled",
-      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/b09_rsicd_download_manifest.json"
+      "../../environment_setup/run_model.py",
+      "../../environment_setup/native_sources/evaluation_audit",
+      "../../../../dataset/rsicd_test_labeled",
+      "../../environment_setup/native_sources/evaluation_audit/b09_rsicd_download_manifest.json"
     ],
     "default_output": "result/a100_<UTC timestamp>"
   },

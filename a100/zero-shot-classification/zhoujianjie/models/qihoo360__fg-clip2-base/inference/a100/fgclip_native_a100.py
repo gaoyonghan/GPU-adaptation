@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 
-ROOT = Path('/data/zhoujianjie')
+ROOT = (Path(__file__).resolve().parents[4])
 SPEC_PATH = ROOT / "evaluation_audit/fgclip2_boxclass_cn_official_spec.json"
 RESULT_ROOT = ROOT / "evaluation_audit/results/fgclip2_boxclass_cn_official"
 
@@ -87,7 +87,7 @@ def main() -> None:
     evaluator_root = (ROOT / spec["evaluator"]["local_dir"]).resolve()
     RESULT_ROOT.mkdir(parents=True, exist_ok=True)
     command = [
-        sys.executable, "/data/zhoujianjie/environment_setup/native_fgclip_python.py",
+        sys.executable, "/data/model inference for GPU adaptation/zero-shot-classification/zhoujianjie/environment_setup/native_fgclip_python.py",
         "-m",
         "torch.distributed.run",
         "--standalone",

@@ -2,7 +2,7 @@ from pathlib import Path
 TASK_ROOT = Path(__file__).resolve().parents[5]
 import os, sys, json, time, traceback, subprocess, runpy
 from pathlib import Path
-R=Path('/data/zhoujianjie');HERE=Path(os.environ.get('A100_TOP1_CACHE', R/'archive/runs/classification_top1_supplement_20261127'));E=R/'environment_setup';P=R/'model_inference_for_GPU_adaptation'
+R=(Path(__file__).resolve().parents[4]);HERE=Path(os.environ.get('A100_TOP1_CACHE', R/'environment_setup/cache/imagenet_supplement'));E=R/'environment_setup';P=R.parents[1]
 os.environ.update(HF_HUB_OFFLINE='1',TRANSFORMERS_OFFLINE='1',HF_DATASETS_OFFLINE='1',TMPDIR=str(HERE/'tmp'),HF_HOME=str(HERE/'cache'),HF_MODULES_CACHE=str(HERE/'cache/modules'),TORCH_HOME=str(HERE/'cache/torch'),XDG_CACHE_HOME=str(HERE/'cache'),PYTHONDONTWRITEBYTECODE='1')
 sys.dont_write_bytecode=True
 sys.path=[p for p in sys.path if p and str(Path(p).resolve())!=str(HERE)]

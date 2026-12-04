@@ -2,7 +2,7 @@ from pathlib import Path
 TASK_ROOT = Path(__file__).resolve().parents[5]
 import os,sys,json,time,runpy
 from pathlib import Path
-root=Path('/data/zhoujianjie');os.chdir(root)
+root=(Path(__file__).resolve().parents[4]);os.chdir(root)
 # Reuse validated environment bootstrap without executing a model.
 sys.argv=['bootstrap','--check-imports']
 try:runpy.run_path(str(root/'environment_setup/run_model.py'),run_name='__main__')

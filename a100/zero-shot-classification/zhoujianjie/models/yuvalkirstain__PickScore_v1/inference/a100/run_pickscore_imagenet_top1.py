@@ -9,7 +9,7 @@ import sys
 import time
 
 
-ROOT = Path("/data/zhoujianjie")
+ROOT = (Path(__file__).resolve().parents[4])
 SETUP = ROOT / "environment_setup"
 CODE_DIR = Path(__file__).resolve().parent
 MODEL = "yuvalkirstain/PickScore_v1"

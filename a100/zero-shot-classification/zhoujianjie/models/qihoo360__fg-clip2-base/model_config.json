@@ -74,12 +74,12 @@
     "required_paths": [
       "weights/download_receipt.json",
       "inference/a100/fgclip_native_a100.py",
-      "/data/zhoujianjie/environment_setup/run_model.py",
-      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
-      "/data/model inference for GPU adaptation/dataset/fgclip_box",
-      "/data/zhoujianjie/environment_setup/original_metadata/fgclip2_boxclass_cn_official_spec.json",
-      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/FG-CLIP",
-      "/data/zhoujianjie/environment_setup/native_fgclip_python.py"
+      "../../environment_setup/run_model.py",
+      "../../environment_setup/native_sources/evaluation_audit",
+      "../../../../dataset/fgclip_box",
+      "../../environment_setup/original_metadata/fgclip2_boxclass_cn_official_spec.json",
+      "../../environment_setup/native_sources/evaluation_audit/reference_code/FG-CLIP",
+      "../../environment_setup/native_fgclip_python.py"
     ],
     "default_output": "result/a100_<UTC timestamp>"
   },

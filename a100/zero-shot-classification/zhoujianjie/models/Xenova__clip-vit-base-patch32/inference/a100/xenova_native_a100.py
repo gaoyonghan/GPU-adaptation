@@ -27,7 +27,7 @@ import imagenet1k_official_spec as claims
 from evaluate_imagenet1k_official import parquet_batches, protocol_text, verify_dataset
 
 
-ROOT = Path('/data/zhoujianjie')
+ROOT = (Path(__file__).resolve().parents[4])
 MODEL_ID = "Xenova/clip-vit-base-patch32"
 EXPORT = TASK_ROOT / 'zhoujianjie/models/Xenova__clip-vit-base-patch32/weights'
 SOURCE = TASK_ROOT / 'zhoujianjie/models/openai__clip-vit-base-patch32/weights'

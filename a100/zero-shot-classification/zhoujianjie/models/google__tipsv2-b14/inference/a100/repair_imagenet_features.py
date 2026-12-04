@@ -14,7 +14,7 @@ import traceback
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-ROOT = Path("/data/zhoujianjie")
+ROOT = (Path(__file__).resolve().parents[4])
 MODEL_DIR = Path(__file__).resolve().parents[2]
 PRIOR = MODEL_DIR / "cache/imagenet1k_20nn"
 WORK = Path(os.environ.get("A100_RUN_DIR", MODEL_DIR / "result/imagenet1k_20nn_repair")).resolve()

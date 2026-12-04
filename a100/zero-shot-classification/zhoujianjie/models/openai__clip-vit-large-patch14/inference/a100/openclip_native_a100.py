@@ -20,7 +20,7 @@ from datetime import datetime
 from pathlib import Path
 
 
-ROOT = Path('/data/zhoujianjie')
+ROOT = (Path(__file__).resolve().parents[4])
 MANIFEST = ROOT / "environment_setup/original_metadata/openclip_suite_test_only_manifest.json"
 MANIFEST_BATCH4 = ROOT / "environment_setup/original_metadata/openclip_suite_test_only_batch4_manifest.json"
 UPSTREAM = ROOT / "environment_setup/native_sources/evaluation_audit/reference_code/CLIP_benchmark"

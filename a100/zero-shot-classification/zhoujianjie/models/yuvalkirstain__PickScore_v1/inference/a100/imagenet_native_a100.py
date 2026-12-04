@@ -28,7 +28,7 @@ import imagenet1k_official_spec as claim_spec
 from official_22_models import IMAGENET_MODELS
 
 
-ROOT = Path('/data/zhoujianjie')
+ROOT = (Path(__file__).resolve().parents[4])
 DATA_DIR = raw_dataset('imagenet1k_validation/data')
 RESULT_ROOT = ROOT / "results/imagenet1k_official"
 # PyTorch >=2.6 is required by current Transformers to safely load legacy

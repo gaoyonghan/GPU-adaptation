@@ -16,7 +16,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 
-ROOT = Path("/data/zhoujianjie")
+ROOT = (Path(__file__).resolve().parents[4])
 SETUP = ROOT / "environment_setup"
 MODELS = TASK_ROOT / 'zhoujianjie/models'
 SPECS = {

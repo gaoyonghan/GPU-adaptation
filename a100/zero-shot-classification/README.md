@@ -14,7 +14,7 @@
 
 ```bash
 cd "/data/model inference for GPU adaptation"
-export PYTHONPATH="/data/zhoujianjie/.venvs/zeroshot-main/lib/python3.10/site-packages${PYTHONPATH:+:$PYTHONPATH}"
+export PYTHONPATH="$PWD/zero-shot-classification/zhoujianjie/.venvs/zeroshot-main/lib/python3.10/site-packages${PYTHONPATH:+:$PYTHONPATH}"
 export PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=python
 ```
 
@@ -31,7 +31,7 @@ python "zero-shot-classification/zhoujianjie/models/apple__MobileCLIP-S2-OpenCLI
 - 共享数据默认位于同级 `dataset/`，可用 `ZERO_SHOT_DATASET_ROOT` 指定。
 - ImageNet 验证集位于 `dataset/imagenet-1k/data/`。
 - 标准化索引和部分原始数据仍从既有 `legacy_dataset_root` 读取，可用 `ZERO_SHOT_LEGACY_DATASET_ROOT` 指定。
-- 部分原生评测依赖既有 `environment_setup/` 和 Python 包目录，资源根可用 `ZERO_SHOT_ASSET_ROOT` 指定。
+- 部分原生评测需要配套的固定版本源码、评测清单和 Python 包，按各模型配置准备到 `zhoujianjie/environment_setup/` 和 `zhoujianjie/.venvs/`。支持外部资源目录的入口可用 `ZERO_SHOT_ASSET_ROOT` 指定。
 - 模型依赖清单及映射在 `zhoujianjie/environment/`。
 
-目录迁移后已检查模型入口、权重和数据路径及历史结果映射。完整 GPU 推理的迁移后兼容性待验证。
+A100 共享部署的 77 个模型已通过迁移后的 GPU 小样本验证。全量评测指标和运行记录保存在 A100。

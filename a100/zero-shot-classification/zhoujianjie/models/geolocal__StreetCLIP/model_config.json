@@ -62,10 +62,10 @@
     "required_paths": [
       "weights/download_receipt.json",
       "inference/a100/three_native_a100.py",
-      "/data/zhoujianjie/environment_setup/run_model.py",
-      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
-      "/data/model inference for GPU adaptation/dataset/mmeb_country_1/test-00000-of-00001.parquet",
-      "/data/model inference for GPU adaptation/dataset/mmeb_country_2"
+      "../../environment_setup/run_model.py",
+      "../../environment_setup/native_sources/evaluation_audit",
+      "../../../../dataset/mmeb_country_1/test-00000-of-00001.parquet",
+      "../../../../dataset/mmeb_country_2"
     ],
     "default_output": "result/a100_<UTC timestamp>"
   },

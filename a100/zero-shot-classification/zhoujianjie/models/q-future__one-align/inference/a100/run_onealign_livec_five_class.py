@@ -12,9 +12,9 @@ import sys
 import time
 
 
-ROOT = Path("/data/zhoujianjie")
+ROOT = (Path(__file__).resolve().parents[4])
 SETUP = ROOT / "environment_setup"
-PROJECT = ROOT / "model_inference_for_GPU_adaptation"
+PROJECT = ROOT.parents[1]
 CODE_DIR = Path(__file__).resolve().parent
 MODEL = "q-future/one-align"
 MOS_BOUNDS = (20, 40, 60, 80)

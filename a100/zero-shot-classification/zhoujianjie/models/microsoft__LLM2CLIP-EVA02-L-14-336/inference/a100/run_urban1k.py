@@ -1,34 +1,31 @@
-from pathlib import Path
-TASK_ROOT = Path(__file__).resolve().parents[5]
+"""Run the original Urban1K evaluation with assets from the shared project."""
 import json
 import os
+from pathlib import Path
 import runpy
 import subprocess
 import sys
 import time
-from pathlib import Path
+from datetime import datetime, timezone
 
-root = Path("/data/zhoujianjie")
-setup = root / "environment_setup"
-model = TASK_ROOT / 'zhoujianjie/models/microsoft__LLM2CLIP-EVA02-L-14-336'
-out = Path(__file__).resolve().parent
+model = Path(__file__).resolve().parents[2]
+root = model.parents[1]
 bootstrap = model / "inference/bootstrap.py"
-for candidate in (out, bootstrap, setup / "cache", setup / "tmp"):
-    if not (candidate.resolve().is_relative_to(root) or candidate.resolve().is_relative_to(TASK_ROOT)):
-        raise RuntimeError(f"Path outside project: {candidate}")
+stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
+out = Path(os.environ.get("NATIVE_OUTPUT", model / "result" / f"urban1k_{stamp}")).resolve()
 os.chdir(root)
 sys.dont_write_bytecode = True
 os.environ.update(
-    NATIVE_OUTPUT=str(out), TMPDIR=str(setup / "tmp"), HF_HOME=str(setup / "cache"),
-    HF_MODULES_CACHE=str(setup / "cache/modules"), HF_HUB_OFFLINE="1", TRANSFORMERS_OFFLINE="1",
+    NATIVE_OUTPUT=str(out), TMPDIR=str(out / "tmp"), HF_HOME=str(out / "cache/hf"),
+    HF_MODULES_CACHE=str(out / "cache/hf/modules"), HF_HUB_OFFLINE="1", TRANSFORMERS_OFFLINE="1",
     XDG_CACHE_HOME=str(out / "cache"), XDG_CONFIG_HOME=str(out / "config"),
     TORCH_HOME=str(out / "cache/torch"), TRITON_CACHE_DIR=str(out / "cache/triton"),
     CUDA_CACHE_PATH=str(out / "cache/cuda"), PYTHONDONTWRITEBYTECODE="1", USE_TF="0", USE_FLAX="0",
 )
-(setup / "tmp").mkdir(exist_ok=True)
 sys.modules["apex"] = None
-print("Using EVA-CLIP's built-in PyTorch LayerNorm fallback in this process.", flush=True)
+
 if sys.argv[1:] == ["--execute"]:
+    (out / "tmp").mkdir(parents=True, exist_ok=True)
     sys.argv = [str(bootstrap)]
     runpy.run_path(str(bootstrap), run_name="__main__")
     raise SystemExit(0)
@@ -41,6 +38,7 @@ subprocess.run([sys.executable, "-u", __file__, "--preflight-only"], check=True)
 gpu = subprocess.check_output(["nvidia-smi", "--query-compute-apps=pid", "--format=csv,noheader,nounits"], text=True).strip()
 if gpu:
     raise RuntimeError("GPU already has a compute process")
+out.mkdir(parents=True, exist_ok=False)
 start = time.perf_counter()
 subprocess.run([sys.executable, "-u", __file__, "--execute"], check=True)
 result = json.loads((out / "metrics.json").read_text())
@@ -53,7 +51,7 @@ completion = {
     "model_id": "microsoft/LLM2CLIP-EVA02-L-14-336",
     "metrics_path": str(out / "metrics.json"),
     "predictions_path": str(out / "predictions.pt"),
-    "runtime_adjustment": "Built-in EVA-CLIP LayerNorm fallback with the incompatible Apex extension unavailable to this process",
+    "vision_attention_backend": result["vision_attention_backend"],
     "execution_seconds": time.perf_counter() - start,
 }
 (out / "completion.json").write_text(json.dumps(completion, indent=2) + "\n")

@@ -15,9 +15,9 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-ROOT = Path("/data/zhoujianjie")
+ROOT = (Path(__file__).resolve().parents[4])
 SETUP = ROOT / "environment_setup"
-PROJECT = ROOT / "model_inference_for_GPU_adaptation"
+PROJECT = ROOT.parents[1]
 MODEL = "facebook/metaclip-2-worldwide-huge-quickgelu"
 REVISION = "c139061af7b10fdb2e754b60d2b1182a3d5526c2"
 DATASET_REVISION = "49e2ee26f3810fb5a7536bbf732a7b07389a47b5"

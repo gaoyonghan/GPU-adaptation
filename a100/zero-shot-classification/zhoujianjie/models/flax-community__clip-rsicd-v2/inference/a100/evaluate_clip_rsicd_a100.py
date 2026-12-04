@@ -14,9 +14,9 @@ from datetime import datetime
 from pathlib import Path
 
 
-ROOT = Path('/data/zhoujianjie/model_inference_for_GPU_adaptation')
+ROOT = (Path(__file__).resolve().parents[6])
 IMAGES = raw_dataset('rsicd_test_labeled')
-MANIFEST = ROOT / "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/b09_rsicd_download_manifest.json"
+MANIFEST = TASK_ROOT / "zhoujianjie/environment_setup/native_sources/evaluation_audit/b09_rsicd_download_manifest.json"
 MODELS = {
     "flax-community/clip-rsicd-v2": {
         "path": TASK_ROOT / 'zhoujianjie/models/flax-community__clip-rsicd-v2/weights',
@@ -24,7 +24,7 @@ MODELS = {
         "summary": ROOT / "evaluation_audit/CLIP_RSICD_official_comparison.md",
     },
     "openai/clip-vit-base-patch32": {
-        "path": ROOT / "models/openai/clip-vit-base-patch32",
+        "path": TASK_ROOT / "zhoujianjie/models/openai__clip-vit-base-patch32/weights",
         "official": {1: 57.2, 3: 74.5, 5: 83.7, 10: 93.9},
         "summary": ROOT / "evaluation_audit/OpenAI_CLIP_RSICD_official_comparison.md",
     },
@@ -51,7 +51,6 @@ def main() -> int:
     model_id = args.model_id
     spec = MODELS[model_id]
     official = spec["official"]
-    result_path = ROOT.joinpath("results/clip_rsicd_official", *model_id.split("/"), "summary.json")
     result_path = Path(__import__('os').environ['ZERO_SHOT_OUTPUT_ROOT']) / 'metrics.json'
     result_path.parent.mkdir(parents=True, exist_ok=True)
     prediction_file = (result_path.parent / "predictions.jsonl").open("w")

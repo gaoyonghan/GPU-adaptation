@@ -18,7 +18,7 @@ import sys
 from pathlib import Path
 
 
-ROOT = Path('/data/zhoujianjie')
+ROOT = (Path(__file__).resolve().parents[3])
 OFFICIAL_REPO = ROOT / "environment_setup/native_sources/evaluation_audit/reference_code/LLM2CLIP"
 OFFICIAL_CODE_COMMIT = "cba3b45ba3d9bdaaf8ad640156dedbdbcb60353a"
 LLM2VEC_DYNAMIC_CODE = (
@@ -37,7 +37,6 @@ LLM_CHECKPOINT = (
 )
 LLM_REVISION = "97f7d164a1eb89a79e344b21c7a1be7eee265d2e"
 URBAN_ROOT = raw_dataset('urban1k')
-URBAN_ARCHIVE = ROOT / "environment_setup/Urban1k.zip"
 # arXiv v1 Table 2: EVA02 ViT-L/14-336 + LLM2CLIP-60M.
 OFFICIAL_I2T_R1 = 94.6
 OFFICIAL_T2I_R1 = 95.9
@@ -49,26 +48,7 @@ def fail(message: str) -> None:
     raise SystemExit(2)
 
 
-def preflight() -> list[dict[str, str]]:
-    mapping = [{
-        "checkpoint": (
-            f"microsoft/LLM2CLIP-EVA02-L-14-336@{VISION_REVISION}:"
-            "LLM2CLIP-EVA02-L-14-336.pt"
-        ),
-        "paired_text_checkpoint": (
-            "microsoft/LLM2CLIP-Llama-3-8B-Instruct-CC-Finetuned@"
-            f"{LLM_REVISION}"
-        ),
-        "dataset_split": "Urban1K official evaluation-only 1,000 image-text pairs",
-        "protocol": (
-            "official LLM2CLIP code; EVA02-L/14 336px preprocessing; LLM2Vec "
-            "mean pooling, max_length=512; normalized global retrieval"
-        ),
-        "metric_reference": "arXiv v1 Table 2, EVA02-L/14-336 + LLM2CLIP-60M: I2T Recall@1=94.6%; T2I Recall@1=95.9%",
-        "checkpoint_pairing_source": "official microsoft/LLM2CLIP-EVA02-L-14-336 model card PyTorch retrieval usage",
-    }]
-    print("PREFLIGHT_MAPPING=" + json.dumps(mapping, ensure_ascii=False), flush=True)
-
+def validate_checkpoint_inputs() -> None:
     if not VISION_CHECKPOINT.is_file():
         fail(f"missing original vision checkpoint: {VISION_CHECKPOINT}")
     required_llm = {
@@ -97,8 +77,56 @@ def preflight() -> list[dict[str, str]]:
         path = LLM2VEC_DYNAMIC_CODE / name
         if not path.is_file():
             fail(f"pinned official LLM2Vec dynamic code missing or mismatched: {name}")
-    if not URBAN_ARCHIVE.is_file():
-        fail("Urban1K official archive missing")
+    commit = subprocess.check_output(
+        ["git", "-C", str(OFFICIAL_REPO), "rev-parse", "HEAD"], text=True
+    ).strip()
+    if commit != OFFICIAL_CODE_COMMIT:
+        fail(f"official evaluator commit mismatch: {commit}")
+
+
+def configure_vision_attention() -> str:
+    """Use PyTorch SDPA when EVA-CLIP cannot load the xFormers extension."""
+    from types import SimpleNamespace
+
+    from eva_clip import eva_vit_model
+    from torch.nn.functional import scaled_dot_product_attention
+
+    if eva_vit_model.xops is not None:
+        return "xformers"
+
+    def memory_efficient_attention(query, key, value, *, p, scale):
+        output = scaled_dot_product_attention(
+            query.transpose(1, 2), key.transpose(1, 2), value.transpose(1, 2),
+            dropout_p=p, scale=scale,
+        )
+        return output.transpose(1, 2).contiguous()
+
+    eva_vit_model.xops = SimpleNamespace(memory_efficient_attention=memory_efficient_attention)
+    print("EVA-CLIP vision attention uses PyTorch SDPA", flush=True)
+    return "pytorch_sdpa"
+
+
+def preflight() -> list[dict[str, str]]:
+    mapping = [{
+        "checkpoint": (
+            f"microsoft/LLM2CLIP-EVA02-L-14-336@{VISION_REVISION}:"
+            "LLM2CLIP-EVA02-L-14-336.pt"
+        ),
+        "paired_text_checkpoint": (
+            "microsoft/LLM2CLIP-Llama-3-8B-Instruct-CC-Finetuned@"
+            f"{LLM_REVISION}"
+        ),
+        "dataset_split": "Urban1K official evaluation-only 1,000 image-text pairs",
+        "protocol": (
+            "official LLM2CLIP code; EVA02-L/14 336px preprocessing; LLM2Vec "
+            "mean pooling, max_length=512; normalized global retrieval"
+        ),
+        "metric_reference": "arXiv v1 Table 2, EVA02-L/14-336 + LLM2CLIP-60M: I2T Recall@1=94.6%; T2I Recall@1=95.9%",
+        "checkpoint_pairing_source": "official microsoft/LLM2CLIP-EVA02-L-14-336 model card PyTorch retrieval usage",
+    }]
+    print("PREFLIGHT_MAPPING=" + json.dumps(mapping, ensure_ascii=False), flush=True)
+
+    validate_checkpoint_inputs()
     images = sorted((URBAN_ROOT / "image").glob("*.jpg"))
     captions = sorted((URBAN_ROOT / "caption").glob("*.txt"))
     expected = {str(i) for i in range(1, 1001)}
@@ -106,11 +134,6 @@ def preflight() -> list[dict[str, str]]:
         fail("Urban1K image IDs are not exactly 1..1000")
     if len(captions) != 1000 or {p.stem for p in captions} != expected:
         fail("Urban1K caption IDs are not exactly 1..1000")
-    commit = subprocess.check_output(
-        ["git", "-C", str(OFFICIAL_REPO), "rev-parse", "HEAD"], text=True
-    ).strip()
-    if commit != OFFICIAL_CODE_COMMIT:
-        fail(f"official evaluator commit mismatch: {commit}")
     print("GPU_STATUS=PREFLIGHT_PASS", flush=True)
     return mapping
 
@@ -177,6 +200,7 @@ def main() -> None:
 
     from eva_clip import create_model_and_transforms
 
+    vision_attention = configure_vision_attention()
     model, _, preprocess = create_model_and_transforms(
         "EVA02-CLIP-L-14-336", force_custom_clip=True
     )
@@ -223,6 +247,7 @@ def main() -> None:
         "llm2vec_dynamic_code_revision": LLM2VEC_DYNAMIC_REVISION,
         "official_code_commit": OFFICIAL_CODE_COMMIT,
         "torch_version": torch.__version__,
+        "vision_attention_backend": vision_attention,
     }
     OUTPUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n")
     print(json.dumps(result, ensure_ascii=False, indent=2), flush=True)

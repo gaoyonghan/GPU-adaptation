@@ -1,14 +1,23 @@
 # q-future/one-align
 
-权重：本目录 weights/，实际文件，无外部挂载依赖。
-数据：项目根 dataset/；索引：原生协议待迁移。
-状态：catalogued_native_protocol_port_pending。入口已通过路径与语法检查，迁移后的完整 GPU 推理待验证。
+本模型使用 LIVE-C 评估图像质量。五分类 Top-1 根据原模型的五个质量词计算，评分协议由 `inference/a100/run_onealign_livec_five_class.py` 记录。
 
-从项目父目录 /data/model inference for GPU adaptation 执行：
+准备 `weights/` 中的固定版本权重和 tokenizer，以及共享 `dataset/onealign/`。Python 环境参考 `../../environment/zeroshot-onealign-overlay.txt`。
+
+如需从原始 Q-Align 源码搭建，进入本模型目录后执行以下命令。已有 A100 共享部署包含这项补丁。
+
 ```bash
-python zero-shot-classification/zhoujianjie/models/q-future__one-align/inference.py
-python zero-shot-classification/zhoujianjie/models/q-future__one-align/inference.py --check-inputs
+evaluator="../../environment_setup/native_sources/evaluation_audit/reference_code/Q-Align"
+git clone https://github.com/Q-Future/Q-Align.git "$evaluator"
+git -C "$evaluator" checkout fd0c3def92da21cd124f8301722b6b83bb75eccd
+git -C "$evaluator" apply --unidiff-zero "$PWD/inference/a100/q-align-local-checkpoint.patch"
 ```
-默认命令运行模型配置中的评测路线。使用 --check-inputs 查看入口、依赖及历史结果映射。
-输出：result/<时间戳>/ 下的预测、真值、运行信息、评分包和指标；历史证据在result/history/。
-环境：../../environment/model_environment.csv；A100兼容性尚未验证。
+
+补丁让原评测器从已加载的 checkpoint 目录读取 tokenizer 和图像处理配置。
+
+```bash
+python inference.py --check-inputs
+python inference.py
+```
+
+输出位置由 `model_config.json` 定义，默认保存在 `result/a100_<UTC timestamp>/`。

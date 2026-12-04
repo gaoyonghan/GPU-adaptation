@@ -147,15 +147,15 @@
     "required_paths": [
       "weights/download_receipt.json",
       "inference/a100/chinese_native_a100.py",
-      "/data/zhoujianjie/environment_setup/run_model.py",
-      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
-      "/data/model inference for GPU adaptation/dataset/chinese_clip_fer-2013",
-      "/data/model inference for GPU adaptation/dataset/chinese_clip_fgvc-aircraft-2013b-variants102",
-      "/data/model inference for GPU adaptation/dataset/chinese_clip_kitti-distance",
-      "/data/model inference for GPU adaptation/dataset/chinese_clip_mnist",
-      "/data/model inference for GPU adaptation/dataset/chinese_clip_patch-camelyon",
-      "/data/model inference for GPU adaptation/dataset/voc2007",
-      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/Chinese-CLIP"
+      "../../environment_setup/run_model.py",
+      "../../environment_setup/native_sources/evaluation_audit",
+      "../../../../dataset/chinese_clip_fer-2013",
+      "../../../../dataset/chinese_clip_fgvc-aircraft-2013b-variants102",
+      "../../../../dataset/chinese_clip_kitti-distance",
+      "../../../../dataset/chinese_clip_mnist",
+      "../../../../dataset/chinese_clip_patch-camelyon",
+      "../../../../dataset/voc2007",
+      "../../environment_setup/native_sources/evaluation_audit/reference_code/Chinese-CLIP"
     ],
     "default_output": "result/a100_<UTC timestamp>"
   },

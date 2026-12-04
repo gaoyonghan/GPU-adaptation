@@ -17,10 +17,10 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-ROOT = Path("/data/zhoujianjie")
+ROOT = (Path(__file__).resolve().parents[4])
 MODEL_DIR = Path(__file__).resolve().parents[2]
 WORK = Path(os.environ.get("A100_RUN_DIR", MODEL_DIR / "result/imagenet1k_top1_run")).resolve()
-PROJECT = ROOT / "model_inference_for_GPU_adaptation"
+PROJECT = ROOT.parents[1]
 SETUP = ROOT / "environment_setup"
 MODEL = "microsoft/LLM2CLIP-EVA02-L-14-336"
 TEMPLATE = "a photo of the {}"
@@ -45,8 +45,8 @@ def bootstrap():
     )]
     os.environ.update(
         NATIVE_OUTPUT=str(WORK), HF_HUB_OFFLINE="1", TRANSFORMERS_OFFLINE="1", USE_TF="0", USE_FLAX="0",
-        HF_HOME=str(scoped(SETUP / "cache")), HF_MODULES_CACHE=str(scoped(SETUP / "cache/modules")),
-        TMPDIR=str(scoped(SETUP / "tmp")), XDG_CACHE_HOME=str(WORK / "cache"),
+        HF_HOME=str(WORK / "cache/hf"), HF_MODULES_CACHE=str(WORK / "cache/hf/modules"),
+        TMPDIR=str(WORK / "tmp"), XDG_CACHE_HOME=str(WORK / "cache"),
         TORCH_HOME=str(WORK / "cache/torch"), PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION="python",
         TOKENIZERS_PARALLELISM="false",
     )
@@ -84,8 +84,7 @@ def preflight(native, pq):
         "official_top1_reference_percent": None, "evaluation_kind": "user_approved_engineering_baseline",
     }
     print("ENGINEERING_MAPPING", json.dumps(mapping), flush=True)
-    # Reuse model integrity checks for the identical native vision and text route.
-    native.preflight()
+    native.validate_checkpoint_inputs()
     file = scoped(META_CODE / "src/training/imagenet_zeroshot_data.py")
     reference = json.loads(scoped(META_PREFLIGHT).read_text())
     labels = runpy.run_path(str(file))["imagenet_classnames"]
@@ -136,6 +135,7 @@ def evaluate(native, torch, pq, mapping, labels, shards):
     gc.collect()
     torch.cuda.empty_cache()
 
+    vision_attention = native.configure_vision_attention()
     model, _, preprocess = create_model_and_transforms("EVA02-CLIP-L-14-336", force_custom_clip=True)
     state = torch.load(native.VISION_CHECKPOINT, map_location="cpu", weights_only=True)
     model.load_state_dict(state, strict=True)
@@ -182,6 +182,7 @@ def evaluate(native, torch, pq, mapping, labels, shards):
         "top1_percent": 100 * correct / seen, "top5_percent": 100 * top5_correct / seen,
         "forward_total_seconds": forward_seconds, "forward_ms_per_sample": 1000 * forward_seconds / seen,
         "torch_version": torch.__version__,
+        "vision_attention_backend": vision_attention,
         "engineering_baseline": True, "strict_official_acceptance": False,
     }
     (WORK / "metrics.json.part").write_text(json.dumps(result, indent=2) + "\n")
@@ -198,6 +199,7 @@ def main():
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         if (WORK / "metrics.json").is_file():
             return
+        (WORK / "tmp").mkdir(exist_ok=True)
         bootstrap()
         import pyarrow.parquet as pq
         import torch

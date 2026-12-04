@@ -31,7 +31,7 @@ from typing import Any
 import numpy as np
 
 
-ROOT = Path('/data/zhoujianjie')
+ROOT = (Path(__file__).resolve().parents[4])
 MODEL_ID = "google/medsiglip-448"
 MODEL_REVISION = "9cea28a1a1195f665105faa6e8544c112fd960a4"
 MODEL_ROOT = TASK_ROOT / 'zhoujianjie/models/google__medsiglip-448/weights'

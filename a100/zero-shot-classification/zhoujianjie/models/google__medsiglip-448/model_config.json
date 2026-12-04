@@ -66,12 +66,12 @@
     "required_paths": [
       "weights/download_receipt.json",
       "inference/a100/score_classification_top1.py",
-      "/data/zhoujianjie/environment_setup/run_model.py",
-      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
-      "/data/model inference for GPU adaptation/dataset/pcam_test",
+      "../../environment_setup/run_model.py",
+      "../../environment_setup/native_sources/evaluation_audit",
+      "../../../../dataset/pcam_test",
       "inference/a100/medsiglip_native_a100.py",
-      "/data/zhoujianjie/environment_setup/medsiglip_4090_frozen.json",
-      "/data/zhoujianjie/environment_setup/original_metadata/medsiglip_pcam_engineering_preflight.json"
+      "../../environment_setup/medsiglip_4090_frozen.json",
+      "../../environment_setup/original_metadata/medsiglip_pcam_engineering_preflight.json"
     ],
     "default_output": "result/a100_<UTC timestamp>"
   },
