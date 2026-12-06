@@ -1,0 +1,23 @@
+{
+  "model_id": "nvidia/MambaVision-L3-512-21K",
+  "task": "classification",
+  "contributor": "wangxu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K validation",
+      "metric": "ACC",
+      "value": 0.88114,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "f3f64ad17b0714e79f0053051e19c31a8d9e2b8369e206e1730fa235f26e99d0",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K301"
+      }
+    }
+  ]
+}

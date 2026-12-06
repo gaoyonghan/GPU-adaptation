@@ -1,0 +1,23 @@
+{
+  "model_id": "prithivMLmods/Facial-Emotion-Detection-SigLIP2",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "OAHEGA",
+      "metric": "ACC",
+      "value": 0.8667572639616903,
+      "evaluated_samples": 15453,
+      "split": null,
+      "source_sha256": "b55e22fffb0e288319bf995cbfa992cf09fa80caed84fd5bb184ed67efc44773",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K39"
+      }
+    }
+  ]
+}

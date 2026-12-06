@@ -1,0 +1,49 @@
+{
+  "state": "completed",
+  "model": "nateraw/vit-base-patch16-224-cifar10",
+  "dataset": "CIFAR-10",
+  "split": "test",
+  "samples": 10000,
+  "classes": 10,
+  "batch_size": 32,
+  "result": "/home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/nateraw--vit-base-patch16-224-cifar10/result/run_001",
+  "metrics": {
+    "accuracy": 0.9852,
+    "top1_accuracy": 0.9852,
+    "top5_accuracy": 0.9995,
+    "balanced_accuracy": 0.9852000000000001,
+    "macro_precision_over_evaluated_target_classes": 0.9852443619126758,
+    "macro_recall_over_evaluated_target_classes": 0.9852000000000001,
+    "macro_f1_over_evaluated_target_classes": 0.9851943763781306,
+    "weighted_f1": 0.9851943763781306
+  },
+  "timing": {
+    "forward_seconds": 20.66822736337781,
+    "forward_ms_per_image": 2.066822736337781,
+    "mean_forward_ms_per_image": 2.066822736337781,
+    "measured_batches": 313,
+    "timed_images": 10000,
+    "unit": "ms/image",
+    "averaging": "Total measured forward seconds * 1000 / evaluated image count; includes the final partial batch, excludes warmup.",
+    "forward_scope": "Wall time per model forward with MUSA synchronization immediately before the timer and after the forward; excludes input transfer, decode, preprocessing, postprocessing and result writes."
+  },
+  "label_source": "/home/ecs-user/model inference for GPU adaptation/dataset/cifar-10-batches-py/test_batch",
+  "class_names_source": "/home/ecs-user/model inference for GPU adaptation/dataset/cifar-10-batches-py/batches.meta",
+  "original_labels_verified": true,
+  "scorer_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5",
+  "weight_loading": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "environment": {
+    "python": "3.10.22",
+    "platform": "Linux-5.15.0-105-generic-x86_64-with-glibc2.35",
+    "torch": "2.11.0.post2+musa5.2.0",
+    "torch_musa": "2.11.0.post2+musa5.2.0",
+    "transformers": "4.57.6",
+    "numpy": "1.26.4",
+    "pillow": "12.3.0"
+  }
+}

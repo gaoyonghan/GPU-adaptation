@@ -1,0 +1,46 @@
+{
+  "status": "strict_official_mapping",
+  "model": {
+    "model_id": "vinid/plip",
+    "revision": "67ade53ddd32195868f422585f72698ef5d15094",
+    "local_dir": "models/vinid/plip"
+  },
+  "dataset": {
+    "name": "CRC-VAL-HE-7K",
+    "record": "Zenodo:1214456 version v0.1",
+    "split": "official independent validation set",
+    "images": 7180,
+    "local_root": "datasets/evaluation/plip_kather_crc_val_he_7k_official",
+    "manifest": "evaluation_audit/plip_kather_crc_val_he_7k_manifest.json"
+  },
+  "evaluator": {
+    "repo": "https://github.com/PathologyFoundation/plip",
+    "commit": "f010f3d0bef20f4e8cc64cc26c301cbd26305fa1",
+    "local_dir": "evaluation_audit/reference_code/PLIP",
+    "script": "reproducibility/scripts/zero_shot_evaluation.py"
+  },
+  "protocol": {
+    "task": "zero-shot nine-class Kather colon tissue classification",
+    "prompt": "An H&E image patch of {class_text}.",
+    "class_texts": ["adipose tissue", "background", "debris", "lymphocytes", "mucus", "smooth muscle", "normal colon mucosa", "cancer-associated stroma", "colorectal adenocarcinoma epithelium"],
+    "preprocessing": "PLIP official CLIP ViT-B/32 preprocessing, image/text L2 normalization",
+    "prediction": "argmax of image embedding dot class-text embedding",
+    "metric_definition": "sklearn f1_score(y_true, y_pred, average='weighted')"
+  },
+  "metrics": {
+    "weighted F1": {
+      "same_checkpoint_reference": 0.565,
+      "acceptance_status": "official_validation"
+    },
+    "Accuracy/Precision/Recall/MCC": {
+      "official_evaluator_output": true,
+      "same_checkpoint_reference": null,
+      "acceptance_status": "diagnostic_only"
+    }
+  },
+  "official_reference_sources": [
+    "https://github.com/PathologyFoundation/plip",
+    "https://www.nature.com/articles/s41591-023-02504-3",
+    "https://zenodo.org/records/1214456"
+  ]
+}

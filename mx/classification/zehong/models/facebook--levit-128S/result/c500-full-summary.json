@@ -1,0 +1,23 @@
+{
+  "model_id": "facebook/levit-128S",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1k",
+      "metric": "ACC",
+      "value": 0.76502,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "1bbd44cee5a21a94224941bc973094ed3d4a24877072d9ccbd7b82ec841be203",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K144"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "Devarshi/Brain_Tumor_Classification",
+  "task": "classification",
+  "contributor": "zhangqiao",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Brain-Tumor-Classification · Testing",
+      "metric": "ACC",
+      "value": 0.7233502538071066,
+      "evaluated_samples": 394,
+      "split": null,
+      "source_sha256": "df1c3fc27af87b8a4da232502b1f02ad7cb00979a2de101e1b008391e9c9d529",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K273"
+      }
+    }
+  ]
+}

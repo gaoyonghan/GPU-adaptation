@@ -1,0 +1,62 @@
+{
+  "model_id": "depth-anything/Depth-Anything-V2-Base",
+  "task": "depth-estimation",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "KITTI",
+      "metric": "abs_rel",
+      "value": 0.08455574544215821,
+      "evaluated_samples": 652,
+      "split": null,
+      "source_sha256": "c85db61aa44d10b1383e1593ceda30960972bc2b0f033667419f97ac9fe338ac",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "I39"
+      }
+    },
+    {
+      "dataset": "NYUv2",
+      "metric": "abs_rel",
+      "value": 0.045540981508619606,
+      "evaluated_samples": 654,
+      "split": null,
+      "source_sha256": "26cc984b7e337a7e58faf59b28c4380b8c69bd1c8352f379ad5757cdac0c7aac",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "Q39"
+      }
+    },
+    {
+      "dataset": "KITTI",
+      "metric": "delta1",
+      "value": 0.9347383386047552,
+      "evaluated_samples": 652,
+      "split": null,
+      "source_sha256": "c85db61aa44d10b1383e1593ceda30960972bc2b0f033667419f97ac9fe338ac",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "I40"
+      }
+    },
+    {
+      "dataset": "NYUv2",
+      "metric": "delta1",
+      "value": 0.977025734025896,
+      "evaluated_samples": 654,
+      "split": null,
+      "source_sha256": "26cc984b7e337a7e58faf59b28c4380b8c69bd1c8352f379ad5757cdac0c7aac",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "Q40"
+      }
+    }
+  ]
+}

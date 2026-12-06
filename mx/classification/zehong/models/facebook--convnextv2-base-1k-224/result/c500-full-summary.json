@@ -1,0 +1,23 @@
+{
+  "model_id": "facebook/convnextv2-base-1k-224",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1k",
+      "metric": "ACC",
+      "value": 0.84868,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "32525892a2983a7ee642adf782ee9f36959d86cd8065de3c450a18a3405d1a23",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K137"
+      }
+    }
+  ]
+}

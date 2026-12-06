@@ -1,0 +1,151 @@
+{
+  "state": "completed",
+  "model": "apple/mobilevitv2-1.0-imagenet1k-256",
+  "dataset": "ImageNet-1K",
+  "split": "validation",
+  "samples": 50000,
+  "classes": 1000,
+  "batch_size": 32,
+  "physical_gpu": 2,
+  "result": "/home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/apple_mobilevitv2-1.0-imagenet1k-256/result/run_001",
+  "metrics": {
+    "accuracy": 0.7788,
+    "top1_accuracy": 0.7788,
+    "top5_accuracy": 0.94086,
+    "balanced_accuracy": 0.7787999999999999,
+    "macro_precision_over_evaluated_target_classes": 0.7813439402025163,
+    "macro_recall_over_evaluated_target_classes": 0.7787999999999999,
+    "macro_f1_over_evaluated_target_classes": 0.7754000410379872,
+    "weighted_f1": 0.7754000410379871
+  },
+  "timing": {
+    "forward_seconds": 35.766776270233095,
+    "forward_ms_per_image": 0.7153355254046619,
+    "mean_forward_ms_per_image": 0.7153355254046619,
+    "measured_batches": 1563,
+    "timed_images": 50000,
+    "unit": "ms/image",
+    "averaging": "Total measured forward seconds * 1000 / evaluated image count; includes the final partial batch, excludes warmup.",
+    "forward_scope": "Wall time per model forward with MUSA synchronization immediately before the timer and after the forward; excludes input transfer, decode, preprocessing, postprocessing and result writes."
+  },
+  "original_labels_verified": true,
+  "class_order_verified": true,
+  "weight_loading": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "preprocessing": {
+    "source": "local official preprocessor_config.json",
+    "input_shape": [
+      3,
+      256,
+      256
+    ],
+    "source_color": "RGB",
+    "model_channel_order": "RGB",
+    "random_augmentation": false,
+    "processor_configuration": {
+      "_processor_class": null,
+      "image_processor_type": "MobileViTImageProcessor",
+      "do_resize": true,
+      "size": {
+        "shortest_edge": 288
+      },
+      "resample": 2,
+      "do_rescale": true,
+      "rescale_factor": 0.00392156862745098,
+      "do_center_crop": true,
+      "crop_size": {
+        "height": 256,
+        "width": 256
+      },
+      "do_flip_channel_order": false,
+      "do_reduce_labels": false
+    },
+    "uploaded_processor_configuration": {
+      "crop_size": {
+        "height": 256,
+        "width": 256
+      },
+      "do_center_crop": true,
+      "do_flip_channel_order": true,
+      "do_rescale": true,
+      "do_resize": true,
+      "image_processor_type": "MobileViTImageProcessor",
+      "resample": 2,
+      "rescale_factor": 0.00392156862745098,
+      "size": {
+        "shortest_edge": 288
+      }
+    },
+    "override": {
+      "do_flip_channel_order": false,
+      "reason": "Apple dataset reader uses RGB and ToTensor preserves channels; converter only renames checkpoint keys",
+      "reference": "https://github.com/apple/ml-cvnets/blob/main/data/datasets/dataset_base.py"
+    }
+  },
+  "cpu_musa_validation": {
+    "samples": [
+      "ILSVRC2012_val_00021531_n07734744.JPEG",
+      "ILSVRC2012_val_00019552_n02841315.JPEG",
+      "ILSVRC2012_val_00000775_n02514041.JPEG"
+    ],
+    "max_abs_logit_difference": 9.5367431640625e-06,
+    "cpu_top1": [
+      992,
+      447,
+      389
+    ],
+    "musa_top1": [
+      992,
+      447,
+      389
+    ],
+    "passed": true,
+    "effective_channel_order": "RGB",
+    "processor_configuration": {
+      "_processor_class": null,
+      "image_processor_type": "MobileViTImageProcessor",
+      "do_resize": true,
+      "size": {
+        "shortest_edge": 288
+      },
+      "resample": 2,
+      "do_rescale": true,
+      "rescale_factor": 0.00392156862745098,
+      "do_center_crop": true,
+      "crop_size": {
+        "height": 256,
+        "width": 256
+      },
+      "do_flip_channel_order": false,
+      "do_reduce_labels": false
+    }
+  },
+  "scorer_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5",
+  "environment": {
+    "python": "3.10.22",
+    "platform": "Linux-5.15.0-105-generic-x86_64-with-glibc2.35",
+    "torch": "2.11.0.post2+musa5.2.0",
+    "torch_musa": "2.11.0.post2+musa5.2.0",
+    "transformers": "4.57.6",
+    "numpy": "1.26.4",
+    "pillow": "12.3.0"
+  },
+  "uploaded_bgr_reference": {
+    "result": "/home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/apple_mobilevitv2-1.0-imagenet1k-256/inference/deployment_attempts/uploaded_bgr/full",
+    "metrics": {
+      "accuracy": 0.66352,
+      "top1_accuracy": 0.66352,
+      "top5_accuracy": 0.87786,
+      "balanced_accuracy": 0.66352,
+      "macro_precision_over_evaluated_target_classes": 0.6883912257014342,
+      "macro_recall_over_evaluated_target_classes": 0.66352,
+      "macro_f1_over_evaluated_target_classes": 0.6563195002577324,
+      "weighted_f1": 0.6563195002577323
+    }
+  },
+  "preprocessing_decision": "Use documented RGB override based on Apple input reader and unmodified-channel ToTensor"
+}

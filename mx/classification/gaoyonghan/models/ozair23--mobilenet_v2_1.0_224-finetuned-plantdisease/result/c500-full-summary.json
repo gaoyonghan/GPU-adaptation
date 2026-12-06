@@ -1,0 +1,23 @@
+{
+  "model_id": "ozair23/mobilenet_v2_1.0_224-finetuned-plantdisease",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "PlantVillage color/test · 预定义叶片分组划分 · 10,709 张",
+      "metric": "ACC",
+      "value": 0.9891679895415072,
+      "evaluated_samples": 10709,
+      "split": null,
+      "source_sha256": "9711e1471c1185200306bd3df08dfc0b0ba2bd7a31b443d2191a600e889e9a58",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K115"
+      }
+    }
+  ]
+}

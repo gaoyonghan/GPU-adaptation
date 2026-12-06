@@ -1,0 +1,23 @@
+{
+  "model_id": "timm/mobilenetv4_conv_small.e2400_r224_in1k",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "ACC",
+      "value": 0.74626,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "3c6b9531e8c01b6e967f499f0c45979b5d0bd2740842b455c14de90fe69951ee",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K5"
+      }
+    }
+  ]
+}

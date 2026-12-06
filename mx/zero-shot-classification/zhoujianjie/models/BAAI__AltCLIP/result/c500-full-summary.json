@@ -1,0 +1,23 @@
+{
+  "model_id": "BAAI/AltCLIP",
+  "task": "zero-shot-classification",
+  "contributor": "zhoujianjie",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K validation",
+      "metric": "Top-1 ACC",
+      "value": 0.74516,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "d8d11416de7e506cb82cc966947f4941eb843bd86df90e67e6d0737b1653c80c",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "zero-shot-image-classification",
+        "cell": "I57"
+      }
+    }
+  ]
+}

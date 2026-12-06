@@ -1,0 +1,34 @@
+{
+  "model_id": "facebook/metaclip-2-worldwide-huge-quickgelu",
+  "baseline_commit": "147bd8985184ad8db8ca19052e20587baf78c409",
+  "runs": [
+    {
+      "task": "ImageNet-1K 零样本分类",
+      "script": "inference/a100/imagenet_top1.py",
+      "result_path": "../../.maintenance/result_reorganization/originals/facebook__metaclip-2-worldwide-huge-quickgelu/result/a100_final_six/run.log",
+      "run_status": "model_load_pytorch_unavailable",
+      "summary_path": "result/results.json"
+    },
+    {
+      "task": "ImageNet-1K 零样本分类",
+      "script": "inference/a100/imagenet_top1.py",
+      "result_path": "../../.maintenance/result_reorganization/originals/facebook__metaclip-2-worldwide-huge-quickgelu/result/a100_final_six/metrics.json",
+      "run_status": "completed_reported_in_a100_handoff",
+      "summary_path": "result/results.json"
+    }
+  ],
+  "sources": [
+    {
+      "file": "inference/a100/run_model_metaclip2.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/run_model_metaclip2.py",
+      "integration_changes": "模型目录内路径适配，结果归属当前模型；保留原始运行证据。"
+    },
+    {
+      "file": "inference/a100/imagenet_top1.py",
+      "original_a100_path": "/data/zhoujianjie/final_six/metaclip2_imagenet.NEsvubWZ/run.py",
+      "changes": "A100 补测交接源码，包含 PyTorch 和 protobuf 兼容修复，本地副本可用 A100_RUN_DIR 指定工作目录。",
+      "integration_changes": "模型目录内路径适配，结果归属当前模型；保留原始运行证据。"
+    }
+  ],
+  "path_base": "model_directory"
+}

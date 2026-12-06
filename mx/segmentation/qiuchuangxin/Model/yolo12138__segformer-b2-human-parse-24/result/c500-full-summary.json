@@ -1,0 +1,25 @@
+{
+  "model_id": "yolo12138/segformer-b2-human-parse-24",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ATR",
+      "metric": "mIoU",
+      "value": 0.3670988858418098,
+      "evaluated_samples": 107,
+      "split": [
+        "author_seed42_holdout"
+      ],
+      "source_sha256": "e6030d3cfa8dae79cb0ff2b2f935fc068a0afff5dca56ab667b31e9e582554df",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I234"
+      }
+    }
+  ]
+}

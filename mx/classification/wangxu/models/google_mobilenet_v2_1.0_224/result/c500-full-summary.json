@@ -1,0 +1,23 @@
+{
+  "model_id": "google/mobilenet_v2_1.0_224",
+  "task": "classification",
+  "contributor": "wangxu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K validation",
+      "metric": "ACC",
+      "value": 0.7148,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "4fe24a07c2415b28ee406162c21bbc8f43f4def74a893bd3d826a40f47d9d26d",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K284"
+      }
+    }
+  ]
+}

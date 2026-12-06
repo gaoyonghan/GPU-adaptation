@@ -1,0 +1,23 @@
+{
+  "model_id": "valentinocc/dog-breed-classifier",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "stanford-dogs",
+      "metric": "ACC",
+      "value": 0.7963869463869464,
+      "evaluated_samples": 8580,
+      "split": null,
+      "source_sha256": "94a2f129fd27991dc191a7f7611ade59d1c9ff8a5b42206366e2113ab44f650e",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K251"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "jaranohaal/vit-base-violence-detection",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Real Life Violence Situations",
+      "metric": "ACC",
+      "value": 0.9879518072289156,
+      "evaluated_samples": 1660,
+      "split": null,
+      "source_sha256": "7e2c82d1cca6256a111cb9dfd46fba8f679feac31e1bbb40f0600f1ba972c59c",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K25"
+      }
+    }
+  ]
+}

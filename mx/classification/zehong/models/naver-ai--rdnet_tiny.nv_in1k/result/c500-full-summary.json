@@ -1,0 +1,23 @@
+{
+  "model_id": "naver-ai/rdnet_tiny.nv_in1k",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1k",
+      "metric": "ACC",
+      "value": 0.82822,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "6177447181fc584ecb457b82d7fe53e5556c446a5af3572ec07433191330dc0d",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K165"
+      }
+    }
+  ]
+}

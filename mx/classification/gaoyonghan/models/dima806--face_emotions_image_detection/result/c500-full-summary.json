@@ -1,0 +1,23 @@
+{
+  "model_id": "dima806/face_emotions_image_detection",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Local face emotion images (OAHEGA candidate) · all_local_images",
+      "metric": "ACC",
+      "value": 0.7581052222869346,
+      "evaluated_samples": 15453,
+      "split": null,
+      "source_sha256": "9cfafc3401857dab9686a11b17c6e87266ae7e07f50bbdc17dcafa7c7ee7cc1c",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K274"
+      }
+    }
+  ]
+}

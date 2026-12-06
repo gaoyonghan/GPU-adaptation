@@ -1,0 +1,261 @@
+{
+  "sequence": 186,
+  "model_id": "HHousen/household-rooms",
+  "variant": null,
+  "phase": "full",
+  "protocol_fingerprint": "23c4ffea59480cd4ce1152884fc27f269496925f26a6aa154f8b970be1257bcd",
+  "protocol": {
+    "model": "54c91167f99c50ad4eef76682b8f34c010d6f71e8521fa34a1cc291c5e9b823b",
+    "code": {
+      "run_model.py": "8b61859273a256a4401a98181b66a0b3a487793a85c3fcf7d1f84491e2e0d5c1",
+      "common.py": "87e119ea13cd713bb054693dae0e04b7064b4fd683c8479b7715fd9b3883d045",
+      "prepare.py": "ceed5fdaa05e599a9fa51defe7c8077d149a8c4cd4c4c2eb22714adfad0450bf",
+      "dispatch.py": "1daae0db4b8505244c7bf60a5b6495c75fecc1383332a324aef1b975424dbe19",
+      "timing.py": "db23cf873121e5e9345f23488d02d7757560a25084f330a56e38d5969d448342",
+      "native_js.mjs": "0248698e4b94dd21738c8dc1214bf61d77938c49d45e5c7168ba194de25607c4"
+    },
+    "environment": {
+      "python": "3.11.16 (main, Aug 27 2026, 14:44:21) [GCC 14.3.0]",
+      "versions": {
+        "torch": "2.5.1+cu121",
+        "torchvision": "0.20.1+cu121",
+        "transformers": "4.50.0",
+        "timm": "1.0.15",
+        "Pillow": "11.1.0",
+        "numpy": "1.26.4",
+        "scikit-learn": "1.5.2",
+        "pyarrow": "19.0.1"
+      },
+      "cuda_runtime": "12.1",
+      "cuda_available": true
+    },
+    "device": "cuda:1",
+    "batch_size": 1,
+    "warmup": 10,
+    "workers": 2,
+    "variant": null
+  },
+  "model_manifest": {
+    "sequence": 186,
+    "model_id": "HHousen/household-rooms",
+    "model_path": "/data2/gaoyonghan/gpu/model/HHousen/household-rooms",
+    "revision": "c80d9567f40da3d988bb01232ee66bc11c2a941f",
+    "task_type": "image-classification",
+    "status": "not_started",
+    "official_model_card": "https://huggingface.co/HHousen/household-rooms",
+    "official_reference": {
+      "source": "https://huggingface.co/HHousen/household-rooms",
+      "local_card_sha256": "1a1f275370bf6832d0833518479edd892af72dbecae602aec505648033203198",
+      "model_index": [
+        {
+          "name": "household-rooms",
+          "results": [
+            {
+              "task": {
+                "name": "Image Classification",
+                "type": "image-classification"
+              },
+              "metrics": [
+                {
+                  "name": "Accuracy",
+                  "type": "accuracy",
+                  "value": 0.8482142686843872
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text_report_values": null,
+      "units": "fractions for extracted accuracy/F1; original model-index units as published",
+      "comparison": "Manual protocol review required; no automatic drop calculation",
+      "note": "Card reports retained as provenance, not proof that local data/split/framework exactly reproduces the reported run."
+    },
+    "reference_comparison": "manual_reference_required",
+    "known_differences": [
+      "The available archive contains 98 images from the five supported classes listed by TestImages.txt; this is the frozen selected count.",
+      "Local checkpoint and publisher inference components retained. Offline file paths, eval mode, batching, timing observation and reference scoring are external orchestration."
+    ],
+    "config": {
+      "_name_or_path": "google/vit-base-patch16-224-in21k",
+      "architectures": [
+        "ViTForImageClassification"
+      ],
+      "attention_probs_dropout_prob": 0.0,
+      "hidden_act": "gelu",
+      "hidden_dropout_prob": 0.0,
+      "hidden_size": 768,
+      "id2label": {
+        "0": "bathroom",
+        "1": "bedroom",
+        "2": "dining room",
+        "3": "kitchen",
+        "4": "living room"
+      },
+      "image_size": 224,
+      "initializer_range": 0.02,
+      "intermediate_size": 3072,
+      "label2id": {
+        "bathroom": "0",
+        "bedroom": "1",
+        "dining room": "2",
+        "kitchen": "3",
+        "living room": "4"
+      },
+      "layer_norm_eps": 1e-12,
+      "model_type": "vit",
+      "num_attention_heads": 12,
+      "num_channels": 3,
+      "num_hidden_layers": 12,
+      "patch_size": 16,
+      "qkv_bias": true,
+      "torch_dtype": "float32",
+      "transformers_version": "4.16.2"
+    },
+    "preprocessing": {
+      "do_normalize": true,
+      "do_resize": true,
+      "feature_extractor_type": "ViTFeatureExtractor",
+      "image_mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "image_std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "resample": 2,
+      "size": 224
+    },
+    "architecture": [
+      "ViTForImageClassification"
+    ],
+    "files": {
+      "pytorch_model.bin": {
+        "size": 343286257,
+        "sha256": "dfc7eb260068b41bcf5ae58b2f7fe72185e0735c75d42cd74a2d8abde7a1744b"
+      },
+      "config.json": {
+        "size": 800,
+        "sha256": "840613b9bc25a080d11d18d317818bd7875d397dcdf8aee2720dee6336751e5b"
+      },
+      "preprocessor_config.json": {
+        "size": 228,
+        "sha256": "af4eb4d79cf61b47010fc0bc9352ee967579c417423b4917188d809b7e048948"
+      },
+      "README.md": {
+        "size": 912,
+        "sha256": "1a1f275370bf6832d0833518479edd892af72dbecae602aec505648033203198"
+      }
+    },
+    "weight": "pytorch_model.bin",
+    "backend": "hf_published",
+    "environment": "shared_hf",
+    "dataset_relation": "public_replacement",
+    "split": "MIT Indoor67 TestImages; five supported room classes",
+    "excluded_source_labels": {
+      "airport_inside": 20,
+      "artstudio": 20,
+      "auditorium": 18,
+      "bakery": 19,
+      "bar": 18,
+      "bookstore": 20,
+      "bowling": 20,
+      "buffet": 20,
+      "casino": 19,
+      "children_room": 18,
+      "church_inside": 19,
+      "classroom": 18,
+      "cloister": 20,
+      "closet": 18,
+      "clothingstore": 18,
+      "computerroom": 18,
+      "concert_hall": 20,
+      "corridor": 21,
+      "deli": 19,
+      "dentaloffice": 21,
+      "elevator": 21,
+      "fastfood_restaurant": 17,
+      "florist": 19,
+      "gameroom": 20,
+      "garage": 18,
+      "greenhouse": 20,
+      "grocerystore": 21,
+      "gym": 18,
+      "hairsalon": 21,
+      "hospitalroom": 20,
+      "inside_bus": 23,
+      "inside_subway": 21,
+      "jewelleryshop": 22,
+      "kindergarden": 20,
+      "laboratorywet": 22,
+      "laundromat": 22,
+      "library": 20,
+      "lobby": 20,
+      "locker_room": 21,
+      "mall": 20,
+      "meeting_room": 22,
+      "movietheater": 20,
+      "museum": 23,
+      "nursery": 20,
+      "office": 21,
+      "operating_room": 19,
+      "pantry": 20,
+      "poolinside": 20,
+      "prisoncell": 20,
+      "restaurant": 20,
+      "restaurant_kitchen": 23,
+      "shoeshop": 19,
+      "stairscase": 20,
+      "studiomusic": 19,
+      "subway": 21,
+      "toystore": 22,
+      "trainstation": 20,
+      "tv_studio": 18,
+      "videostore": 22,
+      "waitingroom": 21,
+      "warehouse": 21,
+      "winecellar": 21
+    },
+    "images": 98,
+    "covered_target_classes": 5,
+    "num_output_classes": 5,
+    "label_mapping": {
+      "0": "bathroom",
+      "1": "bedroom",
+      "2": "dining room",
+      "3": "kitchen",
+      "4": "living room"
+    },
+    "scoring": "reference",
+    "evaluator": "sklearn reference scoring",
+    "fidelity": "reference_baseline",
+    "case_type": "special",
+    "special_tags": [
+      "framework_numeric_difference",
+      "dataset_replacement",
+      "official_evaluator_missing"
+    ],
+    "inference_entry": "publisher_transformers_model_and_processor",
+    "default_batch_size": 1,
+    "dtype": "float32",
+    "warmup_batches": 10,
+    "index": "/home/ubuntu/文档/ChatGPT/gpu/classification171_200_eval/indices/186.jsonl",
+    "index_sha256": "71b849dbadcb531e3579065b11150bcb37e25e4d4e3f331cf0a3623a1a70bf78",
+    "data_containers": {
+      "/home/ubuntu/文档/ChatGPT/gpu/datasets_171_200/indoor67/raw/indoor-scenes-cvpr-2019.zip": {
+        "size": 2508282304,
+        "mtime_ns": 1569363941000000000
+      }
+    },
+    "protocol_fingerprint": "54c91167f99c50ad4eef76682b8f34c010d6f71e8521fa34a1cc291c5e9b823b"
+  },
+  "status": "complete",
+  "gpu_at_start": "0, GPU-edb63bcd-7ac5-4284-b9ea-825830b8ebba, NVIDIA GeForce RTX 4090, 580.126.09, 753 MiB, 43 %\n1, GPU-a11f730c-a975-2bf0-b765-3c24d83b7104, NVIDIA GeForce RTX 4090, 580.126.09, 133 MiB, 13 %",
+  "full_evaluation": true,
+  "images": 98,
+  "timing_file": "/home/ubuntu/gaoyonghan/gpu/results/classification171_200_v1/full/m186/timing.json",
+  "run_wall_seconds_this_segment": 5.762391517404467
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "dima806/attractive_faces_celebs_detection",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "CelebA test · 19,962 张",
+      "metric": "ACC",
+      "value": 0.8399458972046889,
+      "evaluated_samples": 19962,
+      "split": null,
+      "source_sha256": "53ffca8eed8a80cd2562c650d450426be2899c02f79df304c5a5622807303352",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K90"
+      }
+    }
+  ]
+}

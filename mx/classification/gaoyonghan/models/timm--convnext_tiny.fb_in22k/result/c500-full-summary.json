@@ -1,0 +1,23 @@
+{
+  "model_id": "timm/convnext_tiny.fb_in22k",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "ACC",
+      "value": 0.5350750750750751,
+      "evaluated_samples": 49950,
+      "split": null,
+      "source_sha256": "0ab38c5066d6e64818a9c8a052d201c1fd281b2aa19521ee650db284c3c906bc",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K61"
+      }
+    }
+  ]
+}

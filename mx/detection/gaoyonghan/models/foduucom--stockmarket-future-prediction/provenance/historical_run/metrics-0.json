@@ -1,0 +1,46 @@
+{
+  "metrics": {
+    "AP": 0.0011300342480882386,
+    "AP50": 0.0027512617766432697,
+    "AP75": 4.701932377502242e-05,
+    "AP_small": null,
+    "AP_medium": null,
+    "AP_large": 0.0017034595099530224,
+    "AR1": 0.0038461538461538464,
+    "AR10": 0.02251177394034537,
+    "AR100": 0.09814364207221352,
+    "AR_small": null,
+    "AR_medium": null,
+    "AR_large": 0.09814364207221352,
+    "per_class_AP": {
+      "DOWN": 0.0018386903977080078,
+      "UP": 0.0004213780984684688
+    }
+  },
+  "unit": "fraction_0_to_1",
+  "coverage": {
+    "model_labels": {
+      "0": "down",
+      "1": "up"
+    },
+    "mapping": {
+      "0": 1,
+      "1": 2
+    },
+    "covered_labels": [
+      "down",
+      "up"
+    ],
+    "missing_labels": [],
+    "covered_count": 2,
+    "total_model_classes": 2,
+    "gt_instances_per_class": {
+      "DOWN": 130,
+      "UP": 196
+    }
+  },
+  "evaluation_images": 249,
+  "annotation_sha256": "6054ce20de8a4274e37db136fa47c6b6e2895949a75ee5441617e79d7e9e274f",
+  "protocol_fingerprint": "4b92c5e8385ea9912773e45374f5bfbe2b631e9eb1b25721fc7aa06e90e0e93a",
+  "reference_check": "not_officially_comparable"
+}

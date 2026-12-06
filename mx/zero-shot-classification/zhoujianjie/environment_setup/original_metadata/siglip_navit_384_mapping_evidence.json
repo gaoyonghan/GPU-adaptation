@@ -1,0 +1,33 @@
+{
+  "purpose": "checkpoint_and_384px_protocol_mapping_evidence_only",
+  "generated_at": "2026-09-05T23:06:29+08:00",
+  "base_checkpoint": "google/siglip-so400m-patch14-384",
+  "publisher_linked_base_checkpoint": "HuggingFaceM4/siglip-so400m-14-384-flash-attn2@83cef5db0fb10e754dc3055a9d94154e1e5720bc",
+  "navit_checkpoint": "HuggingFaceM4/siglip-so400m-14-980-flash-attn2-navit",
+  "publisher_claim": "fully backward compatible with the 384px flash-attn2 model when patch_attention_mask is omitted",
+  "base_sha256": "ea2abad2b7f8a9c1aa5e49a244d5d57ffa71c56f720c94bc5d240ef4d6e1d94a",
+  "publisher_linked_base_sha256": "ea2abad2b7f8a9c1aa5e49a244d5d57ffa71c56f720c94bc5d240ef4d6e1d94a",
+  "publisher_base_byte_identical_to_google_base": true,
+  "navit_sha256": "1ccea61f0d7617845a66fdf30bf2bcf0a090f7c74e8f7da2bf7b76e41ae4dfbc",
+  "static_comparison": {
+    "equal_non_position_tensors": 887,
+    "non_position_mismatches": [],
+    "base_position_shape": [
+      729,
+      1152
+    ],
+    "navit_position_shape": [
+      4900,
+      1152
+    ]
+  },
+  "runtime_comparison": {
+    "images": 2,
+    "protocol": "same google 384px processor tensors; NaViT called without patch_attention_mask",
+    "image_minimum_cosine": 0.976888120174408,
+    "image_max_absolute_error": 0.06667569279670715,
+    "text_minimum_cosine": 0.9999977350234985,
+    "text_max_absolute_error": 0.00018161884509027004
+  },
+  "status": "failed"
+}

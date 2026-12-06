@@ -1,0 +1,23 @@
+{
+  "model_id": "facebook/sam3.1",
+  "task": "mask-generation",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-mask",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "DAVIS-2017",
+      "metric": "mIoU",
+      "value": 0.7285228538772275,
+      "evaluated_samples": 3862,
+      "split": null,
+      "source_sha256": "76e47e67e2e9a0588fb5d6af14ed6fb7ebf861e805fbe5a2673f8ac1fc13db82",
+      "source_filename": "record.json",
+      "workbook": {
+        "sheet": "mask-generation",
+        "cell": "I5"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "model_id": "matei-dorian/segformer-b5-finetuned-human-parsing",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "human_parsing_dataset",
+      "metric": "Mean IoU",
+      "value": 0.6164416011753668,
+      "evaluated_samples": 107,
+      "split": [
+        "author_seed42_holdout"
+      ],
+      "source_sha256": "75bc92b0c81b056b0e63a26e3d3d0fac3708564dd0e10455ff158d665bf672cb",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I114"
+      }
+    }
+  ]
+}

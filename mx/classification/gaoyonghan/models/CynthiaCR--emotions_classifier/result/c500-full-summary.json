@@ -1,0 +1,26 @@
+{
+  "model_id": "CynthiaCR/emotions_classifier",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "FastJobs/Visual_Emotional_Analysis · fixed_stratified_160_of_800",
+      "metric": "ACC",
+      "value": 0.40625,
+      "evaluated_samples": 160,
+      "split": null,
+      "source_sha256": "55aa55e55b96d0951dc2a6695ae89ebca77e7657854679f89699c32752666e08",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K272"
+      },
+      "scope_note": "原报告标明子集、代理样本或诊断用途",
+      "scope_relation": "reported_c500_evaluation",
+      "a100_alignment": "unverified"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "model_id": "prithivMLmods/Alphabet-Sign-Language-Detection",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "asl-alphabet-test · A-Z 26 类，780 张 · 排除 del / nothing / space",
+      "metric": "ACC",
+      "value": 0.6756410256410257,
+      "evaluated_samples": 780,
+      "split": null,
+      "source_sha256": "b7de9ff859e64f4533468c084c88546c3cf3c5fe5582f49b6d3504bc264258ee",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K99"
+      },
+      "scope_note": "原报告只评测了部分原始类别",
+      "scope_relation": "reported_c500_evaluation",
+      "a100_alignment": "unverified"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "nickmuchi/yolos-small-finetuned-license-plate-detection",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "License Plates Recognition v2",
+      "metric": "AP",
+      "value": 0.4991036044051405,
+      "evaluated_samples": 350,
+      "split": null,
+      "source_sha256": "d732755f929a35004b2091193e36573e49816c3bda5b0527bac5a58dabbc181a",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K36"
+      }
+    }
+  ]
+}

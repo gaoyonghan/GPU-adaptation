@@ -1,0 +1,23 @@
+{
+  "model_id": "facebook/sam2.1-hiera-large",
+  "task": "mask-generation",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-mask",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "DAVIS-2017",
+      "metric": "mIoU",
+      "value": 0.8677159286579103,
+      "evaluated_samples": 3862,
+      "split": null,
+      "source_sha256": "7778cff96cd9554a62c120a6a5ff6f6a14e7f3a92e64c11ef8cc8d94bfb575e4",
+      "source_filename": "record.json",
+      "workbook": {
+        "sheet": "mask-generation",
+        "cell": "I8"
+      }
+    }
+  ]
+}

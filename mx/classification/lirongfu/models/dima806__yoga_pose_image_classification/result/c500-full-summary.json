@@ -1,0 +1,23 @@
+{
+  "model_id": "dima806/yoga_pose_image_classification",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "yoga-pose-classification-dataset",
+      "metric": "ACC",
+      "value": 0.9600997506234414,
+      "evaluated_samples": 1203,
+      "split": null,
+      "source_sha256": "20a463d98d0aa0831c969a80e2a849ea0b14da9d17fb117fc14651b5635db7fc",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K217"
+      }
+    }
+  ]
+}

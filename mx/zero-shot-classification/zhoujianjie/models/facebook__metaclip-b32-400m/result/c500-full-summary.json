@@ -1,0 +1,23 @@
+{
+  "model_id": "facebook/metaclip-b32-400m",
+  "task": "zero-shot-classification",
+  "contributor": "zhoujianjie",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ILSVRC/imagenet-1k validation",
+      "metric": "ACC",
+      "value": 0.65644,
+      "evaluated_samples": 50000,
+      "split": "validation",
+      "source_sha256": "eafcd9a55c38d9f15f9361f2378959413e75fa5a743887b3e896c61912288864",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "zero-shot-image-classification",
+        "cell": "I47"
+      }
+    }
+  ]
+}

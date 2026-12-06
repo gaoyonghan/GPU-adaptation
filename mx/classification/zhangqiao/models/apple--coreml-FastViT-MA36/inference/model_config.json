@@ -1,0 +1,12 @@
+{
+  "model_id": "apple/coreml-FastViT-MA36",
+  "required_weights": [
+    "fastvit_ma36_reparam.pth.tar"
+  ],
+  "dataset_name": "ImageNet2012",
+  "dataset_required": [
+    "val",
+    "meta"
+  ],
+  "task": "classification"
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "cledoux42/GenderNew_v002",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "cledoux_gender",
+      "metric": "ACC",
+      "value": 0.9877734877734877,
+      "evaluated_samples": 1554,
+      "split": null,
+      "source_sha256": "eb4f013d8caf82570044d3796b95680226c1aa6b1e47d43a89c79a51a0e0f51d",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K202"
+      }
+    }
+  ]
+}

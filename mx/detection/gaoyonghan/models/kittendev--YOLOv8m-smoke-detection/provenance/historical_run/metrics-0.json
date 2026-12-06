@@ -1,0 +1,41 @@
+{
+  "metrics": {
+    "AP": 0.8431715227233729,
+    "AP50": 0.9897386536518611,
+    "AP75": 0.9665929285008249,
+    "AP_small": null,
+    "AP_medium": null,
+    "AP_large": 0.8431719485082284,
+    "AR1": 0.8665664044423877,
+    "AR10": 0.870823692734845,
+    "AR100": 0.8708931050439611,
+    "AR_small": null,
+    "AR_medium": null,
+    "AR_large": 0.8708931050439611,
+    "per_class_AP": {
+      "smoke": 0.8431715227233729
+    }
+  },
+  "unit": "fraction_0_to_1",
+  "coverage": {
+    "model_labels": {
+      "0": "smoke"
+    },
+    "mapping": {
+      "0": 0
+    },
+    "covered_labels": [
+      "smoke"
+    ],
+    "missing_labels": [],
+    "covered_count": 1,
+    "total_model_classes": 1,
+    "gt_instances_per_class": {
+      "smoke": 4322
+    }
+  },
+  "evaluation_images": 4322,
+  "annotation_sha256": "56b4a87ad7933a5548e9cd892168303117fa44788d5c6b16233cace4678cdaf2",
+  "protocol_fingerprint": "14e1b947509072512cb7add177fb0267d39a60bd1b07a80d2cb1638f9380e1eb",
+  "reference_check": "not_officially_comparable"
+}

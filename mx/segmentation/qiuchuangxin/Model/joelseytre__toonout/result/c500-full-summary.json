@@ -1,0 +1,25 @@
+{
+  "model_id": "joelseytre/toonout",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "ccr-segmentation-e07-smoke:ejjxlxxa",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ToonOut · validation",
+      "metric": "前景 IoU（全局）",
+      "value": 0.9930359663690471,
+      "evaluated_samples": 123,
+      "split": [
+        "validation"
+      ],
+      "source_sha256": "7e271a735dccf70b4f9cb573121ff1667cdacd4bb8cf823e0f46844ac549da8a",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I127"
+      }
+    }
+  ]
+}

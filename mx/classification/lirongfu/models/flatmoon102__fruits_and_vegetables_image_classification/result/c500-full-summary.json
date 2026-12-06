@@ -1,0 +1,23 @@
+{
+  "model_id": "flatmoon102/fruits_and_vegetables_image_classification",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Fruit/Vegetable Recognition",
+      "metric": "ACC",
+      "value": 0.9743178170144462,
+      "evaluated_samples": 623,
+      "split": null,
+      "source_sha256": "0b0d4d4c39df5d25c6c65e6722bc6c956789e4f44800cce4f455332100462a16",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K213"
+      }
+    }
+  ]
+}

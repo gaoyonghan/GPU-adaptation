@@ -1,0 +1,29 @@
+{
+  "schema": "hengxiang/single-label-dataset/v1",
+  "task": "single_label_classification",
+  "dataset_id": "imagenet1k_validation",
+  "split": "validation",
+  "sample_count": 50000,
+  "class_count": 1000,
+  "asset_root": "../../../../dataset/imagenet-1k",
+  "source": {
+    "repo_id": "ILSVRC/imagenet-1k",
+    "revision": "49e2ee26f3810fb5a7536bbf732a7b07389a47b5",
+    "split": "validation",
+    "rows": 50000,
+    "parquet_shards": 14
+  },
+  "source_annotations_sha256": {
+    "evaluation_audit/imagenet1k_official_spec.py": "3aeb7f0134ee4b55a4a8b2e3aed4d176f76bc892ef1e908bb2fe209e045a43bb",
+    "evaluation_audit/reference_code/big_vision/big_vision/datasets/imagenet/class_names.py": "314a107b4fe15bc163030517d1191d8e6eef4d474fbaf09472323ced989cd46a"
+  },
+  "artifact_sha256": {
+    "classes.json": "852c4017e1a11eb9c8262563c8426fd992110859a045c74ff9ad044e497f3656",
+    "samples.jsonl": "3432d403b8368e3c1418c43f71ed04cdbdcd1b99fef2a5f7183f6c3ec4c95933"
+  },
+  "preprocessing": "model-specific frozen official preprocessing, not applied to stored data",
+  "class_names_role": "name is for display/scoring only; native_name preserves source text; model prompts remain model-specific",
+  "native_empty_class_name_ids": [],
+  "official_acceptance": "not assessed by dataset normalization",
+  "source_asset_content_hashes_recomputed": false
+}

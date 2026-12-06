@@ -1,0 +1,31 @@
+{
+  "model_id": "google/siglip-base-patch16-256-multilingual",
+  "model_revision": "8952a4eafcde3cb7ab46b1dd629b33f8784ca9c6",
+  "public_original_checkpoint": "webli_i18n_b16_256_66117334.npz",
+  "checkpoint_conversion": {
+    "status": "exact_lossless_conversion",
+    "evidence": "evaluation_audit/siglip_multilingual_original_mapping_evidence.json",
+    "tensor_count": 408,
+    "element_count": 370626050,
+    "max_absolute_error": 0.0
+  },
+  "dataset_and_protocol": {
+    "dataset": "XM3600 official, 3600 images, 36 languages",
+    "metric": "text-to-image Recall@1, arithmetic mean across 36 languages",
+    "official_code": "evaluation_audit/reference_code/big_vision/big_vision/evaluators/proj/image_text/image_text_retrieval.py"
+  },
+  "candidate_paper_reference": {
+    "source": "SigLIP ICCV 2023 paper Table 2, 32k batch column",
+    "training_snapshot": "30B-example experiment reported by Table 2",
+    "average_percent": 34.9
+  },
+  "released_checkpoint_diagnostic": {
+    "average_percent": 44.391247,
+    "relative_gap_percent": 27.1955,
+    "result": "results/xm3600_official/google/siglip-base-patch16-256-multilingual/summary.json"
+  },
+  "strict_status": "hard_failure_same_checkpoint_reference_not_proven",
+  "official_metric_accepted": false,
+  "exact_missing_item": "The exact Table 2 30B/32k checkpoint, or official XM3600 reference values explicitly tied to webli_i18n_b16_256_66117334.npz.",
+  "conclusion": "The format/conversion question is solved, but the experiment-snapshot identity is not. The large diagnostic gap is evidence that the published Table 2 value must not be used to accept or reject the released 256px NPZ."
+}

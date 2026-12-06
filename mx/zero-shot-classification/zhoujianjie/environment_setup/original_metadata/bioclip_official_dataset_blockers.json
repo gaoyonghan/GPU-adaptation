@@ -1,0 +1,28 @@
+{
+  "updated_at": "2026-09-01",
+  "rules": "No GPU evaluation and no proxy dataset when checkpoint, official split, protocol, metric reference, or authorized data access is missing.",
+  "blockers": [
+    {
+      "model": "imageomics/bioclip-2@2957b322090f9cb17ae72c71981c7218a28d81e0",
+      "dataset": "NABirds",
+      "official_use": "48,640 images / 555 visual categories used as the BioCLIP 2 test task",
+      "official_page": "https://dl.allaboutbirds.org/nabirds",
+      "status": "blocked_user_terms_and_access",
+      "exact_missing_item": "Cornell's official page requires submission of HubSpot form 477d79aa-9ebb-42ae-9693-4a2839fdf903 and redirects to the NABirds terms-of-use page; no public download URL is exposed before that step.",
+      "required_from_user": "Submit/accept the Cornell form and terms, then provide the resulting official download URL or place the official archive in the workspace.",
+      "forbidden_substitute": "third-party mirror"
+    },
+    {
+      "models": [
+        "imageomics/bioclip@ce901ab3c6a913f9e9ef94ce6d27761069f4f01c",
+        "imageomics/bioclip-2@2957b322090f9cb17ae72c71981c7218a28d81e0"
+      ],
+      "dataset": "imageomics/rare-species@7e984e1f68ab70170e7913286ad1ff1a0e5ac370",
+      "official_use": "the complete 11,983-image repository is used as testing data by BioCLIP/BioCLIP 2",
+      "status": "blocked_split_name_decision",
+      "exact_missing_item": "The official Hugging Face repository mechanically names its only split and parquet files 'train', although the dataset card says the entire dataset is testing data. The user explicitly requested that train-named payloads not be downloaded.",
+      "required_from_user": "Explicitly authorize downloading this test benchmark despite the repository's mechanical split name 'train', or decline it.",
+      "forbidden_substitute": "renamed mirror or proxy benchmark"
+    }
+  ]
+}

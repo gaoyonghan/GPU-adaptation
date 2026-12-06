@@ -1,0 +1,23 @@
+{
+  "model_id": "google/vit-large-patch16-224",
+  "task": "classification",
+  "contributor": "wangxu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "ACC",
+      "value": 0.81982,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "25c593c9fd0045d602bdc1c102da5df19a06e3667146c2c1bb16a547d7b22403",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K195"
+      }
+    }
+  ]
+}

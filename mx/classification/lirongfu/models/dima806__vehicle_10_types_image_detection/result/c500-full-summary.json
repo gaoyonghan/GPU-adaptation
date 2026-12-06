@@ -1,0 +1,23 @@
+{
+  "model_id": "dima806/vehicle_10_types_image_detection",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "vehicle-classification",
+      "metric": "ACC",
+      "value": 0.9175,
+      "evaluated_samples": 400,
+      "split": null,
+      "source_sha256": "f397388ce6d3ba22b558c106e26556359f9220cf3ee41d0655285872748bc51b",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K216"
+      }
+    }
+  ]
+}

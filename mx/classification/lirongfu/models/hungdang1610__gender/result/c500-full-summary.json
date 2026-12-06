@@ -1,0 +1,23 @@
+{
+  "model_id": "hungdang1610/gender",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "UTKFace cropped",
+      "metric": "ACC",
+      "value": 0.9220384745190685,
+      "evaluated_samples": 23704,
+      "split": null,
+      "source_sha256": "7a679de81e98804bf76d3ab8e0a862fa5c149918b8183f8ac2b4e0430783df67",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K229"
+      }
+    }
+  ]
+}

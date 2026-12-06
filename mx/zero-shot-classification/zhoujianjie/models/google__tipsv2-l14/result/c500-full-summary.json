@@ -1,0 +1,23 @@
+{
+  "model_id": "google/tipsv2-l14",
+  "task": "zero-shot-classification",
+  "contributor": "zhoujianjie",
+  "platform": "MetaX C500",
+  "image": "ccr-depth-nyuv2-zeroshot:95ewQ837-tf5-9ymc6JKc",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1k train/validation 20-NN",
+      "metric": "ACC",
+      "value": 0.82524,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "659c5e2955b9315a34d7e90432b42d5254c19a6a01d5097225b5fc79f18f8a1e",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "zero-shot-image-classification",
+        "cell": "I85"
+      }
+    }
+  ]
+}

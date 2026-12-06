@@ -1,0 +1,23 @@
+{
+  "model_id": "google/owlvit-base-patch32",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "LVIS v1",
+      "metric": "AP",
+      "value": 0.050910140961724255,
+      "evaluated_samples": 19809,
+      "split": null,
+      "source_sha256": "464eb865254049d331460d7d7066aa1072eb701855c6fab89e30e91386c54546",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "zeroshot obejct detection",
+        "cell": "K3"
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "model_id": "tencent/DepthCrafter",
+  "task": "depth-estimation",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "ccr-depth-nyuv2-full:95ewQ837",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "NYUv2",
+      "metric": "abs_rel",
+      "value": 0.09495678403053348,
+      "evaluated_samples": 654,
+      "split": null,
+      "source_sha256": "64f33a04b82da5eff47aacad165850d60017eaff7efb9a7731e2597e0d7ebb39",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "Q25"
+      }
+    },
+    {
+      "dataset": "NYUv2",
+      "metric": "delta1",
+      "value": 0.9114524450544819,
+      "evaluated_samples": 654,
+      "split": null,
+      "source_sha256": "64f33a04b82da5eff47aacad165850d60017eaff7efb9a7731e2597e0d7ebb39",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "Q26"
+      }
+    }
+  ]
+}

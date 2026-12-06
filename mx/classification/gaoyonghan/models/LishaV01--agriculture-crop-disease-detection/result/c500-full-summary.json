@@ -1,0 +1,26 @@
+{
+  "model_id": "LishaV01/agriculture-crop-disease-detection",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "15 Crop 45 Disease and Healthy Leaf · 匹配类别子集",
+      "metric": "ACC",
+      "value": 0.18129377832715288,
+      "evaluated_samples": 9708,
+      "split": null,
+      "source_sha256": "3bebb5f25bd2ec78b585055ab2b3f7f4657fdffe20f91ddb073e67f046affc16",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K46"
+      },
+      "scope_note": "原报告或统计表标记为筛选子集或诊断",
+      "scope_relation": "reported_c500_evaluation",
+      "a100_alignment": "unverified"
+    }
+  ]
+}

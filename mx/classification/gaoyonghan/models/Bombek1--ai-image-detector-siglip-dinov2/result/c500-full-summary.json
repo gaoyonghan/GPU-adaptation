@@ -1,0 +1,23 @@
+{
+  "model_id": "Bombek1/ai-image-detector-siglip-dinov2",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261118",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "AIGCDetectionBenchmark test · 152,598 张",
+      "metric": "ACC",
+      "value": 0.8852016409127249,
+      "evaluated_samples": 152598,
+      "split": null,
+      "source_sha256": "67722a5fa222cae3c30d60a80bcc80edfd679d1cbb114f8bc2265935029960a6",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K122"
+      }
+    }
+  ]
+}

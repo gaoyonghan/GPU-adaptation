@@ -1,0 +1,66 @@
+{
+  "fidelity": "official_protocol_adapter",
+  "metric_implementation": "lvis-api LVISEval",
+  "metrics": {
+    "AP": 0.18354716597297038,
+    "AP50": 0.2875344842013346,
+    "AP75": 0.19264951809943773,
+    "APc": 0.1755213182367042,
+    "APf": 0.2007954916145654,
+    "APl": 0.4267774072231147,
+    "APm": 0.25536474824925126,
+    "APr": 0.16468262266929823,
+    "APs": 0.0859620828829966,
+    "AR@300": 0.2955079904374279,
+    "ARl@300": 0.6369626612716985,
+    "ARm@300": 0.3771443606734031,
+    "ARs@300": 0.11152075776771253
+  },
+  "model_key": "owlvit-base-patch32",
+  "official_reference_comparison": {
+    "alternative_reference_comparisons": [
+      {
+        "classification": "does_not_match_reference",
+        "delta_points": {
+          "AP": -2.5452834027029603,
+          "APr": -0.43173773307017527
+        },
+        "reference": {
+          "id": "clip_b32_config_docstring",
+          "metrics_percent": {
+            "AP": 20.9,
+            "APr": 16.9
+          },
+          "source": "https://github.com/google-research/scenic/blob/08ee9dc4288a1a103df053915fd92e755a6b05da/scenic/projects/owl_vit/configs/clip_b32.py"
+        }
+      }
+    ],
+    "classification": "matches_reference",
+    "delta_points": {
+      "AP": -0.9452834027029624,
+      "APr": -0.43173773307017527
+    },
+    "reference": {
+      "alternative_references": [
+        {
+          "id": "clip_b32_config_docstring",
+          "metrics_percent": {
+            "AP": 20.9,
+            "APr": 16.9
+          },
+          "source": "https://github.com/google-research/scenic/blob/08ee9dc4288a1a103df053915fd92e755a6b05da/scenic/projects/owl_vit/configs/clip_b32.py"
+        }
+      ],
+      "mapping_basis": "Scenic README 的 CLIP B/32 公共 checkpoint 行",
+      "metrics_percent": {
+        "AP": 19.3,
+        "APr": 16.9
+      },
+      "note": "同一固定版本 config 注释写 AP 20.9；两组官方值并列保留。",
+      "scope": "OWL-ViT CLIP B/32 public checkpoint table",
+      "source": "https://github.com/google-research/scenic/blob/08ee9dc4288a1a103df053915fd92e755a6b05da/scenic/projects/owl_vit/README.md"
+    },
+    "tolerance_absolute_points": 1.0
+  },
+  "protocol_fingerprint": "969e103ef3dc43947554a0f86d656b384fb502e9b09c65b8783783d5e33c3418"
+}

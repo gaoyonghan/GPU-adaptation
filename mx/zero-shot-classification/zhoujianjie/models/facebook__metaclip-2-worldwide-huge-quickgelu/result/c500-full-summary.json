@@ -1,0 +1,23 @@
+{
+  "model_id": "facebook/metaclip-2-worldwide-huge-quickgelu",
+  "task": "zero-shot-classification",
+  "contributor": "zhoujianjie",
+  "platform": "MetaX C500",
+  "image": "ccr-depth-nyuv2-zeroshot:95ewQ837-tf5-9ymc6JKc",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K validation",
+      "metric": "Top-1 ACC",
+      "value": 0.8131,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "0425e2441b3ffb83f0bef44dc1624d16e71b3de448ac1bb62b717d68da19998e",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "zero-shot-image-classification",
+        "cell": "I91"
+      }
+    }
+  ]
+}

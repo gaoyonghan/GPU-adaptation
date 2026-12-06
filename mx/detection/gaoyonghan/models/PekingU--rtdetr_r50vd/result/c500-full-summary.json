@@ -1,0 +1,23 @@
+{
+  "model_id": "PekingU/rtdetr_r50vd",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "COCO 2017 Detection",
+      "metric": "AP",
+      "value": 0.5306280489685401,
+      "evaluated_samples": 5000,
+      "split": null,
+      "source_sha256": "616b7cf6617db9c3477f65374f26dbd16eb9ead19e4aac161332d22da4f7f1d4",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K44"
+      }
+    }
+  ]
+}

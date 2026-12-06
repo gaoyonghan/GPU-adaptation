@@ -1,0 +1,23 @@
+{
+  "model_id": "timm/eva02_base_patch14_448.mim_in22k_ft_in22k_in1k",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K val · 50,000 张",
+      "metric": "ACC",
+      "value": 0.88688,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "2b01a86fad83d5daf48fcba1a148baf22168280a9a864cfdd328cfcc624dc8e3",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K86"
+      }
+    }
+  ]
+}

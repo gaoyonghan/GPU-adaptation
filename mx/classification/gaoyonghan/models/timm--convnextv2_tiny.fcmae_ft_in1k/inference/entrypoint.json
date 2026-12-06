@@ -1,0 +1,14 @@
+{
+  "sequence": 302,
+  "model_id": "timm/convnextv2_tiny.fcmae_ft_in1k",
+  "task": "classification",
+  "timm_name": "convnextv2_tiny.fcmae_ft_in1k",
+  "num_classes": 1000,
+  "weights": "weights",
+  "dataset_root": "dataset/imagenet1k_val",
+  "batch_size": 64,
+  "device": "cuda:0",
+  "platform": "metax",
+  "environment": "e07",
+  "state": "runnable"
+}

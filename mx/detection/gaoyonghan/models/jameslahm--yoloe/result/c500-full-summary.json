@@ -1,0 +1,23 @@
+{
+  "model_id": "jameslahm/yoloe",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e29",
+  "measurements": [
+    {
+      "dataset": "LVIS v1 minival",
+      "metric": "AP",
+      "value": 0.060973471288506796,
+      "evaluated_samples": 4809,
+      "split": null,
+      "source_sha256": "53f1d481e537bbd2137a07e201176d15784819bac1eed9345eb08526e66f1d95",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K29"
+      }
+    }
+  ]
+}

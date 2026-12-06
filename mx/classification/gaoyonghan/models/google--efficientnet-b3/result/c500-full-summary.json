@@ -1,0 +1,23 @@
+{
+  "model_id": "google/efficientnet-b3",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "ACC",
+      "value": 0.80436,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "b075d97367dc1249c79c39d574b75ed56b2815e29c536227f49802465fe43b15",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K19"
+      }
+    }
+  ]
+}

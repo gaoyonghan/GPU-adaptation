@@ -1,0 +1,23 @@
+{
+  "model_id": "Xenova/quickdraw-mobilevit-small",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "quickdraw-small test · 250,000 张",
+      "metric": "ACC",
+      "value": 0.74674,
+      "evaluated_samples": 250000,
+      "split": null,
+      "source_sha256": "b9ff40a8b64ca20e62591c3e447b3e30a3694a316cb9716c5da5b88dd54bd127",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K88"
+      }
+    }
+  ]
+}

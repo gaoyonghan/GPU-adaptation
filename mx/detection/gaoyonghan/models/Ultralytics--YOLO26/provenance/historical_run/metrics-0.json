@@ -1,0 +1,43 @@
+{
+  "metrics": {
+    "AP": 0.4004675820417444,
+    "AP50": 0.5558882225274488,
+    "AP75": 0.4350999828115625,
+    "AP_small": 0.19681277295998637,
+    "AP_medium": 0.4408274791785993,
+    "AP_large": 0.5801574279005873,
+    "AR1": 0.3274644140719672,
+    "AR10": 0.5494924910559159,
+    "AR100": 0.6126520783685139,
+    "AR_small": 0.39850823384306466,
+    "AR_medium": 0.6703996960394986,
+    "AR_large": 0.7985523325452687
+  },
+  "metrics_percent": {
+    "AP": 40.04675820417444,
+    "AP50": 55.58882225274488,
+    "AP75": 43.50999828115625,
+    "AP_small": 19.681277295998637,
+    "AP_medium": 44.08274791785993,
+    "AP_large": 58.01574279005873,
+    "AR1": 32.74644140719672,
+    "AR10": 54.94924910559159,
+    "AR100": 61.26520783685139,
+    "AR_small": 39.850823384306466,
+    "AR_medium": 67.03996960394986,
+    "AR_large": 79.85523325452687
+  },
+  "official_reference": {
+    "metric": "AP",
+    "value_percent": 40.9,
+    "note": "standard AP; e2e row is 40.1"
+  },
+  "reference_check": {
+    "classification": "matches_reference",
+    "metric": "AP",
+    "actual_percent": 40.04675820417444,
+    "reference_percent": 40.9,
+    "difference_percent_points": -0.8532417958255607,
+    "tolerance_percent_points": 1.0
+  }
+}

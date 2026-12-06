@@ -1,0 +1,23 @@
+{
+  "model_id": "Xenova/detr-resnet-50",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e31",
+  "measurements": [
+    {
+      "dataset": "COCO 2017 Detection",
+      "metric": "AP",
+      "value": 0.42080540388196114,
+      "evaluated_samples": 5000,
+      "split": null,
+      "source_sha256": "62f233eacb8519e6891b8b5626f5f8cc9adc79f82e645f5edb9bd9c23c168ffc",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K66"
+      }
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "model_key": "m61-yolov8m-protective-equipment-detection",
+  "model_id": "keremberke/yolov8m-protective-equipment-detection",
+  "sequence": 61,
+  "state": "complete",
+  "protocol_fingerprint": "3a7bcd1d0c2495be3adad3910031ebe21fd658b44d3bf70e6ec370ac0aec4020",
+  "run_fingerprint": "9897da1f2bf46af790cd28d2cc108c5a67a83bc39738483edfa1fa475cfb653b",
+  "manifest_snapshot": {
+    "sequence": 61,
+    "model_id": "keremberke/yolov8m-protective-equipment-detection",
+    "model_key": "m61-yolov8m-protective-equipment-detection",
+    "task_type": "object-detection",
+    "model": {
+      "local_path": "/data2/gaoyonghan/gpu/model/keremberke/yolov8m-protective-equipment-detection",
+      "weight_file": "best.pt",
+      "weight_size_bytes": 51998624,
+      "weight_sha256": null,
+      "hf_revision": null,
+      "native_weight_relation": "official/model-card local checkpoint"
+    },
+    "official_sources": {
+      "model_card": "https://huggingface.co/keremberke/yolov8m-protective-equipment-detection",
+      "repository": null,
+      "fixed_revision": null,
+      "paper": null,
+      "runtime_entrypoint": "ultralytics_detection"
+    },
+    "dataset": {
+      "id": "ppe_v7_valid",
+      "name": "Personal Protective Equipment v7",
+      "relation": "original_exact",
+      "version": "ppe_v7_valid: validation（data/valid.zip）",
+      "split": "validation",
+      "expected_images": null,
+      "expected_categories": null,
+      "annotation_sha256": null,
+      "annotation_hash_note": "computed from the resolved/converted annotation and written to status.json at runtime",
+      "spreadsheet_status": "是",
+      "spreadsheet_reason": "9"
+    },
+    "protocol": {
+      "runner": "ultralytics_detection",
+      "label_mapping": "model label names matched to dataset category names",
+      "input_size": 640,
+      "resize_crop_pad_normalize": "Ultralytics letterbox and checkpoint defaults",
+      "dtype": "float32 by default; override is recorded",
+      "batch_size": 1,
+      "score_threshold": 0.001,
+      "nms_iou": 0.7,
+      "max_detections": 300,
+      "box_format": "model-native output restored to original pixels, exported as COCO xywh",
+      "evaluator": "pycocotools COCOeval bbox",
+      "metric": "bbox AP@[0.50:0.95] unless official task-specific evaluator is stated",
+      "official_reference": null,
+      "comparison_tolerance_percent": null
+    },
+    "fidelity": "official_protocol_adapter",
+    "case_type": "normal",
+    "special_tags": [],
+    "known_differences": [
+      "采用作者指定HF数据完整valid.zip；保持该PPE版本类别，不与其他安全装备数据合并。",
+      "P1｜作者/论文使用的官方数据与划分已确认：Personal Protective Equipment v7；当前已下载，可按原协议评测。划分：ppe_v7_valid: validation（data/valid.zip）。依据：https://huggingface.co/datasets/keremberke/protective-equipment-detection"
+    ],
+    "official_audit_note": "P1｜作者/论文使用的官方数据与划分已确认：Personal Protective Equipment v7；当前已下载，可按原协议评测。划分：ppe_v7_valid: validation（data/valid.zip）。依据：https://huggingface.co/datasets/keremberke/protective-equipment-detection",
+    "execution_state": "ready",
+    "next_action": "先运行10张冒烟；通过后以同一协议指纹全量断点续跑。",
+    "protocol_fingerprint": "3a7bcd1d0c2495be3adad3910031ebe21fd658b44d3bf70e6ec370ac0aec4020",
+    "green_dataset_confirmed": true,
+    "environment": "yolo"
+  },
+  "runtime_versions": {
+    "python": "3.11.16",
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121",
+    "transformers": null,
+    "huggingface-hub": null,
+    "ultralytics": "8.4.0",
+    "yolov5": null,
+    "pycocotools": "2.0.8",
+    "Pillow": "11.1.0",
+    "numpy": "1.26.4",
+    "scipy": "1.12.0",
+    "pyarrow": "19.0.1",
+    "onnxruntime-gpu": "1.20.2",
+    "tensorflow": null,
+    "rfdetr": null,
+    "vis4d": null,
+    "lvis": null
+  },
+  "official_source_revision": null,
+  "environment_profile": "yolo",
+  "official_source_packages": null,
+  "device": "cuda:0",
+  "dtype": "float32",
+  "batch_size": 1,
+  "max_images": 0,
+  "started_at_unix": 1788627281.8767798,
+  "completed_images": 3570,
+  "total_images": 3570,
+  "class_mapping": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 6,
+    "7": 7,
+    "8": 8,
+    "9": 9
+  },
+  "dataset_snapshot": {
+    "images": 3570,
+    "annotations": 7677,
+    "categories": 10,
+    "annotation_sha256": "54da5f24d9577a8c391622d269160eb7108b5c4eac9f33deeeb8cbe8dcfca31b"
+  },
+  "metrics": {
+    "metrics": {
+      "AP": 0.12549745236488424,
+      "AP50": 0.2668321090931216,
+      "AP75": 0.09544239899640351,
+      "AP_small": 0.05437293729372936,
+      "AP_medium": 0.12668899303230882,
+      "AP_large": 0.11244598712441796,
+      "AR1": 0.10763081187373925,
+      "AR10": 0.1789267280430369,
+      "AR100": 0.1807984732509447,
+      "AR_small": 0.0625,
+      "AR_medium": 0.17318980741756154,
+      "AR_large": 0.18566337928062346
+    },
+    "metrics_percent": {
+      "AP": 12.549745236488425,
+      "AP50": 26.68321090931216,
+      "AP75": 9.54423989964035,
+      "AP_small": 5.437293729372937,
+      "AP_medium": 12.668899303230882,
+      "AP_large": 11.244598712441796,
+      "AR1": 10.763081187373926,
+      "AR10": 17.89267280430369,
+      "AR100": 18.07984732509447,
+      "AR_small": 6.25,
+      "AR_medium": 17.318980741756153,
+      "AR_large": 18.566337928062346
+    },
+    "official_reference": null,
+    "reference_check": {
+      "classification": "manual_reference_required"
+    }
+  },
+  "elapsed_seconds": 179.63503742218018
+}

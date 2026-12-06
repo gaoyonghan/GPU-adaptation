@@ -1,0 +1,23 @@
+{
+  "model_id": "OpenIXCLab/SeC-4B",
+  "task": "mask-generation",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-mask",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "SeCVOS",
+      "metric": "mIoU",
+      "value": 0.6979876767365091,
+      "evaluated_samples": 31514,
+      "split": null,
+      "source_sha256": "05eeeacb0dae71a73fc023b8fc52c45f03cd4178c6ed2db4114b0829ee8c1efd",
+      "source_filename": "record.json",
+      "workbook": {
+        "sheet": "mask-generation",
+        "cell": "I20"
+      }
+    }
+  ]
+}

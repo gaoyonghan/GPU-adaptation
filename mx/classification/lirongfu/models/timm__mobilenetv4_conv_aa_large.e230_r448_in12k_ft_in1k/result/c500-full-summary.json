@@ -1,0 +1,23 @@
+{
+  "model_id": "timm/mobilenetv4_conv_aa_large.e230_r448_in12k_ft_in1k",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "ACC",
+      "value": 0.8498,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "6b8f580a784ebdddbd2c2125aeb115e9c8677f2f35fe92ee9553dcd393c5454b",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K231"
+      }
+    }
+  ]
+}

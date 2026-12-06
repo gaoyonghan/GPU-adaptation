@@ -1,0 +1,88 @@
+{
+  "sequence": 39,
+  "model": "PaddlePaddle/PP-DocLayoutV3_safetensors",
+  "images": 1651,
+  "source_repository": "https://github.com/opendatalab/OmniDocBench",
+  "source_revision": "85f760aa60e5f9f087e3f582109f55277937a565",
+  "source_files_sha256": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "configs/layout_detection.yaml": "3d95f07eecdf1f84a1fa3d4b40c11e0c083532b8b33d25489769fdf33d996579",
+    "dataset/detection_dataset.py": "8086867def28aa06d6125682614fa3426e088acdf3a6b7764545e1af66b02f46",
+    "task/detection_eval.py": "f9d9d9b91e25d80d8cacedbaf83613811af07ed8fa7ad7e924041de0b7a81e72",
+    "registry/__init__.py": "d4bfc74e66fbb0b7aa822c28f2abef88bfddafc98686de3ad26e9ffcbdd46d6b",
+    "registry/registry.py": "27eab97e0c3719af1c4990408301efb3dccec65a68341e2d67576effdc742345",
+    "utils/ocr_utils.py": "c3b17012008a7dee5e17d7b75ac9ba5b273c41943958e3fdb7d82e5334e79f2d"
+  },
+  "software": {
+    "mmeval": "0.2.1",
+    "pycocotools": "2.0.7",
+    "numpy": "1.24.4",
+    "PyYAML": "6.0.2"
+  },
+  "dataset_sha256": "a45cd84b04ad8b793e775089640e6b681209abea33ead54c1828ddca35fae496",
+  "classes": [
+    "title",
+    "text",
+    "abandon",
+    "figure",
+    "table",
+    "isolate_formula",
+    "formula_caption"
+  ],
+  "native_prediction_mapping": {
+    "doc_title": "title",
+    "paragraph_title": "title",
+    "text": "text",
+    "abstract": "text",
+    "aside_text": "text",
+    "content": "text",
+    "vertical_text": "text",
+    "header": "abandon",
+    "footer": "abandon",
+    "number": "abandon",
+    "footnote": "abandon",
+    "header_image": "abandon",
+    "footer_image": "abandon",
+    "image": "figure",
+    "chart": "figure",
+    "table": "table",
+    "display_formula": "isolate_formula",
+    "formula_number": "formula_caption"
+  },
+  "matched_model38_baseline": "/home/ubuntu/gaoyonghan/gpu/results/m38_omni_official_v1/full/run_20260914_232048_399395",
+  "input_result_directory": "/home/ubuntu/gaoyonghan/gpu/results/m39_omni_native_v1",
+  "input_predictions_sha256": "091e8a10b3677e2ef37328c70ceb2a44902e7cb8fe9cfe68f59dd57ee759a8ee",
+  "input_protocol_sha256": "66e9450c5a4a08ab87b103970af771708f364db21b408412485458c2eafd2bfb",
+  "converted_predictions_sha256": "46b5bd208dd728532bfe499cca93babd9672973c90c36942f40903b95175f73a",
+  "scoring_config_sha256": "1c4fd549a133605f040ad77baf9350017bcbe33c1db49c6717007b43f7174b10",
+  "known_upstream_behavior": [
+    "Official sample config misspells refernece; actual reference GT is excluded. Keep upstream config unchanged and exclude native reference/reference_content as well.",
+    "abandon is a scored class including headers/footers/page numbers/footnotes, NOT a global ignore region as in previous project scorer.",
+    "Upstream loader ignores item.ignore and excludes unmapped masks; it does NOT create project crowd regions. Behavior preserved, not silently patched.",
+    "Upstream poly2bbox uses selected polygon corners, not project min/max; preserved.",
+    "No inline formula or reading-order score in this layout-only configuration.",
+    "Omni default figure GT also includes code_txt; no reliable native code label, so those samples may be missed. Native image/chart are mapped to figure; algorithm/seal are not guessed into figure.",
+    "Figure captions/table captions/table footnotes excluded: native outputs cannot reliably separate these three official categories."
+  ],
+  "code_path": "Unmodified DetectionDataset -> unmodified DetectionEval -> its original MMEval COCODetection. Project bootstrap imports only detection modules; no pdf_validation.py global OCR/formula imports.",
+  "adjustments": "Change input paths, select 7 official categories, configure native prediction mapping, use official detection_dataset instead of simple-format loader. No GT mapping or scorer code edits.",
+  "label_resolution": "Native numeric IDs -> official inference.yml names; config.json aliases are preserved separately, not used to collapse formula classes.",
+  "geometry": "Native returned bbox -> rectangular poly, no clipping or merging. Original predicted polygons are saved but not scored in this run.",
+  "inference_unchanged": {
+    "threshold": 0.001,
+    "batch_size": 1,
+    "use_fast": true,
+    "device": "cuda:0",
+    "dtype": "float32",
+    "tf32": false
+  },
+  "inherited_inference_patch": "Existing empty/degenerate polygon-mask rectangle fallback is retained and source-hashed. It does not change returned bbox/score/label tensors. This run scores bbox only, not polygon quality.",
+  "official_comparable": false,
+  "gpu_inference_executed": false,
+  "scope": "Omni official detection implementation and identical 7-category/GT config as model 38. Not a segmentation/reading-order or end-to-end paper reproduction.",
+  "project_source_sha256": {
+    "/home/ubuntu/文档/ChatGPT/gpu/remaining_detection_eval/score_m39_omni_official.py": "c738ee6c8347ffd3988888e3f6ae592b8f61d722b7263f1e8c5c4998e1b6d287",
+    "/home/ubuntu/文档/ChatGPT/gpu/remaining_detection_eval/run_m39_omni.sh": "58c16993d0e2ea820d5538c71566c300e8927939dccc2e10623c5b841d7aa83b",
+    "/home/ubuntu/文档/ChatGPT/gpu/remaining_detection_eval/score_m38_omni_official.py": "7f9869339812e703cd8c237100fcfe8785047478877bef0c7cc474f3e0ce265b"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "model_id": "gatecitypreservation/architectural_styles",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Architectural Styles · 3 个候选类别",
+      "metric": "ACC",
+      "value": 0.7608510638297873,
+      "evaluated_samples": 1175,
+      "split": null,
+      "source_sha256": "2aac624a50c81f09d8863f21faefe9e0ea9114d1bd2cfe84fca3237dcde9514c",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K50"
+      },
+      "scope_note": "原报告标明子集、代理样本或诊断用途",
+      "scope_relation": "reported_c500_evaluation",
+      "a100_alignment": "unverified"
+    }
+  ]
+}

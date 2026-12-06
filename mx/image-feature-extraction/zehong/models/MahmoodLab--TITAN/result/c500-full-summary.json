@@ -1,0 +1,114 @@
+{
+  "model_id": "MahmoodLab/TITAN",
+  "task": "image-feature-extraction",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "余弦相似度",
+      "value": 0.9999996539330391,
+      "evaluated_samples": 1000,
+      "split": null,
+      "source_sha256": "24fab13b93d2c95c0c2ba3f13efac9f0c378323f2150cdcd667bcc202ede2424",
+      "source_filename": "comparison_summary.json",
+      "workbook": {
+        "sheet": "feature extraction",
+        "cell": "I61"
+      }
+    }
+  ],
+  "evaluation_scope": {
+    "protocol": "complete_a100_input_manifest",
+    "baseline_directory": "image-feature-extraction/zehong/models/MahmoodLab--TITAN/result/comparison_001/a100",
+    "baseline_manifest_sha256": "0bb6256649fa206dcb5608112f025b21c62a8d8c515fe9b627968a5bceb41db5",
+    "matched_images": 1000,
+    "invalid_images": 0,
+    "comparison_mode": "whole_system",
+    "implementation_comparison": {
+      "matches": true,
+      "different_fields": [],
+      "baseline": {
+        "source": "huggingface",
+        "id": "MahmoodLab/TITAN",
+        "revision": "local-content-v1",
+        "checkpoint_files": {
+          "conch_tokenizer.py": "c5b6fea53a338e08d0994eb73f70cda28c1382776f3d1479ff4702ce3569b2bd",
+          "conch_v1_5.py": "a195b9a985e54cfbedd875952518b3caeb96831420e2bcfa117c9cb6700930dd",
+          "config.json": "2a8f8a4f325d471ee1ba0f719a4832ddbfe5b14fd5987c86ebb9f6cab5d064a6",
+          "configuration_titan.py": "6a9140b9ba5bbd2a7ee558666bd1bdf9179710f5185d4eabadce0428e01f6f70",
+          "location.json": "8f735755d68b87ff60b4d7ed401ff225e0ca0aedb849ec3afd876337930192a8",
+          "model.safetensors": "4e92128317dca5c9e47d8173467105c21e4095f88d3bde9077e7f1e784b195fe",
+          "modeling_titan.py": "6434f78bca94f6c17223ef323aa1ac733f4c36a7473e8c7eed7d9e0348327c62",
+          "special_tokens_map.json": "0085bc156594799b15ed6a988131086190468d3d966a9e2f978cc1217176743a",
+          "text_transformer.py": "8f44027925799cb1289d7ef0c8adaf60555d841e22292f2e8003149f2141d90a",
+          "tokenizer.json": "d5005e3ff6e9fb47e1fc2ec594a4549c571ab7c080c29a1809dd228c60d1eb64",
+          "tokenizer_config.json": "ed79658c85a6ffb63070ca81df16c80eb826b7b5c56a57387bbb368b6b46dd14",
+          "vision_transformer.py": "6d5479b832f5bc70f028a74e4e813e8f28abf017604429201a1b728168330895"
+        }
+      },
+      "candidate": {
+        "source": "huggingface",
+        "id": "MahmoodLab/TITAN",
+        "revision": "local-content-v1",
+        "checkpoint_files": {
+          "conch_tokenizer.py": "c5b6fea53a338e08d0994eb73f70cda28c1382776f3d1479ff4702ce3569b2bd",
+          "conch_v1_5.py": "a195b9a985e54cfbedd875952518b3caeb96831420e2bcfa117c9cb6700930dd",
+          "config.json": "2a8f8a4f325d471ee1ba0f719a4832ddbfe5b14fd5987c86ebb9f6cab5d064a6",
+          "configuration_titan.py": "6a9140b9ba5bbd2a7ee558666bd1bdf9179710f5185d4eabadce0428e01f6f70",
+          "location.json": "8f735755d68b87ff60b4d7ed401ff225e0ca0aedb849ec3afd876337930192a8",
+          "model.safetensors": "4e92128317dca5c9e47d8173467105c21e4095f88d3bde9077e7f1e784b195fe",
+          "modeling_titan.py": "6434f78bca94f6c17223ef323aa1ac733f4c36a7473e8c7eed7d9e0348327c62",
+          "special_tokens_map.json": "0085bc156594799b15ed6a988131086190468d3d966a9e2f978cc1217176743a",
+          "text_transformer.py": "8f44027925799cb1289d7ef0c8adaf60555d841e22292f2e8003149f2141d90a",
+          "tokenizer.json": "d5005e3ff6e9fb47e1fc2ec594a4549c571ab7c080c29a1809dd228c60d1eb64",
+          "tokenizer_config.json": "ed79658c85a6ffb63070ca81df16c80eb826b7b5c56a57387bbb368b6b46dd14",
+          "vision_transformer.py": "6d5479b832f5bc70f028a74e4e813e8f28abf017604429201a1b728168330895"
+        }
+      },
+      "strict": false
+    },
+    "numerical_comparison": {
+      "matches": false,
+      "baseline": {
+        "precision": "none",
+        "parameter_dtypes": [
+          "torch.float32"
+        ],
+        "seed": 0,
+        "math": {
+          "matmul_reduced_precision": false,
+          "conv_reduced_precision": true
+        }
+      },
+      "candidate": {
+        "precision": "none",
+        "parameter_dtypes": [
+          "torch.float32"
+        ],
+        "seed": 0,
+        "math": {
+          "matmul_reduced_precision": true,
+          "conv_reduced_precision": true
+        }
+      },
+      "differences_explicitly_allowed": false,
+      "policy": "record differences; whole-system comparison allows different execution policies"
+    },
+    "input_comparison": {
+      "preprocessing_matches": true,
+      "processor_files_match": true,
+      "matched_tensor_images": 1000,
+      "different_tensor_images": 0,
+      "difference_counts": {
+        "input_tensor_sha256": 0,
+        "input_shapes": 0,
+        "input_dtypes": 0
+      },
+      "hash_policy": "processor and input tensor hashes are diagnostic only",
+      "interpretation": "Output differences may include preprocessing numerical differences"
+    }
+  }
+}

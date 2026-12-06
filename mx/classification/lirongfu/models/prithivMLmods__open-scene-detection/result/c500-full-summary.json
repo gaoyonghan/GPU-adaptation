@@ -1,0 +1,23 @@
+{
+  "model_id": "prithivMLmods/open-scene-detection",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "OpenScene-Classification",
+      "metric": "ACC",
+      "value": 0.9727745487916795,
+      "evaluated_samples": 16345,
+      "split": null,
+      "source_sha256": "28744a930c26640f670b5b028f2c3ca6b790c369a29d3354f4a43d0eb4ce9e24",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K249"
+      }
+    }
+  ]
+}

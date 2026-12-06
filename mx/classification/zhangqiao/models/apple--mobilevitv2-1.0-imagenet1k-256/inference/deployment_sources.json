@@ -1,0 +1,19 @@
+{
+  "model_id": "apple/mobilevitv2-1.0-imagenet1k-256",
+  "weight_hashes": {
+    "config.json": "025dd04b3d71de340d01f2909731745f1af30023b5220167e2408e2aa8be5620",
+    "preprocessor_config.json": "0f1bb7db9c49c956067122e0f0f19e9a07e14b90d33d6b77f91a0d05fefa5bcf",
+    "pytorch_model.bin": "895b830a71a8cce260b2f45d2691d1bd075e843b9d5182f778b5c07d23ae2933"
+  },
+  "reference_model": "microsoft_swinv2-tiny-patch4-window8-256",
+  "reference_inference_sha256": "e88c6e0f8c9fbadf3b729f8096b58a734006b881cc5535800ec9aea536aac299",
+  "scorer_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5",
+  "imagenet_class_order_verified": true,
+  "expected_config": {
+    "model_type": "mobilevitv2",
+    "width_multiplier": 1.0,
+    "num_channels": 3,
+    "patch_size": 2,
+    "output_stride": 32
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "model_id": "Sumsub/Sumsub-ffs-synthetic-1.0_mj_200",
+  "dataset": "COCO2017/val2017.zip",
+  "required_weights": [
+    "config.json",
+    "midjourney200M.pt",
+    "pipeline.py",
+    "midjourney200M.py"
+  ],
+  "sources": [
+    "sum_adapted.ipynb"
+  ],
+  "native": "inference/native.py",
+  "phases": [
+    "preflight",
+    "smoke",
+    "full"
+  ],
+  "reference_samples": 5000
+}

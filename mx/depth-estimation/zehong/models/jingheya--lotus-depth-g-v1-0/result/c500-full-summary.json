@@ -1,0 +1,36 @@
+{
+  "model_id": "jingheya/lotus-depth-g-v1-0",
+  "task": "depth-estimation",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "ccr-depth-nyuv2-full:95ewQ837",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "NYUv2",
+      "metric": "abs_rel",
+      "value": 0.05430584071135646,
+      "evaluated_samples": 654,
+      "split": null,
+      "source_sha256": "b7987f0a1e6bb430cf88c5cbd08fdbb579fa5206d8cce38bba3ef70a95602e05",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "Q49"
+      }
+    },
+    {
+      "dataset": "NYUv2",
+      "metric": "delta1",
+      "value": 0.9656672065021786,
+      "evaluated_samples": 654,
+      "split": null,
+      "source_sha256": "b7987f0a1e6bb430cf88c5cbd08fdbb579fa5206d8cce38bba3ef70a95602e05",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "Q50"
+      }
+    }
+  ]
+}

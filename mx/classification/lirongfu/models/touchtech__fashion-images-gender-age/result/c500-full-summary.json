@@ -1,0 +1,23 @@
+{
+  "model_id": "touchtech/fashion-images-gender-age",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "UTKFace cropped",
+      "metric": "ACC",
+      "value": 0.7141410732365845,
+      "evaluated_samples": 23704,
+      "split": null,
+      "source_sha256": "6e67ffb7fcf4b58cd64a745939fda6301adabbb00ae9a92689d40b226a8dc788",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K209"
+      }
+    }
+  ]
+}

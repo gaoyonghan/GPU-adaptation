@@ -1,0 +1,120 @@
+{
+  "model_id": "bytedance-research/LVFace",
+  "task": "image-feature-extraction",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "ccr-depth-nyuv2-zeroshot:95ewQ837-tf5-9ymc6JKc",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "IJB-B",
+      "metric": "余弦相似度",
+      "value": 0.9999975765645717,
+      "evaluated_samples": 1000,
+      "split": null,
+      "source_sha256": "fe0fe8885cb8e32a7ab3f09a259be09d89b3c14c5faffc400ba028848d4d37c7",
+      "source_filename": "comparison_summary.json",
+      "workbook": {
+        "sheet": "feature extraction",
+        "cell": "I26"
+      }
+    }
+  ],
+  "evaluation_scope": {
+    "protocol": "complete_a100_input_manifest",
+    "baseline_directory": "image-feature-extraction/zehong/models/bytedance-research--LVFace/result/comparison_001/a100",
+    "baseline_manifest_sha256": "cc77dc8dc8cf62fdfb471995234580030d4e1b99a76eaee83cd80387d7835a12",
+    "matched_images": 1000,
+    "invalid_images": 0,
+    "comparison_mode": "whole_system",
+    "implementation_comparison": {
+      "matches": true,
+      "different_fields": [],
+      "baseline": {
+        "source": "huggingface_weights+github_code",
+        "id": "bytedance-research/LVFace",
+        "revision": "weights",
+        "variant": "LVFace-B_Glint360K",
+        "network": "vit_b_dp005_mask_005",
+        "checkpoint_files": {
+          "LVFace-B_Glint360K.pt": "143ded01bf5794aafff91fcd1e3f3408bfbf6b890fc8482274f1c97a82fa7542"
+        },
+        "github_repository": "https://github.com/bytedance/LVFace",
+        "github_revision": "vendored-source",
+        "code_fingerprints": {
+          "backbones/__init__.py": "0b44deb3ec1a4db1f77434e6f48d6f0d3d73791e812cbfe4b989a3de2e42237f",
+          "backbones/vit.py": "d88d11589499a3fbafdbba34745342e71bd3dd47a78f0e1c366c77f697a55692"
+        },
+        "numerical_policy": {
+          "outer_autocast": false,
+          "model_internal_autocast": "official local CUDA AMP",
+          "parameters": "default FP32",
+          "output_postprocessing": "none"
+        }
+      },
+      "candidate": {
+        "source": "huggingface_weights+github_code",
+        "id": "bytedance-research/LVFace",
+        "revision": "weights",
+        "variant": "LVFace-B_Glint360K",
+        "network": "vit_b_dp005_mask_005",
+        "checkpoint_files": {
+          "LVFace-B_Glint360K.pt": "143ded01bf5794aafff91fcd1e3f3408bfbf6b890fc8482274f1c97a82fa7542"
+        },
+        "github_repository": "https://github.com/bytedance/LVFace",
+        "github_revision": "vendored-source",
+        "code_fingerprints": {
+          "backbones/__init__.py": "0b44deb3ec1a4db1f77434e6f48d6f0d3d73791e812cbfe4b989a3de2e42237f",
+          "backbones/vit.py": "d88d11589499a3fbafdbba34745342e71bd3dd47a78f0e1c366c77f697a55692"
+        },
+        "numerical_policy": {
+          "outer_autocast": false,
+          "model_internal_autocast": "official local CUDA AMP",
+          "parameters": "default FP32",
+          "output_postprocessing": "none"
+        }
+      },
+      "strict": false
+    },
+    "numerical_comparison": {
+      "matches": false,
+      "baseline": {
+        "precision": "none",
+        "parameter_dtypes": [
+          "torch.float32"
+        ],
+        "seed": 0,
+        "math": {
+          "matmul_reduced_precision": false,
+          "conv_reduced_precision": true
+        }
+      },
+      "candidate": {
+        "precision": "none",
+        "parameter_dtypes": [
+          "torch.float32"
+        ],
+        "seed": 0,
+        "math": {
+          "matmul_reduced_precision": true,
+          "conv_reduced_precision": true
+        }
+      },
+      "differences_explicitly_allowed": false,
+      "policy": "record differences; whole-system comparison allows different execution policies"
+    },
+    "input_comparison": {
+      "preprocessing_matches": true,
+      "processor_files_match": true,
+      "matched_tensor_images": 1000,
+      "different_tensor_images": 0,
+      "difference_counts": {
+        "input_tensor_sha256": 0,
+        "input_shapes": 0,
+        "input_dtypes": 0
+      },
+      "hash_policy": "processor and input tensor hashes are diagnostic only",
+      "interpretation": "Output differences may include preprocessing numerical differences"
+    }
+  }
+}

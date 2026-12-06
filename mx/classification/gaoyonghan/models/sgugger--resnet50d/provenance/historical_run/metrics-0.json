@@ -1,0 +1,14 @@
+{
+  "model": "local-dir:/data2/gaoyonghan/gpu/model/sgugger/resnet50d",
+  "top1": 80.532,
+  "top1_err": 19.468,
+  "top5": 95.162,
+  "top5_err": 4.838,
+  "param_count": 25.58,
+  "img_size": 224,
+  "crop_pct": 0.875,
+  "interpolation": "bicubic",
+  "scoring_source": "Unmodified pinned timm.validate",
+  "units": "top1/top5 in percent",
+  "reference_comparison": "manual_reference_required"
+}

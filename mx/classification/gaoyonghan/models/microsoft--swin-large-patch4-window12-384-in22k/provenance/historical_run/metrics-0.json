@@ -1,0 +1,26 @@
+{
+  "model_number": 85,
+  "model_id": "microsoft/swin-large-patch4-window12-384-in22k",
+  "dataset": "ILSVRC2012 val",
+  "source_zip": "/data2/gaoyonghan/dataset/ImageNet/imagenet-object-localization-challenge.zip",
+  "scope": "ImageNet-1k mapped to ImageNet-22k head",
+  "total_1k_classes": 1000,
+  "mapped_classes": 999,
+  "unmapped_synsets": [
+    "n04399382"
+  ],
+  "images": 4995,
+  "per_class_limit": 5,
+  "global_top1": 0.43843843843843844,
+  "restricted_top1": 0.6504504504504505,
+  "global_top5": 0.6486486486486487,
+  "restricted_top5": 0.7675675675675676,
+  "device": "cpu",
+  "load_seconds": 1.3421150039939675,
+  "forward_seconds": 2936.809275360909,
+  "data_preprocess_seconds": 50.438169035929604,
+  "total_seconds": 3003.9937740619935,
+  "model_file_size": null,
+  "predictions_sha256": "44fca2060262a63c42b9dab0883a0e4e27d22a2abf924364e813b93823fc8da0",
+  "officially_comparable": false
+}

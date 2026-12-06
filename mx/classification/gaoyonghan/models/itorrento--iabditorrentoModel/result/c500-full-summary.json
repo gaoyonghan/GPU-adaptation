@@ -1,0 +1,26 @@
+{
+  "model_id": "itorrento/iabditorrentoModel",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Cats vs Dogs · train 分层抽取 20%，seed=42 · 4,682 张，非官方 test",
+      "metric": "ACC",
+      "value": 0.9882528833831696,
+      "evaluated_samples": 4682,
+      "split": null,
+      "source_sha256": "ee0aa514880d9c5077c57593b5a6757e7fa2381322592f5abd2dfc3f6d0e5984",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K97"
+      },
+      "scope_note": "原报告或统计表标记为筛选子集或诊断",
+      "scope_relation": "reported_c500_evaluation",
+      "a100_alignment": "unverified"
+    }
+  ]
+}

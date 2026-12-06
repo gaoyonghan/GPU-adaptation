@@ -1,0 +1,105 @@
+{
+  "model_id": "apple/aimv2-large-patch14-native",
+  "task": "image-feature-extraction",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "ccr-depth-nyuv2-zeroshot:95ewQ837-tf5-9ymc6JKc",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "余弦相似度（检查点文件清单有差异）",
+      "value": 0.9994898633842247,
+      "evaluated_samples": 1000,
+      "split": null,
+      "source_sha256": "fe5d194c520cec7ea4bafeb1baf91856a3f5054eac169fa959e0ff998e4e633a",
+      "source_filename": "comparison_summary.json",
+      "workbook": {
+        "sheet": "feature extraction",
+        "cell": "I57"
+      }
+    }
+  ],
+  "evaluation_scope": {
+    "protocol": "complete_a100_input_manifest",
+    "baseline_directory": "image-feature-extraction/zehong/models/apple--aimv2-large-patch14-native/result/comparison_001/a100",
+    "baseline_manifest_sha256": "0bb6256649fa206dcb5608112f025b21c62a8d8c515fe9b627968a5bceb41db5",
+    "matched_images": 1000,
+    "invalid_images": 0,
+    "comparison_mode": "whole_system",
+    "implementation_comparison": {
+      "matches": false,
+      "different_fields": [
+        "checkpoint_files"
+      ],
+      "baseline": {
+        "source": "huggingface",
+        "id": "apple/aimv2-large-patch14-native",
+        "revision": "local-content-v1",
+        "checkpoint_files": {
+          "config.json": "f55c9862d4079a301dd98cd7dac7f58cdc746165203598ac804961ce2c1939de",
+          "configuration_aimv2.py": "ac6387b7a727698456d2bdbfdf4bd56dd586f9f6deaed4a1f1b1014f9b2796a5",
+          "model.safetensors": "784e32ece9a01ea8f9774f6f2d7ac0fa7533fc0fb26514dcac4e07a4536008e4",
+          "modeling_aimv2.py": "b0f12a6f1d273ef5c2364998c5c37e993e85c263410484221c85ec9d18d66b10",
+          "modeling_flax_aimv2.py": "9fc03cf9f3119a00589d241a18e6f79824bf56b0983d05b403a2e5ca1475cdc0",
+          "preprocessor_config.json": "8406977af35ab7b906184b32793c529f05654e60f07351b2f0c4b4ac1ddcc30e"
+        }
+      },
+      "candidate": {
+        "source": "huggingface",
+        "id": "apple/aimv2-large-patch14-native",
+        "revision": "local-content-v1",
+        "checkpoint_files": {
+          "config.json": "f55c9862d4079a301dd98cd7dac7f58cdc746165203598ac804961ce2c1939de",
+          "configuration_aimv2.py": "ac6387b7a727698456d2bdbfdf4bd56dd586f9f6deaed4a1f1b1014f9b2796a5",
+          "location.json": "ba87b26192d0eb63b4a2ea5800a5ac7630bb0c2b248d9b8bbd83427dcda30e28",
+          "model.safetensors": "784e32ece9a01ea8f9774f6f2d7ac0fa7533fc0fb26514dcac4e07a4536008e4",
+          "modeling_aimv2.py": "b0f12a6f1d273ef5c2364998c5c37e993e85c263410484221c85ec9d18d66b10",
+          "modeling_flax_aimv2.py": "9fc03cf9f3119a00589d241a18e6f79824bf56b0983d05b403a2e5ca1475cdc0",
+          "preprocessor_config.json": "8406977af35ab7b906184b32793c529f05654e60f07351b2f0c4b4ac1ddcc30e"
+        }
+      },
+      "strict": false
+    },
+    "numerical_comparison": {
+      "matches": false,
+      "baseline": {
+        "precision": "none",
+        "parameter_dtypes": [
+          "torch.float32"
+        ],
+        "seed": 0,
+        "math": {
+          "matmul_reduced_precision": false,
+          "conv_reduced_precision": true
+        }
+      },
+      "candidate": {
+        "precision": "none",
+        "parameter_dtypes": [
+          "torch.float32"
+        ],
+        "seed": 0,
+        "math": {
+          "matmul_reduced_precision": true,
+          "conv_reduced_precision": true
+        }
+      },
+      "differences_explicitly_allowed": false,
+      "policy": "record differences; whole-system comparison allows different execution policies"
+    },
+    "input_comparison": {
+      "preprocessing_matches": true,
+      "processor_files_match": true,
+      "matched_tensor_images": 1000,
+      "different_tensor_images": 0,
+      "difference_counts": {
+        "input_tensor_sha256": 0,
+        "input_shapes": 0,
+        "input_dtypes": 0
+      },
+      "hash_policy": "processor and input tensor hashes are diagnostic only",
+      "interpretation": "Output differences may include preprocessing numerical differences"
+    }
+  }
+}

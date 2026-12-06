@@ -1,0 +1,23 @@
+{
+  "model_id": "Falconsai/nsfw_image_detection",
+  "task": "classification",
+  "contributor": "wangxu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "SamoXXX/MV-VDB-photos-small",
+      "metric": "ACC",
+      "value": 0.9730909090909091,
+      "evaluated_samples": 11000,
+      "split": null,
+      "source_sha256": "ce9e7650d8b1dbeaf7be3235fda029cde379aa5555aab49cc68a0ce6eca67a18",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K281"
+      }
+    }
+  ]
+}

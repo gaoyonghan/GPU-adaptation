@@ -1,0 +1,17 @@
+{
+  "metrics": {
+    "top1_percent": 77.696,
+    "top5_percent": 93.53
+  },
+  "evaluation_images": 50000,
+  "dataset_relation": "original_exact",
+  "fidelity": "official_protocol_adapter",
+  "official_reference": {
+    "metric": null,
+    "value": null,
+    "comparison": "manual_reference_required",
+    "notes": "仅列已确认参考行；运行完成不自动等同官方复现。"
+  },
+  "reference_check": "manual_reference_required",
+  "run_fingerprint": "630e30d31cf542312dad57daf9d95036d14a039879b54ed009d916fe15d959f0"
+}

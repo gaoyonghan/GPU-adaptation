@@ -1,0 +1,34 @@
+{
+  "model_id": "PriyamSheta/EmotionClassModel",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "FER2013 PrivateTest · Happy / Sad 两类子集 · 1,473 / 3,589 张",
+      "metric": "ACC",
+      "value": 0.8411405295315683,
+      "evaluated_samples": 1473,
+      "split": "privateTest",
+      "source_sha256": "4067927637480a453d8495fa41ae5cbd90de327db812915386e9985813c2b261",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K110"
+      }
+    }
+  ],
+  "evaluation_scope": {
+    "protocol": "FER2013_privateTest_Happy_Sad",
+    "completed_images": 1473,
+    "source_split_images": 3589,
+    "labels": [
+      "Happy",
+      "Sad"
+    ],
+    "reference_device": "NVIDIA GeForce RTX 4090",
+    "a100_alignment": "unverified"
+  }
+}

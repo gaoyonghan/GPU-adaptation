@@ -1,0 +1,33 @@
+{
+  "model_id": "lxyuan/vit-xray-pneumonia-classification",
+  "generated_at_utc": "2026-11-29T06:03:06.693338+00:00",
+  "generation_id": "2026-11-29T06:03:06.693338+00:00",
+  "schema": "mx-provenance/validation/v1",
+  "status": "artifact_checks_passed",
+  "checks": {
+    "source_hashes_complete": true,
+    "weight_files_present": true,
+    "completed_full_run": true,
+    "bundle_integrity": true,
+    "metrics_match_bundle": true,
+    "reference_sample_count": true,
+    "top1_recomputed": true
+  },
+  "errors": [],
+  "metrics": {
+    "accuracy": 0.9673539518900344,
+    "top1_accuracy": 0.9673539518900344,
+    "top5_accuracy": null,
+    "balanced_accuracy": 0.9700559183847697,
+    "macro_precision_over_evaluated_target_classes": 0.9537912087912088,
+    "macro_recall_over_evaluated_target_classes": 0.9700559183847697,
+    "macro_f1_over_evaluated_target_classes": 0.9613738852813475,
+    "weighted_f1": 0.9676412039978752
+  },
+  "original_notebook_prediction_agreement": "not_checked",
+  "explanation": "Artifact checks do not prove agreement with the original notebook.",
+  "metrics_sha256": "59952a26de1fe0f1d9912c54a265540b3d9b2a9f4a5e985b2a6256386c2a10f8",
+  "metric_status": {
+    "top5_accuracy": "not_applicable_fewer_than_five_classes"
+  }
+}

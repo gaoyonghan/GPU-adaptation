@@ -1,0 +1,97 @@
+{
+  "model_id": "MiniMaxAI/VTP-Base-f16d64",
+  "task": "image-feature-extraction",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "余弦相似度（检查点文件清单有差异）",
+      "value": 0.9997934418064826,
+      "evaluated_samples": 1000,
+      "split": null,
+      "source_sha256": "d34724832c42178c66a607331c69ea3bdbf50b4c5d1e67020bd9b5d50f5a2c38",
+      "source_filename": "comparison_summary.json",
+      "workbook": {
+        "sheet": "feature extraction",
+        "cell": "J19"
+      }
+    }
+  ],
+  "evaluation_scope": {
+    "protocol": "complete_a100_input_manifest",
+    "baseline_directory": "image-feature-extraction/zehong/models/MiniMaxAI--VTP-Base-f16d64/result/comparison_001/a100",
+    "baseline_manifest_sha256": "0bb6256649fa206dcb5608112f025b21c62a8d8c515fe9b627968a5bceb41db5",
+    "matched_images": 1000,
+    "invalid_images": 0,
+    "comparison_mode": "whole_system",
+    "implementation_comparison": {
+      "matches": false,
+      "different_fields": [
+        "checkpoint_files"
+      ],
+      "baseline": {
+        "source": "huggingface",
+        "id": "MiniMaxAI/VTP-Base-f16d64",
+        "revision": "local-content-v1",
+        "checkpoint_files": {
+          "config.json": "71c5d5713d355f4dc8e46d9d74fa1bf9da711de14faa34e4743569935f4ad9d1",
+          "model.safetensors": "c7fdbb1507cecbcbb35eab4ea9fcbca8dc80b5e0d64cfe0c37b7baacdbb0fa05"
+        }
+      },
+      "candidate": {
+        "source": "huggingface",
+        "id": "MiniMaxAI/VTP-Base-f16d64",
+        "revision": "local-content-v1",
+        "checkpoint_files": {
+          "config.json": "26b9a9c9d681d1c502dd738ae1f4a384ba5eb5fe55a6e6f330f828ad940c8ee4",
+          "location.json": "014ce844dc4cab99cf7a5ecda3cdf578e3febf83ba542be63649895652ec866d",
+          "model.safetensors": "c7fdbb1507cecbcbb35eab4ea9fcbca8dc80b5e0d64cfe0c37b7baacdbb0fa05"
+        }
+      },
+      "strict": false
+    },
+    "numerical_comparison": {
+      "matches": false,
+      "baseline": {
+        "precision": "none",
+        "parameter_dtypes": [
+          "torch.float32"
+        ],
+        "seed": 0,
+        "math": {
+          "matmul_reduced_precision": false,
+          "conv_reduced_precision": true
+        }
+      },
+      "candidate": {
+        "precision": "none",
+        "parameter_dtypes": [
+          "torch.float32"
+        ],
+        "seed": 0,
+        "math": {
+          "matmul_reduced_precision": true,
+          "conv_reduced_precision": true
+        }
+      },
+      "differences_explicitly_allowed": false,
+      "policy": "record differences; whole-system comparison allows different execution policies"
+    },
+    "input_comparison": {
+      "preprocessing_matches": true,
+      "processor_files_match": true,
+      "matched_tensor_images": 1000,
+      "different_tensor_images": 0,
+      "difference_counts": {
+        "input_tensor_sha256": 0,
+        "input_shapes": 0,
+        "input_dtypes": 0
+      },
+      "hash_policy": "processor and input tensor hashes are diagnostic only",
+      "interpretation": "Output differences may include preprocessing numerical differences"
+    }
+  }
+}

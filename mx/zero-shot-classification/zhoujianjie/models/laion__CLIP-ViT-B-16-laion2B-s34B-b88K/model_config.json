@@ -1,0 +1,86 @@
+{
+  "model_id": "laion/CLIP-ViT-B-16-laion2B-s34B-b88K",
+  "revision": "7288da5a0d6f0b51c4a2b27c624837a9236d0112",
+  "scope": "user_decision_all_77_top20",
+  "historical_task": "CLIP Benchmark（冻结版本）",
+  "backend": "OpenCLIP local config/checkpoint",
+  "runtime_backend": "OpenCLIP",
+  "handoff_status": "first_batch_framework_prepared",
+  "historical_acceptance": "严格官方指标对齐",
+  "official_datasets": "Oxford Flowers-102; Oxford-IIIT Pet; RESISC45; Stanford Cars; MNIST; FGVC Aircraft; Caltech-101; GTSRB; Rendered SST2; STL-10; SVHN; ImageNet-O; Country211; CLEVR Counts; CLEVR Distance; Food-101; ImageNet-1k validation",
+  "native_evaluator": "evaluation_audit/evaluate_openclip_new_suite_official.py",
+  "weight_reference": "weights",
+  "evidence": [
+    {
+      "source": "evaluation_audit/results/openclip_new_suite_official/vit_b_16_laion2b_s34b_b88k__summary.json",
+      "snapshot": "../../.maintenance/result_reorganization/originals/laion__CLIP-ViT-B-16-laion2B-s34B-b88K/result/history/evidence_01.json"
+    }
+  ],
+  "remaining_work": [
+    "确认A100目标目录及可用环境",
+    "上传实体权重和官方数据集",
+    "在A100上执行预检与完整复测"
+  ],
+  "a100_validated": false,
+  "official_dataset": {
+    "repo_id": "ILSVRC/imagenet-1k",
+    "revision": "49e2ee26f3810fb5a7536bbf732a7b07389a47b5",
+    "split": "validation",
+    "rows": 50000,
+    "parquet_shards": 14
+  },
+  "standard_dataset": "zero-shot-classification/zhoujianjie/dataset_indexes/imagenet1k_validation",
+  "primary_metrics": [
+    "top1_accuracy"
+  ],
+  "metric_unit": "fraction",
+  "classification_protocol_status": "frozen_official_imagenet",
+  "official_claim": {
+    "protocol": "clip_80",
+    "resolution": 224,
+    "official_top1_percent": 70.23,
+    "reference_status": "verified",
+    "evidence": "official LAION checkpoint card, ImageNet zero-shot 70.2"
+  },
+  "weight_reference_before_packaging": "models/laion/CLIP-ViT-B-16-laion2B-s34B-b88K",
+  "current_evaluation": {
+    "evaluations": [
+      {
+        "dataset": "ILSVRC/imagenet-1k validation",
+        "metric": "top1_accuracy",
+        "value": 0.70222,
+        "metric_unit": "fraction",
+        "sample_count": 50000,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_01",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      }
+    ],
+    "evaluator": "inference/runtime.py",
+    "source_evaluator": "evaluation_audit/evaluate_openclip_new_suite_official.py",
+    "weight_directory": "weights",
+    "default_entry_status": "cpu_preflight_passed",
+    "full_gpu_rerun_verified_in_current_layout": false,
+    "cpu_preflight_errors": [],
+    "framework_paths_repaired": true,
+    "cpu_preflight_process_environment": {
+      "PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION": "python"
+    }
+  },
+  "required_model_files": [
+    "download_receipt.json",
+    "merges.txt",
+    "open_clip_config.json",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "vocab.json"
+  ]
+}

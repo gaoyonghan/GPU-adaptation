@@ -1,0 +1,23 @@
+{
+  "model_id": "omlab/omdet-turbo-swin-tiny-hf",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "COCO2017",
+      "metric": "AP",
+      "value": 0.39699218498362093,
+      "evaluated_samples": 5000,
+      "split": null,
+      "source_sha256": "0ddf6e4c795fa321f3ca77d9d103fa5d1d28d5a3acfff85f0e2fb477b434a8db",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "zeroshot obejct detection",
+        "cell": "K7"
+      }
+    }
+  ]
+}

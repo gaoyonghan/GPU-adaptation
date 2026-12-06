@@ -1,0 +1,23 @@
+{
+  "model_id": "gianlab/swin-tiny-patch4-window7-224-finetuned-plantdisease",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "plantdisease",
+      "metric": "ACC",
+      "value": 0.970687984496124,
+      "evaluated_samples": 4128,
+      "split": null,
+      "source_sha256": "d49463c619381e3f6553cddcc5c2e4d7a43b85805fdbe3514581e19f38da4e3d",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K174"
+      }
+    }
+  ]
+}

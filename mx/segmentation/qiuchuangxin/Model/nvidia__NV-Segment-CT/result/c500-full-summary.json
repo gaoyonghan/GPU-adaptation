@@ -1,0 +1,25 @@
+{
+  "model_id": "nvidia/NV-Segment-CT",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "ccr-segmentation-e07-smoke:ejjxlxxa",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "MSD-Task09-Spleen · testing",
+      "metric": "前景 IoU（全局）",
+      "value": 0.9143198494860978,
+      "evaluated_samples": 823,
+      "split": [
+        "testing"
+      ],
+      "source_sha256": "f63cfdcb7dc73f51eab83787c6e427764b6a3e536d0128acc5c6175424fa8da1",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I120"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "hengxiang/single-label-dataset/v1",
+  "task": "single_label_classification",
+  "dataset_id": "pcam_test",
+  "split": "test",
+  "sample_count": 32768,
+  "class_count": 2,
+  "asset_root": "../../../../dataset/pcam_test",
+  "source": {
+    "dataset": "PatchCamelyon",
+    "native_label_key": "y",
+    "label_file_sha256": "5fe68b316e2f04fa81c142504eb0e48056693d63440dd956d19fccfeffed2ed4",
+    "class_names_note": "Canonical meanings only; each model keeps its official text labels/templates"
+  },
+  "source_annotations_sha256": {},
+  "artifact_sha256": {
+    "classes.json": "ee9e7b06b1590751fc99fc30528c6ba9065b22469d5bb7b13e62b984f3a61500",
+    "samples.jsonl": "0d9671255e9019c9b8e259df71730b5ade4464d891fc04e8cda6bab118e34dd1"
+  },
+  "preprocessing": "model-specific frozen official preprocessing, not applied to stored data",
+  "class_names_role": "name is for display/scoring only; native_name preserves source text; model prompts remain model-specific",
+  "native_empty_class_name_ids": [],
+  "official_acceptance": "not assessed by dataset normalization",
+  "source_asset_content_hashes_recomputed": false
+}

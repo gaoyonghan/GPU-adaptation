@@ -1,0 +1,23 @@
+{
+  "model_id": "timm/vgg16.tv_in1k",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "imagenet1k_val",
+      "metric": "ACC",
+      "value": 0.71562,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "c2737d0de48abae0f2cd6772fd94ebcb3b59f14f4e0f57bc4ce0e9355a442005",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K65"
+      }
+    }
+  ]
+}

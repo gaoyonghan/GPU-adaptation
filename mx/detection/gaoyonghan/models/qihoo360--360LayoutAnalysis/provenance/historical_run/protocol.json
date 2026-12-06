@@ -1,0 +1,52 @@
+{
+  "dataset": "OmniDocBench local 1651-page snapshot; public replacement",
+  "original_opendatalab_data": "402 academic + 587 textbook pages; not used",
+  "label_mapping_source": "https://github.com/opendatalab/PDF-Extract-Kit/blob/release/0.1.1/assets/validation/README-zh_CN.md",
+  "model_mapping": {
+    "Text": "plain text",
+    "Title": "title",
+    "Figure": "figure",
+    "Figure caption": "figure_caption",
+    "Table": "table",
+    "Table caption": "table_caption",
+    "Header": "abandon",
+    "Footer": "abandon",
+    "Reference": "plain text",
+    "Equation": "isolate_formula",
+    "Toc": "plain text"
+  },
+  "subsets": {
+    "academic": {
+      "data_source": "academic_literature",
+      "pages": 215
+    },
+    "textbook": {
+      "data_source": "colorful_textbook",
+      "pages": 159
+    }
+  },
+  "book_pages_included": false,
+  "language_filter": null,
+  "metric": "COCO bbox AP@[0.50:0.95], maxDets=[1,10,100]",
+  "evaluator": "pycocotools.COCOeval (OpenDataLab reports mmeval.COCODetection)",
+  "inference": {
+    "imgsz": 640,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "half": false,
+    "device": "0"
+  },
+  "limitation": "Public replacement, not reproduction of OpenDataLab reported numbers. Omni-specific mapping and all-class crowd ignores for unscored/ignored regions. Low confidence threshold retained for AP; original complete inference settings unconfirmed.",
+  "versions": {
+    "torch": "2.5.1+cu124",
+    "ultralytics": "8.4.0"
+  },
+  "annotation_sha256": "a45cd84b04ad8b793e775089640e6b681209abea33ead54c1828ddca35fae496",
+  "script_sha256": "b4d210e21ec016488ccafaed65bf52fe0c94e67ba77b7f0ac77ea30867d29230",
+  "smoke_only": false,
+  "weights_sha256": {
+    "paper": "37fdbb04e49e253e427bfd34c7c4405a8763c79a25b25b42184691eeb749b064",
+    "report": "7c30e30e985ad6c49ca31eef72a77a37396a8aaa885702620d5d4904a61d6038"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "dima806/fairface_age_image_detection",
+  "task": "classification",
+  "contributor": "wangxu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "FairFace · validation",
+      "metric": "ACC",
+      "value": 0.5913821435092204,
+      "evaluated_samples": 10954,
+      "split": null,
+      "source_sha256": "7b247d73ab638902d41e2cb0000050f08be4e4a1fd8eb3a1a02077b9003f61b5",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K276"
+      }
+    }
+  ]
+}

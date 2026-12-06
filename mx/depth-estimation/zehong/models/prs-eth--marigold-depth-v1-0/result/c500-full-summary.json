@@ -1,0 +1,36 @@
+{
+  "model_id": "prs-eth/marigold-depth-v1-0",
+  "task": "depth-estimation",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "ccr-depth-nyuv2-full:95ewQ837",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "NYUv2",
+      "metric": "abs_rel",
+      "value": 0.05488212639249111,
+      "evaluated_samples": 654,
+      "split": null,
+      "source_sha256": "06c041fbf2e6d111687cd90047168b4d84a46036fbfaa82d3977759e757a015a",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "Q15"
+      }
+    },
+    {
+      "dataset": "NYUv2",
+      "metric": "delta1",
+      "value": 0.964376918399764,
+      "evaluated_samples": 654,
+      "split": null,
+      "source_sha256": "06c041fbf2e6d111687cd90047168b4d84a46036fbfaa82d3977759e757a015a",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "Q16"
+      }
+    }
+  ]
+}

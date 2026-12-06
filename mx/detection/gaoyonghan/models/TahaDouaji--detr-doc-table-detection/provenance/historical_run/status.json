@@ -1,0 +1,135 @@
+{
+  "model_id": "TahaDouaji/detr-doc-table-detection",
+  "sequence": 17,
+  "task": "ctdar",
+  "state": "complete",
+  "protocol": {
+    "model_id": "TahaDouaji/detr-doc-table-detection",
+    "task": {
+      "key": "ctdar",
+      "dataset_id": "ctdar_full",
+      "weight_file": "model.safetensors",
+      "runner": "hf_object_detection"
+    },
+    "dataset": {
+      "kind": "xml_detection",
+      "path": "icdar2019_ctdar_tracka_test",
+      "format": "ctdar",
+      "class_names": [
+        "table"
+      ],
+      "expected_images": 439,
+      "split": "official Track A test; exact model-card split unknown"
+    },
+    "weight_sha256": "3ff889d5b3492bc510eaf4611cb9c7cb748be365b285689c961fd67413ba8acd",
+    "device": "cuda:1",
+    "dtype": "float32",
+    "input_size": "model image processor configuration",
+    "conf": 0.001,
+    "nms_iou": 0.7,
+    "prediction_max_det": 300,
+    "COCO_maxDets": [
+      1,
+      10,
+      100
+    ],
+    "runtime_versions": {
+      "python": "3.11.16",
+      "torch": "2.5.1+cu121",
+      "torchvision": "0.20.1+cu121",
+      "transformers": "4.50.0",
+      "huggingface-hub": "0.29.3",
+      "ultralytics": null,
+      "yolov5": null,
+      "pycocotools": "2.0.8",
+      "Pillow": "11.1.0",
+      "numpy": "1.26.4",
+      "scipy": "1.12.0",
+      "pyarrow": "19.0.1",
+      "onnxruntime-gpu": null,
+      "tensorflow": null,
+      "rfdetr": null,
+      "vis4d": null,
+      "lvis": null
+    },
+    "runner_sha256": "79a11b48aadcd2cf5a4d733f752e1dcee2c260e778b9de2a0c787628cbe0c744",
+    "core_sha256": "5c35f210f04d5ba2173edc0528b5869c0ab9137eecf08847d3c7a414af10ce3f",
+    "fidelity": "reference_baseline",
+    "dataset_relation": "original_protocol_incomplete",
+    "adapter_sha256": "ed32a634a6c1714fb9fd2b7381f7bc41b01c9f48528cfa08f5e2283e359203ae",
+    "local_configs_sha256": {
+      "config.json": "ecf52b252132dd59aeb7afa9f389f8e453cd64eba528af4dd98f0a2ca0ce9476",
+      "preprocessor_config.json": "4f3d076a357920ca3cb155b6a6a1963658d7ab3d512b085d856e125d91f4f45f"
+    }
+  },
+  "protocol_fingerprint": "39d6f11e76694b25034eeec5a5cf9dbb2813d634cca9fb54ec6ea7d38b896f96",
+  "smoke_passed": true,
+  "started_at": 1788599709.4849422,
+  "annotation_sha256": "775737347a769fe2833031fdbb3c0e3d01b0b66831085b02664695418bdc8f0c",
+  "coverage": {
+    "model_labels": {
+      "0": "table",
+      "1": "table"
+    },
+    "mapping": {
+      "0": 1,
+      "1": 1
+    },
+    "covered_labels": [
+      "table"
+    ],
+    "missing_labels": [],
+    "covered_count": 1,
+    "total_model_classes": 1,
+    "gt_instances_per_class": {
+      "table": 715
+    }
+  },
+  "total_images": 439,
+  "completed_images": 439,
+  "metrics": {
+    "metrics": {
+      "AP": 0.6564804566735873,
+      "AP50": 0.7941992297524701,
+      "AP75": 0.737680819669807,
+      "AP_small": null,
+      "AP_medium": 0.0,
+      "AP_large": 0.6613215872275734,
+      "AR1": 0.4777622377622378,
+      "AR10": 0.7650349650349649,
+      "AR100": 0.8180419580419581,
+      "AR_small": null,
+      "AR_medium": 0.0,
+      "AR_large": 0.8238028169014084,
+      "per_class_AP": {
+        "table": 0.6564804566735873
+      }
+    },
+    "unit": "fraction_0_to_1",
+    "coverage": {
+      "model_labels": {
+        "0": "table",
+        "1": "table"
+      },
+      "mapping": {
+        "0": 1,
+        "1": 1
+      },
+      "covered_labels": [
+        "table"
+      ],
+      "missing_labels": [],
+      "covered_count": 1,
+      "total_model_classes": 1,
+      "gt_instances_per_class": {
+        "table": 715
+      }
+    },
+    "evaluation_images": 439,
+    "annotation_sha256": "775737347a769fe2833031fdbb3c0e3d01b0b66831085b02664695418bdc8f0c",
+    "protocol_fingerprint": "39d6f11e76694b25034eeec5a5cf9dbb2813d634cca9fb54ec6ea7d38b896f96",
+    "reference_check": "not_officially_comparable"
+  },
+  "peak_gpu_memory_bytes": 494127616,
+  "elapsed_seconds": 143.84875202178955
+}

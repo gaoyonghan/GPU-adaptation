@@ -1,0 +1,23 @@
+{
+  "model_id": "Ateeqq/ai-vs-human-image-detector",
+  "task": "classification",
+  "contributor": "wangxu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "CIFAKE · test",
+      "metric": "ACC",
+      "value": 0.4111,
+      "evaluated_samples": 20000,
+      "split": "test",
+      "source_sha256": "0b9893a5d442410dd4bdbd6120b41eab0d4749036b8f86b4d514b90e5c2c37e1",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K268"
+      }
+    }
+  ]
+}

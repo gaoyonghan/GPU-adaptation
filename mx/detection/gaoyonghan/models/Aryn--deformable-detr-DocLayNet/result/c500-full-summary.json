@@ -1,0 +1,23 @@
+{
+  "model_id": "Aryn/deformable-detr-DocLayNet",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "DocLayNet",
+      "metric": "AP",
+      "value": 0.6016437576454948,
+      "evaluated_samples": 498,
+      "split": null,
+      "source_sha256": "b2f1cf52b1fa582ee5774fb6557ce952d280a02fd48fcaa99ee7fd5386c1c31f",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K24"
+      }
+    }
+  ]
+}

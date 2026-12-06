@@ -1,0 +1,38 @@
+{
+  "fidelity": "official_protocol_adapter",
+  "metric_implementation": "lvis-api LVISEval",
+  "metrics": {
+    "AP": 0.45093088647417495,
+    "AP50": 0.6182264158606141,
+    "AP75": 0.497292783084458,
+    "APc": 0.4571710362364365,
+    "APf": 0.45326351638544937,
+    "APl": 0.6549616851985153,
+    "APm": 0.5585837968015727,
+    "APr": 0.4297777246392955,
+    "APs": 0.35142475473600876,
+    "AR@300": 0.5938307589128758,
+    "ARl@300": 0.8209960983861164,
+    "ARm@300": 0.7035866023986328,
+    "ARs@300": 0.4360105022328478
+  },
+  "model_key": "owlv2-large-patch14-ensemble",
+  "official_reference_comparison": {
+    "classification": "matches_reference",
+    "delta_points": {
+      "AP": 0.49308864741749403,
+      "APr": 0.37777246392954567
+    },
+    "reference": {
+      "mapping_basis": "Google HF L/14 ensemble 后缀对应 Scenic ST/FT ens；架构、1008 输入和实测指标一致",
+      "metrics_percent": {
+        "AP": 44.6,
+        "APr": 42.6
+      },
+      "scope": "OWLv2 CLIP L/14 ST/FT weight ensemble",
+      "source": "https://github.com/google-research/scenic/blob/a179cefc7fd0a48676c15aa45b31c469e0dfc07d/scenic/projects/owl_vit/README.md"
+    },
+    "tolerance_absolute_points": 1.0
+  },
+  "protocol_fingerprint": "a0ddd558e41ae58d3e1be94999b695c565c657ab9e387873cbceafa7923b1d81"
+}

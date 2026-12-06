@@ -1,0 +1,23 @@
+{
+  "model_id": "AdamCodd/vit-base-nsfw-detector",
+  "task": "classification",
+  "contributor": "wangxu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "SamoXXX/MV-VDB-photos-small",
+      "metric": "ACC",
+      "value": 0.9683636363636364,
+      "evaluated_samples": 11000,
+      "split": null,
+      "source_sha256": "38d4992192eebbfc1c3044914379aa9aaa4ab2a69a49e1330db0ea77d7e64a55",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K262"
+      }
+    }
+  ]
+}

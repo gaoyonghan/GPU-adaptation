@@ -1,0 +1,23 @@
+{
+  "model_id": "SeyedAli/Remote-Sensing-UAV-image-classification",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "RSSCN7",
+      "metric": "ACC",
+      "value": 0.9857142857142858,
+      "evaluated_samples": 560,
+      "split": null,
+      "source_sha256": "7637aa154f9cfa9088b3cff267ad478f1f8a6d658b06f2b9c53856aa4049487e",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K190"
+      }
+    }
+  ]
+}

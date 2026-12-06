@@ -1,0 +1,23 @@
+{
+  "model_id": "AdamCodd/YOLOv11n-face-detection",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "WIDER FACE(easy)",
+      "metric": "AP",
+      "value": 0.3389608336104357,
+      "evaluated_samples": 3226,
+      "split": null,
+      "source_sha256": "af0cb270cf3f69bb3c4f6073eb1749f433555b1955211b4750d54e65cc47c6b6",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K32"
+      }
+    }
+  ]
+}

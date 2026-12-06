@@ -1,0 +1,23 @@
+{
+  "model_id": "facebook/deit-base-distilled-patch16-384",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K val · 50,000 张",
+      "metric": "ACC",
+      "value": 0.8567,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "c28d46ac3bda5a0e8eacdefc81e8e5dbba21a0103175f3719f3e7c007d27cdb9",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K101"
+      }
+    }
+  ]
+}

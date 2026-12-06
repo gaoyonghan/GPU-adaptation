@@ -1,0 +1,25 @@
+{
+  "model_id": "openmmlab/upernet-convnext-small",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ADE20K",
+      "metric": "mIoU",
+      "value": 0.475472490322279,
+      "evaluated_samples": 2000,
+      "split": [
+        "validation"
+      ],
+      "source_sha256": "0f56f649cbd1ee5e6a1f8aafd5b3e955461c3681c7fec5aa9d46c3e4ec9e2fc9",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I80"
+      }
+    }
+  ]
+}

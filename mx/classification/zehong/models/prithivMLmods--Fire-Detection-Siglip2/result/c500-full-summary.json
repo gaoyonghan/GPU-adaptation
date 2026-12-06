@@ -1,0 +1,23 @@
+{
+  "model_id": "prithivMLmods/Fire-Detection-Siglip2",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "EdBianchi/SmokeFire · test",
+      "metric": "ACC",
+      "value": 0.9960474308300395,
+      "evaluated_samples": 759,
+      "split": null,
+      "source_sha256": "7f0e618d8a68154ca06048266b5d99f023fd62caa67c4f35da4af7fd45362a3e",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K305"
+      }
+    }
+  ]
+}

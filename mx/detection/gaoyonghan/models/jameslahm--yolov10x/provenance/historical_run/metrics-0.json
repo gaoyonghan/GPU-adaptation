@@ -1,0 +1,32 @@
+{
+  "unit": "fraction_0_to_1",
+  "full_dataset": true,
+  "evaluation_images": 5000,
+  "native_internal_metrics": {
+    "metrics/precision(B)": 0.7486344909794282,
+    "metrics/recall(B)": 0.6388326687341092,
+    "metrics/mAP50(B)": 0.7080532125703745,
+    "metrics/mAP50-95(B)": 0.5393645199639994,
+    "fitness": 0.5562333892246369
+  },
+  "coco_metrics": {
+    "AP": 0.5441991429333126,
+    "AP50": 0.7138438975437064,
+    "AP75": 0.5936752861582544,
+    "AP_small": 0.3706781005968737,
+    "AP_medium": 0.5986747364658767,
+    "AP_large": 0.7101880778055943,
+    "AR1": 0.40054446313863584,
+    "AR10": 0.6728495281949818,
+    "AR100": 0.7370797371191299,
+    "AR_small": 0.5850565510587432,
+    "AR_medium": 0.7863614470585415,
+    "AR_large": 0.8856449259138947
+  },
+  "primary_metric": "coco_metrics.AP",
+  "reference_AP_percent": 54.4,
+  "difference_percentage_points": 0.01991429333126149,
+  "reference_check": "numeric_comparison_only",
+  "predictions_sha256": "a68c08446c77aaef76fd448d26947e60fa77a1726a108bb2a7f9570d2dcd0b83",
+  "official_match_verified": false
+}

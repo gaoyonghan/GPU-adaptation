@@ -1,0 +1,23 @@
+{
+  "model_id": "nateraw/vit-age-classifier",
+  "task": "classification",
+  "contributor": "wangxu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "FairFace · validation",
+      "metric": "ACC",
+      "value": 0.6084535329559978,
+      "evaluated_samples": 10954,
+      "split": null,
+      "source_sha256": "62d08f8e1408b9c553dbabad3d58956d7f42aaca5a57327208bb9f9fe02ec0d3",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K297"
+      }
+    }
+  ]
+}

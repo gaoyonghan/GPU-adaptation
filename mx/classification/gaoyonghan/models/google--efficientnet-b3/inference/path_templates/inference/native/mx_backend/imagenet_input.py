@@ -101,7 +101,10 @@ def frozen_directory_index(archive_path, cache, expected, canonical, save, use_p
                 path = cache / 'val' / classes[row['label']] / f'{row["id"]}.JPEG'
                 if not path.is_file() or zlib.crc32(path.read_bytes()) != row['crc32']:
                     raise ValueError(f'Prepared ImageNet image differs from the frozen index: {path}')
-            relocated.append({**row, 'path': str(path)})
+            if source.archive is not None and not use_prepared:
+                relocated.append({**{k:v for k,v in row.items() if k != 'path'}, 'archive': str(source.source), 'member': name})
+            else:
+                relocated.append({**row, 'path': str(path)})
         result = {**original, 'rows': relocated, 'folder': str(cache if use_prepared else source.source),
                   'input_format': source.kind, 'source_archive_snapshot': original['sources'],
                   'sources': [{'path': str(source.source), 'annotation_sha256': annotation_sha}]}

@@ -1,0 +1,26 @@
+{
+  "model_id": "touchtech/fashion-images-gender-age-vit-large-patch16-224-in21k-v2",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "PA-100K test（40 张）+ ImageNet-1K val（10 张），替代评测",
+      "metric": "ACC",
+      "value": 0.38,
+      "evaluated_samples": 50,
+      "split": null,
+      "source_sha256": "218d7c02add6cb7666c163bdb334ab3c2f954c21b8f00da77645c0215960e3f3",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K21"
+      },
+      "scope_note": "原报告或统计表标记为筛选子集或诊断",
+      "scope_relation": "reported_c500_evaluation",
+      "a100_alignment": "unverified"
+    }
+  ]
+}

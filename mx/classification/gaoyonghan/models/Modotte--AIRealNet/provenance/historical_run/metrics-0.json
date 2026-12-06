@@ -1,0 +1,31 @@
+{
+  "accuracy": 0.7469,
+  "balanced_accuracy": 0.7469,
+  "macro_f1_over_evaluated_target_classes": 0.7390633173118623,
+  "macro_precision_over_evaluated_target_classes": 0.7806101330330703,
+  "macro_recall_over_evaluated_target_classes": 0.7469,
+  "weighted_f1": 0.7390633173118623,
+  "weighted_precision": 0.7806101330330703,
+  "weighted_recall": 0.7469,
+  "micro_f1": 0.7469,
+  "cross_entropy_reference": 2.5459284485700353,
+  "units": "fractions, not percent",
+  "per_class": {
+    "0": {
+      "precision": 0.8778696051423324,
+      "recall": 0.5736,
+      "f1": 0.693842990202008,
+      "support": 5000
+    },
+    "1": {
+      "precision": 0.6833506609238081,
+      "recall": 0.9202,
+      "f1": 0.7842836444217165,
+      "support": 5000
+    }
+  },
+  "scoring_source": "scikit-learn; publisher model inference retained; not a publisher end-to-end evaluator",
+  "reference_comparison": "not_officially_comparable",
+  "auroc_class_1": 0.7404085399999999,
+  "binary_log_loss": 2.5459284485700353
+}

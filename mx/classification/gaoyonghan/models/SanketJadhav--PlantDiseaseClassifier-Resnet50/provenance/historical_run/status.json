@@ -1,0 +1,158 @@
+{
+  "state": "complete",
+  "sequence": 89,
+  "model_id": "SanketJadhav/PlantDiseaseClassifier-Resnet50",
+  "manifest_snapshot": {
+    "sequence": 89,
+    "model_id": "SanketJadhav/PlantDiseaseClassifier-Resnet50",
+    "weight_file": "pytorch_model.bin",
+    "files": {
+      "pytorch_model.bin": {
+        "size": 94670029,
+        "sha256": "b47fab127cfdc98d772ba745e74e9fefac9bab6b7df8f2593064f2098a8cc1f7",
+        "hf_revision": "6b20fa54fcdcc0946852b701b2d06ecd35601601"
+      },
+      "config.json": {
+        "size": 3549,
+        "sha256": "ef97f093d528bfe113e0da809f526d429f4d668a183e03437f351f872b0add37",
+        "hf_revision": "6b20fa54fcdcc0946852b701b2d06ecd35601601"
+      },
+      "README.md": {
+        "size": 2012,
+        "sha256": "134e6ca46ec889fb19b4827ff3a1e258188312374fb6d34ccc562e858624f9de",
+        "hf_revision": "6b20fa54fcdcc0946852b701b2d06ecd35601601"
+      },
+      "preprocessor_config.json": {
+        "size": 410,
+        "sha256": "c5dad07e638b787156e18cdeb9bfc46032aa596e1c336f8a1229b7c4c6a62216",
+        "hf_revision": "6b20fa54fcdcc0946852b701b2d06ecd35601601"
+      }
+    },
+    "config": {
+      "architectures": [
+        "ResNetForImageClassification"
+      ],
+      "model_type": "resnet"
+    },
+    "preprocessor": {
+      "crop_pct": 0.875,
+      "do_normalize": true,
+      "do_rescale": true,
+      "do_resize": true,
+      "feature_extractor_type": "ConvNextFeatureExtractor",
+      "image_mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "image_processor_type": "ConvNextFeatureExtractor",
+      "image_std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "resample": 3,
+      "rescale_factor": 0.00392156862745098,
+      "size": {
+        "shortest_edge": 224
+      }
+    },
+    "model_key": "m89-PlantDiseaseClassifier-Resnet50",
+    "task_type": "image-classification",
+    "runner": "hf",
+    "dataset": "plantvillage",
+    "dataset_relation": "public_replacement",
+    "fidelity": "reference_baseline",
+    "case_type": "special",
+    "special_tags": [
+      "replacement_dataset",
+      "label_mapping",
+      "official_split_unknown"
+    ],
+    "official_card": "https://huggingface.co/SanketJadhav/PlantDiseaseClassifier-Resnet50",
+    "official_reference": {
+      "metric": null,
+      "value": null,
+      "comparison": "not_officially_comparable",
+      "notes": "未公开/未确认作者测试 split，不能与模型卡数字直接比较。"
+    },
+    "batch_size": 8,
+    "dtype": "float32",
+    "evaluation": "发布者 Transformers processor/model；项目逐图适配循环，scikit-learn 指标",
+    "known_differences": [
+      "使用公开替代测试基线，不等同作者原测试数据。",
+      "冒烟使用 10 图子集；全量使用完整所声明 split。"
+    ],
+    "protocol_notes": "模型卡写 eurosat/imagefolder，但实际分类头为 38 类植物；模型卡 96.41% 不能作为本替代测试集参考。"
+  },
+  "run_fingerprint": "5d6dca97521067f79b49bffc6f8798dd8e2179863ad65a4e43b937ed8cd0d1f5",
+  "runtime_versions": {
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121",
+    "transformers": "4.50.0",
+    "timm": "1.0.15",
+    "numpy": "1.26.4",
+    "Pillow": "11.1.0",
+    "scipy": "1.12.0",
+    "scikit-learn": "1.5.2",
+    "onnxruntime": "1.20.1",
+    "safetensors": "0.5.3",
+    "huggingface-hub": "0.29.3"
+  },
+  "dataset_fingerprint": "4ff1a1c29d614ce57035ba6863ba9056e7173dcc70ecbb463b9b01542a00ad62",
+  "label_mapping": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "total_images": 10709,
+  "requested_images": 0,
+  "device": "cuda:0",
+  "started_at": 1788844913.4608226,
+  "gpu_name": "NVIDIA GeForce RTX 4090",
+  "completed_images": 10709,
+  "elapsed_seconds": 37.7456738948822,
+  "finished_at": 1788844950.930416,
+  "backend_flags": {
+    "matmul_allow_tf32": false,
+    "cudnn_allow_tf32": true,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true
+  },
+  "peak_allocated_bytes": 198565376
+}

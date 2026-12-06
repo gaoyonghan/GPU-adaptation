@@ -1,0 +1,80 @@
+{
+  "model_number": 90,
+  "model_id": "touchtech/fashion-images-gender-age-vit-large-patch16-224-in21k-v2",
+  "dataset": "PA-100K test + manually selected ImageNet-1k val garment-only images",
+  "images": 50,
+  "per_class": {
+    "model-female-adult": {
+      "n": 10,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "model-female-child": {
+      "n": 10,
+      "correct": 4,
+      "accuracy": 0.4
+    },
+    "model-male-adult": {
+      "n": 10,
+      "correct": 3,
+      "accuracy": 0.3
+    },
+    "model-male-child": {
+      "n": 10,
+      "correct": 3,
+      "accuracy": 0.3
+    },
+    "pack": {
+      "n": 10,
+      "correct": 9,
+      "accuracy": 0.9
+    }
+  },
+  "accuracy": 0.38,
+  "confusion_matrix": [
+    [
+      0,
+      2,
+      0,
+      1,
+      7
+    ],
+    [
+      0,
+      4,
+      0,
+      3,
+      3
+    ],
+    [
+      0,
+      0,
+      3,
+      0,
+      7
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      7
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      9
+    ]
+  ],
+  "device": "cpu",
+  "load_seconds": 5.295990801998414,
+  "forward_seconds": 12.366446016996633,
+  "data_preprocess_seconds": 0.16296176200557966,
+  "total_seconds": 17.82799582000007,
+  "scope": "50-image balanced diagnostic proxy; surveillance person images vs studio-fashion model; pack uses selected isolated garment images",
+  "officially_comparable": false,
+  "manifest_sha256": "a0f198d106fda55fc9d741994c3be40e9475a6c47dc3b8715b5593c3b397aab9",
+  "predictions_sha256": "1e8034c0ba4220c3bb6182edc552eddf784afb1e7316fcd30735de73aa2d19d8"
+}

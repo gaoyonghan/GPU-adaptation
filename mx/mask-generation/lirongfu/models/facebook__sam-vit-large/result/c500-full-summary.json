@@ -1,0 +1,23 @@
+{
+  "model_id": "facebook/sam-vit-large",
+  "task": "mask-generation",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "LVIS v1 val",
+      "metric": "mIoU",
+      "value": 0.5793188426251223,
+      "evaluated_samples": 244645,
+      "split": null,
+      "source_sha256": "92286e706708bc6c422eb58db26d0f7a412eee7413bb044d8ea54d52527ca70f",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "mask-generation",
+        "cell": "I21"
+      }
+    }
+  ]
+}

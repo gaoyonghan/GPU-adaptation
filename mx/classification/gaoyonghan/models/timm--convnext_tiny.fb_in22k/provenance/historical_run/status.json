@@ -1,0 +1,176 @@
+{
+  "sequence": 200,
+  "model_id": "timm/convnext_tiny.fb_in22k",
+  "variant": null,
+  "phase": "full",
+  "protocol_fingerprint": "ea369a36ed2cebd4fc27399a52586f87edec04cf4bb618a33f2f9dd05b1823d0",
+  "protocol": {
+    "model": "656e40023f6de69ff4b2770e1d01303c056b935319de734cb1e5c294e78a4be9",
+    "code": {
+      "run_model.py": "8b61859273a256a4401a98181b66a0b3a487793a85c3fcf7d1f84491e2e0d5c1",
+      "common.py": "87e119ea13cd713bb054693dae0e04b7064b4fd683c8479b7715fd9b3883d045",
+      "prepare.py": "ceed5fdaa05e599a9fa51defe7c8077d149a8c4cd4c4c2eb22714adfad0450bf",
+      "dispatch.py": "1daae0db4b8505244c7bf60a5b6495c75fecc1383332a324aef1b975424dbe19",
+      "timing.py": "db23cf873121e5e9345f23488d02d7757560a25084f330a56e38d5969d448342",
+      "native_js.mjs": "0248698e4b94dd21738c8dc1214bf61d77938c49d45e5c7168ba194de25607c4"
+    },
+    "environment": {
+      "python": "3.11.16 (main, Aug 27 2026, 14:44:21) [GCC 14.3.0]",
+      "versions": {
+        "torch": "2.5.1+cu121",
+        "torchvision": "0.20.1+cu121",
+        "transformers": "4.50.0",
+        "timm": "1.0.15",
+        "Pillow": "11.1.0",
+        "numpy": "1.26.4",
+        "scikit-learn": "1.5.2",
+        "pyarrow": "19.0.1"
+      },
+      "cuda_runtime": "12.1",
+      "cuda_available": true
+    },
+    "device": "cuda:1",
+    "batch_size": 1,
+    "warmup": 10,
+    "workers": 2,
+    "variant": null
+  },
+  "model_manifest": {
+    "sequence": 200,
+    "model_id": "timm/convnext_tiny.fb_in22k",
+    "model_path": "/data2/gaoyonghan/gpu/model/timm/convnext_tiny.fb_in22k",
+    "revision": "342f2588bb2ea79d793d0712c9be16ec6ae0149a",
+    "task_type": "image-classification",
+    "status": "not_started",
+    "official_model_card": "https://huggingface.co/timm/convnext_tiny.fb_in22k",
+    "official_reference": {
+      "source": "https://huggingface.co/timm/convnext_tiny.fb_in22k",
+      "local_card_sha256": "b0b9b0c7e83802c03318f1870977a9f8de9b9b831db3af214c88eb74a1e95b29",
+      "model_index": null,
+      "text_report_values": null,
+      "units": "fractions for extracted accuracy/F1; original model-index units as published",
+      "comparison": "Manual protocol review required; no automatic drop calculation",
+      "note": "No unambiguous numeric reference for this exact checkpoint was extracted from the frozen card."
+    },
+    "reference_comparison": "manual_reference_required",
+    "known_differences": [
+      "Keep full model output head. Not an independent original model test set.",
+      "Native publisher evaluator retained; historical author environment/complete reporting protocol not established, so exact_official is not claimed.",
+      "Local checkpoint and publisher inference components retained. Offline file paths, eval mode, batching, timing observation and reference scoring are external orchestration."
+    ],
+    "config": {
+      "architecture": "convnext_tiny",
+      "num_classes": 21841,
+      "num_features": 768,
+      "pretrained_cfg": {
+        "tag": "fb_in22k",
+        "custom_load": false,
+        "input_size": [
+          3,
+          224,
+          224
+        ],
+        "fixed_input_size": false,
+        "interpolation": "bicubic",
+        "crop_pct": 0.875,
+        "crop_mode": "center",
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "num_classes": 21841,
+        "pool_size": [
+          7,
+          7
+        ],
+        "first_conv": "stem.0",
+        "classifier": "head.fc"
+      }
+    },
+    "preprocessing": {
+      "tag": "fb_in22k",
+      "custom_load": false,
+      "input_size": [
+        3,
+        224,
+        224
+      ],
+      "fixed_input_size": false,
+      "interpolation": "bicubic",
+      "crop_pct": 0.875,
+      "crop_mode": "center",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "num_classes": 21841,
+      "pool_size": [
+        7,
+        7
+      ],
+      "first_conv": "stem.0",
+      "classifier": "head.fc"
+    },
+    "architecture": "convnext_tiny",
+    "files": {
+      "model.safetensors": {
+        "size": 178481432,
+        "sha256": "2b40f8d53b566a8c08c0c75f93ff5ac6fa33bd213afb27ee40766af7ffe5943b"
+      },
+      "config.json": {
+        "size": 572,
+        "sha256": "0c8956c39cfa27a4d63584ebae906e30639804f99092e4afb1467c7c06e65184"
+      },
+      "README.md": {
+        "size": 15612,
+        "sha256": "b0b9b0c7e83802c03318f1870977a9f8de9b9b831db3af214c88eb74a1e95b29"
+      }
+    },
+    "weight": "model.safetensors",
+    "backend": "timm_native",
+    "environment": "shared_hf",
+    "dataset_relation": "public_replacement",
+    "split": "ImageNet-1K val overlap 999 classes",
+    "excluded_source_labels": {},
+    "images": 49950,
+    "covered_target_classes": 999,
+    "num_output_classes": 21841,
+    "label_mapping": {},
+    "scoring": "native",
+    "evaluator": "timm.validate",
+    "fidelity": "reference_baseline",
+    "case_type": "special",
+    "special_tags": [
+      "framework_numeric_difference",
+      "dataset_replacement"
+    ],
+    "inference_entry": "publisher_transformers_model_and_processor",
+    "default_batch_size": 1,
+    "dtype": "float32",
+    "warmup_batches": 10,
+    "index": "/home/ubuntu/文档/ChatGPT/gpu/classification171_200_eval/indices/200.jsonl",
+    "index_sha256": "a7b5bceae56a6a139fd409e6f67a8b7fd41e3a41d62dc81d4fc52c9de38e0ef4",
+    "data_containers": {},
+    "class_map": "/home/ubuntu/文档/ChatGPT/gpu/datasets_171_200/imagenet_overlap_200/native_class_map.txt",
+    "class_map_sha256": "0ae24538751973797b29d8dec412b2bdc61bc4ec3ecd081eba0735804236bbd2",
+    "protocol_fingerprint": "656e40023f6de69ff4b2770e1d01303c056b935319de734cb1e5c294e78a4be9"
+  },
+  "status": "complete",
+  "gpu_at_start": "0, GPU-edb63bcd-7ac5-4284-b9ea-825830b8ebba, NVIDIA GeForce RTX 4090, 580.126.09, 753 MiB, 19 %\n1, GPU-a11f730c-a975-2bf0-b765-3c24d83b7104, NVIDIA GeForce RTX 4090, 580.126.09, 133 MiB, 13 %",
+  "full_evaluation": true,
+  "images": 49950,
+  "timing_file": "/home/ubuntu/gaoyonghan/gpu/results/classification171_200_v1/full/m200/timing.json",
+  "run_wall_seconds_this_segment": 359.49102159868926
+}

@@ -1,0 +1,36 @@
+{
+  "model_id": "depth-anything/DA3NESTED-GIANT-LARGE",
+  "task": "depth-estimation",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "ccr-depth-nyuv2-full:95ewQ837",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "NYUv2",
+      "metric": "abs_rel",
+      "value": 0.04114125268474875,
+      "evaluated_samples": 654,
+      "split": null,
+      "source_sha256": "cb489aadf8f1677dc6d7ebd32f36843770b15d40e2e0200302a09e7e2c373ab2",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "Q21"
+      }
+    },
+    {
+      "dataset": "NYUv2",
+      "metric": "delta1",
+      "value": 0.9709975028702269,
+      "evaluated_samples": 654,
+      "split": null,
+      "source_sha256": "cb489aadf8f1677dc6d7ebd32f36843770b15d40e2e0200302a09e7e2c373ab2",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "Q22"
+      }
+    }
+  ]
+}

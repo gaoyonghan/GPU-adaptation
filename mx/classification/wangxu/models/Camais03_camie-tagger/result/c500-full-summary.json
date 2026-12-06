@@ -1,0 +1,23 @@
+{
+  "model_id": "Camais03/camie-tagger",
+  "task": "classification",
+  "contributor": "wangxu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "animelover/danbooru2022",
+      "metric": "Micro-F1",
+      "value": 0.2024115846214526,
+      "evaluated_samples": 5000,
+      "split": null,
+      "source_sha256": "f5dec7b4f5c95b8da05347a4a4edc92f98b88bce27bb78aba0d1dcf8b8efe5b3",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K270"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "model_id": "dima806/face_emotions_image_detection",
+  "dataset": "face_emotions_image_detection/extracted",
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json",
+    "model.safetensors"
+  ],
+  "sources": [
+    "dima_eva.ipynb",
+    "face_emotions_eva.py"
+  ],
+  "native": "inference/native.py",
+  "phases": [
+    "preflight",
+    "smoke",
+    "full"
+  ],
+  "reference_samples": 15453
+}

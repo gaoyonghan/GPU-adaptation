@@ -1,0 +1,25 @@
+{
+  "model_id": "Ultralytics_yolov8n_seg",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "COCO",
+      "metric": "mIoU",
+      "value": 0.22372741913256217,
+      "evaluated_samples": 5000,
+      "split": [
+        "val2017"
+      ],
+      "source_sha256": "934b38a76821072f9431060655aa3590f78487705dda55ac8f7ca0cb88bb81a8",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I260"
+      }
+    }
+  ]
+}

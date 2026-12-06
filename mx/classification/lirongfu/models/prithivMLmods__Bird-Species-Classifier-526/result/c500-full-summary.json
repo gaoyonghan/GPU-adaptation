@@ -1,0 +1,23 @@
+{
+  "model_id": "prithivMLmods/Bird-Species-Classifier-526",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Birds-525 test镜像",
+      "metric": "ACC",
+      "value": 0.9386666666666666,
+      "evaluated_samples": 2625,
+      "split": null,
+      "source_sha256": "ebca97f3aa5cb86d55e3612dab96e305ece12183a633b7becb0ee2921e305d7b",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K240"
+      }
+    }
+  ]
+}

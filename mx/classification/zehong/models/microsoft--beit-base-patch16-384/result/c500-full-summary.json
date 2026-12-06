@@ -1,0 +1,23 @@
+{
+  "model_id": "microsoft/beit-base-patch16-384",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1k",
+      "metric": "ACC",
+      "value": 0.86506,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "5b041478ff7f32934e026e1b3032533758a9fd826fdb1da598d3930167b877f0",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K146"
+      }
+    }
+  ]
+}

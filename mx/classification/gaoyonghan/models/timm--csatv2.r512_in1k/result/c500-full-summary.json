@@ -1,0 +1,23 @@
+{
+  "model_id": "timm/csatv2.r512_in1k",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "ACC",
+      "value": 0.80036,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "8cee3d6d95acba63f5c98970887a5a0f5323934e443705619d67643c3b569ff0",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K45"
+      }
+    }
+  ]
+}

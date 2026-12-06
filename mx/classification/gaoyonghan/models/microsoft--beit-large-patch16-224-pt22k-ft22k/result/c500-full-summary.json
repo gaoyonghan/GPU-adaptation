@@ -1,0 +1,23 @@
+{
+  "model_id": "microsoft/beit-large-patch16-224-pt22k-ft22k",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "ACC",
+      "value": 0.5358358358358358,
+      "evaluated_samples": 49950,
+      "split": null,
+      "source_sha256": "ccc9c0dbb99fabd0115b3817d6dca50372d85d31c19ed48b38a636e3a6812920",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K52"
+      }
+    }
+  ]
+}

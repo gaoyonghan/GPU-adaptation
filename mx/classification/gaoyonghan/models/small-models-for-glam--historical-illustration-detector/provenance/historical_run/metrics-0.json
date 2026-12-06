@@ -1,0 +1,29 @@
+{
+  "accuracy": 0.9440928270042194,
+  "accuracy_percent": 94.40928270042194,
+  "f1_illustrated": 0.8855291576673866,
+  "f1_illustrated_percent": 88.55291576673866,
+  "correct": 1790,
+  "images": 1896,
+  "confusion_matrix": [
+    [
+      1380,
+      50
+    ],
+    [
+      56,
+      410
+    ]
+  ],
+  "confusion_matrix_label_order": [
+    "not-illustrated",
+    "illustrated"
+  ],
+  "state": "source_evaluation_complete",
+  "dataset_relation": "original_protocol_incomplete",
+  "independent_test": false,
+  "training_eval_overlap": "Unknown exact membership, possible substantial overlap; author used this source but did not publish held-out indices. Newly splitting these rows does not establish independence.",
+  "official_reference_comparable": false,
+  "protocol_fingerprint": "aa1ada92a7757ec5cc69dcfd0c7a71689bc6966f81b43c834e29a05bb96e923f",
+  "predictions_sha256": "6956c384792f61304bdb93364dfc85b3a39a7b15f7dd18e08a64e91ef978287a"
+}

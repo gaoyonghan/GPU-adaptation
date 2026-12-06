@@ -1,0 +1,23 @@
+{
+  "model_id": "Anzhc/Race-Classification-FairFace-YOLOv8",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "FairFace 0.25",
+      "metric": "ACC",
+      "value": 0.7327003834215812,
+      "evaluated_samples": 10954,
+      "split": null,
+      "source_sha256": "70f8adadc8a1e2340012a68646000c9b531dc8f17499a130d8fefca1c24c7292",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K38"
+      }
+    }
+  ]
+}

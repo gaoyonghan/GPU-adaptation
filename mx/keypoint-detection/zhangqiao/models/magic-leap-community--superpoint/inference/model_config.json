@@ -1,0 +1,12 @@
+{
+  "model_id": "magic-leap-community/superpoint",
+  "task": "matching",
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json",
+    "model.safetensors"
+  ],
+  "dataset_name": "hpatches-sequences-release",
+  "dataset_required": [],
+  "default_batch_size": 1
+}

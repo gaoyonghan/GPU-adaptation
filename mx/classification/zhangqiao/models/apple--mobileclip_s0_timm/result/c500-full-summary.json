@@ -1,0 +1,23 @@
+{
+  "model_id": "apple/mobileclip_s0_timm",
+  "task": "classification",
+  "contributor": "zhangqiao",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K validation",
+      "metric": "ACC",
+      "value": 0.67762,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "110ebff150a1d72774e03afe3fed88c16165ab021568586033f969114cb84253",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K265"
+      }
+    }
+  ]
+}

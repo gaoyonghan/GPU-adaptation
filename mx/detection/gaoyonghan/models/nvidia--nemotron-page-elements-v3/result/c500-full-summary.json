@@ -1,0 +1,36 @@
+{
+  "model_id": "nvidia/nemotron-page-elements-v3",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "DocLayNet",
+      "metric": "AP",
+      "value": 0.16777524560289178,
+      "evaluated_samples": 4999,
+      "split": null,
+      "source_sha256": "55239c790f7e271481835648ecc8940774e0760f006e2b301f841ecef02a0e0e",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K27"
+      }
+    },
+    {
+      "dataset": "InfoDet",
+      "metric": "AP",
+      "value": 0.46724270852320454,
+      "evaluated_samples": 432,
+      "split": null,
+      "source_sha256": "229f1d34551792b8252834f29ef220b537047aa3b36fab67c4459a79d3238b88",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K28"
+      }
+    }
+  ]
+}

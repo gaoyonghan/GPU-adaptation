@@ -1,0 +1,55 @@
+{
+  "status": "verified_official_test_only",
+  "dataset": "PatchCamelyon (PCam)",
+  "split": "test",
+  "rows": 32768,
+  "classes": 2,
+  "train_downloaded": false,
+  "validation_downloaded": false,
+  "local_root": "datasets/evaluation/biomedclip_pcam_official_original",
+  "source_repository": "https://github.com/basveeling/pcam",
+  "source_repository_commit": "521af5fc74c20cc6df83974f20abb1d394797612",
+  "source_repository_local_dir": "evaluation_audit/reference_code/pcam_official",
+  "source_mirror": "https://zenodo.org/records/2546921",
+  "published_checksum_note": "The author's README checksum cells are interchanged between valid/test. The author's Google Drive test links and Zenodo same-named test objects agree; the local files use those actual test-object MD5 values",
+  "files": [
+    {
+      "path": "camelyonpatch_level_2_split_test_x.h5.gz",
+      "url": "https://zenodo.org/api/records/2546921/files/camelyonpatch_level_2_split_test_x.h5.gz/content",
+      "zenodo_key": "camelyonpatch_level_2_split_test_x.h5.gz",
+      "bytes": 800875929,
+      "md5": "d8c2d60d490dbd479f8199bdfa0cf6ec",
+      "role": "official PCam test images"
+    },
+    {
+      "path": "camelyonpatch_level_2_split_test_y.h5.gz",
+      "url": "https://zenodo.org/api/records/2546921/files/camelyonpatch_level_2_split_test_y.h5.gz/content",
+      "zenodo_key": "camelyonpatch_level_2_split_test_y.h5.gz",
+      "bytes": 3040,
+      "md5": "60a7035772fbdb7f34eb86d4420cf66a",
+      "role": "official PCam test labels"
+    }
+  ],
+  "content_verification": {
+    "hdf5_image_shape": [
+      32768,
+      96,
+      96,
+      3
+    ],
+    "hdf5_label_shape": [
+      32768,
+      1,
+      1,
+      1
+    ],
+    "label_counts": [
+      16391,
+      16377
+    ],
+    "elevater_png_crosscheck_root": "datasets/evaluation/chinese_clip_eval_official/patch-camelyon/test",
+    "elevater_png_exact_pixel_matches": 32768,
+    "elevater_png_missing_or_mismatched": 0
+  },
+  "verified_at": "2026-09-01T19:09:22+08:00"
+}

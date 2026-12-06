@@ -1,0 +1,25 @@
+{
+  "model_id": "nvidia/segformer-b0-finetuned-ade-512-512",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ADE20K",
+      "metric": "MIoU",
+      "value": 0.359411516698837,
+      "evaluated_samples": 2000,
+      "split": [
+        "validation"
+      ],
+      "source_sha256": "914624845c3b307a4abd76b3b1a87f84f75062c79feb5578870ea5d565948821",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I29"
+      }
+    }
+  ]
+}

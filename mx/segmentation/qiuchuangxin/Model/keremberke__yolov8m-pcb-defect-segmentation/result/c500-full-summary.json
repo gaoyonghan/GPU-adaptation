@@ -1,0 +1,26 @@
+{
+  "model_id": "keremberke/yolov8m-pcb-defect-segmentation",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "PCB-Defect · valid",
+      "metric": "Mask AP50",
+      "value": 0.5423423129644808,
+      "evaluated_samples": 25,
+      "split": [
+        "valid"
+      ],
+      "source_sha256": "6051f465f870ad06a159e4784d7e4ace4d2d4d202efe12cd6dca729df50d5950",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I144"
+      },
+      "metric_group": "native_instance_metrics"
+    }
+  ]
+}

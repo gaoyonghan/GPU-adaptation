@@ -1,0 +1,23 @@
+{
+  "model_id": "small-models-for-glam/historical-illustration-detector",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageIN",
+      "metric": "ACC",
+      "value": 0.9741561181434599,
+      "evaluated_samples": 1896,
+      "split": null,
+      "source_sha256": "3235cafd449ae7c040f83941dc959c02b1e49992169b4cdba4f0a9212a083508",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K14"
+      }
+    }
+  ]
+}

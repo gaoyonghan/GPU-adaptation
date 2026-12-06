@@ -1,0 +1,23 @@
+{
+  "model_id": "facebook/sam3",
+  "task": "mask-generation",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-mask",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "SA-Co Gold",
+      "metric": "mIoU",
+      "value": 0.8598206360367271,
+      "evaluated_samples": 504606,
+      "split": null,
+      "source_sha256": "b460c525ad48a16ad73b13f64f1f87ef228e0932a1e3561b0679246b33431eba",
+      "source_filename": "record.json",
+      "workbook": {
+        "sheet": "mask-generation",
+        "cell": "I2"
+      }
+    }
+  ]
+}

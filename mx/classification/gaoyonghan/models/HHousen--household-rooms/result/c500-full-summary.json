@@ -1,0 +1,23 @@
+{
+  "model_id": "HHousen/household-rooms",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "MIT Indoor67",
+      "metric": "ACC",
+      "value": 0.8877551020408163,
+      "evaluated_samples": 98,
+      "split": null,
+      "source_sha256": "13ee87e4aca936ec18136ec44e90a9966ffb1e86edd98facf85f03a508749f3d",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K47"
+      }
+    }
+  ]
+}

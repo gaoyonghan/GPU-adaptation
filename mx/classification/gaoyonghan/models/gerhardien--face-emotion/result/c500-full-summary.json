@@ -1,0 +1,23 @@
+{
+  "model_id": "gerhardien/face-emotion",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Jeneral FER2013 · test（4 个支持类别）",
+      "metric": "ACC",
+      "value": 0.7569071373752878,
+      "evaluated_samples": 5212,
+      "split": null,
+      "source_sha256": "86e73e27b1dadda2ef6ae7d837b098ad3080764fc3a46a5b8c1bdc5be347d907",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K36"
+      }
+    }
+  ]
+}

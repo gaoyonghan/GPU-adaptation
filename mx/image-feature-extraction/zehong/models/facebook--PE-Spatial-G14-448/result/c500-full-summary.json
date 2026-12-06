@@ -1,0 +1,92 @@
+{
+  "model_id": "facebook/PE-Spatial-G14-448",
+  "task": "image-feature-extraction",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "NYUv2",
+      "metric": "余弦相似度",
+      "value": 0.9999985286937505,
+      "evaluated_samples": 1000,
+      "split": null,
+      "source_sha256": "93f3efc63cc7319f4969bfd56b88c2d9f59744f604375026997c83fe0e296a19",
+      "source_filename": "comparison_summary.json",
+      "workbook": {
+        "sheet": "feature extraction",
+        "cell": "I30"
+      }
+    }
+  ],
+  "evaluation_scope": {
+    "protocol": "complete_a100_input_manifest",
+    "baseline_directory": "image-feature-extraction/zehong/models/facebook--PE-Spatial-G14-448/result/comparison_001/a100",
+    "baseline_manifest_sha256": "6e280d6ff20cc1c1c2ce2f759dca92418256de72bc2c9c051b99b09147bb7d89",
+    "matched_images": 1000,
+    "invalid_images": 0,
+    "comparison_mode": "whole_system",
+    "implementation_comparison": {
+      "matches": true,
+      "different_fields": [],
+      "baseline": {
+        "source": "huggingface",
+        "id": "facebook/PE-Spatial-G14-448",
+        "revision": "weights",
+        "checkpoint_files": {
+          "PE-Spatial-G14-448.pt": "eb1884b0d6ccf0f3896ade5f5ee9cd5857505eab169bf507fb705b39febdf88c"
+        }
+      },
+      "candidate": {
+        "source": "huggingface",
+        "id": "facebook/PE-Spatial-G14-448",
+        "revision": "weights",
+        "checkpoint_files": {
+          "PE-Spatial-G14-448.pt": "eb1884b0d6ccf0f3896ade5f5ee9cd5857505eab169bf507fb705b39febdf88c"
+        }
+      },
+      "strict": false
+    },
+    "numerical_comparison": {
+      "matches": true,
+      "baseline": {
+        "precision": "none",
+        "parameter_dtypes": [
+          "torch.float32"
+        ],
+        "seed": 0,
+        "math": {
+          "matmul_reduced_precision": false,
+          "conv_reduced_precision": true
+        }
+      },
+      "candidate": {
+        "precision": "none",
+        "parameter_dtypes": [
+          "torch.float32"
+        ],
+        "seed": 0,
+        "math": {
+          "matmul_reduced_precision": false,
+          "conv_reduced_precision": true
+        }
+      },
+      "differences_explicitly_allowed": false,
+      "policy": "record differences; whole-system comparison allows different execution policies"
+    },
+    "input_comparison": {
+      "preprocessing_matches": true,
+      "processor_files_match": true,
+      "matched_tensor_images": 1000,
+      "different_tensor_images": 0,
+      "difference_counts": {
+        "input_tensor_sha256": 0,
+        "input_shapes": 0,
+        "input_dtypes": 0
+      },
+      "hash_policy": "processor and input tensor hashes are diagnostic only",
+      "interpretation": "Output differences may include preprocessing numerical differences"
+    }
+  }
+}

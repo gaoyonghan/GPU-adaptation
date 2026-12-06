@@ -1,0 +1,199 @@
+{
+  "generated_at": "2026-09-04T14:37:53+08:00",
+  "acceptance_rule": "checkpoint、官方测试split、官方协议和指标定义/参考值一致；至少一个所选官方数据集的全部验收指标相对误差<=5%",
+  "scope": 31,
+  "counts": {
+    "passed": 31,
+    "failed": 0,
+    "pending": 0
+  },
+  "provisional_note": "通过仅表示至少一个严格对齐的官方数据集达标，不表示该模型所有公开数据集均已复现或均达标。",
+  "models": [
+    {
+      "model_id": "BAAI/AltCLIP",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/downloaded_retrieval/flickr30k/BAAI/AltCLIP/summary.json"
+    },
+    {
+      "model_id": "facebook/metaclip-b32-400m",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/imagenet1k_official/facebook/metaclip-b32-400m/summary.json"
+    },
+    {
+      "model_id": "facebook/PE-Core-G14-448",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/pe_core_imagenet_a/facebook/PE-Core-G14-448/summary.json;results/pe_core_sugarcrepe/facebook/PE-Core-G14-448/summary.json;results/pe_core_flickr30k/facebook/PE-Core-G14-448/summary.json;results/pe_core_mscoco_karpathy/facebook/PE-Core-G14-448/summary.json"
+    },
+    {
+      "model_id": "facebook/PE-Core-L14-336",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/pe_core_imagenet_a/facebook/PE-Core-L14-336/summary.json;results/pe_core_sugarcrepe/facebook/PE-Core-L14-336/summary.json;results/pe_core_flickr30k/facebook/PE-Core-L14-336/summary.json;results/pe_core_mscoco_karpathy/facebook/PE-Core-L14-336/summary.json"
+    },
+    {
+      "model_id": "flax-community/clip-rsicd-v2",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/clip_rsicd_official/flax-community/clip-rsicd-v2/summary.json"
+    },
+    {
+      "model_id": "google/siglip-base-patch16-224",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/imagenet1k_official/google/siglip-base-patch16-224/summary.json"
+    },
+    {
+      "model_id": "google/siglip-base-patch16-512",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/imagenet1k_official/google/siglip-base-patch16-512/summary.json"
+    },
+    {
+      "model_id": "google/siglip-so400m-patch14-384",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/imagenet1k_official/google/siglip-so400m-patch14-384/summary.json"
+    },
+    {
+      "model_id": "google/siglip2-base-patch16-224",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/imagenet1k_official/google/siglip2-base-patch16-224/summary.json"
+    },
+    {
+      "model_id": "google/siglip2-base-patch16-512",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/imagenet1k_official/google/siglip2-base-patch16-512/summary.json"
+    },
+    {
+      "model_id": "google/siglip2-base-patch32-256",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/imagenet1k_official/google/siglip2-base-patch32-256/summary.json"
+    },
+    {
+      "model_id": "google/siglip2-large-patch16-512",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/imagenet1k_official/google/siglip2-large-patch16-512/summary.json"
+    },
+    {
+      "model_id": "google/siglip2-so400m-patch14-384",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/imagenet1k_official/google/siglip2-so400m-patch14-384/summary.json"
+    },
+    {
+      "model_id": "google/siglip2-so400m-patch16-512",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/imagenet1k_official/google/siglip2-so400m-patch16-512/summary.json"
+    },
+    {
+      "model_id": "imageomics/bioclip",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "evaluation_audit/results/bioclip_meta_album_official/imageomics__bioclip/summary.json;evaluation_audit/results/bioclip2_idle_oo_official/imageomics__bioclip/summary.json"
+    },
+    {
+      "model_id": "imageomics/bioclip-2",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "evaluation_audit/results/bioclip_meta_album_official/imageomics__bioclip-2/summary.json;evaluation_audit/results/bioclip2_idle_oo_official/imageomics__bioclip-2/summary.json"
+    },
+    {
+      "model_id": "laion/CLIP-convnext_large_d_320.laion2B-s29B-b131K-ft-soup",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/imagenet1k_official/laion/CLIP-convnext_large_d_320.laion2B-s29B-b131K-ft-soup/summary.json"
+    },
+    {
+      "model_id": "Marqo/marqo-fashionCLIP",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/marqo_deepfashion_multimodal_official/Marqo/marqo-fashionCLIP/summary.json;results/marqo_kagl_official/Marqo/marqo-fashionCLIP/summary.json"
+    },
+    {
+      "model_id": "Marqo/marqo-fashionSigLIP",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/marqo_deepfashion_multimodal_official/Marqo/marqo-fashionSigLIP/summary.json"
+    },
+    {
+      "model_id": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/biomedclip_pcam_official/summary.json"
+    },
+    {
+      "model_id": "OFA-Sys/chinese-clip-vit-base-patch16",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/chinese_clip_original_official/summary.json"
+    },
+    {
+      "model_id": "OFA-Sys/chinese-clip-vit-huge-patch14",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/chinese_clip_original_official/summary.json"
+    },
+    {
+      "model_id": "OFA-Sys/chinese-clip-vit-large-patch14",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/chinese_clip_original_official/summary.json"
+    },
+    {
+      "model_id": "OFA-Sys/chinese-clip-vit-large-patch14-336px",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/chinese_clip_original_official/summary.json"
+    },
+    {
+      "model_id": "openai/clip-vit-base-patch16",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/imagenet1k_official/openai/clip-vit-base-patch16/summary.json"
+    },
+    {
+      "model_id": "openai/clip-vit-base-patch32",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/imagenet1k_official/openai/clip-vit-base-patch32/summary.json"
+    },
+    {
+      "model_id": "openai/clip-vit-large-patch14-336",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/imagenet1k_official/openai/clip-vit-large-patch14-336/summary.json"
+    },
+    {
+      "model_id": "patrickjohncyh/fashion-clip",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/marqo_deepfashion_inshop_official/patrickjohncyh/fashion-clip/summary.json;results/marqo_deepfashion_multimodal_official/patrickjohncyh/fashion-clip/summary.json;results/marqo_kagl_official/patrickjohncyh/fashion-clip/summary.json"
+    },
+    {
+      "model_id": "q-future/one-align",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "evaluation_audit/results/onealign_unseen_official/summary.json"
+    },
+    {
+      "model_id": "qihoo360/fg-clip2-base",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "evaluation_audit/results/fgclip2_boxclass_cn_official/summary.json;evaluation_audit/results/fgclip2_cn_retrieval_official/LIT-CN.json;evaluation_audit/results/fgclip2_cn_retrieval_official/DCI-CN.json;evaluation_audit/results/fgclip2_cn_retrieval_official/DOCCI-CN.json"
+    },
+    {
+      "model_id": "vinid/plip",
+      "strict_status": "passed",
+      "reason": "至少一个严格对齐的官方数据集，其全部纳入验收指标均在5%相对误差内",
+      "evidence_paths": "results/plip_kather_official/vinid/plip/summary.json"
+    }
+  ]
+}

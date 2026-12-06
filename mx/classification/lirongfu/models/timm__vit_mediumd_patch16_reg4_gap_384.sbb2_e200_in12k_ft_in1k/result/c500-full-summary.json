@@ -1,0 +1,23 @@
+{
+  "model_id": "timm/vit_mediumd_patch16_reg4_gap_384.sbb2_e200_in12k_ft_in1k",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "ACC",
+      "value": 0.87432,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "d26170d552affa82960a141912c7d3caedb96a1d962fdf4389dfe365808507f3",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K232"
+      }
+    }
+  ]
+}

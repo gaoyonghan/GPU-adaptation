@@ -1,0 +1,23 @@
+{
+  "model_id": "prithivMLmods/open-deepfake-detection",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "AIGCDetectionBenchmark test · 152,598 张",
+      "metric": "ACC",
+      "value": 0.5038598146764702,
+      "evaluated_samples": 152598,
+      "split": null,
+      "source_sha256": "ac9ebb33ac8b7470465c434ef2f09bdd8a303deb9bd2a04fe6a1b26ca07b7d13",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K117"
+      }
+    }
+  ]
+}

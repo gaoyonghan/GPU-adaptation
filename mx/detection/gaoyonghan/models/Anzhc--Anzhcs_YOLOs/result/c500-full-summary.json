@@ -1,0 +1,23 @@
+{
+  "model_id": "Anzhc/Anzhcs_YOLOs",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "LaPa test（替代评测）",
+      "metric": "AP50",
+      "value": 0.37794126099042513,
+      "evaluated_samples": 2000,
+      "split": null,
+      "source_sha256": "eea7ee7b88f8fa780f582ba46ec232224eb00f35e338114b2e48496268907e9f",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K11"
+      }
+    }
+  ]
+}

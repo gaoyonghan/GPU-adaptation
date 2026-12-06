@@ -1,0 +1,38 @@
+{
+  "fidelity": "official_protocol_adapter",
+  "metric_implementation": "lvis-api LVISEval",
+  "metrics": {
+    "AP": 0.2640099444599992,
+    "AP50": 0.3955550412596866,
+    "AP75": 0.28301574362329585,
+    "APc": 0.26236596122725814,
+    "APf": 0.2537319290160438,
+    "APl": 0.44421669843768136,
+    "APm": 0.35950277431512256,
+    "APr": 0.2915699257858466,
+    "APs": 0.18550485703571246,
+    "AR@300": 0.4103902703513792,
+    "ARl@300": 0.6443757913310577,
+    "ARm@300": 0.5140807574377497,
+    "ARs@300": 0.25120387598063826
+  },
+  "model_key": "owlv2-base-patch16",
+  "official_reference_comparison": {
+    "classification": "matches_reference",
+    "delta_points": {
+      "AP": -0.0990055540000796,
+      "APr": -0.34300742141533647
+    },
+    "reference": {
+      "mapping_basis": "Google HF 无后缀 B/16 仓库对应 Scenic ST 变体；架构、960 输入和实测指标一致",
+      "metrics_percent": {
+        "AP": 26.5,
+        "APr": 29.5
+      },
+      "scope": "OWLv2 CLIP B/16 ST",
+      "source": "https://github.com/google-research/scenic/blob/a179cefc7fd0a48676c15aa45b31c469e0dfc07d/scenic/projects/owl_vit/README.md"
+    },
+    "tolerance_absolute_points": 1.0
+  },
+  "protocol_fingerprint": "1d8ebf67df80851880a2e284044bd71644251e3510673ee6258c9f4ace9325ae"
+}

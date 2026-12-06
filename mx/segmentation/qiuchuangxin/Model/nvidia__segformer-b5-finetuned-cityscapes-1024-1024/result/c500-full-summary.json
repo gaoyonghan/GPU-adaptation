@@ -1,0 +1,25 @@
+{
+  "model_id": "nvidia/segformer-b5-finetuned-cityscapes-1024-1024",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Cityscapes",
+      "metric": "mIoU",
+      "value": 0.7665189889100882,
+      "evaluated_samples": 500,
+      "split": [
+        "val"
+      ],
+      "source_sha256": "8acf9b8efdf3757590987966a59464108cbf97626a605c0c99ad445e20397dd4",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I68"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "model_id": "lxyuan/vit-xray-pneumonia-classification",
+  "generated_at_utc": "2026-11-29T06:03:06.693338+00:00",
+  "generation_id": "2026-11-29T06:03:06.693338+00:00",
+  "schema": "mx-provenance/layout/v1",
+  "model_directory": "/mnt/data/shuaige/model_inference_for_adaptation/classification/zyk/models/lxyuan--vit-xray-pneumonia-classification",
+  "project_directory": "/mnt/data/shuaige/model_inference_for_adaptation",
+  "declared_repository": "https://huggingface.co/lxyuan/vit-xray-pneumonia-classification",
+  "repository_revision": null,
+  "note": "Repository URL is declared metadata; file hashes do not establish upstream revision.",
+  "source_sha256": {
+    "inference/entrypoint.json": "8faf076812c6a93ce0ee313a4ec0efce9c7705b0332be08ad52840a3e348bcb7",
+    "inference/native.py": "fd7e005b817298b767b78e205782e04ab1284e8b5b622b0fbe281e3b16e7c086",
+    "inference/output_format/classification.py": "46b6962d28defa6bbdebf8637e165b324087a58e49f27f309eb5a0fff2d4daac",
+    "inference.py": "bbdb1a30ccf138c62d80b7bb95cfe8a0c5d371ee65cf1a252d7ce75d7afee3d9",
+    "weights/config.json": "26f8fc54064cfd55c75914dec7ef596699169f015b0638fc5504057ad49a86bc",
+    "weights/model.safetensors": "505ad901b95bc3eb9c11e97715c1203b26c3e552c274b625ed7d968814d2efed",
+    "weights/preprocessor_config.json": "a34861a24e781942424ad790b82bc99348404a2e64ea882de88c40905851698d",
+    "weights/pytorch_model.bin": "7d88f12de465387c770e7eb8a26ed77849b7e7b3cb3e374111266f3ce66a7dbf"
+  },
+  "hash_errors": [],
+  "existing_weight_record_sha256": "14bc57f7642af8727ddfea939c0e15e6d7c80368ab6104b3c66af30b486030d9",
+  "upstream_identity_verified": false
+}

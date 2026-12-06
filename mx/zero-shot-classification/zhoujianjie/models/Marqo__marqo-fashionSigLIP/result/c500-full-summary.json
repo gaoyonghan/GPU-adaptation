@@ -1,0 +1,23 @@
+{
+  "model_id": "Marqo/marqo-fashionSigLIP",
+  "task": "zero-shot-classification",
+  "contributor": "zhoujianjie",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K validation",
+      "metric": "Top-1 ACC",
+      "value": 0.75918,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "de4add906b860d1d6fcdc1aee57fc5502dc8eb3e3073b8d20a85bd46a137c57a",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "zero-shot-image-classification",
+        "cell": "I25"
+      }
+    }
+  ]
+}

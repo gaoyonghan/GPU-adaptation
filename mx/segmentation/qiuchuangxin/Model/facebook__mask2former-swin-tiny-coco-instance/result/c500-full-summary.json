@@ -1,0 +1,26 @@
+{
+  "model_id": "facebook/mask2former-swin-tiny-coco-instance",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "COCO 2017",
+      "metric": "Mask AP",
+      "value": 0.44800398094999033,
+      "evaluated_samples": 5000,
+      "split": [
+        "val2017"
+      ],
+      "source_sha256": "231091c7d13682c3ed5451b429209d565e62f6531162b77ddbb78086f5ec70ea",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I171"
+      },
+      "metric_group": "native_instance_metrics"
+    }
+  ]
+}

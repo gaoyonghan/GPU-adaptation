@@ -1,0 +1,50 @@
+{
+  "sequence": 72,
+  "model_id": "NYUAD-ComNets/NYUAD_AI-generated_images_detector",
+  "images": 900,
+  "protocol_fingerprint": "1192f92cc3f350b912911a9fbc1bab8c6860e1d7df1e8d15c4d4bd588d3866a6",
+  "metrics": {
+    "accuracy_percent": 81.33333333333333,
+    "macro_f1": 0.8067792105785556,
+    "macro_ovr_auroc": 0.9411120370370369,
+    "confusion_matrix": [
+      [
+        287,
+        7,
+        6
+      ],
+      [
+        10,
+        263,
+        27
+      ],
+      [
+        36,
+        82,
+        182
+      ]
+    ],
+    "label_order": [
+      "dalle",
+      "real",
+      "sd"
+    ],
+    "confusion_matrix_axes": "rows=target, columns=prediction",
+    "units": {
+      "accuracy_percent": "%",
+      "macro_f1": "0..1",
+      "macro_ovr_auroc": "0..1"
+    }
+  },
+  "fidelity": "reference_baseline",
+  "dataset_relation": "public_replacement",
+  "official_reference": {
+    "accuracy_percent": 97.36,
+    "loss": 0.0987,
+    "split": "作者未提供可复用测试清单的原验证集",
+    "comparison": "not_officially_comparable",
+    "delta": null
+  },
+  "comparison": "not_officially_comparable",
+  "delta": null
+}

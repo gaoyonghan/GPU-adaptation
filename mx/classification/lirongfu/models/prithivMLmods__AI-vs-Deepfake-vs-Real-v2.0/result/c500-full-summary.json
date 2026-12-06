@@ -1,0 +1,23 @@
+{
+  "model_id": "prithivMLmods/AI-vs-Deepfake-vs-Real-v2.0",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "AI/Deepfake/Real公开衍生集",
+      "metric": "ACC",
+      "value": 0.9919899874843554,
+      "evaluated_samples": 15980,
+      "split": null,
+      "source_sha256": "2bd0e0ec73a64f23b5401ed3258b1207f438374a416739f79dc052a4073fab4a",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K239"
+      }
+    }
+  ]
+}

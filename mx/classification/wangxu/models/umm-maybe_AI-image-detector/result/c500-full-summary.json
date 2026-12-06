@@ -1,0 +1,23 @@
+{
+  "model_id": "umm-maybe/AI-image-detector",
+  "task": "classification",
+  "contributor": "wangxu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "CIFAKE · test",
+      "metric": "ACC",
+      "value": 0.579,
+      "evaluated_samples": 20000,
+      "split": "test",
+      "source_sha256": "e0d6bef36b6042fb6552d54ad91efd3755018095993988e452f01f26c7a76fc5",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K325"
+      }
+    }
+  ]
+}

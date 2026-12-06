@@ -1,0 +1,23 @@
+{
+  "model_id": "prithivMLmods/Deepfake-Detect-Siglip2",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Deepfake vs Real",
+      "metric": "ACC",
+      "value": 0.998,
+      "evaluated_samples": 8000,
+      "split": null,
+      "source_sha256": "7a424921b97619d44354d292995144bbd6e8ad867cefc2222b7d4a2391dc3cd1",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K236"
+      }
+    }
+  ]
+}

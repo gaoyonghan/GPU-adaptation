@@ -1,0 +1,72 @@
+{
+  "schema": "classification-hardware-comparison/v1",
+  "model": "rvv-karma/Human-Action-Recognition-VIT-Base-patch16-224",
+  "weights_sha256": {
+    "config.json": "c4e0da6cd9fe4f350b56bc02d1989e3a0b6451cf208e18dc7ae8e6ba30eab9f0",
+    "preprocessor_config.json": "a34861a24e781942424ad790b82bc99348404a2e64ea882de88c40905851698d",
+    "model.safetensors": "7056e0051ac930aa8db19a1c3135cdc6a181837d660814e9c3fd8ad6123ea815"
+  },
+  "dataset_binding": {
+    "source_sha256": "9df1072cd3f947e2d1bbeeb154fdc96ab58911e63f6a74b676719150bf5cac7f",
+    "artifacts_sha256": {
+      "dataset_manifest.json": "d2511e26efd93ac0daf4e43acc343f5ab94c72958b3786c84d14606433c0de4d",
+      "splits/train.json": "21c26534f80821a73eaa5c22552c9084e5ca0d8a9307904db3bf9511b2d9c2c5",
+      "splits/eval.json": "19b3b0fcf787b568526fcc3e7e953cb283607affe047c22d99efb16e52d2976c"
+    },
+    "purpose": "Fixed MLU590/A100 comparison subset; not the author's original held-out partition; training overlap unverified."
+  },
+  "evaluator_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5",
+  "eval_images": 2520,
+  "model_classes": 15,
+  "batch_size": 32,
+  "dtype": "float32",
+  "tf32": false,
+  "preprocessing": {
+    "_processor_class": null,
+    "image_processor_type": "ViTImageProcessor",
+    "do_resize": true,
+    "do_rescale": true,
+    "do_normalize": true,
+    "size": {
+      "height": 224,
+      "width": 224
+    },
+    "resample": 2,
+    "rescale_factor": 0.00392156862745098,
+    "image_mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "do_convert_rgb": null
+  },
+  "timing_definition": "synchronized forward total / actual timed images * 1000; excludes preprocessing, H2D, D2H and scoring; includes first forward",
+  "warmup_excluded_images": 0,
+  "mlu_baseline_metrics": {
+    "accuracy": 0.9257936507936508,
+    "top1_accuracy": 0.9257936507936508,
+    "top5_accuracy": 0.9972222222222222,
+    "balanced_accuracy": 0.9257936507936506,
+    "macro_precision_over_evaluated_target_classes": 0.925716697086913,
+    "macro_recall_over_evaluated_target_classes": 0.9257936507936506,
+    "macro_f1_over_evaluated_target_classes": 0.9255769864180156,
+    "weighted_f1": 0.9255769864180158
+  },
+  "mlu_baseline_timing": {
+    "definition": "synchronized forward total / actual timed images * 1000; excludes preprocessing, H2D, D2H and scoring; includes first forward",
+    "phase": "full",
+    "batch_size": 32,
+    "dtype": "torch.float32",
+    "device": "MLU590-M9D",
+    "forward_seconds": 2.6035179179161787,
+    "timed_images": 2520,
+    "mean_forward_ms_per_image": 1.0331420309191186
+  },
+  "mlu_device": "physical card 1, logical mlu:0 in Docker",
+  "cuda_validation": "prepared_not_hardware_validated"
+}

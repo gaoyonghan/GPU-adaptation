@@ -1,0 +1,23 @@
+{
+  "model_id": "dima806/face_obstruction_image_detection",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "face_obstruction_image_detection",
+      "metric": "ACC",
+      "value": 0.9136956945256185,
+      "evaluated_samples": 20532,
+      "split": null,
+      "source_sha256": "96f6a432daf627ff4ee47b40e14caee5881005d7328ca826596bc0387ce10c6a",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K171"
+      }
+    }
+  ]
+}

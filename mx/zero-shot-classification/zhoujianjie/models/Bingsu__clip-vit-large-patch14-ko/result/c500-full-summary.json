@@ -1,0 +1,23 @@
+{
+  "model_id": "Bingsu/clip-vit-large-patch14-ko",
+  "task": "zero-shot-classification",
+  "contributor": "zhoujianjie",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K validation",
+      "metric": "Top-1 ACC",
+      "value": 0.54704,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "9a63d96493301c87c87450783c84dd4236af7971c3cafa2ad3d632926db8e41f",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "zero-shot-image-classification",
+        "cell": "I92"
+      }
+    }
+  ]
+}

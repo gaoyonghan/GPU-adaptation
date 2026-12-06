@@ -1,0 +1,23 @@
+{
+  "model_id": "valentinafevu/yolos-fashionpedia",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "Fashionpedia",
+      "metric": "AP",
+      "value": 0.11218891775031498,
+      "evaluated_samples": 1158,
+      "split": null,
+      "source_sha256": "f8ebba74c3d2d1be5d6e16814fc599ecc995eb00992d916efcd97d09cc5b6ca0",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K13"
+      }
+    }
+  ]
+}

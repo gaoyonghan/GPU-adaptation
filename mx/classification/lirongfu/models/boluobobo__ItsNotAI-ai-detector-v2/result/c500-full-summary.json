@@ -1,0 +1,23 @@
+{
+  "model_id": "boluobobo/ItsNotAI-ai-detector-v2",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "CIFAKE",
+      "metric": "ACC",
+      "value": 0.636877375475095,
+      "evaluated_samples": 19996,
+      "split": null,
+      "source_sha256": "41c0a925027eba9e8e365c813cbc610af240f2d156d106ff0542982564f6b4ca",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K257"
+      }
+    }
+  ]
+}

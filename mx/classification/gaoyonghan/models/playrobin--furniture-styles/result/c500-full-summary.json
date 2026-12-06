@@ -1,0 +1,23 @@
+{
+  "model_id": "playrobin/furniture-styles",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "interior_3cls",
+      "metric": "ACC",
+      "value": 0.36771728748806115,
+      "evaluated_samples": 1047,
+      "split": null,
+      "source_sha256": "35e619750b4b04e8360b1e9e9ff9bc0630c291b2f0f236fe28bf810dbf78b9f9",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K66"
+      }
+    }
+  ]
+}

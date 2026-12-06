@@ -1,0 +1,23 @@
+{
+  "model_id": "WT-MM/vit-base-blur",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "blur_sd21（自建）",
+      "metric": "ACC",
+      "value": 0.9266666666666666,
+      "evaluated_samples": 900,
+      "split": null,
+      "source_sha256": "1d7c2d64bb176996466de1f37e79db4f12ef463341b0a764d804f7833ae9d4a9",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K67"
+      }
+    }
+  ]
+}

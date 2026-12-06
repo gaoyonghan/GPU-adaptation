@@ -1,0 +1,23 @@
+{
+  "model_id": "wasmdashai/vit-face-expression-v1",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "PrivateTest",
+      "metric": "ACC",
+      "value": 0.7180273056561717,
+      "evaluated_samples": 3589,
+      "split": null,
+      "source_sha256": "e2306f02fce6eea9f5a01e3b1ecdfe9a724346ab6bd1e0fe35bf4fb2c67a849f",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K6"
+      }
+    }
+  ]
+}

@@ -1,84 +1,134 @@
 # facebook/dinov2-base-imagenet1k-1-layer
 
-模型编号：169；任务：classification；MX 环境：e07。
+## 快速开始
 
-## 运行
+在装有沐曦 C500 驱动和 Docker 的 Linux 主机上操作。准备模型代码、运行镜像、权重和评测数据。在同一个 Bash 终端按顺序粘贴命令，每步成功后再继续。
 
-从模型目录执行：
+### 1. 找到项目根目录
 
-```bash
-python inference.py --phase full
-python ../../../evaluate.py --run-dir "$(pwd)/result/run_001"
-```
-
-从项目根目录执行：
+进入你实际存放代码和数据的项目目录。根目录下应有 `classification/` 和 `dataset/`。例如，代码和数据都放在 `/mnt/data/shuaige/model_inference_for_adaptation` 时，先执行 `cd /mnt/data/shuaige/model_inference_for_adaptation`。然后记录当前路径并核对推理和评测入口。
 
 ```bash
-bash classification/gaoyonghan/environment/run-e07.sh /opt/model-envs/e07/bin/python \
-  /project/classification/gaoyonghan/models/facebook--dinov2-base-imagenet1k-1-layer/inference.py --phase full
-bash classification/gaoyonghan/environment/run-e07.sh /opt/model-envs/e07/bin/python \
-  /project/classification/evaluate.py --run-dir /project/classification/gaoyonghan/models/facebook--dinov2-base-imagenet1k-1-layer/result/run_001
+PROJECT=$(pwd -P)
+MODEL=classification/gaoyonghan/models/facebook--dinov2-base-imagenet1k-1-layer
+sudo ls "$PROJECT/$MODEL/inference.py" "$PROJECT/classification/evaluate.py"
 ```
 
-冒烟（只跑 10 张，只验证链路，结果不作数）：
+将同版本的模型权重和配置放入本模型的 `weights/`，并按下列路径准备评测输入。路径以项目根目录为起点。
+
+- 评测输入位于 `dataset/imagenet1k_val`、`dataset/imagenet1k_val/val/n04599235`。
+
+### 2. 准备镜像
+
+下面的标签是本模型已验证的镜像版本。先检查本机是否已有该镜像。命令输出镜像 ID 后，直接进入第 3 步。
 
 ```bash
-python inference.py --phase smoke
+IMAGE=mx-model-envs:20261203-e07-openclip-tf
+sudo docker image inspect "$IMAGE" --format '{{.Id}}'
 ```
 
-`--show-command` 只打印将要执行的命令，不跑模型。`--output-root result/run_002` 可另存一次运行。
+如果提示镜像不存在，向镜像维护方获取对应归档。输入归档在本机的实际路径，例如 `/data/images/mx-model-envs.tar`。导入后再检查标签。
 
-## 权重
+```bash
+read -r -p '镜像归档路径: ' IMAGE_ARCHIVE
+sudo docker load -i "$IMAGE_ARCHIVE" &&
+sudo docker image inspect "$IMAGE" --format '{{.Id}}'
+```
 
-随本目录交付，位于 `weights/`（5 个文件，336.2 MB：`config.json`、`preprocessor_config.json`、`model.safetensors` 与上游仓库 model card）。推理时直接从该目录离线加载，不依赖外部路径；逐文件 sha256 与上游仓库信息见 `weights/weight_verification.json`。若改用外部权重目录，把 `WEIGHTS_ROOT` 指向包含 `<dirname>/` 的目录即可覆盖。
+### 3. 选择空闲 GPU
 
-## provenance
+查看 GPU 列表，按提示输入卡号，比如 `2`。看到 `no process found` 表示这张卡当前空闲，可以继续。若列出了进程，重新执行这段命令并选另一张卡。
 
-`provenance/` 记录来源与验证：
+```bash
+sudo mx-smi
+read -r -p '请输入 GPU 卡号（例如 2） ' GPU
+sudo mx-smi --show-process -i "$GPU"
+```
 
-| 文件 | 内容 |
-|---|---|
-| `mx_layout.json` | 本目录布局、权重文件与上游仓库的对应关系 |
-| `split_audit.json` | 评测集文件哈希、张数、类别分布，并与 `expected_images` 比对 |
-| `validation.json` | 本次实测指标、作者公布值，以及该数值能否作为精度引用的判定 |
+### 4. 启动临时容器
 
-## 数据集
+命令会根据上一步的卡号找到设备。容器内用 GPU 0，项目挂载到 `/project`。本次预测和评测报告写入宿主机模型目录下的 `result/mx-full_<UTC 时间戳>/`。入口临时写入的工作文件保存在独立的可写层。
 
-共享 `dataset/imagenet1k_val`，50000 张。
+```bash
+GPU_PCI=$(sudo mx-smi -L | awk -v gpu="GPU#$GPU" '$1 == gpu {print $3}')
+GPU_CARD=$(readlink -e "/dev/dri/by-path/pci-$GPU_PCI-card")
+GPU_RENDER=$(readlink -e "/dev/dri/by-path/pci-$GPU_PCI-render")
+RESULT="$PROJECT/$MODEL/result/$(date -u +mx-full_%Y%m%dT%H%M%S_%NZ)"
+CONTAINER=
+GPU_STATUS=$(sudo mx-smi --show-process -i "$GPU")
+[[ "$GPU" =~ ^[0-9]+$ && "$GPU_STATUS" == *"no process found"* ]] &&
+test -c "$GPU_CARD" && test -c "$GPU_RENDER" &&
+sudo test -f "$PROJECT/$MODEL/inference.py" &&
+sudo mkdir -p "$PROJECT/$MODEL/result" &&
+sudo mkdir -m 0755 "$RESULT" &&
+SCRATCH=$(mktemp -d /tmp/mx-model.XXXXXXXX) &&
+mkdir "$SCRATCH"/{view,upper,work} &&
+sudo mount -t overlay overlay -o "lowerdir=$PROJECT,upperdir=$SCRATCH/upper,workdir=$SCRATCH/work" "$SCRATCH/view" &&
+CONTAINER=$(sudo docker run -d --rm --pull never --network none --shm-size 16g \
+  --device /dev/mxcd --device "$GPU_CARD" --device "$GPU_RENDER" \
+  -e CUDA_VISIBLE_DEVICES=0 -e MACA_VISIBLE_DEVICES=0 \
+  -e PYTHONDONTWRITEBYTECODE=1 -e HF_HUB_OFFLINE=1 -e TRANSFORMERS_OFFLINE=1 -e HF_DATASETS_OFFLINE=1 \
+  -e MODEL="$MODEL" -v "$SCRATCH/view:/project" \
+  -v "$RESULT:$RESULT" -v "$RESULT:/out" \
+  -e MODEL_OUTPUT_ROOT=/project/$MODEL/result/run \
+  -e MODEL_WARMUP=3 \
+  -v "$RESULT:/project/$MODEL/result" \
+  -w "/project/$MODEL" --entrypoint /bin/sleep "$IMAGE" infinity)
+```
 
-mrm8488/ImageNet1K-val (50000 张, 非 gated 镜像；与官方 gated split 同批图，50000 张原始字节 md5 全等)
+如果命令没有启动容器，先确认选中的卡仍空闲。若设备路径未找到，向管理员确认该主机的设备映射。
 
-## 输出
+### 5. 跑全量推理
 
-`result/run_001/`：
+使用镜像里的 `e07` Python，按下方所列的评测范围运行推理。
 
-| 文件 | 内容 |
-|---|---|
-| `predictions.jsonl` | 逐样本 `id / target / prediction / topk / topk_scores` |
-| `status.json` | 完成度、口径、设备与环境；`prepare.py` 靠它判断原生运行是否完成 |
-| `timing.json` | 加载、预热、前向计时与峰值显存 |
-| `standardized_classification/` | `prepare.py` 生成的评分包（protocol / annotations / predictions） |
+```bash
+sudo docker exec "$CONTAINER" /opt/model-envs/e07/bin/python -B inference.py --phase full --output-root "/project/$MODEL/result/run"
+```
 
-`classification/evaluate.py` 读的是 `inference_output.json` 里登记的评分包，评分结果写回包内 `metrics.json`，并在运行目录生成 `evaluation_summary.json`。
+### 6. 运行统一评测
 
-## 实测结果（run_001）
+对上一步生成的预测计算指标。
 
-| 项 | 值 |
-|---|---|
-| 评测集 | `dataset/imagenet1k_val` · 50000 张 |
-| Top-1 accuracy | 0.84298 |
-| Balanced accuracy | 0.84298 |
-| Macro-F1（观测到的 GT 类） | 0.84150 |
-| Top-5 accuracy | 0.96844 |
-| 全流程墙钟 | 73.7 s（加载 16.6 s + 预热 4.7 s + 前向 35.54 s） |
-| 前向吞吐 | 0.711 ms/张（1407 张/s） |
-| 峰值显存 | 1144 MiB（本进程本段） |
-| 设备 / 精度 / batch | MetaX C500 · amp_bf16 · 64 |
+```bash
+sudo docker exec "$CONTAINER" /opt/model-envs/e07/bin/python -B /project/classification/evaluate.py --run-dir "/project/$MODEL/result/run"
+```
 
-指标由 `classification/evaluate.py` 计算（sklearn），逐类明细见 `result/run_001/standardized_classification/metrics.json`，运行记录见 `status.json` / `timing.json`。
+### 7. 查看结果并关闭容器
 
-## 已知限制
+在宿主机查看本次报告的前 100 行。
 
-- 评测集为 mrm8488/ImageNet1K-val 镜像，50000 张原始字节 md5 与官方 gated validation 全等。
-- 参考值 0.845 取 DINOv2 论文 ViT-B/14 linear probe，非作者声明数值。
-- `predictions.jsonl` 保存原生 Top-5 与对应分数（`topk` / `topk_scores`），Top-5 accuracy 由 evaluate.py 直接统计，未重建 logits。
+```bash
+sudo head -n 100 "$RESULT/run/evaluation_summary.json"
+```
+
+需要查看完整报告时，再执行下面的命令。
+
+```bash
+sudo cat "$RESULT/run/evaluation_summary.json"
+```
+
+停止临时容器。预测和评测报告保存在宿主机的 `$RESULT/` 下。
+
+```bash
+sudo docker stop "$CONTAINER" &&
+sudo umount "$SCRATCH/view" &&
+sudo rm -rf -- "$SCRATCH"
+```
+
+## 模型与输入
+
+- 任务 `classification`，负责人 `gaoyonghan`。镜像 `mx-model-envs:20261203-e07-openclip-tf`，Python 环境 `e07`。
+- 权重及其配置放在本模型的 `weights/`。使用已完成评测的快照。
+- 共享数据与权重准备见[资产说明](../../../../dataset/README.md)。
+- 项目内评测输入位于 `dataset/imagenet1k_val`、`dataset/imagenet1k_val/val/n04599235`。
+
+## C500 全量评测结果
+
+[查看评测摘要](result/c500-full-summary.json)。
+
+| 数据集 | 评测划分 | 样本数 | 指标 | C500 |
+| --- | --- | ---: | --- | ---: |
+| imagenet1k_val |  | 50000 | ACC | 84.30% |
+
+环境清单见[本组运行环境](../../environment/README.md)，初次运行见[项目首页](../../../../README.md)。

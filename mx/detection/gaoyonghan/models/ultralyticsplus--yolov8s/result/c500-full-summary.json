@@ -1,0 +1,23 @@
+{
+  "model_id": "ultralyticsplus/yolov8s",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "COCO 2017 Detection",
+      "metric": "AP",
+      "value": 0.4496966070993156,
+      "evaluated_samples": 5000,
+      "split": null,
+      "source_sha256": "86c2d385d672688802f81b2518e464b84dd2038af143a36932a5e272f05c240b",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K26"
+      }
+    }
+  ]
+}

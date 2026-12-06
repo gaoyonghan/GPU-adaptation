@@ -1,0 +1,23 @@
+{
+  "model_id": "Ganesh-KSV/vit-face-recognition-1",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "kaggle_celebrity_face",
+      "metric": "ACC",
+      "value": 0.7361111111111112,
+      "evaluated_samples": 360,
+      "split": null,
+      "source_sha256": "fc665aae62568bf0c8aa19964e3e940cf0aac9bcb25388aa321d43247dd2d67f",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K230"
+      }
+    }
+  ]
+}

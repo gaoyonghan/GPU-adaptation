@@ -1,0 +1,23 @@
+{
+  "model_id": "hustvl/yolos-base",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "COCO 2017 Detection",
+      "metric": "AP",
+      "value": 0.42006347366882824,
+      "evaluated_samples": 5000,
+      "split": null,
+      "source_sha256": "24c5c4909f7972b7947662fc3172545b7a9e4eb69a85386415e337cf3e217028",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K57"
+      }
+    }
+  ]
+}

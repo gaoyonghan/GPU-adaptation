@@ -1,0 +1,23 @@
+{
+  "model_id": "dima806/hair_type_image_detection",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "hair_type_image_detection",
+      "metric": "ACC",
+      "value": 0.9426070038910506,
+      "evaluated_samples": 1028,
+      "split": null,
+      "source_sha256": "a3eaade8d5125c127ac5597f236f079ed0743e90557ac5dc9cd073aec890bf15",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K176"
+      }
+    }
+  ]
+}

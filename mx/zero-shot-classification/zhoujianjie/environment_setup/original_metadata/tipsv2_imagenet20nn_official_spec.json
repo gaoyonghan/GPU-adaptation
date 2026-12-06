@@ -1,0 +1,49 @@
+{
+  "status": "ready_for_streaming_official_evaluation",
+  "official_evidence": {
+    "tipsv2_paper": "evaluation_audit/reference_evidence/tipsv2/TIPSv2_CVPR2026_arXiv_2604.12012.pdf",
+    "delegated_protocol_paper": "evaluation_audit/reference_evidence/tipsv2/TIPS_ICLR2025_arXiv_2410.16512.pdf",
+    "delegation": "TIPSv2 Section 4.1 says evaluations follow the detailed protocol of TIPS [33]",
+    "tips_protocol": "TIPS Appendix A.4.2: ImageNet-1K, first/noisy-caption CLS global embedding, 224x224 input, soft KNN with 20 neighbours, top-1 accuracy, following Oquab et al. (DINOv2)",
+    "dinov2_evaluator_commit": "81b2b6419385a321287de91e00282ef7cbd26f94",
+    "dinov2_defaults": {
+      "train_split": "ImageNet-1K TRAIN",
+      "query_split": "ImageNet-1K VAL",
+      "neighbors": 20,
+      "temperature": 0.07,
+      "feature_normalization": "L2",
+      "vote": "softmax(cosine_similarity / 0.07), summed per class",
+      "metric": "top-1 accuracy percent"
+    }
+  },
+  "dataset": {
+    "name": "ILSVRC2012 ImageNet-1K classification",
+    "train_expected_images": 1281167,
+    "val_expected_images": 50000,
+    "dataset_repo": "ILSVRC/imagenet-1k",
+    "dataset_revision": "49e2ee26f3810fb5a7536bbf732a7b07389a47b5",
+    "local_train_root": "/tmp/imagenet1k_train_hf",
+    "local_val_root": "datasets/evaluation/imagenet1k_val_hf",
+    "storage_protocol": "stream Parquet shards and decode only the current in-memory batch; do not extract JPEG files",
+    "train_status": "DOWNLOADED_PARQUET_294_SHARDS_1281167_ROWS",
+    "val_status": "DOWNLOADED_PARQUET_14_SHARDS_50000_ROWS"
+  },
+  "mappings": [
+    {
+      "model_id": "google/tipsv2-b14",
+      "revision": "ed1e4dc6b74bf3935ae099e9d5eb30fa96528454",
+      "official_top1_percent": 79.8
+    },
+    {
+      "model_id": "google/tipsv2-l14",
+      "revision": "52847a71eb02a3082c370fbcd98cd799687bd4d0",
+      "official_top1_percent": 82.5
+    },
+    {
+      "model_id": "google/tipsv2-g14",
+      "revision": "3b894860ec66202924d6938cfc6c4a7b780e19e1",
+      "official_top1_percent": 83.7
+    }
+  ],
+  "acceptance": "top-1 relative gap from the same-checkpoint published value must be at most 5 percent; strict preflight is required before GPU"
+}

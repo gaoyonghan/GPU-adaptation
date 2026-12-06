@@ -1,0 +1,23 @@
+{
+  "model_id": "qipchip31/electronic-components-model",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "qipchip31/electronic_components test · 74 张",
+      "metric": "ACC",
+      "value": 1.0,
+      "evaluated_samples": 74,
+      "split": null,
+      "source_sha256": "0888665d779c59c264e77f4c1a58e3c8b943fabde24568e6962e700d95bc9eda",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K95"
+      }
+    }
+  ]
+}

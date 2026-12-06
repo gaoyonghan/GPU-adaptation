@@ -1,0 +1,14 @@
+{
+  "model": "local-dir:/data2/gaoyonghan/gpu/model/timm/csatv2.r512_in1k",
+  "top1": 80.026,
+  "top1_err": 19.974,
+  "top5": 94.9,
+  "top5_err": 5.1,
+  "param_count": 11.1,
+  "img_size": 512,
+  "crop_pct": 1.0,
+  "interpolation": "bilinear",
+  "scoring_source": "Unmodified pinned timm.validate",
+  "units": "top1/top5 in percent",
+  "reference_comparison": "manual_reference_required"
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "keremberke/yolov5n-construction-safety",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e27",
+  "measurements": [
+    {
+      "dataset": "Construction Site Safety v1",
+      "metric": "AP50",
+      "value": 0.359242783406667,
+      "evaluated_samples": 57,
+      "split": null,
+      "source_sha256": "716dc198017ca123a85acbacb7edbb372b93232cbb46ee9b921ccb4276285941",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K73"
+      }
+    }
+  ]
+}

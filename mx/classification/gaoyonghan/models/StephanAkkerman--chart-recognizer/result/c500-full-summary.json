@@ -1,0 +1,23 @@
+{
+  "model_id": "StephanAkkerman/chart-recognizer",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "HVPD Chart Identification Subset (CIS) · 全部 58,501 张 · 无独立 test",
+      "metric": "ACC",
+      "value": 0.7957470812464744,
+      "evaluated_samples": 58501,
+      "split": null,
+      "source_sha256": "c435b9cbd4a4f9a4ccb415464dca2ac0bf46a2ef8912260ed031adb0cd3445f1",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K94"
+      }
+    }
+  ]
+}

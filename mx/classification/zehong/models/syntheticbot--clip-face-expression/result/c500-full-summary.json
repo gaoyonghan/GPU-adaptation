@@ -1,0 +1,23 @@
+{
+  "model_id": "syntheticbot/clip-face-expression",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "FER-2013",
+      "metric": "ACC",
+      "value": 0.7178879910838674,
+      "evaluated_samples": 7178,
+      "split": null,
+      "source_sha256": "b8de6b6b1d0b0b18179bfb7052aa97bad4ce94638a951b1c076fec390327ae7c",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K192"
+      }
+    }
+  ]
+}

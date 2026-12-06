@@ -1,0 +1,23 @@
+{
+  "model_id": "therealcyberlord/stanford-car-vit-patch16",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "stanford_cars",
+      "metric": "ACC",
+      "value": 0.8588484019400572,
+      "evaluated_samples": 8041,
+      "split": null,
+      "source_sha256": "1268ecfddc62a23bdf643ccda63d16b42433a229ea8650e342fe177750b72b20",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K62"
+      }
+    }
+  ]
+}

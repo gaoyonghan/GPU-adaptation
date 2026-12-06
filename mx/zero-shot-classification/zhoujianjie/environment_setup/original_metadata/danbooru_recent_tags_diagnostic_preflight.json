@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-09-10T14:23:20+08:00",
+  "status": "PASS_DIAGNOSTIC_PREFLIGHT",
+  "errors": [],
+  "model_to_dataset_to_reference": [
+    {
+      "checkpoint": "OysterQAQ/DanbooruCLIP@aa2e603035bdf3e414e349f98ab2f9d3f6b43c5d",
+      "dataset": "nyanko7/danbooru2023@4ddd8c6504b1381716bbeb2cb3f502eeb14e48d2",
+      "split": "self-defined deterministic sample from recent/data-1000..1015",
+      "protocol": "model-card-aligned caption retrieval and 128-tag retrieval",
+      "metrics": "bidirectional Recall@1/5/10, nDCG@10, MRR; tag mAP/precision/recall@K",
+      "same_checkpoint_official_reference": null
+    },
+    {
+      "checkpoint": "openai/clip-vit-large-patch14@32bd64288804d66eefd0ccbe215aa642df71cc41",
+      "dataset": "nyanko7/danbooru2023@4ddd8c6504b1381716bbeb2cb3f502eeb14e48d2",
+      "split": "identical frozen sample",
+      "protocol": "identical captions, tags, preprocessing family, and metrics",
+      "reference_role": "diagnostic CLIP-L/14 baseline, not an official acceptance reference"
+    }
+  ],
+  "strict_official_acceptance": false,
+  "user_decision": "run a substitute dataset with a frozen self-defined protocol when official evidence is unavailable",
+  "frozen_assets": {
+    "image_archives": [
+      "/tmp/danbooru2023_temporal_test/recent/data-1000.tar",
+      "/tmp/danbooru2023_temporal_test/recent/data-1001.tar",
+      "/tmp/danbooru2023_temporal_test/recent/data-1002.tar",
+      "/tmp/danbooru2023_temporal_test/recent/data-1003.tar",
+      "/tmp/danbooru2023_temporal_test/recent/data-1004.tar",
+      "/tmp/danbooru2023_temporal_test/recent/data-1005.tar",
+      "/tmp/danbooru2023_temporal_test/recent/data-1006.tar",
+      "/tmp/danbooru2023_temporal_test/recent/data-1007.tar",
+      "/tmp/danbooru2023_temporal_test/recent/data-1008.tar",
+      "/tmp/danbooru2023_temporal_test/recent/data-1009.tar",
+      "/tmp/danbooru2023_temporal_test/recent/data-1010.tar",
+      "/tmp/danbooru2023_temporal_test/recent/data-1011.tar",
+      "/tmp/danbooru2023_temporal_test/recent/data-1012.tar",
+      "/tmp/danbooru2023_temporal_test/recent/data-1013.tar",
+      "/tmp/danbooru2023_temporal_test/recent/data-1014.tar",
+      "/tmp/danbooru2023_temporal_test/recent/data-1015.tar"
+    ],
+    "metadata_tail": "/tmp/danbooru2023_temporal_test/metadata/posts_tail_256m.json.part",
+    "metadata_tail_bytes": 268435456
+  }
+}

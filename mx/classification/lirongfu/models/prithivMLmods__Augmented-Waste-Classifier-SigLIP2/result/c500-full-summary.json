@@ -1,0 +1,23 @@
+{
+  "model_id": "prithivMLmods/Augmented-Waste-Classifier-SigLIP2",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "waste10",
+      "metric": "ACC",
+      "value": 0.8246666666666667,
+      "evaluated_samples": 3000,
+      "split": null,
+      "source_sha256": "561e95a6820743d047be717c203c939e4cc6c6ddb92feef8e7997ab5e370f9c2",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K238"
+      }
+    }
+  ]
+}

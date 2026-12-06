@@ -1,0 +1,33 @@
+{
+  "model_id": "CynthiaCR/emotions_classifier",
+  "generated_at_utc": "2026-11-29T06:03:03.604775+00:00",
+  "generation_id": "2026-11-29T06:03:03.604775+00:00",
+  "schema": "mx-provenance/validation/v1",
+  "status": "artifact_checks_passed",
+  "checks": {
+    "source_hashes_complete": true,
+    "weight_files_present": true,
+    "completed_full_run": true,
+    "bundle_integrity": true,
+    "metrics_match_bundle": true,
+    "reference_sample_count": true,
+    "top1_recomputed": true
+  },
+  "errors": [],
+  "metrics": {
+    "accuracy": 0.40625,
+    "top1_accuracy": 0.40625,
+    "top5_accuracy": 1.0,
+    "balanced_accuracy": 0.40625,
+    "macro_precision_over_evaluated_target_classes": 0.3577898550724638,
+    "macro_recall_over_evaluated_target_classes": 0.40625,
+    "macro_f1_over_evaluated_target_classes": 0.3166998278920601,
+    "weighted_f1": 0.3166998278920601
+  },
+  "original_notebook_prediction_agreement": "not_checked",
+  "explanation": "Artifact checks do not prove agreement with the original notebook.",
+  "metrics_sha256": "3cdc18ee958c38cd3b58305681017e96135ee4c650ed364568b28d3bcb53cdba",
+  "metric_status": {
+    "top5_accuracy": "computed"
+  }
+}

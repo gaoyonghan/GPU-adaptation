@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-09-10T14:23:20+08:00",
+  "status": "PASS_DIAGNOSTIC_PREFLIGHT",
+  "errors": [],
+  "model_to_dataset_to_reference": {
+    "checkpoint": "woweenie/open-clip-vit-h-nsfw-finetune@8e9492ce2c49615ede3643ecae7414faf62f556c",
+    "dataset": "jiangchengchengNLP/cashbox-nsfw-image-level@8e51d9bd6c64e744562026f07195c75ab18f2b02",
+    "split": "publisher train split, all 40,928 examples; no official test split exists",
+    "label_definition": {
+      "L1": "light suggestive",
+      "L2": "moderate suggestive",
+      "L3": "explicit/nudity (18+)",
+      "L4": "pornographic act (18+)"
+    },
+    "binary_mapping": "L1/L2=non-explicit, L3/L4=explicit",
+    "protocol": "frozen zero-shot prompt policies; streamed parquet image decoding",
+    "metrics": "accuracy, balanced accuracy, macro-F1, explicit-content AUROC, per-level score trend",
+    "same_checkpoint_official_reference": null
+  },
+  "strict_official_acceptance": false,
+  "user_decision": "use a substitute dataset and frozen self-defined protocol when official evidence is unavailable",
+  "observed": {
+    "shards": [
+      "/tmp/nsfw_cashbox_v6/data/train-00000-of-00007.parquet",
+      "/tmp/nsfw_cashbox_v6/data/train-00001-of-00007.parquet",
+      "/tmp/nsfw_cashbox_v6/data/train-00002-of-00007.parquet",
+      "/tmp/nsfw_cashbox_v6/data/train-00003-of-00007.parquet",
+      "/tmp/nsfw_cashbox_v6/data/train-00004-of-00007.parquet",
+      "/tmp/nsfw_cashbox_v6/data/train-00005-of-00007.parquet",
+      "/tmp/nsfw_cashbox_v6/data/train-00006-of-00007.parquet"
+    ],
+    "rows": 40928,
+    "schema_fields": [
+      "image",
+      "label"
+    ],
+    "download_revision_by_shard": {
+      "train-00000-of-00007.parquet": "8e51d9bd6c64e744562026f07195c75ab18f2b02",
+      "train-00001-of-00007.parquet": "8e51d9bd6c64e744562026f07195c75ab18f2b02",
+      "train-00002-of-00007.parquet": "8e51d9bd6c64e744562026f07195c75ab18f2b02",
+      "train-00003-of-00007.parquet": "8e51d9bd6c64e744562026f07195c75ab18f2b02",
+      "train-00004-of-00007.parquet": "8e51d9bd6c64e744562026f07195c75ab18f2b02",
+      "train-00005-of-00007.parquet": "8e51d9bd6c64e744562026f07195c75ab18f2b02",
+      "train-00006-of-00007.parquet": "8e51d9bd6c64e744562026f07195c75ab18f2b02"
+    }
+  }
+}

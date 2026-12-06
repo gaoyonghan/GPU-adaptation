@@ -1,0 +1,23 @@
+{
+  "model_id": "SenseTime/deformable-detr",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "COCO 2017 Detection",
+      "metric": "AP",
+      "value": 0.4454437704201838,
+      "evaluated_samples": 5000,
+      "split": null,
+      "source_sha256": "ec134e287cd45e37ea9709d182e1965c46086c3a60bb7a433efc97c4c8ebc40e",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K63"
+      }
+    }
+  ]
+}

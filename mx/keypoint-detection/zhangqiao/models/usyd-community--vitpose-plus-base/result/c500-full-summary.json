@@ -1,0 +1,23 @@
+{
+  "model_id": "usyd-community/vitpose-plus-base",
+  "task": "keypoint-detection",
+  "contributor": "zhangqiao",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "COCO val2017 · GT person boxes",
+      "metric": "AP",
+      "value": 0.7859991395297562,
+      "evaluated_samples": 5000,
+      "split": null,
+      "source_sha256": "6187ed2fc9ac3a0c148781564a5e35da012d77e6c32978911608508e217675ff",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "keypoint",
+        "cell": "K6"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "dima806/smoker_image_classification",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "smoking",
+      "metric": "ACC",
+      "value": 0.9642857142857143,
+      "evaluated_samples": 224,
+      "split": null,
+      "source_sha256": "6f57833d751f34173575e0c41c0074234cd871d7a4b634a466f923ff5149dfef",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K218"
+      }
+    }
+  ]
+}

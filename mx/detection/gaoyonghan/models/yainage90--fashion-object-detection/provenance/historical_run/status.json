@@ -1,0 +1,122 @@
+{
+  "sequence": 30,
+  "model_id": "yainage90/fashion-object-detection",
+  "state": "complete",
+  "protocol": {
+    "model_id": "yainage90/fashion-object-detection",
+    "dataset_revision": "959476ce2fde6bd870c6578be22183114b0da131",
+    "dataset_path": "/data2/gaoyonghan/gpu/dataset/supplemental_20260905/model30/test-00000-of-00001.parquet",
+    "dataset_sha256": "436c54d4f58f234cdb6caab8c2a094ec19870570f359f97fed0c1fb7dfa5c097",
+    "weight_sha256": "01f78edc0c0e3abfcf8b09555d04ab5a43216a501bf24559ce5619673c4ce824",
+    "source_commit": "76c1dcd166ebae50bd1cad5ed1bbf3417e2fcc7c",
+    "runner_sha256": "2900c0f5973a04a4afd9f780fb46fd836dcb82297b13bf61d4f1c81e3ddb74a0",
+    "labels": [
+      "bag",
+      "bottom",
+      "dress",
+      "hat",
+      "outer",
+      "shoes",
+      "top"
+    ],
+    "confidence_threshold": 0.0,
+    "nms": null,
+    "num_queries": 300,
+    "processor_top_k": 100,
+    "prediction_limit": 100,
+    "device": "cuda:1",
+    "dtype": "float32",
+    "batch_size": 8,
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "torchvision": "0.20.1+cu121",
+      "transformers": "4.50.0",
+      "torchmetrics": "1.4.1",
+      "albumentations": "1.4.18",
+      "albucore": "0.0.17",
+      "pyarrow": "19.0.1",
+      "numpy": "1.26.4",
+      "pycocotools": "2.0.8",
+      "Pillow": "11.1.0"
+    },
+    "validation_transform": "Albumentations1.4.18 Compose([NoOp()], BboxParams(format=coco,label_fields=category,clip=True))",
+    "target_processing": "author processor labels normalized cxcywh -> center_to_corners_format -> original width/height; area from restored bbox",
+    "pixel_mask": "removed as in author train_model.ipynb",
+    "batch_order": "Parquet row order, consecutive groups of8, all final rows retained",
+    "evaluation_coordinate_frame": "Both predicted and target normalized boxes on padded canvas restored with each original H/W exactly as author; may differ from physical original-image pixels",
+    "evaluator": "Torchmetrics1.4.1 MeanAveragePrecision(xyxy,class_metrics=True)",
+    "known_differences": [
+      "Author requirements Torch2.3.0/Transformers4.44.0; reused validated Torch2.5.1/Transformers4.50.0."
+    ],
+    "configs_sha256": {
+      "config.json": "04bdd25978faa9b994d53e3fcc430d9ee6b8b5493d642a58361029c152814361",
+      "preprocessor_config.json": "059bc1e883d3d7d5ff2ac5d0b55b064c35dd5d3e6505bca7020996f187acbdc5"
+    }
+  },
+  "protocol_fingerprint": "271a174c16b67a23226f43cc856cc82b2922f924b19121e54c5c612ee888fcf7",
+  "smoke_passed": true,
+  "started_at": 1788621224.5909493,
+  "total_images": 5544,
+  "completed_images": 5544,
+  "elapsed_seconds": 589.4542374610901,
+  "annotation_sha256": "0b7cff401f374905f1ddeb86029dc106c8de8384c9a5a52db216f57d1026d5e7",
+  "peak_gpu_memory_bytes": 5142144512,
+  "predictions_sha256": "aba7364e23fd6a99b094ba22b1304c9764d75665af690b03c612fca2bca2e70b",
+  "metrics": {
+    "map": 0.8062976002693176,
+    "map_50": 0.94501131772995,
+    "map_75": 0.8852164149284363,
+    "map_small": 0.2152957022190094,
+    "map_medium": 0.6198667287826538,
+    "map_large": 0.8507217764854431,
+    "mar_1": 0.7794451117515564,
+    "mar_10": 0.8807376623153687,
+    "mar_100": 0.8859511017799377,
+    "mar_small": 0.3889705240726471,
+    "mar_medium": 0.7985596060752869,
+    "mar_large": 0.921112596988678,
+    "map_per_class": [
+      0.7746296525001526,
+      0.8619092702865601,
+      0.8836476802825928,
+      0.8176197409629822,
+      0.8413035869598389,
+      0.6826423406600952,
+      0.7823309302330017
+    ],
+    "mar_100_per_class": [
+      0.853705644607544,
+      0.9200270175933838,
+      0.9541059732437134,
+      0.876334547996521,
+      0.9400761723518372,
+      0.7681030631065369,
+      0.8893054127693176
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "per_class_AP": {
+      "bag": 0.7746296525001526,
+      "bottom": 0.8619092702865601,
+      "dress": 0.8836476802825928,
+      "hat": 0.8176197409629822,
+      "outer": 0.8413035869598389,
+      "shoes": 0.6826423406600952,
+      "top": 0.7823309302330017
+    },
+    "COCO_AP": 0.8062975988554889,
+    "original_card_AP": 0.7542,
+    "delta_percentage_points": 5.2097600269317645,
+    "images": 5544,
+    "unit": "fraction_0_to_1",
+    "protocol_fingerprint": "271a174c16b67a23226f43cc856cc82b2922f924b19121e54c5c612ee888fcf7",
+    "annotation_sha256": "0b7cff401f374905f1ddeb86029dc106c8de8384c9a5a52db216f57d1026d5e7"
+  }
+}

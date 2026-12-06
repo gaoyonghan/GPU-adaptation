@@ -1,0 +1,23 @@
+{
+  "model_id": "ProjectPersonal/GenderClassifier",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "HuggingFaceM4/FairFace · validation",
+      "metric": "ACC",
+      "value": 0.7692167244842066,
+      "evaluated_samples": 10954,
+      "split": null,
+      "source_sha256": "6add898cbacc4d9d007787b8ed068c933f1071866d14eca72ddf3f02ada2fdbc",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K306"
+      }
+    }
+  ]
+}

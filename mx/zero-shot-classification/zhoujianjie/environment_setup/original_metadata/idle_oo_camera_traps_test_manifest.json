@@ -1,0 +1,36 @@
+{
+  "status": "verified_test_only",
+  "dataset_id": "imageomics/IDLE-OO-Camera-Traps",
+  "revision": "45e92a37e2713db9a42997594a775e6163231e02",
+  "root": "/home/dell/Projects/hengxiang/datasets/evaluation/idle_oo_camera_traps_test_hf",
+  "image_count": 2586,
+  "subset_rows": {
+    "desert-lion-balanced.csv": 352,
+    "ENA24-balanced.csv": 1120,
+    "island-balanced.csv": 310,
+    "orinoquia-balanced.csv": 336,
+    "ohio-small-animals-balanced.csv": 468
+  },
+  "selected_files": 2593,
+  "payload_bytes": 1225796386,
+  "checks": {
+    "image_count": true,
+    "metadata_rows": true,
+    "metadata_paths_exact": true,
+    "balanced_rows": true,
+    "balanced_paths_exact": true,
+    "selected_file_receipts": true,
+    "pinned_revision": true,
+    "repository_etags": true,
+    "no_train_payload": true
+  },
+  "revision_mismatches": [],
+  "etag_mismatches": [],
+  "missing_payloads": [],
+  "train_entries": [],
+  "legacy_csv_checksum_note": {
+    "checked": 2586,
+    "matched": 468,
+    "acceptance_basis": "not_used; pinned Hugging Face revision and repository ETags are authoritative"
+  }
+}

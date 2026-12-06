@@ -1,0 +1,25 @@
+{
+  "model_id": "ZhengPeng7/BiRefNet-matting",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "ccr-segmentation-e07-smoke:ejjxlxxa",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "P3M-10k · P3M-500-NP",
+      "metric": "前景 IoU（全局）",
+      "value": 0.9910787486668058,
+      "evaluated_samples": 500,
+      "split": [
+        "P3M-500-NP"
+      ],
+      "source_sha256": "d9956981bf14bb5e5db9f76b934acbeea6b6593deb2009cb438287ba40a07a39",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I87"
+      }
+    }
+  ]
+}

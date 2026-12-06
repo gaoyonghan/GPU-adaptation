@@ -1,0 +1,38 @@
+{
+  "model_id": "dima806/face_emotions_image_detection",
+  "generated_at_utc": "2026-11-29T06:03:06.221007+00:00",
+  "generation_id": "2026-11-29T06:03:06.221007+00:00",
+  "schema": "mx-provenance/split-audit/v1",
+  "reference_scope": "OAHEGA v2 full local images",
+  "expected_reference_samples": 15453,
+  "selected_run": "/mnt/data/shuaige/model_inference_for_adaptation/classification/zyk/models/dima806--face_emotions_image_detection/result/run_001",
+  "class_counts": {
+    "Ahegao": 1205,
+    "Angry": 1313,
+    "Happy": 3740,
+    "Neutral": 4027,
+    "Sad": 3934,
+    "Surprise": 1234
+  },
+  "sample_count": 15453,
+  "training_overlap": "unknown",
+  "image_content_identity_with_old_run": "not_checked",
+  "selection_reason": "latest completed full run with metrics.json by manifest mtime",
+  "run_evidence_sha256": {
+    "inference_output.json": "038e8203709ea30afa2fd5adbd5858f21ddd2ab1cfc9249fcb1c8d0d0bb7d777",
+    "results.json": "2ee6d891a8b890f61cf4a79d21129a32852b146d65c19308d681e2a817e0f005",
+    "reproducibility.json": "3ec43f98915741f6e1a614df2d1007fa3920495bd82d9635a35fc280c66ad911"
+  },
+  "dataset": {
+    "name": "Local face emotion images (OAHEGA candidate)",
+    "path": "/mnt/data/shuaige/model_inference_for_adaptation/dataset/face_emotions_image_detection/extracted",
+    "split": "all_local_images"
+  },
+  "selection": {
+    "scored_images": 15453,
+    "limit": null
+  },
+  "annotations_sha256": "2224f67b82ca448f92b9c47f25fc6d4b6f61982d063bbc1eaeb17deef6e43fb3",
+  "predictions_sha256": "6c545cc1a0f1ffacb75e57107c21275a4c99c3c592b95105059a67ec014470a3",
+  "sample_ids_sha256": "cc581f9dce18e9e703ce066fa43cf7ed5d0387ba86da16d4ff3ed9c764cc89a7"
+}

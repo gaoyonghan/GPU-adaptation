@@ -1,0 +1,23 @@
+{
+  "model_id": "prithivMLmods/Trash-Net",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "TrashNet",
+      "metric": "ACC",
+      "value": 0.9590423426988524,
+      "evaluated_samples": 5054,
+      "split": null,
+      "source_sha256": "2a491d3efaa8ce9664899fa9bd87284ef6eb6ea82b3152c9339ab13d96e78191",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K244"
+      }
+    }
+  ]
+}

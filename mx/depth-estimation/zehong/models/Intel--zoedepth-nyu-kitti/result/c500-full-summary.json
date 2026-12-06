@@ -1,0 +1,36 @@
+{
+  "model_id": "Intel/zoedepth-nyu-kitti",
+  "task": "depth-estimation",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "ccr-depth-nyuv2-full:95ewQ837",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "NYUv2",
+      "metric": "abs_rel",
+      "value": 0.07645541363575532,
+      "evaluated_samples": 654,
+      "split": null,
+      "source_sha256": "5993828cb020e3ee5e17590baf4e708abf8df7fddc4aa1708269b3453de87781",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "Q47"
+      }
+    },
+    {
+      "dataset": "NYUv2",
+      "metric": "delta1",
+      "value": 0.9528930746715225,
+      "evaluated_samples": 654,
+      "split": null,
+      "source_sha256": "5993828cb020e3ee5e17590baf4e708abf8df7fddc4aa1708269b3453de87781",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "Q48"
+      }
+    }
+  ]
+}

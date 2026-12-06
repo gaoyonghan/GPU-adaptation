@@ -1,0 +1,66 @@
+{
+  "updated_at": "2026-09-02",
+  "dataset": "COCO-CN",
+  "purpose": "Chinese-CLIP official test-set image-text retrieval evaluation only",
+  "source": {
+    "repository": "https://huggingface.co/datasets/OFA-Sys/chinese-clip-eval",
+    "repository_revision": "cc0018605734020987981c1c86c50950d632c94b",
+    "file_url": "https://huggingface.co/datasets/OFA-Sys/chinese-clip-eval/resolve/main/COCO-CN.zip",
+    "archive_path": "datasets/evaluation/coco_cn_official/COCO-CN.zip",
+    "archive_size_bytes": 2105057548,
+    "archive_sha256": "22a2a11d00df717f9832dcb0e16d506099eea28edf3bfd8ac4c0a5b72b70ce8c",
+    "zip_crc_test": "passed"
+  },
+  "official_evaluator": {
+    "repository": "https://github.com/OFA-Sys/Chinese-CLIP",
+    "commit": "31863c707501bf1605d36842f43deb78793dbc5d",
+    "feature_extractor": "cn_clip/eval/extract_features.py",
+    "text_to_image_ranker": "cn_clip/eval/make_topk_predictions.py",
+    "image_to_text_ranker": "cn_clip/eval/make_topk_predictions_tr.py",
+    "text_to_image_metric": "cn_clip/eval/evaluation.py",
+    "image_to_text_metric": "cn_clip/eval/evaluation_tr.py"
+  },
+  "test_only": {
+    "root": "datasets/evaluation/coco_cn_official/test_only/COCO-CN",
+    "images": 1000,
+    "text_queries": 1053,
+    "unique_referenced_images": 1000,
+    "lmdb_declared_images": 1000,
+    "lmdb_declared_pairs": 1053,
+    "files": {
+      "test_imgs.tsv": "e7c7f385efd52df9291c11f96a04bc1c12eacf1e4a6f5ebe19263ca27f14e8bc",
+      "test_texts.jsonl": "0a0ee25c11688d06743616d469b646f47598e1b7cdc06ea99c4fa898f079bda1",
+      "lmdb/test/imgs/data.mdb": "951c46fc6fba884a98993d95b94755e4b86fae6694acf69ccc4c49af7fd39841",
+      "lmdb/test/imgs/lock.mdb": "25d02470414cb64bba31c8a14ec4a4d04660955328dcfd0ca9c214ee00608716",
+      "lmdb/test/pairs/data.mdb": "1bac6f152f91581654b30241474efa10bc512847b7e1b60b0b91ba3c62c1f529",
+      "lmdb/test/pairs/lock.mdb": "34052de1ef862beab782cfc6b6d126d528f7e2c17aa1508fd6a3073ad465548c"
+    },
+    "excluded_from_extraction": [
+      "train_imgs.tsv",
+      "train_texts.jsonl",
+      "lmdb/train",
+      "valid_imgs.tsv",
+      "valid_texts.jsonl",
+      "lmdb/valid"
+    ]
+  },
+  "official_zero_shot_references_percent": {
+    "OFA-Sys/chinese-clip-vit-base-patch16": {
+      "text_to_image": {"R@1": 62.2, "R@5": 86.6, "R@10": 94.9},
+      "image_to_text": {"R@1": 57.0, "R@5": 84.1, "R@10": 93.6}
+    },
+    "OFA-Sys/chinese-clip-vit-large-patch14": {
+      "text_to_image": {"R@1": 64.0, "R@5": 89.2, "R@10": 94.4},
+      "image_to_text": {"R@1": 60.4, "R@5": 84.2, "R@10": 92.9}
+    },
+    "OFA-Sys/chinese-clip-vit-large-patch14-336px": {
+      "text_to_image": {"R@1": 64.7, "R@5": 89.6, "R@10": 94.6},
+      "image_to_text": {"R@1": 63.4, "R@5": 87.2, "R@10": 94.4}
+    },
+    "OFA-Sys/chinese-clip-vit-huge-patch14": {
+      "text_to_image": {"R@1": 69.2, "R@5": 89.9, "R@10": 96.1},
+      "image_to_text": {"R@1": 63.0, "R@5": 86.6, "R@10": 92.9}
+    }
+  },
+  "acceptance_rule": "Every published same-checkpoint zero-shot R@1/R@5/R@10 metric in both retrieval directions must have relative error <= 5%; any failed metric fails the model."
+}

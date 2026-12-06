@@ -1,0 +1,23 @@
+{
+  "model_id": "yainage90/fashion-object-detection",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "yainage90/fashion-object-detection",
+      "metric": "mAP",
+      "value": 0.8048121221681613,
+      "evaluated_samples": 5544,
+      "split": null,
+      "source_sha256": "22f7eb4abc412b00b634dd7412d03f26e1e8492a0af074f0841b3c7663688e37",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K38"
+      }
+    }
+  ]
+}

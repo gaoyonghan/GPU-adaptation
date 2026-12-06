@@ -1,0 +1,203 @@
+{
+  "model": {
+    "model_id": "apple/mobilevitv2-1.0-imagenet1k-256",
+    "revision": null
+  },
+  "dataset": {
+    "name": "ImageNet-1K validation",
+    "root": "/home/ecs-user/model inference for GPU adaptation/dataset/imagenet-1k/val",
+    "layout": "csv_manifest",
+    "manifest": "/home/ecs-user/model inference for GPU adaptation/dataset/imagenet-1k/hf_labels.csv",
+    "manifest_sha256": "f7736117da2825dc0c721dcd41b28d8ea0dccd045acf7b9eb85c0c510748d0b5",
+    "indexed_count": 50000,
+    "selected_count": 64,
+    "indexed_class_count": 1000,
+    "coverage": "random_subset",
+    "subset_seed": 42,
+    "index_sha256": "b566043ad81009b6819daebe63f9a14fcb4b71c357d6ac9e343be82f6ff16fb7",
+    "index_hash_scope": "Ordered relative paths, canonical targets and file sizes; not image-content hashes.",
+    "id": "imagenet-1k",
+    "split": "validation"
+  },
+  "qualification": "ImageNet-1K smoke subset",
+  "source": {
+    "predictions": {
+      "path": "/home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/apple_mobilevitv2-1.0-imagenet1k-256/inference/deployment_attempts/uploaded_bgr/integration_check/predictions.csv",
+      "sha256": "cd20fdcff6ef43121ee8c41d16a52450115377a8458fc6ed65a3fd76179a52d3"
+    },
+    "ground_truth": {
+      "kind": "independent_imagenet_manifest",
+      "path": "/home/ecs-user/model inference for GPU adaptation/dataset/imagenet-1k/hf_labels.csv",
+      "sha256": "f7736117da2825dc0c721dcd41b28d8ea0dccd045acf7b9eb85c0c510748d0b5"
+    },
+    "model_file_sha256": {
+      "config.json": "025dd04b3d71de340d01f2909731745f1af30023b5220167e2408e2aa8be5620",
+      "preprocessor_config.json": "0f1bb7db9c49c956067122e0f0f19e9a07e14b90d33d6b77f91a0d05fefa5bcf",
+      "pytorch_model.bin": "895b830a71a8cce260b2f45d2691d1bd075e843b9d5182f778b5c07d23ae2933"
+    },
+    "evaluator_source_sha256": "31e2ac226ab6d31a73985b6cbe3aaf3f547801dbe89d408661a18f90ff7ed091"
+  },
+  "native_execution": [
+    {
+      "hostname": "ecs-ee681bdb",
+      "pid": 2640975,
+      "python_executable": "/home/ecs-user/workspace/shared/miniconda3/envs/wangxu_musa/bin/python",
+      "backend": "musa",
+      "model_parameter_device": "musa:2",
+      "model_parameter_dtype": "torch.float32",
+      "input_device": "musa:2",
+      "output_device": "musa:2",
+      "first_input_shape": [
+        32,
+        3,
+        256,
+        256
+      ],
+      "first_output_shape": [
+        32,
+        1000
+      ],
+      "settings": {
+        "dtype": "float32",
+        "execution_mode": "eager",
+        "batch_size": 32,
+        "workers": 4,
+        "warmup_batches": 1,
+        "amp_enabled": false,
+        "matmul_allow_tf32": false,
+        "mudnn_allow_tf32": false,
+        "cpu_threads": 1,
+        "cpu_interop_threads": 1,
+        "worker_thread_records": [
+          {
+            "worker_id": 0,
+            "pid": 2641287,
+            "cpu_threads": 1,
+            "cpu_interop_threads": 1
+          },
+          {
+            "worker_id": 1,
+            "pid": 2641288,
+            "cpu_threads": 1,
+            "cpu_interop_threads": 1
+          },
+          {
+            "worker_id": 2,
+            "pid": 2641289,
+            "cpu_threads": 1,
+            "cpu_interop_threads": 1
+          },
+          {
+            "worker_id": 3,
+            "pid": 2641290,
+            "cpu_threads": 1,
+            "cpu_interop_threads": 1
+          }
+        ]
+      }
+    }
+  ],
+  "timing": {
+    "forward_seconds": 0.04598965588957071,
+    "forward_ms_per_image": 0.7185883732745424,
+    "mean_forward_ms_per_image": 0.7185883732745424,
+    "measured_batches": 2,
+    "timed_images": 64,
+    "unit": "ms/image",
+    "averaging": "Total measured forward seconds * 1000 / evaluated image count; includes the final partial batch, excludes warmup.",
+    "forward_scope": "Wall time per model forward with MUSA synchronization immediately before the timer and after the forward; excludes input transfer, decode, preprocessing, postprocessing and result writes."
+  },
+  "conversion": {
+    "sample_id": "original_relative_image_path",
+    "ranking": "native_saved_order",
+    "class_mapping": "canonical_imagenet_1k",
+    "dropped_samples": 0
+  },
+  "schema": "model-eval/score-classification/v1",
+  "scoring_ready": true,
+  "evaluation": {
+    "task": "single_label_classification",
+    "top_k": [
+      1,
+      5
+    ],
+    "top5_when_classes_below_five": "not_applicable",
+    "top5_when_ranking_missing": "unavailable",
+    "ranking": "preserve_native_order_no_new_tie_break",
+    "macro_labels": "observed_ground_truth_classes",
+    "zero_division": 0,
+    "unit": "fraction",
+    "sample_weight": "uniform"
+  },
+  "completed_sample_ids": [
+    "ILSVRC2012_val_00000775_n02514041.JPEG",
+    "ILSVRC2012_val_00001038_n02104365.JPEG",
+    "ILSVRC2012_val_00001361_n04263257.JPEG",
+    "ILSVRC2012_val_00001494_n02113186.JPEG",
+    "ILSVRC2012_val_00002525_n02640242.JPEG",
+    "ILSVRC2012_val_00003195_n03535780.JPEG",
+    "ILSVRC2012_val_00005035_n02909870.JPEG",
+    "ILSVRC2012_val_00005309_n04487394.JPEG",
+    "ILSVRC2012_val_00006224_n03666591.JPEG",
+    "ILSVRC2012_val_00006407_n02127052.JPEG",
+    "ILSVRC2012_val_00006732_n03527444.JPEG",
+    "ILSVRC2012_val_00007288_n01630670.JPEG",
+    "ILSVRC2012_val_00008138_n02106166.JPEG",
+    "ILSVRC2012_val_00008914_n02966193.JPEG",
+    "ILSVRC2012_val_00009651_n03394916.JPEG",
+    "ILSVRC2012_val_00010136_n02051845.JPEG",
+    "ILSVRC2012_val_00010430_n02317335.JPEG",
+    "ILSVRC2012_val_00010594_n01518878.JPEG",
+    "ILSVRC2012_val_00010755_n03787032.JPEG",
+    "ILSVRC2012_val_00012603_n02134418.JPEG",
+    "ILSVRC2012_val_00014057_n03492542.JPEG",
+    "ILSVRC2012_val_00014159_n02071294.JPEG",
+    "ILSVRC2012_val_00014820_n03895866.JPEG",
+    "ILSVRC2012_val_00015038_n03877472.JPEG",
+    "ILSVRC2012_val_00015240_n04525305.JPEG",
+    "ILSVRC2012_val_00015477_n13133613.JPEG",
+    "ILSVRC2012_val_00015895_n02870880.JPEG",
+    "ILSVRC2012_val_00016514_n01632777.JPEG",
+    "ILSVRC2012_val_00018403_n03877845.JPEG",
+    "ILSVRC2012_val_00019017_n02786058.JPEG",
+    "ILSVRC2012_val_00019552_n02841315.JPEG",
+    "ILSVRC2012_val_00020207_n02837789.JPEG",
+    "ILSVRC2012_val_00021005_n03494278.JPEG",
+    "ILSVRC2012_val_00021531_n07734744.JPEG",
+    "ILSVRC2012_val_00021575_n02090379.JPEG",
+    "ILSVRC2012_val_00021697_n02094258.JPEG",
+    "ILSVRC2012_val_00022158_n03777568.JPEG",
+    "ILSVRC2012_val_00022394_n02165105.JPEG",
+    "ILSVRC2012_val_00023881_n02666196.JPEG",
+    "ILSVRC2012_val_00027403_n07871810.JPEG",
+    "ILSVRC2012_val_00028350_n04275548.JPEG",
+    "ILSVRC2012_val_00029304_n13040303.JPEG",
+    "ILSVRC2012_val_00029858_n04209133.JPEG",
+    "ILSVRC2012_val_00030220_n09246464.JPEG",
+    "ILSVRC2012_val_00030857_n09246464.JPEG",
+    "ILSVRC2012_val_00030933_n03874599.JPEG",
+    "ILSVRC2012_val_00031981_n02094114.JPEG",
+    "ILSVRC2012_val_00035254_n01531178.JPEG",
+    "ILSVRC2012_val_00036087_n04127249.JPEG",
+    "ILSVRC2012_val_00039167_n03992509.JPEG",
+    "ILSVRC2012_val_00039329_n07871810.JPEG",
+    "ILSVRC2012_val_00039564_n02134418.JPEG",
+    "ILSVRC2012_val_00039800_n02137549.JPEG",
+    "ILSVRC2012_val_00040148_n03680355.JPEG",
+    "ILSVRC2012_val_00040397_n02190166.JPEG",
+    "ILSVRC2012_val_00041971_n03201208.JPEG",
+    "ILSVRC2012_val_00041999_n07768694.JPEG",
+    "ILSVRC2012_val_00042549_n03776460.JPEG",
+    "ILSVRC2012_val_00043800_n04606251.JPEG",
+    "ILSVRC2012_val_00044923_n02894605.JPEG",
+    "ILSVRC2012_val_00045700_n04542943.JPEG",
+    "ILSVRC2012_val_00046870_n07565083.JPEG",
+    "ILSVRC2012_val_00048277_n01983481.JPEG",
+    "ILSVRC2012_val_00049483_n02127052.JPEG"
+  ],
+  "prediction_count": 64,
+  "artifact_sha256": {
+    "annotations.json": "6437c6985d342b01516fe4941171979371bfbdc517566792dbe741dd94133a26",
+    "predictions.json": "f807e367b9206e8135633306c916a8a76d697340e89818aaf38d21a2fcc7e4f4"
+  }
+}

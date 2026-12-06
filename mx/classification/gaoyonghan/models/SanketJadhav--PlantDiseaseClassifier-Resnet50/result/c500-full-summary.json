@@ -1,0 +1,23 @@
+{
+  "model_id": "SanketJadhav/PlantDiseaseClassifier-Resnet50",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "PlantVillage color_test",
+      "metric": "ACC",
+      "value": 0.9321131758334111,
+      "evaluated_samples": 10709,
+      "split": null,
+      "source_sha256": "dcf1e236a4525526e6450e6ca4c1c098baf44c3f67013fb8a63da954e987239a",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K20"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "model_id": "Pavarissy/ConvNextV2-large-DogBreed",
+  "generated_at_utc": "2026-11-29T06:03:03.943189+00:00",
+  "generation_id": "2026-11-29T06:03:03.943189+00:00",
+  "schema": "mx-provenance/layout/v1",
+  "model_directory": "/mnt/data/shuaige/model_inference_for_adaptation/classification/zyk/models/Pavarissy--ConvNextV2-large-DogBreed",
+  "project_directory": "/mnt/data/shuaige/model_inference_for_adaptation",
+  "declared_repository": "https://huggingface.co/Pavarissy/ConvNextV2-large-DogBreed",
+  "repository_revision": null,
+  "note": "Repository URL is declared metadata; file hashes do not establish upstream revision.",
+  "source_sha256": {
+    "inference/entrypoint.json": "f17e8888eafb794ea769416a0325685de72dba274428adc7b13c314e36fb2631",
+    "inference/native.py": "f4ea6a3e3abd8d28783640dcdd59481265deec4b9702a27517f07edcd621dc5f",
+    "inference/output_format/classification.py": "46b6962d28defa6bbdebf8637e165b324087a58e49f27f309eb5a0fff2d4daac",
+    "inference.py": "bbdb1a30ccf138c62d80b7bb95cfe8a0c5d371ee65cf1a252d7ce75d7afee3d9",
+    "weights/README.md": "e94b20ef630d26c8e14b5d3d174375fd957f7dc072e8e6b761111ca5a866e858",
+    "weights/config.json": "a573be00655ae441b57cf7f411e797680fab3fd5d67d12cfd3003aec6879d10b",
+    "weights/model.safetensors": "10cd4b13b42a8e0ea27a5774d60ee4c1e66291b7568e6161e2f7d0ca83f8f349",
+    "weights/preprocessor_config.json": "9ef34d18dbf7909143a91f05ad23457180fcfed05034bf94843f300e32a9b968",
+    "weights/pytorch_model.bin": "7c4953d97bdb96f681f087ca1de42c90629362bf1fb2486ed95d4b0052218349"
+  },
+  "hash_errors": [],
+  "existing_weight_record_sha256": "16b32e8129f487a4678027ecfe65b233a9a6e2e6185da27c7ae3b780106df23f",
+  "upstream_identity_verified": false
+}

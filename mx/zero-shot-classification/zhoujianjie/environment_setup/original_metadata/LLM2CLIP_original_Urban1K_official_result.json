@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "strict_official_validation": true,
+  "mapping": [
+    {
+      "checkpoint": "microsoft/LLM2CLIP-EVA02-L-14-336@e6a348e3b1448ff6e2b0f6b09c1b8e9343461e4b:LLM2CLIP-EVA02-L-14-336.pt",
+      "paired_text_checkpoint": "microsoft/LLM2CLIP-Llama-3-8B-Instruct-CC-Finetuned@97f7d164a1eb89a79e344b21c7a1be7eee265d2e",
+      "dataset_split": "Urban1K official evaluation-only 1,000 image-text pairs",
+      "protocol": "official LLM2CLIP code; EVA02-L/14 336px preprocessing; LLM2Vec mean pooling, max_length=512; normalized global retrieval",
+      "metric_reference": "arXiv v1 Table 2, EVA02-L/14-336 + LLM2CLIP-60M: I2T Recall@1=94.6%; T2I Recall@1=95.9%",
+      "checkpoint_pairing_source": "official microsoft/LLM2CLIP-EVA02-L-14-336 model card PyTorch retrieval usage"
+    }
+  ],
+  "measured_percent": {
+    "I2T_R@1": 96.20000123977661,
+    "T2I_R@1": 97.60000109672546
+  },
+  "official_percent": {
+    "I2T_R@1": 94.6,
+    "T2I_R@1": 95.9
+  },
+  "relative_error": {
+    "I2T_R@1": 0.01691333234436162,
+    "T2I_R@1": 0.017726810184832045
+  },
+  "acceptance_rule": "all mapped official metrics have relative error <= 5%",
+  "official_metric_accepted": true,
+  "vision_checkpoint_sha256": "408f4c9dfd708155972af4a4d224a7bf42bb2e71420e9b9a82377dee737dedbb",
+  "vision_revision": "e6a348e3b1448ff6e2b0f6b09c1b8e9343461e4b",
+  "llm_revision": "97f7d164a1eb89a79e344b21c7a1be7eee265d2e",
+  "llm2vec_dynamic_code_revision": "1af5f3140c42ae4f708ee1cb2f87b3d036ebfe5f",
+  "official_code_commit": "cba3b45ba3d9bdaaf8ad640156dedbdbcb60353a",
+  "urban1k_archive_sha256": "08e42b3fada77abf7f890a087ed6e9f9fbba1dc143f9f09801ed83187ae617b8",
+  "torch_version": "2.4.0+cu124"
+}

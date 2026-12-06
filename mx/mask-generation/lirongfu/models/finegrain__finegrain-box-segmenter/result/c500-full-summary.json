@@ -1,0 +1,23 @@
+{
+  "model_id": "finegrain/finegrain-box-segmenter",
+  "task": "mask-generation",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-mask",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Finegrain Product Masks Lite",
+      "metric": "mIoU",
+      "value": 0.954644486980608,
+      "evaluated_samples": 120,
+      "split": null,
+      "source_sha256": "87927546b8c22ba90d455c9c81e8902d451d45a720493a744d38ead646b178aa",
+      "source_filename": "record.json",
+      "workbook": {
+        "sheet": "mask-generation",
+        "cell": "I15"
+      }
+    }
+  ]
+}

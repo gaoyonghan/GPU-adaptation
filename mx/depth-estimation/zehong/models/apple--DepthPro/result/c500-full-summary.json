@@ -1,0 +1,36 @@
+{
+  "model_id": "apple/DepthPro",
+  "task": "depth-estimation",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "NYUv2",
+      "metric": "abs_rel",
+      "value": 0.09178268456375056,
+      "evaluated_samples": 654,
+      "split": null,
+      "source_sha256": "d84ece11bf38cdb2755721566b15521df0525f0cbab397614ab1d51bf3f79e53",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "Q43"
+      }
+    },
+    {
+      "dataset": "NYUv2",
+      "metric": "delta1",
+      "value": 0.9348173574019495,
+      "evaluated_samples": 654,
+      "split": null,
+      "source_sha256": "d84ece11bf38cdb2755721566b15521df0525f0cbab397614ab1d51bf3f79e53",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "Q44"
+      }
+    }
+  ]
+}

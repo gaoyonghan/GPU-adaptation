@@ -1,0 +1,23 @@
+{
+  "model_id": "foduucom/product-detection-in-shelf-yolov8",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e27",
+  "measurements": [
+    {
+      "dataset": "SKU-110K",
+      "metric": "AP",
+      "value": 0.08599761115343252,
+      "evaluated_samples": 2936,
+      "split": null,
+      "source_sha256": "a51cff908478c0d78eb572a64a8aa8e2bbbb25729a2480d746bbce0cd883cacc",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K67"
+      }
+    }
+  ]
+}

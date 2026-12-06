@@ -1,0 +1,23 @@
+{
+  "model_id": "timm/mobilenetv2_100.ra_in1k",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1k",
+      "metric": "ACC",
+      "value": 0.72892,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "f9f81aa97543cc6364b7b5072ffeca1d123bf8b54e3b6b95b22c21aea447f761",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K162"
+      }
+    }
+  ]
+}

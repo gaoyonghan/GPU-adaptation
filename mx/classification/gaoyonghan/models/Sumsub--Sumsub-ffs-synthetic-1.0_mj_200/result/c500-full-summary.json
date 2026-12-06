@@ -1,0 +1,23 @@
+{
+  "model_id": "Sumsub/Sumsub-ffs-synthetic-1.0_mj_200",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "COCO val2017",
+      "metric": "ACC",
+      "value": 0.9396,
+      "evaluated_samples": 5000,
+      "split": null,
+      "source_sha256": "f99fbb600936c6137749be84e1e9a07daf02074c7fab8d6a6718f835b95cb926",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K311"
+      }
+    }
+  ]
+}

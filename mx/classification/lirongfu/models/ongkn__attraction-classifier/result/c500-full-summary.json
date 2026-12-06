@@ -1,0 +1,23 @@
+{
+  "model_id": "ongkn/attraction-classifier",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "scut-fbp5500",
+      "metric": "ACC",
+      "value": 0.7031818181818181,
+      "evaluated_samples": 2200,
+      "split": null,
+      "source_sha256": "8bbfd7a4e8598f24c754aeffcdc59a7f237e4d06ef7a676e95038da28e31f449",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K207"
+      }
+    }
+  ]
+}

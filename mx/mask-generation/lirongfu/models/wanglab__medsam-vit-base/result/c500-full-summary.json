@@ -1,0 +1,23 @@
+{
+  "model_id": "wanglab/medsam-vit-base",
+  "task": "mask-generation",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-mask",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "FLARE22Train",
+      "metric": "mIoU",
+      "value": 0.4752540303589168,
+      "evaluated_samples": 65,
+      "split": null,
+      "source_sha256": "615a9a08b55ee4a5461386bf2d5197f68f5edd441d8804da54abcd6905b7e51a",
+      "source_filename": "record.json",
+      "workbook": {
+        "sheet": "mask-generation",
+        "cell": "I27"
+      }
+    }
+  ]
+}

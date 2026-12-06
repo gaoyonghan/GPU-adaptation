@@ -1,0 +1,23 @@
+{
+  "model_id": "haywoodsloan/ai-image-detector-dev-deploy",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Synthbuster（9 × 300）+ RAISE300（替代评测）",
+      "metric": "ACC",
+      "value": 0.6686666666666666,
+      "evaluated_samples": 3000,
+      "split": null,
+      "source_sha256": "efb58c26255f5f843b2ffb4af93a260e7d73712884533a36eb6537f5beb23e32",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K26"
+      }
+    }
+  ]
+}

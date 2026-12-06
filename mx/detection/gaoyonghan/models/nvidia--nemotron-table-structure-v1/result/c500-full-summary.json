@@ -1,0 +1,23 @@
+{
+  "model_id": "nvidia/nemotron-table-structure-v1",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "PubTables-1M Structure",
+      "metric": "AP",
+      "value": 0.47621507826864523,
+      "evaluated_samples": 1000,
+      "split": null,
+      "source_sha256": "e39ad5c472acbe1a8a5e629b8c5bdb88055620eb547afc4933574c18609d209f",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K45"
+      }
+    }
+  ]
+}

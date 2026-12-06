@@ -1,0 +1,23 @@
+{
+  "model_id": "timm/vit_base_patch16_rope_reg1_gap_256.sbb_in1k",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "ACC",
+      "value": 0.8387,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "3d69cbc179b15df3f4ece02abb56625129bebc4fd53d45ddb0df27bf2106f1a7",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K226"
+      }
+    }
+  ]
+}

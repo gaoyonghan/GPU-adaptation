@@ -1,0 +1,36 @@
+{
+  "model_id": "lxyuan/vit-xray-pneumonia-classification",
+  "generated_at_utc": "2026-11-29T06:03:06.693338+00:00",
+  "generation_id": "2026-11-29T06:03:06.693338+00:00",
+  "schema": "mx-provenance/split-audit/v1",
+  "reference_scope": "chest X-ray test",
+  "expected_reference_samples": 582,
+  "selected_run": "/mnt/data/shuaige/model_inference_for_adaptation/classification/zyk/models/lxyuan--vit-xray-pneumonia-classification/result/run_001",
+  "class_counts": {
+    "NORMAL": 171,
+    "PNEUMONIA": 411
+  },
+  "sample_count": 582,
+  "training_overlap": "unknown",
+  "image_content_identity_with_old_run": "not_checked",
+  "selection_reason": "latest completed full run with metrics.json by manifest mtime",
+  "run_evidence_sha256": {
+    "inference_output.json": "1b9a3050f4901074c432bd29203c0c84b1d31c4c0ae88e5f2747b0cc5fbad8f0",
+    "results.json": "1bb84ada4591db065a3866fbc67d313a5639b7072d371512061d4192df21eb72",
+    "reproducibility.json": "e05e62a32e13c8e04ef24b9bf540e1ae5f7c38513e92b3243953877cc795b7b8"
+  },
+  "dataset": {
+    "name": "keremberke/chest-xray-classification",
+    "config": "full",
+    "split": "test",
+    "path": "/mnt/data/shuaige/model_inference_for_adaptation/dataset/chest-xray-classification/data/test.zip"
+  },
+  "selection": {
+    "scored_images": 582,
+    "split_size": 582,
+    "limit": null
+  },
+  "annotations_sha256": "0509eec41f1120590904a4ce4ae9fe36bd3f1f1a87ef0c59982e9aa7964cf9d3",
+  "predictions_sha256": "ade670aa0bdc7e56a48a2a5afc28bc9a608382508dd7985009d5705a8b5d6a1c",
+  "sample_ids_sha256": "9258d4bc6265b2d15d75925fba6fb3168b4829cb33be14ed78d0479c8d967eeb"
+}

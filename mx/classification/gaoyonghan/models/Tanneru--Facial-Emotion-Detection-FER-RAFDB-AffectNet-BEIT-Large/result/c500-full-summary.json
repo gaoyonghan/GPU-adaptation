@@ -1,0 +1,23 @@
+{
+  "model_id": "Tanneru/Facial-Emotion-Detection-FER-RAFDB-AffectNet-BEIT-Large",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "FER2013",
+      "metric": "ACC",
+      "value": 0.6558930064084704,
+      "evaluated_samples": 3589,
+      "split": null,
+      "source_sha256": "620e3c0aff986bf59cb4957cc09d554b8e8746d7e6498d8c1c927a8b04389fd9",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K12"
+      }
+    }
+  ]
+}

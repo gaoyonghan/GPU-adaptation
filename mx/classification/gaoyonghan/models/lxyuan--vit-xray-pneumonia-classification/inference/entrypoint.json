@@ -1,0 +1,18 @@
+{
+  "model_id": "lxyuan/vit-xray-pneumonia-classification",
+  "dataset": "chest-xray-classification/data",
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json"
+  ],
+  "sources": [
+    "xray_eva.ipynb"
+  ],
+  "native": "inference/native.py",
+  "phases": [
+    "preflight",
+    "smoke",
+    "full"
+  ],
+  "reference_samples": 582
+}

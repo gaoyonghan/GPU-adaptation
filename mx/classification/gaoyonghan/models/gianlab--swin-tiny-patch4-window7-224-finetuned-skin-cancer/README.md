@@ -1,56 +1,136 @@
 # gianlab/swin-tiny-patch4-window7-224-finetuned-skin-cancer
 
-当前目录已按 gaoyonghan/mx 格式迁移，环境名称统一为 e07。下述 48 模型全量记录来自迁移前；迁移后的真实验证范围见 [ALIGNMENT.md](../../ALIGNMENT.md)。
+## 快速开始
 
-MX GPU 分类模型 m135，贡献者 caichengrui。整理状态：已从交付入口完成 full 推理和公共评分，覆盖 2,003 个有效原生样本；结果在 [result/manual_smoke_20261116_235332/](result/manual_smoke_20261116_235332/)。新机器环境重建尚未验证。e07 历史运行与历史评分见 result/historical_e07_20261107/，不能替代 Upload 的运行验证。
+在装有沐曦 C500 驱动和 Docker 的 Linux 主机上操作。准备模型代码、运行镜像、权重和评测数据。在同一个 Bash 终端按顺序粘贴命令，每步成功后再继续。
 
-数据：mx 平台根 dataset/；原生登记范围 HAM10000，2003 个有效样本。划分、预处理、类别映射、精度、原生模型后端保留。详细原生限定见 inference/native/models.json 及原生 metrics.json。m104 保留跳过 1 个损坏图像的逻辑；m149 分别输出 age/gender/race 三个单标签分支；m152 的一个样本为原图的一个旋转角度。
+### 1. 找到项目根目录
 
-权重：本目录 weights/，原生所需文件和 SHA-256 固定在 inference/native/models.json。离线加载；无中央调度器或原工作区代码依赖。目录对齐 gaoyonghan/mx：原生文件位于 inference/native/；run_model.py、common.py、timing.py、prepare.py、entrypoint.json、models.json、output_format/。
-
-从 Upload/mx 平台根目录（已激活 environment/README.md 中的 MX 环境）执行：
+进入你实际存放代码和数据的项目目录。根目录下应有 `classification/` 和 `dataset/`。例如，代码和数据都放在 `/mnt/data/shuaige/model_inference_for_adaptation` 时，先执行 `cd /mnt/data/shuaige/model_inference_for_adaptation`。然后记录当前路径并核对推理和评测入口。
 
 ```bash
-python classification/caichengrui/models/gianlab--swin-tiny-patch4-window7-224-finetuned-skin-cancer/inference.py --phase preflight
-python classification/caichengrui/models/gianlab--swin-tiny-patch4-window7-224-finetuned-skin-cancer/inference.py --show-command
-python classification/caichengrui/models/gianlab--swin-tiny-patch4-window7-224-finetuned-skin-cancer/inference.py --device cuda:0
-python classification/evaluate.py --run-dir classification/caichengrui/models/gianlab--swin-tiny-patch4-window7-224-finetuned-skin-cancer/result/run_001
+PROJECT=$(pwd -P)
+MODEL=classification/gaoyonghan/models/gianlab--swin-tiny-patch4-window7-224-finetuned-skin-cancer
+sudo ls "$PROJECT/$MODEL/inference.py" "$PROJECT/classification/evaluate.py"
 ```
 
-从本模型目录也可执行 `python inference.py`；路径均基于 __file__。`--output-root result/run_002` 指定本模型内的新运行目录；`--prepare-only` 转换已完成的同阶段原生输出；`--phase smoke --max-images 10` 仅对原生已有 MAX_SAMPLES 的 m112、m146 开放，先做原生完整合法性检查再按其原有限制逻辑选样；其余 46 个模型明确拒绝 smoke，避免擅自截断导致原生指标分母或数据范围不一致。full 直接全量运行，与 MX 分支不强制前置 smoke 的格式一致。
+将同版本的模型权重和配置放入本模型的 `weights/`，并按下列路径准备评测输入。路径以项目根目录为起点。
 
-参数默认 batch-size=64、workers=0、warmup=3，保留 e07（SPIDER 为已验证 batch=8）。`--device cuda:N` 使用 MX 逻辑编号，要求 MetaX torch 和实际 C500，不允许 CPU 回退。数据/权重可通过 MODEL_DATASET_ROOT / MODEL_WEIGHTS_ROOT 选择项目 dataset/ 内、本模型 weights/ 内的路径；MODEL_OUTPUT_ROOT 仍须属于本模型 result/。
+- 评测输入位于 `dataset/HAM10000/data`。
 
-预测/标注/协议：Example v1 分类合同；稳定相对路径、归档成员名或数据集标识。原生 GT 与指标输入逐样本核对，标准标注有 schema 且仅包含 categories/samples 的规定字段。保留原生排序；原生仅导出 Top-3 时公共 Top-5 记为 unavailable。 分支：default。公共评分完全在 classification/evaluate.py，模型内没有独立评分器。
+### 2. 准备镜像
 
-计时：timing.json 独立记录原生预热和当前流 MX events 纯模型调用（秒），actual_batch_sizes 为批大小到批次数，吞吐量为 timed_images / forward_seconds。模型加载是被测原生加载块之和，与 Example 连续加载块边界不同。inference_e2e_seconds 实测原生 DataLoader 取批开始至原生预测/排序到达 CPU，扣除后续指标更新和记录写入；多 worker 预取可能提前解码，SPIDER 拼图先于此边界，部分原生 loss 已在预测前计算，故与 Example 边界不同，不宣称完全一致。具体差异列于 inference/native/models.json 的 timing_alignment；另记更宽的 native_pipeline_seconds。公共评分由任务评测器独立执行；本原生 timing.json 的 evaluation_seconds 为 null，尚未单独测量。没有恢复续跑，重复阶段保留到 _history。instrumentation_predictions_unchanged 为 null；历史逐样本预测比对另行记录，不能替代 Example 无计时 baseline 的数值等价证明。详见贡献者 TIMING_ALIGNMENT.md。
+下面的标签是本模型已验证的镜像版本。先检查本机是否已有该镜像。命令输出镜像 ID 后，直接进入第 3 步。
 
-环境精确映射：../../environment/e07.txt，Python 3.12.11 / MetaX torch 2.10.0+metax3.8.1.0。已有 e07 全量通过；Upload 本次 full 推理与公共评分已通过，新机器重建尚未验证。不能用 CUDA/NVIDIA 依赖替换 MX 运行库。
-
-实际后端：transformers；原生精度：FP32。原生数据范围（保留选择逻辑，不将代理/重叠集称作独立测试）：
-
-```json
-{
-  "name": "HAM10000",
-  "source": "kuchikihater/HAM10000 (local parquet cache)",
-  "source_split": "train",
-  "evaluated_split": "stratified_holdout",
-  "split_note": "HAM10000 原始数据及本地仓库只有一个带标签 train split；按 seed=42 分层抽取 20% 作为测试 holdout，非官方 test split。",
-  "split_seed": 42,
-  "holdout_fraction": 0.2,
-  "image_count": 2003,
-  "source_image_count": 10015,
-  "class_count": 7,
-  "class_names": [
-    "Actinic-keratoses",
-    "Basal-cell-carcinoma",
-    "Benign-keratosis-like-lesions",
-    "Dermatofibroma",
-    "Melanocytic-nevi",
-    "Melanoma",
-    "Vascular-lesions"
-  ]
-}
+```bash
+IMAGE=mx-model-envs:20261203-e07-openclip-tf
+sudo docker image inspect "$IMAGE" --format '{{.Id}}'
 ```
 
-路径配置见 [paths.json](paths.json)；[inference/local_paths.json](inference/local_paths.json) 登记路径模板。相对 MODEL_DATASET_ROOT 和 MODEL_WEIGHTS_ROOT 均以本模型目录为基准。
+如果提示镜像不存在，向镜像维护方获取对应归档。输入归档在本机的实际路径，例如 `/data/images/mx-model-envs.tar`。导入后再检查标签。
+
+```bash
+read -r -p '镜像归档路径: ' IMAGE_ARCHIVE
+sudo docker load -i "$IMAGE_ARCHIVE" &&
+sudo docker image inspect "$IMAGE" --format '{{.Id}}'
+```
+
+### 3. 选择空闲 GPU
+
+查看 GPU 列表，按提示输入卡号，比如 `2`。看到 `no process found` 表示这张卡当前空闲，可以继续。若列出了进程，重新执行这段命令并选另一张卡。
+
+```bash
+sudo mx-smi
+read -r -p '请输入 GPU 卡号（例如 2） ' GPU
+sudo mx-smi --show-process -i "$GPU"
+```
+
+### 4. 启动临时容器
+
+命令会根据上一步的卡号找到设备。容器内用 GPU 0，项目挂载到 `/project`。本次预测和评测报告写入宿主机模型目录下的 `result/mx-full_<UTC 时间戳>/`。入口临时写入的工作文件保存在独立的可写层。
+
+```bash
+GPU_PCI=$(sudo mx-smi -L | awk -v gpu="GPU#$GPU" '$1 == gpu {print $3}')
+GPU_CARD=$(readlink -e "/dev/dri/by-path/pci-$GPU_PCI-card")
+GPU_RENDER=$(readlink -e "/dev/dri/by-path/pci-$GPU_PCI-render")
+RESULT="$PROJECT/$MODEL/result/$(date -u +mx-full_%Y%m%dT%H%M%S_%NZ)"
+CONTAINER=
+GPU_STATUS=$(sudo mx-smi --show-process -i "$GPU")
+[[ "$GPU" =~ ^[0-9]+$ && "$GPU_STATUS" == *"no process found"* ]] &&
+test -c "$GPU_CARD" && test -c "$GPU_RENDER" &&
+sudo test -f "$PROJECT/$MODEL/inference.py" &&
+sudo mkdir -p "$PROJECT/$MODEL/result" &&
+sudo mkdir -m 0755 "$RESULT" &&
+SCRATCH=$(mktemp -d /tmp/mx-model.XXXXXXXX) &&
+mkdir "$SCRATCH"/{view,upper,work} &&
+sudo mount -t overlay overlay -o "lowerdir=$PROJECT,upperdir=$SCRATCH/upper,workdir=$SCRATCH/work" "$SCRATCH/view" &&
+CONTAINER=$(sudo docker run -d --rm --pull never --network none --shm-size 16g \
+  --device /dev/mxcd --device "$GPU_CARD" --device "$GPU_RENDER" \
+  -e CUDA_VISIBLE_DEVICES=0 -e MACA_VISIBLE_DEVICES=0 \
+  -e PYTHONDONTWRITEBYTECODE=1 -e HF_HUB_OFFLINE=1 -e TRANSFORMERS_OFFLINE=1 -e HF_DATASETS_OFFLINE=1 \
+  -e MODEL="$MODEL" -v "$SCRATCH/view:/project" \
+  -v "$RESULT:$RESULT" -v "$RESULT:/out" \
+  -e MODEL_OUTPUT_ROOT=/project/$MODEL/result/run \
+  -e MODEL_WARMUP=3 \
+  -v "$RESULT:/project/$MODEL/result" \
+  -w "/project/$MODEL" --entrypoint /bin/sleep "$IMAGE" infinity)
+```
+
+如果命令没有启动容器，先确认选中的卡仍空闲。若设备路径未找到，向管理员确认该主机的设备映射。
+
+### 5. 按原 C500 范围推理
+
+在容器内按下方记录的 C500 数据集和样本范围跑推理。
+
+```bash
+sudo docker exec "$CONTAINER" /opt/model-envs/e07/bin/python -B inference.py --phase full --output-root "/project/$MODEL/result/run"
+```
+
+### 6. 运行统一评测
+
+对上一步生成的预测计算指标。
+
+```bash
+sudo docker exec "$CONTAINER" /opt/model-envs/e07/bin/python -B /project/classification/evaluate.py --run-dir "/project/$MODEL/result/run"
+```
+
+### 7. 查看结果并关闭容器
+
+在宿主机查看本次报告的前 100 行。
+
+```bash
+sudo head -n 100 "$RESULT/run/evaluation_summary.json"
+```
+
+需要查看完整报告时，再执行下面的命令。
+
+```bash
+sudo cat "$RESULT/run/evaluation_summary.json"
+```
+
+停止临时容器。预测和评测报告保存在宿主机的 `$RESULT/` 下。
+
+```bash
+sudo docker stop "$CONTAINER" &&
+sudo umount "$SCRATCH/view" &&
+sudo rm -rf -- "$SCRATCH"
+```
+
+## 模型与输入
+
+- 任务 `classification`，负责人 `gaoyonghan`。镜像 `mx-model-envs:20261203-e07-openclip-tf`，Python 环境 `e07`。
+- 权重及其配置放在本模型的 `weights/`。使用已完成评测的快照。
+- 共享数据与权重准备见[资产说明](../../../../dataset/README.md)。
+- 项目内评测输入位于 `dataset/HAM10000/data`。
+- 以下成绩沿用原 C500 报告的样本范围。A100 的数据和评测口径待核对。
+- 原报告或统计表标记为筛选子集或诊断。
+
+## C500 评测结果
+
+[查看评测摘要](result/c500-full-summary.json)。
+
+| 数据集 | 评测划分 | 样本数 | 指标 | C500 |
+| --- | --- | ---: | --- | ---: |
+| HAM10000 · train 分层抽取 20%，seed=42 · 2,003 张，非官方 test |  | 2003 | ACC | 72.19% |
+
+环境清单见[本组运行环境](../../environment/README.md)，初次运行见[项目首页](../../../../README.md)。

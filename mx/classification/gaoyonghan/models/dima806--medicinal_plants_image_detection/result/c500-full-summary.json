@@ -1,0 +1,26 @@
+{
+  "model_id": "dima806/medicinal_plants_image_detection",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "indian_170",
+      "metric": "ACC",
+      "value": 0.8619565217391304,
+      "evaluated_samples": 3680,
+      "split": null,
+      "source_sha256": "866167d954e2b08431fbf79e436e02726b62853be021bfbf00ad00841ded5ea9",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K69"
+      },
+      "scope_note": "原报告标明子集、代理样本或诊断用途",
+      "scope_relation": "reported_c500_evaluation",
+      "a100_alignment": "unverified"
+    }
+  ]
+}

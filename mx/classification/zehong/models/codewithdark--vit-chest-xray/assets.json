@@ -1,0 +1,59 @@
+{
+  "schema": "model-assets/v1",
+  "model": "codewithdark/vit-chest-xray",
+  "platform": "a100",
+  "sources": [
+    {
+      "repo_id": "codewithdark/vit-chest-xray",
+      "url": "https://huggingface.co/codewithdark/vit-chest-xray"
+    }
+  ],
+  "revision": "e0b092d0ecbfccd0e75d5520cee8639b57f98e19",
+  "revision_status": "recorded_in_source",
+  "assets": [
+    {
+      "argument": "--weights",
+      "path": "weights",
+      "required": true
+    },
+    {
+      "argument": "--dataset-root",
+      "path": "../../../../dataset/chexpert",
+      "required": true
+    }
+  ],
+  "weights_contents": [
+    {
+      "path": "weights/config.json",
+      "bytes": 790,
+      "sha256": "bf1506708e0ae12d6946c2c0ead9017a1e78891363a3279d2d61ab0022d43225"
+    },
+    {
+      "path": "weights/preprocessor_config.json",
+      "bytes": 351,
+      "sha256": "445c77049d082004aa07593344d5e1f521f1198228bf586196f70ce7ae021414"
+    },
+    {
+      "path": "weights/model.safetensors",
+      "bytes": 343233204,
+      "sha256": "b597606425feddd44946a412dda48825fbd182207e1772ffe8abff2e88821c0d"
+    }
+  ],
+  "environment_manifest": "requirements.txt",
+  "dataset": {
+    "name": "CheXpert-v1.0-small",
+    "split": "valid.csv",
+    "expected_samples": 234,
+    "source": "https://stanfordmlgroup.github.io/competitions/chexpert/",
+    "required": [
+      "valid.csv",
+      "valid/<patient>/<study>/<image>.jpg"
+    ],
+    "selection": "Complete official validation split, no random subsampling",
+    "distribution": "Prepare separately under the dataset access terms"
+  },
+  "evaluation": {
+    "script": "../../../evaluate_multilabel.py",
+    "scope": "5-label elementwise accuracy"
+  }
+}

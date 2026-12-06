@@ -1,0 +1,122 @@
+{
+  "model_id": "OpenGVLab/InternVL-14B-224px",
+  "task": "image-feature-extraction",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "COCO 2017",
+      "metric": "余弦相似度",
+      "value": 0.9595218746381012,
+      "evaluated_samples": 1000,
+      "split": null,
+      "source_sha256": "de1c3de78530bf833ddfcf0ee4011bccba0b2902f817ffd7f512d60a0afb2108",
+      "source_filename": "comparison_summary.json",
+      "workbook": {
+        "sheet": "feature extraction",
+        "cell": "I64"
+      }
+    }
+  ],
+  "evaluation_scope": {
+    "protocol": "complete_a100_input_manifest",
+    "baseline_directory": "image-feature-extraction/zehong/models/OpenGVLab--InternVL-14B-224px/result/comparison_001/a100",
+    "baseline_manifest_sha256": "f71ac5867a0329d1ac795dc0e7cc78cc3a4f6ee925146a3bde36093a9813d622",
+    "matched_images": 1000,
+    "invalid_images": 0,
+    "comparison_mode": "whole_system",
+    "implementation_comparison": {
+      "matches": true,
+      "different_fields": [],
+      "baseline": {
+        "source": "huggingface",
+        "id": "OpenGVLab/InternVL-14B-224px",
+        "revision": null,
+        "checkpoint_files": {
+          "__init__.py": "9b9915b298ccd6521be2ae0855adce9d0401dcb61e4078d7845b3c394f8629da",
+          "config.json": "82889f1e50aa0c90a2391644c857639b65de48c010acdbdb2eab3f4695560e29",
+          "configuration_intern_vit.py": "ebc6bd236a54c99328ad4caa28f7c27591522ca63132ae65ca7cc976db201000",
+          "configuration_internvl.py": "c5041ac7346b638291599da09a54c807ab66924bbc0858e625ac0b4f089a8352",
+          "flash_attention.py": "81c4f08c9dc75668b385b410b67c898973b3d8ddb7d248704d4565959e241cbf",
+          "model-00001-of-00003.safetensors": "b08af9bf6e6410c00cde14b72d0e711eb632fa18bee960958c0223f2cef3857f",
+          "model-00002-of-00003.safetensors": "fb167a03cad68b3e9e19b23b656dfc4be52559718ddcedba0f40cd943653429e",
+          "model-00003-of-00003.safetensors": "d838c68dcecf5e972adbb1ab17aefb3fcef2d9756d750318727238447d06d0e5",
+          "model.safetensors.index.json": "90901c838d68c6660954f28816e658fda1f66cb59418a27531fc9ddf6b4f47f5",
+          "modeling_intern_vit.py": "a1cc1af435b99ec42fe641379b81e2e1d61b6b45189b2e66e77be19f501776c8",
+          "modeling_internvl.py": "2d07b69b3ff0d1f16beffcc6bd822cc064d3af15e84a8d2fb88a57a4000648bb",
+          "modeling_qllama.py": "f44ec0a3f9d7c498877dfee74080bba4e31bd18911ed6b62e0c98dbcf04697d3",
+          "preprocessor_config.json": "bfdc123b5c49a677c33649c862efad96ba2d352d2cb242a6d4337f897818d32f",
+          "pytorch_model.bin.index.json": "a461ef5334f7273c17096c1e406468547ca201d9428b5aa63e6d228add92f45d",
+          "special_tokens_map.json": "e9f51460cefd9c0211c0f0f346682595d02936f05b2ebd409d9fc05c78e481d5",
+          "tokenizer_config.json": "6ee5e6bf85da74f72945fba77cedd6dc52bd787c1600c2b89982648af32ffcbe"
+        }
+      },
+      "candidate": {
+        "source": "huggingface",
+        "id": "OpenGVLab/InternVL-14B-224px",
+        "revision": null,
+        "checkpoint_files": {
+          "__init__.py": "9b9915b298ccd6521be2ae0855adce9d0401dcb61e4078d7845b3c394f8629da",
+          "config.json": "82889f1e50aa0c90a2391644c857639b65de48c010acdbdb2eab3f4695560e29",
+          "configuration_intern_vit.py": "ebc6bd236a54c99328ad4caa28f7c27591522ca63132ae65ca7cc976db201000",
+          "configuration_internvl.py": "c5041ac7346b638291599da09a54c807ab66924bbc0858e625ac0b4f089a8352",
+          "flash_attention.py": "81c4f08c9dc75668b385b410b67c898973b3d8ddb7d248704d4565959e241cbf",
+          "model-00001-of-00003.safetensors": "b08af9bf6e6410c00cde14b72d0e711eb632fa18bee960958c0223f2cef3857f",
+          "model-00002-of-00003.safetensors": "fb167a03cad68b3e9e19b23b656dfc4be52559718ddcedba0f40cd943653429e",
+          "model-00003-of-00003.safetensors": "d838c68dcecf5e972adbb1ab17aefb3fcef2d9756d750318727238447d06d0e5",
+          "model.safetensors.index.json": "90901c838d68c6660954f28816e658fda1f66cb59418a27531fc9ddf6b4f47f5",
+          "modeling_intern_vit.py": "a1cc1af435b99ec42fe641379b81e2e1d61b6b45189b2e66e77be19f501776c8",
+          "modeling_internvl.py": "2d07b69b3ff0d1f16beffcc6bd822cc064d3af15e84a8d2fb88a57a4000648bb",
+          "modeling_qllama.py": "f44ec0a3f9d7c498877dfee74080bba4e31bd18911ed6b62e0c98dbcf04697d3",
+          "preprocessor_config.json": "bfdc123b5c49a677c33649c862efad96ba2d352d2cb242a6d4337f897818d32f",
+          "pytorch_model.bin.index.json": "a461ef5334f7273c17096c1e406468547ca201d9428b5aa63e6d228add92f45d",
+          "special_tokens_map.json": "e9f51460cefd9c0211c0f0f346682595d02936f05b2ebd409d9fc05c78e481d5",
+          "tokenizer_config.json": "6ee5e6bf85da74f72945fba77cedd6dc52bd787c1600c2b89982648af32ffcbe"
+        }
+      },
+      "strict": false
+    },
+    "numerical_comparison": {
+      "matches": true,
+      "baseline": {
+        "precision": "none",
+        "parameter_dtypes": [
+          "torch.bfloat16"
+        ],
+        "seed": 0,
+        "math": {
+          "matmul_reduced_precision": false,
+          "conv_reduced_precision": true
+        }
+      },
+      "candidate": {
+        "precision": "none",
+        "parameter_dtypes": [
+          "torch.bfloat16"
+        ],
+        "seed": 0,
+        "math": {
+          "matmul_reduced_precision": false,
+          "conv_reduced_precision": true
+        }
+      },
+      "differences_explicitly_allowed": false,
+      "policy": "record differences; whole-system comparison allows different execution policies"
+    },
+    "input_comparison": {
+      "preprocessing_matches": true,
+      "processor_files_match": true,
+      "matched_tensor_images": 1000,
+      "different_tensor_images": 0,
+      "difference_counts": {
+        "input_tensor_sha256": 0,
+        "input_shapes": 0,
+        "input_dtypes": 0
+      },
+      "hash_policy": "processor and input tensor hashes are diagnostic only",
+      "interpretation": "Output differences may include preprocessing numerical differences"
+    }
+  }
+}

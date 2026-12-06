@@ -1,0 +1,49 @@
+{
+  "status": "strict_official_mapping",
+  "model": {
+    "model_id": "imageomics/bioclip",
+    "revision": "ce901ab3c6a913f9e9ef94ce6d27761069f4f01c",
+    "local_dir": "models/imageomics/bioclip"
+  },
+  "dataset": {
+    "name": "imageomics/rare-species",
+    "revision": "7e984e1f68ab70170e7913286ad1ff1a0e5ac370",
+    "doi": "10.57967/hf/1981",
+    "official_usage": "Rare Species testing benchmark",
+    "repository_split_label": "train (HF packaging convention only)",
+    "rows": 11983,
+    "classes": 400,
+    "local_root": "datasets/evaluation/bioclip_rare_species_official",
+    "manifest": "evaluation_audit/bioclip_rare_species_official_manifest.json"
+  },
+  "evaluator": {
+    "repo": "https://github.com/Imageomics/BioCLIP",
+    "commit": "c73811216eb63afcdb905d3d4283667c5c5bcd64",
+    "local_dir": "evaluation_audit/reference_code/BioCLIP",
+    "official_script": "models/imageomics/bioclip/examples/zero_shot.py"
+  },
+  "protocol": {
+    "task": "zero-shot 400-way species classification",
+    "label_text": "taxonomic hierarchy from kingdom through species + 'with common name' + common name",
+    "prompt_ensemble": "official BioCLIP example's OpenAI CLIP template ensemble",
+    "preprocessing": "checkpoint open_clip_config.json, image_size=224 and pinned mean/std",
+    "prediction": "L2-normalized image/text embeddings, scaled dot product, argmax/top-k"
+  },
+  "metrics": {
+    "Top-1 accuracy": {
+      "same_checkpoint_reference_percent": 38.09,
+      "acceptance_status": "official_validation"
+    },
+    "Top-5 accuracy": {
+      "official_evaluator_output": true,
+      "same_checkpoint_reference_percent": null,
+      "acceptance_status": "diagnostic_only"
+    }
+  },
+  "official_reference_sources": [
+    "https://huggingface.co/imageomics/bioclip",
+    "https://huggingface.co/datasets/imageomics/rare-species",
+    "https://github.com/Imageomics/BioCLIP",
+    "https://openaccess.thecvf.com/content/CVPR2024/papers/Stevens_BioCLIP_A_Vision_Foundation_Model_for_the_Tree_of_Life_CVPR_2024_paper.pdf"
+  ]
+}

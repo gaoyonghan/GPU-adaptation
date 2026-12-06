@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-09-10T12:40:45+08:00",
+  "status": "blocked_before_gpu_evaluation",
+  "dataset": "theusamaaslam/nsfw-dataset",
+  "revision": "658c1c6fa2b9c13a0671ebc406e30062ab8c17b7",
+  "requested_split": "test, 12884 examples, 7 parquet shards",
+  "missing_item": "dataset file read permission for the authenticated Hugging Face account Jackerrrr",
+  "evidence": {
+    "resolve_http_status": 401,
+    "resolve_error_code": "GatedRepo",
+    "xet_token_http_status": 403
+  },
+  "gpu_evaluation_started": false,
+  "strict_official_acceptance": false,
+  "next_route": "user-authorized diagnostic substitute jiangchengchengNLP/cashbox-nsfw-image-level@8e51d9bd6c64e744562026f07195c75ab18f2b02"
+}

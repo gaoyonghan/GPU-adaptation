@@ -1,0 +1,23 @@
+{
+  "model_id": "cafeai/cafe_aesthetic",
+  "task": "classification",
+  "contributor": "wangxu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "AADB · TestNew",
+      "metric": "ACC",
+      "value": 0.576,
+      "evaluated_samples": 1000,
+      "split": "TestNew",
+      "source_sha256": "a094f184f3fdd67ce6cd818273993c8a30e0e431e879576dc9b0245fc849df84",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K269"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "timm/resnet50.a1_in1k",
+  "task": "classification",
+  "contributor": "wangxu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K validation",
+      "metric": "ACC",
+      "value": 0.81232,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "f1d52dd882c33e7f26ee1fcbb8847ac6828b36f0ba9858d4df1f417bb58f9570",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K319"
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-09-06T14:31:20+08:00",
+  "verdict": "exact_lossless_conversion",
+  "passed": true,
+  "official_source": {
+    "checkpoint_name": "SigLIP B/16-i18n 256",
+    "checkpoint_url": "https://storage.googleapis.com/big_vision/siglip/webli_i18n_b16_256_66117334.npz",
+    "big_vision_vanity_mapping": "big_vision/models/proj/image_text/two_towers.py",
+    "npz_sha256": "7ee33c3f00325f07f862fe0ab6bb02cf0a4e56fc118693407dbb29ab8b33e7e3"
+  },
+  "target": {
+    "model_id": "google/siglip-base-patch16-256-multilingual",
+    "revision": "8952a4eafcde3cb7ab46b1dd629b33f8784ca9c6",
+    "safetensors_sha256": "00df88d823790b34a4d2d0047803ffabd47497ae724fd6659b1533dd793255be"
+  },
+  "official_hf_converter": {
+    "path": "/home/dell/anaconda3/envs/gwit/lib/python3.9/site-packages/transformers/models/siglip/convert_siglip_to_hf.py",
+    "converter_model_name": "siglip-base-patch16-256-i18n",
+    "source_checkpoint_basename": "webli_i18n_b16_256_66117334.npz"
+  },
+  "comparison": {
+    "source_tensors": 408,
+    "target_tensors": 408,
+    "compared_elements": 370626050,
+    "max_abs_error": 0.0,
+    "missing_target_keys": [],
+    "extra_source_keys": [],
+    "mismatches": []
+  },
+  "interpretation": "The HF multilingual checkpoint is a tensor-exact format conversion of Big Vision's named B/16-i18n 256 checkpoint."
+}

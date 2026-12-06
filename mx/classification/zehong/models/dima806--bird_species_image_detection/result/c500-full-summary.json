@@ -1,0 +1,23 @@
+{
+  "model_id": "dima806/bird_species_image_detection",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "yashikota/birds-525-species-image-classification",
+      "metric": "ACC",
+      "value": 0.9648439672915392,
+      "evaluated_samples": 17977,
+      "split": null,
+      "source_sha256": "cbe5c99c1fb72ff3a49f769b9fccdefd1e75743a72af6db4eec05e6e3ec34567",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K131"
+      }
+    }
+  ]
+}

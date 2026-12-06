@@ -1,0 +1,96 @@
+{
+  "model_id": "TTPlanet/TTPLanet_SDXL_Controlnet_Tile_Realistic",
+  "task": "image-feature-extraction",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "ccr-depth-nyuv2-zeroshot:95ewQ837-tf5-9ymc6JKc",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "余弦相似度",
+      "value": 0.9999949140594303,
+      "evaluated_samples": 1000,
+      "split": null,
+      "source_sha256": "1ed49877ab66537168718459d836259f905b9c050cadfd1c5d082fbacbc01b7c",
+      "source_filename": "comparison_summary.json",
+      "workbook": {
+        "sheet": "feature extraction",
+        "cell": "I65"
+      }
+    }
+  ],
+  "evaluation_scope": {
+    "protocol": "complete_a100_input_manifest",
+    "baseline_directory": "image-feature-extraction/zehong/models/TTPlanet--TTPLanet_SDXL_Controlnet_Tile_Realistic/result/comparison_001/a100",
+    "baseline_manifest_sha256": "0bb6256649fa206dcb5608112f025b21c62a8d8c515fe9b627968a5bceb41db5",
+    "matched_images": 1000,
+    "invalid_images": 0,
+    "comparison_mode": "whole_system",
+    "implementation_comparison": {
+      "matches": true,
+      "different_fields": [],
+      "baseline": {
+        "source": "huggingface",
+        "id": "TTPlanet/TTPLanet_SDXL_Controlnet_Tile_Realistic",
+        "weight_file": "TTPLANET_Controlnet_Tile_realistic_v2_fp16.safetensors",
+        "revision": null,
+        "checkpoint_files": {
+          "TTPLANET_Controlnet_Tile_realistic_v2_fp16.safetensors": "3d7db14f6b82c981f506be138774f6d9324dd2087a193e79682b4856ec90a622",
+          "config.json": "d652a2e9c2a4343a35e5a7a51ab8f38cacd44ccbbce3a9d0cb694c174dc28d95"
+        }
+      },
+      "candidate": {
+        "source": "huggingface",
+        "id": "TTPlanet/TTPLanet_SDXL_Controlnet_Tile_Realistic",
+        "weight_file": "TTPLANET_Controlnet_Tile_realistic_v2_fp16.safetensors",
+        "revision": null,
+        "checkpoint_files": {
+          "TTPLANET_Controlnet_Tile_realistic_v2_fp16.safetensors": "3d7db14f6b82c981f506be138774f6d9324dd2087a193e79682b4856ec90a622",
+          "config.json": "d652a2e9c2a4343a35e5a7a51ab8f38cacd44ccbbce3a9d0cb694c174dc28d95"
+        }
+      },
+      "strict": false
+    },
+    "numerical_comparison": {
+      "matches": false,
+      "baseline": {
+        "precision": "none",
+        "parameter_dtypes": [
+          "torch.float16"
+        ],
+        "seed": 0,
+        "math": {
+          "matmul_reduced_precision": false,
+          "conv_reduced_precision": true
+        }
+      },
+      "candidate": {
+        "precision": "none",
+        "parameter_dtypes": [
+          "torch.float16"
+        ],
+        "seed": 0,
+        "math": {
+          "matmul_reduced_precision": true,
+          "conv_reduced_precision": true
+        }
+      },
+      "differences_explicitly_allowed": false,
+      "policy": "record differences; whole-system comparison allows different execution policies"
+    },
+    "input_comparison": {
+      "preprocessing_matches": true,
+      "processor_files_match": true,
+      "matched_tensor_images": 1000,
+      "different_tensor_images": 0,
+      "difference_counts": {
+        "input_tensor_sha256": 0,
+        "input_shapes": 0,
+        "input_dtypes": 0
+      },
+      "hash_policy": "processor and input tensor hashes are diagnostic only",
+      "interpretation": "Output differences may include preprocessing numerical differences"
+    }
+  }
+}

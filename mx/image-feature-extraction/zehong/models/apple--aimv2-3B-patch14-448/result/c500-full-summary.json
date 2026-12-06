@@ -1,0 +1,100 @@
+{
+  "model_id": "apple/aimv2-3B-patch14-448",
+  "task": "image-feature-extraction",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "余弦相似度",
+      "value": 0.99963034850379,
+      "evaluated_samples": 1000,
+      "split": null,
+      "source_sha256": "ba9f6f8ef774cf6ef1cc65eb7c1daf37e4b733aced0013ddcf7c2acccf16c3f8",
+      "source_filename": "comparison_summary.json",
+      "workbook": {
+        "sheet": "feature extraction",
+        "cell": "I3"
+      }
+    }
+  ],
+  "evaluation_scope": {
+    "protocol": "complete_a100_input_manifest",
+    "baseline_directory": "image-feature-extraction/zehong/models/apple--aimv2-3B-patch14-448/result/comparison_001/a100",
+    "baseline_manifest_sha256": "0bb6256649fa206dcb5608112f025b21c62a8d8c515fe9b627968a5bceb41db5",
+    "matched_images": 1000,
+    "invalid_images": 0,
+    "comparison_mode": "whole_system",
+    "implementation_comparison": {
+      "matches": true,
+      "different_fields": [],
+      "baseline": {
+        "source": "huggingface",
+        "id": "apple/aimv2-3B-patch14-448",
+        "revision": "70810b618e4456b724bacc8ef4d2d038060ceda6",
+        "checkpoint_files": {
+          "config.json": "b95af20141eee228ed6e5f1ecd0b5912f44ceaf12ee2cff265fc765db685a75a",
+          "configuration_aimv2.py": "155bb87ac9a65bc14c49c36e44cebb0a1f955fda59450ee895ee52813a7b40ab",
+          "model.safetensors": "2663c7027af21885e56160748f449343be0dabe9e3cc8d447d18e1f7b814cdc0",
+          "modeling_aimv2.py": "c2433ceb59a064e238be2ab1ea83565b97fe48ba440773d0c9a4885509b217b7",
+          "preprocessor_config.json": "349817de239066ca9a049185efda01f64f965c1c05bd5bf2c8d81a24dc3a1a47"
+        }
+      },
+      "candidate": {
+        "source": "huggingface",
+        "id": "apple/aimv2-3B-patch14-448",
+        "revision": "70810b618e4456b724bacc8ef4d2d038060ceda6",
+        "checkpoint_files": {
+          "config.json": "b95af20141eee228ed6e5f1ecd0b5912f44ceaf12ee2cff265fc765db685a75a",
+          "configuration_aimv2.py": "155bb87ac9a65bc14c49c36e44cebb0a1f955fda59450ee895ee52813a7b40ab",
+          "model.safetensors": "2663c7027af21885e56160748f449343be0dabe9e3cc8d447d18e1f7b814cdc0",
+          "modeling_aimv2.py": "c2433ceb59a064e238be2ab1ea83565b97fe48ba440773d0c9a4885509b217b7",
+          "preprocessor_config.json": "349817de239066ca9a049185efda01f64f965c1c05bd5bf2c8d81a24dc3a1a47"
+        }
+      },
+      "strict": false
+    },
+    "numerical_comparison": {
+      "matches": false,
+      "baseline": {
+        "precision": "none",
+        "parameter_dtypes": [
+          "torch.float32"
+        ],
+        "seed": 0,
+        "math": {
+          "matmul_reduced_precision": false,
+          "conv_reduced_precision": true
+        }
+      },
+      "candidate": {
+        "precision": "none",
+        "parameter_dtypes": [
+          "torch.float32"
+        ],
+        "seed": 0,
+        "math": {
+          "matmul_reduced_precision": true,
+          "conv_reduced_precision": true
+        }
+      },
+      "differences_explicitly_allowed": false,
+      "policy": "record differences; whole-system comparison allows different execution policies"
+    },
+    "input_comparison": {
+      "preprocessing_matches": true,
+      "processor_files_match": true,
+      "matched_tensor_images": 1000,
+      "different_tensor_images": 0,
+      "difference_counts": {
+        "input_tensor_sha256": 0,
+        "input_shapes": 0,
+        "input_dtypes": 0
+      },
+      "hash_policy": "processor and input tensor hashes are diagnostic only",
+      "interpretation": "Output differences may include preprocessing numerical differences"
+    }
+  }
+}

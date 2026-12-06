@@ -1,0 +1,23 @@
+{
+  "model_id": "fancyfeast/joytag",
+  "task": "classification",
+  "contributor": "wangxu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "animelover/danbooru2022",
+      "metric": "Micro-F1",
+      "value": 0.6163521290159547,
+      "evaluated_samples": 5000,
+      "split": null,
+      "source_sha256": "315a8fbb4e11d0ff0bccc6e074a5d834ce570f473b71cb9e5690150ebfc849e1",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K282"
+      }
+    }
+  ]
+}

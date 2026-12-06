@@ -1,0 +1,26 @@
+{
+  "metrics": {
+    "accuracy_percent": 91.57808667211775,
+    "balanced_accuracy_percent": 92.23450137337134,
+    "macro_f1": 0.906885859059981,
+    "dog_precision": 0.9697885196374623,
+    "dog_recall": 0.9038616251005631,
+    "auroc_dog_positive": 0.9736043398398742,
+    "confusion_matrix_cat_dog": [
+      [
+        1113,
+        70
+      ],
+      [
+        239,
+        2247
+      ]
+    ]
+  },
+  "evaluation_images": 3669,
+  "dataset_relation": "public_replacement",
+  "fidelity": "reference_baseline",
+  "reference_check": "not_officially_comparable",
+  "official_reference": null,
+  "run_fingerprint": "f0274792fc5f1d44429ab30df855e7d3f457fa5109b8d2a7216ecb1712ad4c3d"
+}

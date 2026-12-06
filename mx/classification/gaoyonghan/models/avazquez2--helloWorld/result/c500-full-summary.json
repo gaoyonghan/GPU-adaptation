@@ -1,0 +1,23 @@
+{
+  "model_id": "avazquez2/helloWorld",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Dogs vs Cats Redux · 有标签的竞赛训练集",
+      "metric": "ACC",
+      "value": 0.98592,
+      "evaluated_samples": 25000,
+      "split": null,
+      "source_sha256": "25408070648c42b47ab087de4e5c177dfba7c0aacf1bf06b643a9b6591f63137",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K37"
+      }
+    }
+  ]
+}

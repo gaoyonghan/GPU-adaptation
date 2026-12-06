@@ -1,0 +1,23 @@
+{
+  "model_id": "amrul-hzz/watermark_detector",
+  "task": "classification",
+  "contributor": "zhangqiao",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "qwertyforce/scenery_watermarks · all_uploaded_train_rows_external_evaluation",
+      "metric": "ACC",
+      "value": 0.8342412793251911,
+      "evaluated_samples": 22762,
+      "split": null,
+      "source_sha256": "7139f7ae9e833ef555d4b944b1708daa61e77a27bd9cdd4b14593636d960163f",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K263"
+      }
+    }
+  ]
+}

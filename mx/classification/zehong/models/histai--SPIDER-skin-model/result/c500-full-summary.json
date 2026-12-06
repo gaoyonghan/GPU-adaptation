@@ -1,0 +1,23 @@
+{
+  "model_id": "histai/SPIDER-skin-model",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "SPIDER-skin",
+      "metric": "ACC",
+      "value": 0.9430812129661903,
+      "evaluated_samples": 28690,
+      "split": null,
+      "source_sha256": "65d923720e607e60e4775e339a4ccc2a6a4bfafc19f81488e62273113a9795c3",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K186"
+      }
+    }
+  ]
+}

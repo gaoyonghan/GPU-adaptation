@@ -1,0 +1,23 @@
+{
+  "model_id": "Illia56/Illia56-Military-Aircraft-Detection",
+  "task": "classification",
+  "contributor": "zhangqiao",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Illia56/Military-Aircraft-Detection · uploaded_crop_no_explicit_test_split",
+      "metric": "ACC",
+      "value": 0.607906976744186,
+      "evaluated_samples": 4300,
+      "split": null,
+      "source_sha256": "aa1a029143d90a0919c320ea4518b7fd98b040f1b56c5072328696876ebe41cf",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K285"
+      }
+    }
+  ]
+}

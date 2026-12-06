@@ -1,0 +1,23 @@
+{
+  "model_id": "giacomoarienti/nsfw-classifier",
+  "task": "classification",
+  "contributor": "wangxu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "strangerguardhf/NSFW-MultiDomain-Classification",
+      "metric": "ACC",
+      "value": 0.9684703394630517,
+      "evaluated_samples": 26483,
+      "split": null,
+      "source_sha256": "4461f2f4298a4fd6d851658658e407118d2730b951c05068dea951514d91387a",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K283"
+      }
+    }
+  ]
+}

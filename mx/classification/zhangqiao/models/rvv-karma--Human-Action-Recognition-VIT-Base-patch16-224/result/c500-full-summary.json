@@ -1,0 +1,26 @@
+{
+  "model_id": "rvv-karma/Human-Action-Recognition-VIT-Base-patch16-224",
+  "task": "classification",
+  "contributor": "zhangqiao",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Bingsu/Human_Action_Recognition · fixed_stratified_20_percent_comparison",
+      "metric": "ACC",
+      "value": 0.9257936507936508,
+      "evaluated_samples": 2520,
+      "split": null,
+      "source_sha256": "29e6533dac6ceb95ddcffd45031648e5ed4aae87ba90aea0c46b696064c466ac",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K309"
+      },
+      "scope_note": "原报告标明子集、代理样本或诊断用途",
+      "scope_relation": "reported_c500_evaluation",
+      "a100_alignment": "unverified"
+    }
+  ]
+}

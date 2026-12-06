@@ -1,0 +1,23 @@
+{
+  "model_id": "jazzmacedo/fruits-and-vegetables-detector-36",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Fruits and Vegetables Image Recognition Dataset",
+      "metric": "ACC",
+      "value": 0.9715099715099715,
+      "evaluated_samples": 351,
+      "split": null,
+      "source_sha256": "4c8eaafa7767f252bc8c20c1eb323057f06198a9a1fc8e5e1a5bff1837412b86",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K189"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "model_id": "jonathandinu/face-parsing",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "CelebAMask-HQ",
+      "metric": "mIoU",
+      "value": 0.7570910766341356,
+      "evaluated_samples": 2824,
+      "split": [
+        "test"
+      ],
+      "source_sha256": "944195bc51b6291e6617b3867e8970daf863a4e9564ecfa03ef94400e172604a",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I25"
+      }
+    }
+  ]
+}

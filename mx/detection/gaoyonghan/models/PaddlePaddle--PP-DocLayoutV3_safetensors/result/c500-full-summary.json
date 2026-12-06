@@ -1,0 +1,23 @@
+{
+  "model_id": "PaddlePaddle/PP-DocLayoutV3_safetensors",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e32",
+  "measurements": [
+    {
+      "dataset": "OmniDocBench",
+      "metric": "AP50",
+      "value": 0.6955833580742907,
+      "evaluated_samples": 1651,
+      "split": null,
+      "source_sha256": "382bba7141da3ca6e7904d6e7dce9566c0ba008ebcc6a51ab8ce60a78ec4508c",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K47"
+      }
+    }
+  ]
+}

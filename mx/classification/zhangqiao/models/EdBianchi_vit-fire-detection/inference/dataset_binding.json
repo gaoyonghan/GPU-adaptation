@@ -1,0 +1,14 @@
+{
+  "dataset_id": "EdBianchi/SmokeFire",
+  "split": "test",
+  "source_file": "test-00000-of-00001-42d26e110d541931.parquet",
+  "source_sha256": "a29f7e8c991bce5a16c39d0316e6b5e303b9b64c3ec037ef3bb2b0987e0dfcf5",
+  "expected_images": 759,
+  "labels": {
+    "0": "Fire",
+    "1": "Normal",
+    "2": "Smoke"
+  },
+  "label_source": "https://huggingface.co/datasets/EdBianchi/SmokeFire/blob/main/README.md",
+  "selection": "All rows of the uploaded official test Parquet, in original row order; no re-splitting."
+}

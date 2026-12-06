@@ -1,0 +1,23 @@
+{
+  "model_id": "prithivMLmods/Deepfake-Detection-Exp-02-22",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Deepfake vs Real",
+      "metric": "ACC",
+      "value": 0.9465,
+      "evaluated_samples": 8000,
+      "split": null,
+      "source_sha256": "387dd7d79b4fab3f2b2cc1ae796262a9e56d6dafbc292832a30f91a144daad55",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K235"
+      }
+    }
+  ]
+}

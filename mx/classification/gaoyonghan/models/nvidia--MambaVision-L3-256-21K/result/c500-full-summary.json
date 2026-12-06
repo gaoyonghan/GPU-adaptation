@@ -1,0 +1,23 @@
+{
+  "model_id": "nvidia/MambaVision-L3-256-21K",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K val",
+      "metric": "ACC",
+      "value": 0.87238,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "e518b6e46082ffbf7911ebd6e2a9d94033a36b00697c73a8276320ce7ece61d8",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K300"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "model_id": "Sumsub/Sumsub-ffs-synthetic-1.0_mj_200",
+  "generated_at_utc": "2026-11-29T06:03:05.448891+00:00",
+  "generation_id": "2026-11-29T06:03:05.448891+00:00",
+  "schema": "mx-provenance/split-audit/v1",
+  "reference_scope": "COCO val2017, by human only",
+  "expected_reference_samples": 5000,
+  "selected_run": "/mnt/data/shuaige/model_inference_for_adaptation/classification/zyk/models/Sumsub--Sumsub-ffs-synthetic-1.0_mj_200/result/run_001",
+  "class_counts": {
+    "by human": 5000
+  },
+  "sample_count": 5000,
+  "training_overlap": "unknown",
+  "image_content_identity_with_old_run": "not_checked",
+  "selection_reason": "latest completed full run with metrics.json by manifest mtime",
+  "run_evidence_sha256": {
+    "inference_output.json": "f6bcab08b06396e45f953d2986a21d329338ac1984d2b1d2f38401a58564c88d",
+    "results.json": "fa239f59a9e07d0f20d35e52e2e936ab4956599666a0bfbddb913af84e58ac4d",
+    "reproducibility.json": "4d6aa87f25d699270d5db05c56232f00596ee6a6e3e68c3e3d3b93d97e336ab6"
+  },
+  "dataset": "COCO val2017",
+  "selection": {
+    "expected_images": 5000,
+    "scored_images": 5000
+  },
+  "annotations_sha256": "643d7b23f4d77f851f0e780b87753f26f93c1ef731cea85bcab5319cb20f6b19",
+  "predictions_sha256": "cb8e8f769938552891226b60fc7770eb045f669e752b1ef13e4f41e79dd0980d",
+  "sample_ids_sha256": "b1d59f5227455ba3787d81bfa9af0a6ac2bb68aeea53128653a6458232667e7c"
+}

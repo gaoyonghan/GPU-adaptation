@@ -1,0 +1,23 @@
+{
+  "model_id": "timm/vit_tiny_patch16_224.augreg_in21k_ft_in1k",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K validation",
+      "metric": "ACC",
+      "value": 0.75454,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "882393e6125f9eaa2a0d84f4f4df3892315c78b1910cbdb18d1f5713e906d199",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K323"
+      }
+    }
+  ]
+}

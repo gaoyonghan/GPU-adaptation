@@ -1,0 +1,88 @@
+{
+  "state": "validated",
+  "model": "magic-leap-community/superpoint",
+  "matcher": "mutual_nearest_neighbor",
+  "weights_sha256": {
+    "config.json": "3a63c1b043b4ede26fdbaddcbf4d97add21ae1191ba0248e26b38880aab286d6",
+    "preprocessor_config.json": "e5e65c8f05df6039c96e545998ef9b16d150453defeee47c7a640ba9109a71fc",
+    "model.safetensors": "1daf35c4ed78b386f7a8d3744f8160e72a30a749360a04a27ae886ff5a3ce23e"
+  },
+  "evaluator_sha256": "94b2a584a8d54af5f67a862c0feb795c638be79196939519a0581c4aefe45b20",
+  "full_inference_executed": true,
+  "full_pairs": 540,
+  "sequences": 108,
+  "physical_device": "mlu:1",
+  "shared_matching_evaluator_passed": true,
+  "cpu_check": {
+    "features": [
+      {
+        "mlu_keypoints": 573,
+        "cpu_keypoints": 573,
+        "shared_coordinate_fraction": 1.0,
+        "aligned_descriptor_max_abs_error": 5.62518835067749e-07
+      },
+      {
+        "mlu_keypoints": 559,
+        "cpu_keypoints": 559,
+        "shared_coordinate_fraction": 1.0,
+        "aligned_descriptor_max_abs_error": 6.854534149169922e-07
+      }
+    ],
+    "mlu_matches": 447,
+    "cpu_matches": 447,
+    "matched_coordinate_jaccard": 1.0
+  },
+  "matcher_regression_tests": {
+    "passed": 4,
+    "failed": 0
+  },
+  "same_pairs_and_keypoint_coordinates_as_lightglue": true,
+  "smoke_equals_full_first_two_predictions": true,
+  "metrics": {
+    "num_pairs": 540,
+    "zero_match_pairs": 0,
+    "homography_estimation_failures": 0,
+    "mean_matches_per_pair": 519.0907407407408,
+    "matching_precision_macro": {
+      "1": 0.3151474155496732,
+      "3": 0.6546384956190363,
+      "5": 0.7337625573965857
+    },
+    "matching_precision_micro": {
+      "1": 0.3416122921490213,
+      "3": 0.7043441345087029,
+      "5": 0.7859290996721475
+    },
+    "homography_success_rate": {
+      "1": 0.3925925925925926,
+      "3": 0.7351851851851852,
+      "5": 0.8537037037037037
+    },
+    "homography_auc": {
+      "1": 0.17956581092879373,
+      "3": 0.45540898008564823,
+      "5": 0.5984121998794061
+    }
+  },
+  "timing": {
+    "timed_pairs": 540,
+    "timed_images": 1080,
+    "feature_extraction_total_seconds": 13.28136932104826,
+    "matching_total_seconds": 0.3766604159027338,
+    "forward_total_seconds": 13.658029736950994,
+    "mean_forward_ms_per_pair": 25.292647661020357,
+    "mean_forward_ms_per_image_equivalent": 12.646323830510179,
+    "run_wall_seconds_including_warmup_and_io": 30.240541772916913
+  },
+  "cuda": "command_dispatch_and_configuration_only_not_hardware_tested",
+  "active_code_sha256": {
+    "inference.py": "16264cd6ee384ac7d511446de26b45c266b01053ec6cc4885cea6b7152df81ae",
+    "inference/adapter.py": "f2e27785a1d73f820321629ed68b116a119bbc451f8ff6e170a01193e0f55518",
+    "inference/test_matcher.py": "d74014879950c26c04aa17297aa763a830a16926eebbb2a62da05be545e54c8a",
+    "inference/device_runtime.py": "2f1065763102d87d77bb20d1bddb0245c332852eb01e941cc64861d39fbb862c",
+    "inference/predict.py": "a1cc2276b907a22310d95b2f687e2d9bec94b07dda59ef1ea7e5d0887ad9692b",
+    "inference/output_format.py": "6c65546ba681dab3b1c8494aa8867f622e0ca713b6af782e02682790331d924f",
+    "inference/run_pipeline.py": "3ab10578556bf4d8e1d3e3c10c88d5a88a34aa1296f76742ed02265575ced7d9",
+    "inference/common.py": "41c576d0a5b67cff0d662ad4e5b9a7a51437be88cbbe2385d19bd0a7fcc1c7c9"
+  }
+}

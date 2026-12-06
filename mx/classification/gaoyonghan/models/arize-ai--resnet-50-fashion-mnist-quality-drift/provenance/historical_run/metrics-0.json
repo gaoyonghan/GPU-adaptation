@@ -1,0 +1,78 @@
+{
+  "accuracy": 0.8246,
+  "balanced_accuracy": 0.8246,
+  "macro_f1_over_evaluated_target_classes": 0.8188751039964,
+  "macro_precision_over_evaluated_target_classes": 0.8203732760522813,
+  "macro_recall_over_evaluated_target_classes": 0.8246,
+  "weighted_f1": 0.8188751039964,
+  "weighted_precision": 0.8203732760522813,
+  "weighted_recall": 0.8246,
+  "micro_f1": 0.8246,
+  "cross_entropy_reference": 0.4905347953628998,
+  "units": "fractions, not percent",
+  "per_class": {
+    "0": {
+      "precision": 0.740236148955495,
+      "recall": 0.815,
+      "f1": 0.7758210376011423,
+      "support": 1000
+    },
+    "1": {
+      "precision": 0.9957850368809273,
+      "recall": 0.945,
+      "f1": 0.9697280656747049,
+      "support": 1000
+    },
+    "2": {
+      "precision": 0.6900584795321637,
+      "recall": 0.826,
+      "f1": 0.7519344560764679,
+      "support": 1000
+    },
+    "3": {
+      "precision": 0.7521588946459413,
+      "recall": 0.871,
+      "f1": 0.8072289156626506,
+      "support": 1000
+    },
+    "4": {
+      "precision": 0.7366071428571429,
+      "recall": 0.66,
+      "f1": 0.6962025316455697,
+      "support": 1000
+    },
+    "5": {
+      "precision": 0.9755058572949947,
+      "recall": 0.916,
+      "f1": 0.9448169159360496,
+      "support": 1000
+    },
+    "6": {
+      "precision": 0.5373134328358209,
+      "recall": 0.36,
+      "f1": 0.4311377245508982,
+      "support": 1000
+    },
+    "7": {
+      "precision": 0.8698010849909584,
+      "recall": 0.962,
+      "f1": 0.9135802469135802,
+      "support": 1000
+    },
+    "8": {
+      "precision": 0.9528023598820059,
+      "recall": 0.969,
+      "f1": 0.9608329201784829,
+      "support": 1000
+    },
+    "9": {
+      "precision": 0.953464322647363,
+      "recall": 0.922,
+      "f1": 0.9374682257244534,
+      "support": 1000
+    }
+  },
+  "scoring_source": "scikit-learn; publisher model inference retained; not a publisher end-to-end evaluator",
+  "reference_comparison": "not_officially_comparable",
+  "top5_accuracy": 0.9955
+}

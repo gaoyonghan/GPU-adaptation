@@ -1,0 +1,33 @@
+{
+  "status": "verified_eval_only",
+  "dataset_original_repo": "yuvalkirstain/pickapic_v1 (unavailable)",
+  "dataset_current_official_link": "pickapic-anonymous/pickapic_v1",
+  "dataset_revision": "8e69b58d729339cb7771133c70ee18b527fd4ae3",
+  "splits": {
+    "validation_unique": {
+      "path": "data/validation_unique-00000-of-00001-c7e520171372df72.parquet",
+      "rows": 500,
+      "unique_prompts": 500,
+      "file_bytes": 178619896,
+      "sha256": "daed8c83e47e888b2128840ecca4afeaf6ae0a6f2c8db12fd2d219f30de598d2",
+      "embedded_jpg_bytes": {
+        "jpg_0": 89179166,
+        "jpg_1": 89291997
+      }
+    },
+    "test_unique": {
+      "path": "data/test_unique-00000-of-00001-c163d5839d8aed9f.parquet",
+      "rows": 500,
+      "unique_prompts": 500,
+      "file_bytes": 177994989,
+      "sha256": "674b89b12e07fdfa05a12045ec5733d41a1b68089af2d4427b2e5574b46537ef",
+      "embedded_jpg_bytes": {
+        "jpg_0": 89694085,
+        "jpg_1": 88145243
+      }
+    }
+  },
+  "total_rows": 1000,
+  "total_file_bytes": 356616245,
+  "train_payload_downloaded": false
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "keremberke/yolov8m-protective-equipment-detection",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "Personal Protective Equipment v7",
+      "metric": "AP50",
+      "value": 0.2667650930706323,
+      "evaluated_samples": 3570,
+      "split": null,
+      "source_sha256": "f8d9dc8c012c17083c7dac08d248d696665bfac1357c90ab1c499394665d1a43",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K74"
+      }
+    }
+  ]
+}

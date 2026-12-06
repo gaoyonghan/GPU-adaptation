@@ -1,0 +1,23 @@
+{
+  "model_id": "foduucom/stockmarket-future-prediction",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "Roboflow build_chart v1",
+      "metric": "AP",
+      "value": 0.0009293787398594188,
+      "evaluated_samples": 249,
+      "split": null,
+      "source_sha256": "c66dffff3c9e82e9401a0c6f5a2cea42c27e8f67df9af2b3ec8e369af5eb96d2",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K12"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "morsetechlab/yolov11-license-plate-detection",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "License Plate Recognition v11",
+      "metric": "AP50",
+      "value": 0.9690266917753451,
+      "evaluated_samples": 1020,
+      "split": null,
+      "source_sha256": "24ae5cd1ac3058eb559da1d354104d55d23b79ba4813a74af14843d5c92603c1",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K41"
+      }
+    }
+  ]
+}

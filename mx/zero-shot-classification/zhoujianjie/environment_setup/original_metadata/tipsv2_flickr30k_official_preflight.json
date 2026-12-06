@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-09-05T13:35:00+08:00",
+  "status": "HARD_FAIL_BEFORE_GPU",
+  "reason": "The official TIPS/TIPSv2 papers and repository name Flickr30K and R@1, but do not identify the exact evaluation split or publish the retrieval evaluator. The local Karpathy 1k test must not be substituted by assumption.",
+  "official_model_code": {
+    "repository": "google-deepmind/tips",
+    "commit": "bf10a73765b048edfbfcdf1f7e6ca8292542baae",
+    "local_path": "evaluation_audit/reference_code/tips"
+  },
+  "official_evidence": {
+    "paper": "TIPSv2: Advancing Vision-Language Pretraining with Enhanced Patch-Text Alignment, CVPR 2026",
+    "paper_local_path": "evaluation_audit/reference_evidence/tipsv2/TIPSv2_CVPR2026_arXiv_2604.12012.pdf",
+    "paper_sha256": "60e26116b053a5b14fd09c87766004857a4c2ebb63e0dbc67dc79275034a61a4",
+    "delegated_protocol_paper": "TIPS: Text-Image Pretraining with Spatial Awareness, ICLR 2025",
+    "delegated_protocol_paper_local_path": "evaluation_audit/reference_evidence/tipsv2/TIPS_ICLR2025_arXiv_2410.16512.pdf",
+    "delegated_protocol_paper_sha256": "a4f58d8107ede67ac8021b669e101bc2efb85f72826645ec1a974743cfae8cfa",
+    "metric_definition": "bidirectional image-to-text and text-to-image Recall@1",
+    "protocol_details_available": [
+      "frozen pretrained image-text representations",
+      "synthetic-caption/second CLS image representation",
+      "text lowercased and truncated to 64 tokens",
+      "released HF processor resizes to 448x448 RGB and rescales to [0,1] without ImageNet normalization"
+    ],
+    "protocol_details_missing": [
+      "exact Flickr30K test split/sample IDs",
+      "official retrieval evaluator implementation",
+      "explicit duplicate-caption/tie handling"
+    ]
+  },
+  "local_candidate_dataset": {
+    "name": "Flickr30K Karpathy test",
+    "repository": "clip-benchmark/wds_flickr30k",
+    "revision": "f8af3ceee1b944bf761340682621dfafd23974d2",
+    "split": "test",
+    "images": 1000,
+    "captions_per_image": 5,
+    "manifest": "datasets/evaluation/b04_flickr30k_download_manifest.json",
+    "status": "downloaded_and_verified_but_not_officially_mapped_to_TIPSv2"
+  },
+  "mappings": [
+    {
+      "model_id": "google/tipsv2-b14",
+      "revision": "ed1e4dc6b74bf3935ae099e9d5eb30fa96528454",
+      "official_image_to_text_r1_percent": 92.6,
+      "official_text_to_image_r1_percent": 80.0
+    },
+    {
+      "model_id": "google/tipsv2-l14",
+      "revision": "52847a71eb02a3082c370fbcd98cd799687bd4d0",
+      "official_image_to_text_r1_percent": 95.4,
+      "official_text_to_image_r1_percent": 83.3
+    },
+    {
+      "model_id": "google/tipsv2-g14",
+      "revision": "3b894860ec66202924d6938cfc6c4a7b780e19e1",
+      "official_image_to_text_r1_percent": 95.1,
+      "official_text_to_image_r1_percent": 85.9
+    }
+  ],
+  "acceptance": "not_counted; do not start GPU until an official source binds the reported Flickr30K values to an exact split and evaluator"
+}

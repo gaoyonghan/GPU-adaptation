@@ -1,0 +1,159 @@
+{
+  "model_key": "m23-yoloe",
+  "model_id": "jameslahm/yoloe",
+  "sequence": 23,
+  "state": "complete",
+  "protocol_fingerprint": "a066936b3568ad84b5ac43463acb9e9acdd9c1c1ff730c408f12d42d4ea83a9c",
+  "run_fingerprint": "cd07ab9ce89a182ea4427fba7e43d8f3c2597b828700628851e4f583fe8a6baf",
+  "manifest_snapshot": {
+    "sequence": 23,
+    "model_id": "jameslahm/yoloe",
+    "model_key": "m23-yoloe",
+    "task_type": "object-detection",
+    "model": {
+      "local_path": "/data2/gaoyonghan/gpu/model/jameslahm/yoloe",
+      "weight_file": "yoloe-11s-seg-pf.pt",
+      "weight_size_bytes": 24239013,
+      "weight_sha256": null,
+      "hf_revision": null,
+      "native_weight_relation": "official/model-card local checkpoint",
+      "auxiliary_weight_files": [
+        "yoloe-11s-seg.pt"
+      ]
+    },
+    "official_sources": {
+      "model_card": "https://huggingface.co/jameslahm/yoloe",
+      "repository": "https://github.com/THU-MIG/yoloe",
+      "fixed_revision": "40cd606cabdbe2b566d6f14a6b162c89206e9a1b",
+      "paper": null,
+      "runtime_entrypoint": "val_pe_free.py + tools/eval_open_ended.py --fixed"
+    },
+    "dataset": {
+      "id": "yoloe_lvis_minival",
+      "name": "LVIS v1.0 YOLOE minival",
+      "relation": "original_exact",
+      "version": "yoloe_lvis_minival: 作者minival.txt当前4809图（均COCO val2017）",
+      "split": "author minival",
+      "expected_images": 4809,
+      "expected_categories": 1203,
+      "annotation_sha256": null,
+      "annotation_hash_note": "computed from the resolved/converted annotation and written to status.json at runtime",
+      "spreadsheet_status": "是",
+      "spreadsheet_reason": "9"
+    },
+    "protocol": {
+      "runner": "yoloe_official",
+      "label_mapping": "model label names matched to dataset category names",
+      "input_size": 640,
+      "resize_crop_pad_normalize": "local AutoImageProcessor configuration",
+      "dtype": "float32 by default; override is recorded",
+      "batch_size": 1,
+      "score_threshold": 0.001,
+      "nms_iou": null,
+      "max_detections": 1000,
+      "box_format": "model-native output restored to original pixels, exported as COCO xywh",
+      "evaluator": "official YOLOE/LVIS evaluator; adapter pending",
+      "metric": "LVIS Fixed AP on author minival",
+      "official_reference": {
+        "metric": "AP",
+        "value_percent": 20.6
+      },
+      "comparison_tolerance_percent": 1.0,
+      "prompt_mode": "prompt-free"
+    },
+    "fidelity": "exact_official",
+    "case_type": "special",
+    "special_tags": [
+      "metric_variant"
+    ],
+    "known_differences": [
+      "固定 YOLOE-11-S prompt-free：PF 权重与 unfused 权重共同生成词表；使用作者 4,809 图 minival 和 LVIS Fixed AP，不与标准 LVIS AP 混用。"
+    ],
+    "official_audit_note": "P1｜作者/论文使用的官方数据与划分已确认：LVIS v1.0 / YOLOE minival；当前已下载，可按原协议评测。划分：yoloe_lvis_minival: 作者minival.txt当前4809图（均COCO val2017）。依据：https://github.com/THU-MIG/yoloe",
+    "execution_state": "ready",
+    "next_action": "先运行10张冒烟；通过后以同一协议指纹全量断点续跑。",
+    "protocol_fingerprint": "a066936b3568ad84b5ac43463acb9e9acdd9c1c1ff730c408f12d42d4ea83a9c",
+    "green_dataset_confirmed": true,
+    "environment": "yoloe"
+  },
+  "runtime_versions": {
+    "python": "3.10.21",
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121",
+    "transformers": "4.50.0",
+    "huggingface-hub": "0.26.3",
+    "ultralytics": "8.3.39",
+    "yolov5": null,
+    "pycocotools": "2.0.8",
+    "Pillow": "12.3.0",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "pyarrow": null,
+    "onnxruntime-gpu": null,
+    "tensorflow": null,
+    "rfdetr": null,
+    "vis4d": null,
+    "lvis": "0.5.3"
+  },
+  "official_source_revision": "40cd606cabdbe2b566d6f14a6b162c89206e9a1b",
+  "environment_profile": "yoloe",
+  "official_source_packages": null,
+  "device": "cuda:0",
+  "dtype": "float32",
+  "batch_size": 1,
+  "max_images": 0,
+  "started_at_unix": 1788679090.5597577,
+  "completed_images": 4809,
+  "total_images": 4809,
+  "native_predictions": "/home/ubuntu/gaoyonghan/gpu/results/object_detection_official_v3_repairs/m23-yoloe/native/full/predictions.json",
+  "metrics": {
+    "metrics": {
+      "AP": 0.20550000000000002,
+      "AP50": 0.2781,
+      "AP75": 0.2227,
+      "APs": 0.1359,
+      "APm": 0.2862,
+      "APl": 0.38780000000000003,
+      "APr": 0.1841,
+      "APc": 0.20170000000000002,
+      "APf": 0.21289999999999998
+    },
+    "metrics_percent": {
+      "AP": 20.55,
+      "AP50": 27.810000000000002,
+      "AP75": 22.27,
+      "APs": 13.59,
+      "APm": 28.62,
+      "APl": 38.78,
+      "APr": 18.41,
+      "APc": 20.17,
+      "APf": 21.29
+    },
+    "official_reference": {
+      "metric": "AP",
+      "value_percent": 20.6
+    },
+    "reference_check": {
+      "classification": "matches_reference",
+      "metric": "AP",
+      "actual_percent": 20.55,
+      "reference_percent": 20.6,
+      "difference_percent_points": -0.05000000000000071,
+      "tolerance_percent_points": 1.0
+    },
+    "official_command": [
+      "/home/ubuntu/gaoyonghan/miniconda3/envs/object-detection-yoloe-v2/bin/python",
+      "/home/ubuntu/gaoyonghan/gpu/official_sources/object_detection/yoloe/tools/eval_open_ended.py",
+      "--json",
+      "/home/ubuntu/gaoyonghan/gpu/results/object_detection_official_v3_repairs/_prepared_datasets/yoloe_lvis_minival/lvis/annotations/lvis_v1_minival.json",
+      "--pred",
+      "/home/ubuntu/gaoyonghan/gpu/results/object_detection_official_v3_repairs/m23-yoloe/native/full/predictions.json",
+      "--names",
+      "/home/ubuntu/gaoyonghan/gpu/official_sources/object_detection/yoloe/tools/ram_tag_list.txt",
+      "--devices",
+      "0",
+      "--fixed"
+    ]
+  },
+  "elapsed_seconds": 1399.9015538692474
+}

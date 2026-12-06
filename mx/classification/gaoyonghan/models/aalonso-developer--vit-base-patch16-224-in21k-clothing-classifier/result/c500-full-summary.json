@@ -1,0 +1,26 @@
+{
+  "model_id": "aalonso-developer/vit-base-patch16-224-in21k-clothing-classifier",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "DeepFashion Category and Attribute Prediction Benchmark · 官方 test 的匹配 14 类子集 · 32,692 张",
+      "metric": "ACC",
+      "value": 0.6309494677596965,
+      "evaluated_samples": 32692,
+      "split": null,
+      "source_sha256": "ac194aac815ca36e8a502823ec2eddd6a744495c3ffa580fe267c580f36d2305",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K87"
+      },
+      "scope_note": "原报告或统计表标记为筛选子集或诊断",
+      "scope_relation": "reported_c500_evaluation",
+      "a100_alignment": "unverified"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-09-06T15:47:01+08:00",
+  "status": "hard_failure_before_gpu",
+  "mapping": {
+    "model": "google/siglip-base-patch16-256-multilingual",
+    "target_revision": "8952a4eafcde3cb7ab46b1dd629b33f8784ca9c6",
+    "original_checkpoint": "Big Vision SigLIP B/16-i18n 256 / webli_i18n_b16_256_66117334.npz",
+    "checkpoint_equivalence": "evaluation_audit/siglip_multilingual_original_mapping_evidence.json",
+    "dataset": "Crossmodal-3600 (XM3600), all 3,600 images and 36 language splits",
+    "protocol": "per-language raw-caption embedding; lowercase SentencePiece; max length 64; 256x256 bicubic image preprocessing; normalized cosine retrieval; T2I Recall@1; arithmetic mean of 36 language R@1 values",
+    "candidate_reference_not_valid_for_acceptance": {
+      "avg": 34.9,
+      "de": 54.8,
+      "en": 46.2,
+      "hi": 8.5,
+      "ru": 49.9,
+      "zh": 32.5
+    },
+    "reference_source": "SigLIP ICCV 2023 paper Table 2, 32k batch column; exact released-NPZ-to-Table-2 snapshot mapping is absent",
+    "exact_missing_item": "the Table 2 30B/32k experiment checkpoint, or official XM3600 reference values explicitly published for webli_i18n_b16_256_66117334.npz",
+    "metric_code": "Big Vision image_text_retrieval.py/text_to_image_retrieval_eval"
+  },
+  "checks": {
+    "target_revision_fixed": true,
+    "original_npz_mapping_exact": true,
+    "public_npz_to_table2_30b_32k_snapshot_authoritative_mapping": false,
+    "official_dataset_rows_3600": true,
+    "unique_image_keys_3600": true,
+    "all_3600_images_present": true,
+    "all_36_official_languages_present": true,
+    "official_reference_metrics_present": true,
+    "official_metric_code_present": true,
+    "paper_present": true
+  },
+  "assets": {
+    "captions_zip_sha256": "7964f969d39319a96769499b199042015754f8d5607b6aad2d1c2c2e55f5e562",
+    "images_tgz_sha256": "ba57c58d7f7a35d95315157b609ca280d55ba10a107026f67d2e98371e221188",
+    "paper_sha256": "b9fa9179158ddcf2556f7fe35af6d0a570541ca9e8fd2e8ba0e2b0aafc637445",
+    "metric_code_sha256": "6f250d41a2891f8ad914c389dcdcea1fb9cb3276590bb753f6d31b0c9a267361"
+  }
+}

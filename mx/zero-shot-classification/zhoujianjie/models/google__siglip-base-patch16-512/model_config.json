@@ -1,0 +1,85 @@
+{
+  "model_id": "google/siglip-base-patch16-512",
+  "revision": "753a949581523b60257d93e18391e8c27f72eb22",
+  "scope": "user_decision_all_77_top20",
+  "historical_task": "ImageNet-1K严格评测器",
+  "backend": "Transformers AutoModel/AutoProcessor",
+  "runtime_backend": "Transformers AutoModel/AutoProcessor",
+  "handoff_status": "first_batch_framework_prepared",
+  "historical_acceptance": "严格官方指标对齐",
+  "official_datasets": "ImageNet-1k validation",
+  "native_evaluator": "evaluation_audit/evaluate_imagenet1k_official.py",
+  "weight_reference": "weights",
+  "evidence": [
+    {
+      "source": "results/imagenet1k_official/google/siglip-base-patch16-512/summary.json",
+      "snapshot": "../../.maintenance/result_reorganization/originals/google__siglip-base-patch16-512/result/history/evidence_01.json"
+    }
+  ],
+  "remaining_work": [
+    "确认A100目标目录及可用环境",
+    "上传实体权重和官方数据集",
+    "在A100上执行预检与完整复测"
+  ],
+  "a100_validated": false,
+  "official_dataset": {
+    "repo_id": "ILSVRC/imagenet-1k",
+    "revision": "49e2ee26f3810fb5a7536bbf732a7b07389a47b5",
+    "split": "validation",
+    "rows": 50000,
+    "parquet_shards": 14
+  },
+  "standard_dataset": "zero-shot-classification/zhoujianjie/dataset_indexes/imagenet1k_validation",
+  "primary_metrics": [
+    "top1_accuracy"
+  ],
+  "metric_unit": "fraction",
+  "classification_protocol_status": "frozen_official_imagenet",
+  "official_claim": {
+    "protocol": "bigvision_81",
+    "resolution": 512,
+    "official_top1_percent": 79.2,
+    "reference_status": "verified",
+    "evidence": "official SigLIP paper, Table 3 (B/16, 1024 patches)"
+  },
+  "weight_reference_before_packaging": "models/google/siglip-base-patch16-512",
+  "current_evaluation": {
+    "evaluations": [
+      {
+        "dataset": "ILSVRC/imagenet-1k validation",
+        "metric": "top1_accuracy",
+        "value": 0.78994,
+        "metric_unit": "fraction",
+        "sample_count": 50000,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_01",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      }
+    ],
+    "evaluator": "inference/runtime.py",
+    "source_evaluator": "evaluation_audit/evaluate_imagenet1k_official.py",
+    "weight_directory": "weights",
+    "default_entry_status": "cpu_preflight_passed",
+    "full_gpu_rerun_verified_in_current_layout": false,
+    "cpu_preflight_errors": [],
+    "framework_paths_repaired": true,
+    "cpu_preflight_process_environment": {
+      "PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION": "python"
+    }
+  },
+  "required_model_files": [
+    "config.json",
+    "download_receipt.json",
+    "preprocessor_config.json",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+  ]
+}

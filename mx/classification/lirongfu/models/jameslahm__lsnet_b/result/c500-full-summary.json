@@ -1,0 +1,23 @@
+{
+  "model_id": "jameslahm/lsnet_b",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "ACC",
+      "value": 0.80326,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "973e9c31ab40defa816a61ba0ad55628ae05c84cc10a3b7eb8e769d46bfb2722",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K245"
+      }
+    }
+  ]
+}

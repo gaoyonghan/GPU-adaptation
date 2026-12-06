@@ -1,0 +1,23 @@
+{
+  "model_id": "timm/convnextv2_nano.fcmae_ft_in22k_in1k",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1k",
+      "metric": "ACC",
+      "value": 0.8203,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "7c9b3033c448c3c768d43ea9f998591f491b2e04cd7c13c8f8c938183b0ae40c",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K154"
+      }
+    }
+  ]
+}

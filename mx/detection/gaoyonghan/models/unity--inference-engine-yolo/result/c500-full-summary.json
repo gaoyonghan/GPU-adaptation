@@ -1,0 +1,23 @@
+{
+  "model_id": "unity/inference-engine-yolo",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "COCO 2017 Detection",
+      "metric": "AP",
+      "value": 0.3670643725241279,
+      "evaluated_samples": 5000,
+      "split": null,
+      "source_sha256": "c355d127e44fae0680f5073fe7707f12c9a9c4e87e49378fb7f84dde9c754b63",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K48"
+      }
+    }
+  ]
+}

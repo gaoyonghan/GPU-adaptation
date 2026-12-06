@@ -1,0 +1,41 @@
+{
+  "model_id": "facebook/mask2former-swin-base-coco-panoptic",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "COCO 2017",
+      "metric": "Mask AP",
+      "value": 0.4492977501342278,
+      "evaluated_samples": 5000,
+      "split": [
+        "val2017"
+      ],
+      "source_sha256": "291b7bce51d433a2c85e5accc424460df3f2ae0cc29daefec670d1f855db2610",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I174"
+      },
+      "metric_group": "native_instance_metrics"
+    },
+    {
+      "dataset": "COCO 2017",
+      "metric": "mIoU",
+      "value": 0.6175523625631694,
+      "evaluated_samples": 5000,
+      "split": [
+        "val2017"
+      ],
+      "source_sha256": "291b7bce51d433a2c85e5accc424460df3f2ae0cc29daefec670d1f855db2610",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I175"
+      }
+    }
+  ]
+}

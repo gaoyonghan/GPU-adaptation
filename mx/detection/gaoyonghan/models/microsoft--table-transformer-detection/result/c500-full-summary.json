@@ -1,0 +1,23 @@
+{
+  "model_id": "microsoft/table-transformer-detection",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "PubTables-1M Detection",
+      "metric": "AP",
+      "value": 0.9688107312004492,
+      "evaluated_samples": 57125,
+      "split": null,
+      "source_sha256": "cedd3a60514ce4ebdfb24aba775698c8fa98a783653932b4bccea736b651cfd2",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K3"
+      }
+    }
+  ]
+}

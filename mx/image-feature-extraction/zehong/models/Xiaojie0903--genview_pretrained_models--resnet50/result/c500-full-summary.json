@@ -1,0 +1,92 @@
+{
+  "model_id": "Xiaojie0903/genview_pretrained_models--resnet50",
+  "task": "image-feature-extraction",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "余弦相似度",
+      "value": 0.9999999999994271,
+      "evaluated_samples": 1000,
+      "split": null,
+      "source_sha256": "2ff4cab6c2f0306958f996d5b6eaca41ed0e5974a9217091fe98ceacfaa3b0c5",
+      "source_filename": "comparison_summary.json",
+      "workbook": {
+        "sheet": "feature extraction",
+        "cell": "I66"
+      }
+    }
+  ],
+  "evaluation_scope": {
+    "protocol": "complete_a100_input_manifest",
+    "baseline_directory": "image-feature-extraction/zehong/models/Xiaojie0903--genview_pretrained_models--resnet50/result/comparison_001/a100",
+    "baseline_manifest_sha256": "0bb6256649fa206dcb5608112f025b21c62a8d8c515fe9b627968a5bceb41db5",
+    "matched_images": 1000,
+    "invalid_images": 0,
+    "comparison_mode": "whole_system",
+    "implementation_comparison": {
+      "matches": true,
+      "different_fields": [],
+      "baseline": {
+        "source": "Xiaojie0903/genview_pretrained_models",
+        "id": "GenView-resnet50",
+        "revision": "mocov3-resnet50-300e",
+        "checkpoint_files": {
+          "backbone.pt": "3df4d50cfb0f906cce8c510833d11d7605beff093b14ae5b2c9c1ded724d5606"
+        }
+      },
+      "candidate": {
+        "source": "Xiaojie0903/genview_pretrained_models",
+        "id": "GenView-resnet50",
+        "revision": "mocov3-resnet50-300e",
+        "checkpoint_files": {
+          "backbone.pt": "3df4d50cfb0f906cce8c510833d11d7605beff093b14ae5b2c9c1ded724d5606"
+        }
+      },
+      "strict": false
+    },
+    "numerical_comparison": {
+      "matches": true,
+      "baseline": {
+        "precision": "none",
+        "parameter_dtypes": [
+          "torch.float32"
+        ],
+        "seed": 0,
+        "math": {
+          "matmul_reduced_precision": false,
+          "conv_reduced_precision": false
+        }
+      },
+      "candidate": {
+        "precision": "none",
+        "parameter_dtypes": [
+          "torch.float32"
+        ],
+        "seed": 0,
+        "math": {
+          "matmul_reduced_precision": false,
+          "conv_reduced_precision": false
+        }
+      },
+      "differences_explicitly_allowed": false,
+      "policy": "record differences; whole-system comparison allows different execution policies"
+    },
+    "input_comparison": {
+      "preprocessing_matches": true,
+      "processor_files_match": true,
+      "matched_tensor_images": 1000,
+      "different_tensor_images": 0,
+      "difference_counts": {
+        "input_tensor_sha256": 0,
+        "input_shapes": 0,
+        "input_dtypes": 0
+      },
+      "hash_policy": "processor and input tensor hashes are diagnostic only",
+      "interpretation": "Output differences may include preprocessing numerical differences"
+    }
+  }
+}

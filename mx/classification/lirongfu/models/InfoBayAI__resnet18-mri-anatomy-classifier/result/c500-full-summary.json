@@ -1,0 +1,23 @@
+{
+  "model_id": "InfoBayAI/resnet18-mri-anatomy-classifier",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "infobay_mri",
+      "metric": "ACC",
+      "value": 0.5238095238095238,
+      "evaluated_samples": 21,
+      "split": null,
+      "source_sha256": "597b26776fcef4cc17c3a693cb3b6d39d17051fa0494ad0872b6acc986e7f919",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K260"
+      }
+    }
+  ]
+}

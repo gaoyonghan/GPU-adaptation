@@ -1,0 +1,23 @@
+{
+  "model_id": "LH-Tech-AI/GyroScope",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K val · 50,000 张 x 4 个旋转方向 · 共 200,000 个样本",
+      "metric": "ACC",
+      "value": 0.800155,
+      "evaluated_samples": 200000,
+      "split": null,
+      "source_sha256": "869b4ec86bd0c35adc8ae1a30726e29b0e15b176ea7d39b433dc639cea2ed31b",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K123"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "tech4humans/yolov8s-signature-detector",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "Signature Detection",
+      "metric": "AP",
+      "value": 0.6286334306108283,
+      "evaluated_samples": 419,
+      "split": null,
+      "source_sha256": "105fcb1832375d03389134728f97be84f020c6abd8952c05683221d73dc87166",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K21"
+      }
+    }
+  ]
+}

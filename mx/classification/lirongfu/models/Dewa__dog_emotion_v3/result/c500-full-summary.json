@@ -1,0 +1,23 @@
+{
+  "model_id": "Dewa/dog_emotion_v3",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "dewa_dog_emotion",
+      "metric": "ACC",
+      "value": 0.445,
+      "evaluated_samples": 800,
+      "split": null,
+      "source_sha256": "b07b373472d60247af94d4409920ac6adcb3a217306a3fb4f8345f741466992b",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K205"
+      }
+    }
+  ]
+}

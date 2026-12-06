@@ -1,0 +1,44 @@
+{
+  "status": "hard_blocked_before_gpu",
+  "model": {
+    "model_id": "geolocal/StreetCLIP",
+    "revision": "e3561ba2ad9bf14c9efd6b0092607b8497efbfea",
+    "local_dir": "models/geolocal/StreetCLIP"
+  },
+  "official_dataset": {
+    "name": "IM2GPS3K",
+    "split": "3,000-image test set",
+    "official_repository": "https://github.com/lugiavn/revisiting-im2gps",
+    "repository_commit": "d15f45dc552644053add2ab35ee036fa992b4ed5",
+    "local_repository": "evaluation_audit/reference_code/revisiting-im2gps",
+    "official_archive": "http://www.mediafire.com/file/7ht7sn78q27o9we/im2gps3ktest.zip",
+    "download_status": "blocked: official MediaFire endpoint returns HTTP 403",
+    "alternate_official_paper_mirror": "http://www.cis.jhu.edu/~shraman/TransLocator/Datasets/im2gps3k_rgb_images.tar.gz",
+    "alternate_status": "blocked: JHU HTTP and HTTPS endpoints both return HTTP 403 as of 2026-09-09",
+    "third_party_same_name_candidate": {
+      "repo_id": "Wendy-Fly/AAAI-2026",
+      "revision": "5e7d67595352dce953874dc8980023af8386f996",
+      "path": "im2gps3ktest.zip",
+      "bytes": 477359233,
+      "status": "not downloaded for official acceptance: neither the original repository nor paper publishes an archive checksum, so byte/content identity cannot yet be established"
+    }
+  },
+  "official_protocol": {
+    "name": "hierarchical linear probing",
+    "status": "incomplete",
+    "published_items": "paper Appendix B.3.1 provides the 193-country list; Section 4.4 fixes country prompt 'A Street View photo in {country}.', city prompt 'A Street View photo from {city}.', and US state substitution",
+    "missing_exact_item": "paper cites the mutable SimpleMaps Basic World Cities database without a revision/date and does not publish the selected 30-city-per-country/30-city-per-US-state rows, state list, or exact candidate coordinates; no checkpoint-specific evaluator was released"
+  },
+  "metrics": {
+    "Percentage at 25 km": 22.4,
+    "Percentage at 200 km": 37.4,
+    "Percentage at 750 km": 61.3,
+    "Percentage at 2500 km": 80.4
+  },
+  "acceptance": "not_counted; do not start GPU until both the official test archive and exact hierarchical evaluator inputs are available",
+  "official_sources": [
+    "https://huggingface.co/geolocal/StreetCLIP",
+    "https://arxiv.org/abs/2302.00275",
+    "https://github.com/lugiavn/revisiting-im2gps"
+  ]
+}

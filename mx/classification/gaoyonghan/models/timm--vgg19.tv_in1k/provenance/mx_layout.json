@@ -1,0 +1,13 @@
+{
+  "platform": "MetaX C500",
+  "container": "mx-model-envs:20261118",
+  "env": "/opt/model-envs/e07",
+  "python": "3.12.11",
+  "torch": "2.10.0+metax3.8.1.0",
+  "timm": "1.0.30.dev0",
+  "project_root": "/mnt/afs/zjx/model_inference_for_adaptation",
+  "model_dir": "/mnt/afs/zjx/model_inference_for_adaptation/classification/zjx/models/timm--vgg19.tv_in1k",
+  "weights": "/mnt/afs/zjx/model_inference_for_adaptation/classification/zjx/models/timm--vgg19.tv_in1k/weights/model.safetensors",
+  "dataset": "/mnt/afs/zjx/datasets/imagenet1k_val",
+  "recorded_at": "2026-11-20"
+}

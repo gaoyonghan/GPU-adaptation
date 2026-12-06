@@ -1,0 +1,23 @@
+{
+  "model_id": "HuggingFaceM4/siglip-so400m-14-980-flash-attn2-navit",
+  "task": "zero-shot-classification",
+  "contributor": "zhoujianjie",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K validation",
+      "metric": "Top-1 ACC",
+      "value": 0.82804,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "8e147567a36fdf0ff0e8a90ba021d3a1c618cfe2763a22bb7edc173ce71f2016",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "zero-shot-image-classification",
+        "cell": "I35"
+      }
+    }
+  ]
+}

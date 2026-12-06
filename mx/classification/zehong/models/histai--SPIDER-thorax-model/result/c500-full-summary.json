@@ -1,0 +1,23 @@
+{
+  "model_id": "histai/SPIDER-thorax-model",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "SPIDER-thorax",
+      "metric": "ACC",
+      "value": 0.9635041366426474,
+      "evaluated_samples": 14988,
+      "split": null,
+      "source_sha256": "8a8fe77f80715363e7d735aac9caef3e41c6feb4a2f7fa631b49073d34dbadb8",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K187"
+      }
+    }
+  ]
+}

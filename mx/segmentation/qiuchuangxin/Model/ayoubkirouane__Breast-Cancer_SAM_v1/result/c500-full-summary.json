@@ -1,0 +1,25 @@
+{
+  "model_id": "ayoubkirouane/Breast-Cancer_SAM_v1",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "BUSI · Val",
+      "metric": "前景 IoU（全局）",
+      "value": 0.807551386344597,
+      "evaluated_samples": 194,
+      "split": [
+        "Val"
+      ],
+      "source_sha256": "6c06f416c6f3427fcb48fcef54d85067fb6503b04a097adba209bcda550f2d6a",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I213"
+      }
+    }
+  ]
+}

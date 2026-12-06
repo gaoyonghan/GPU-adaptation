@@ -1,0 +1,23 @@
+{
+  "model_id": "microsoft/dit-large-finetuned-rvlcdip",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "RVL-CDIP test · 39,999 张，跳过 1 张损坏图",
+      "metric": "ACC",
+      "value": 0.9364234105852647,
+      "evaluated_samples": 39999,
+      "split": null,
+      "source_sha256": "6efa6b53e7baf6511309bb13cbfea68a50e5fc3b1cd64260481d976b2ea1e19d",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K80"
+      }
+    }
+  ]
+}

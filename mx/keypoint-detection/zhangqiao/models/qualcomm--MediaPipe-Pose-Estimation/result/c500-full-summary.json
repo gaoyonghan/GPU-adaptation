@@ -1,0 +1,23 @@
+{
+  "model_id": "qualcomm/MediaPipe-Pose-Estimation",
+  "task": "keypoint-detection",
+  "contributor": "zhangqiao",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "COCO val2017 · GT boxes · 13 upper-body keypoints",
+      "metric": "AP",
+      "value": 0.12198294586981133,
+      "evaluated_samples": 5000,
+      "split": null,
+      "source_sha256": "9867413f3d4bb8e635d3ebe4b96cedf6e75d2bb5164e6a127bab918c5727233d",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "keypoint",
+        "cell": "K5"
+      }
+    }
+  ]
+}

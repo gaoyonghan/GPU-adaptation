@@ -1,0 +1,44 @@
+{
+  "model_id": "CynthiaCR/emotions_classifier",
+  "generated_at_utc": "2026-11-29T06:03:03.604775+00:00",
+  "generation_id": "2026-11-29T06:03:03.604775+00:00",
+  "schema": "mx-provenance/split-audit/v1",
+  "reference_scope": "fixed_seed42_160_of_800",
+  "expected_reference_samples": 160,
+  "selected_run": "/mnt/data/shuaige/model_inference_for_adaptation/classification/zyk/models/CynthiaCR--emotions_classifier/result/run_001",
+  "class_counts": {
+    "anger": 20,
+    "contempt": 20,
+    "disgust": 20,
+    "fear": 20,
+    "happy": 20,
+    "neutral": 20,
+    "sad": 20,
+    "surprise": 20
+  },
+  "sample_count": 160,
+  "training_overlap": "unknown",
+  "image_content_identity_with_old_run": "not_checked",
+  "selection_reason": "latest completed full run with metrics.json by manifest mtime",
+  "run_evidence_sha256": {
+    "inference_output.json": "55ae4696672bb3698a70114be1b66009fdd7f10f82454e1441086b9d70cc81c8",
+    "results.json": "052fc71087626615ed5aa5053cce51cbc017f54c012edda3d8c385735877bd36",
+    "reproducibility.json": "49677a67192991384c5b5b9ab0290a8a775a742f5815aa8a023d831d5f052569",
+    "split_manifest.json": "c11dc3d37cb8e562541a00544a9c1b2803d7f90881dc5b82546a08659f68eeb7",
+    "conversion.json": "2e23cbad43b57fc79c325f150d6c8bf455be6296744f6a3b16d6b71f1eeb7532"
+  },
+  "dataset": {
+    "name": "FastJobs/Visual_Emotional_Analysis",
+    "split": "fixed_stratified_160_of_800",
+    "revision": "31541d6df6c2f5e0b29f0d434327cf02defa83c7",
+    "seed": 42
+  },
+  "selection": {
+    "scored_images": 160,
+    "total_images": 800,
+    "full_split_samples_per_class": 20
+  },
+  "annotations_sha256": "cbd2ee9666c9693eabbae5c32a1c0205f47a35643789333f048df56d00f6775f",
+  "predictions_sha256": "da08e8ecbd812ad0fbfb52f1c800a223f56aae19454dd22de73ace8beb184fdf",
+  "sample_ids_sha256": "b5318dd65b25fff6351a0b87e8813856867404a7d3d44166ad17d309f7269e31"
+}

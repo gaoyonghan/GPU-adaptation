@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-09-14T15:50:22+08:00",
+  "status": "passed",
+  "evaluation_class": "matched_generic_control_diagnostic_only",
+  "strict_official_acceptance": false,
+  "changes_acceptance_count": false,
+  "mapping": {
+    "checkpoint": "google/siglip-so400m-patch14-384@9fdffc58afc957d1a03a25b10dba0329ab15c2a3",
+    "dataset": "PCam official validation and test, 32,768 patches each",
+    "protocol": "MedSigLIP-selected prompt frozen; control threshold selected on validation; test once",
+    "reference": "MedSigLIP optimized result from the same PCam route"
+  },
+  "target_result": "results/medsiglip_pcam_engineering_optimization/summary.json",
+  "target_result_sha256": "791b6d53d0d3ef6ec20d64a16a715bd90f999a73919d4c6ca26ce4a488ed4992",
+  "prompt_name": "breast_carcinoma",
+  "prompts": {
+    "source": "predeclared engineering prompt pair using PCam clinical context",
+    "negative": [
+      "benign lymph node without metastatic breast carcinoma",
+      "normal lymph node histopathology"
+    ],
+    "positive": [
+      "metastatic breast carcinoma in a lymph node",
+      "lymph node histopathology with metastatic carcinoma"
+    ]
+  },
+  "errors": []
+}

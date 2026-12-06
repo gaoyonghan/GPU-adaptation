@@ -1,0 +1,23 @@
+{
+  "model_id": "prithivMLmods/Fashion-Mnist-SigLIP2",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Fashion-MNIST",
+      "metric": "ACC",
+      "value": 0.9180333333333334,
+      "evaluated_samples": 60000,
+      "split": null,
+      "source_sha256": "25c953bbc086a76fcc23d0a871890d2f118305a7a1450f1936a9f487fb41f386",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K241"
+      }
+    }
+  ]
+}

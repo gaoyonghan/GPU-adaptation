@@ -1,0 +1,30 @@
+{
+  "images": 1660,
+  "correct": 1640,
+  "native_accuracy_percent": 98.79518151283264,
+  "exact_accuracy_percent": 98.79518072289156,
+  "elapsed_inference_s": 7.182395641924813,
+  "predictions_sha256": "ec559e5f458bac48e92b1fe369ec19127ea2f5e8eecd1036b8f06d5a23be785d",
+  "model_number": 94,
+  "dataset": "Kaggle abdulmananraja/real-life-violence-situations (11K images)",
+  "dataset_relation": "original_protocol_incomplete",
+  "fidelity": "reference_baseline",
+  "protocol_fingerprint": "f7d559e99d864ffb21156898142f6e3711ad9339a339b9a0ba3c9a2f40d3a845",
+  "official_references": {
+    "model_card_accuracy_percent": 98.8,
+    "notebook_vit_base_accuracy_percent": 98.49,
+    "checkpoint_reference_mapping_verified": false,
+    "note": "两个官方数字不同，未取得笔记本vit1.pth与发布权重的对应证明，不择一当作已确认基准。笔记本Loss为最后一个batch的平滑交叉熵，不当作全集平均loss。"
+  },
+  "officially_comparable": false,
+  "official_difference_pp": null,
+  "data_audit": {
+    "decode_failures": 0,
+    "exact_duplicate_groups": 108,
+    "cross_split_duplicate_groups": 44,
+    "train_test_duplicate_groups": 23,
+    "test_images_matching_train": 26,
+    "conflicting_label_duplicate_groups": 7,
+    "policy": "保留作者划分和标签，披露问题，不静默去重或重标"
+  }
+}

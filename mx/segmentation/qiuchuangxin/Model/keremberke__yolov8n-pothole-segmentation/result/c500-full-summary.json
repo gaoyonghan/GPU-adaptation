@@ -1,0 +1,26 @@
+{
+  "model_id": "keremberke/yolov8n-pothole-segmentation",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Pothole · valid",
+      "metric": "Mask AP50",
+      "value": 0.8723872387238726,
+      "evaluated_samples": 5,
+      "split": [
+        "valid"
+      ],
+      "source_sha256": "9937c72509e152a6f70e76aa67957937d823950f6e4428557225c29f7af50e11",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I152"
+      },
+      "metric_group": "native_instance_metrics"
+    }
+  ]
+}

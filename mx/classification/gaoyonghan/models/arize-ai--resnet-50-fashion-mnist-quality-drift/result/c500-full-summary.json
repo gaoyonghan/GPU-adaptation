@@ -1,0 +1,23 @@
+{
+  "model_id": "arize-ai/resnet-50-fashion-mnist-quality-drift",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Fashion-MNIST",
+      "metric": "ACC",
+      "value": 0.8243,
+      "evaluated_samples": 10000,
+      "split": null,
+      "source_sha256": "f7b94547fae7876002f511dceec4475d02e413c836be21985dd797dd54740ab6",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K58"
+      }
+    }
+  ]
+}

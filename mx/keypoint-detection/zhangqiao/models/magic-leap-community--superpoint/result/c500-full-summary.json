@@ -1,0 +1,23 @@
+{
+  "model_id": "magic-leap-community/superpoint",
+  "task": "keypoint-detection",
+  "contributor": "zhangqiao",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "HPatches",
+      "metric": "Matching Precision@1px (macro)",
+      "value": 0.31514681376902215,
+      "evaluated_samples": 540,
+      "split": null,
+      "source_sha256": "bf163749ebef9c8cafade50cefda1d8c7a82ea469d697b45fd59dc16f1304909",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "keypoint",
+        "cell": "K4"
+      }
+    }
+  ]
+}

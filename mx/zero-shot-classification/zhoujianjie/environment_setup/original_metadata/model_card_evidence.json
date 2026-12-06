@@ -1,0 +1,3081 @@
+[
+  {
+    "model_id": "openai/clip-vit-large-patch14",
+    "card": "models/openai/clip-vit-large-patch14/README.md",
+    "sha256": "de4274ec48590ab3aa1c239720ff55e99a37f4165c117ba3ad7af2b7df72687c",
+    "arxiv_ids": [
+      "1908.04913",
+      "2103.00020"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+    ],
+    "excerpts": [
+      {
+        "line": 5,
+        "text": "- src: https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+      },
+      {
+        "line": 46,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      },
+      {
+        "line": 81,
+        "text": "The model was trained on publicly available image-caption data. This was done through a combination of crawling a handful of websites and using commonly-used pre-existing image datasets such as [YFCC100M](http://projects.dfki.uni-kl.de/yfcc100m/). A large portion of the data comes from our crawling of the internet. This means that the data is more representative of people and societies most connected to the internet which tend to skew towards more developed nations, and younger, male users."
+      },
+      {
+        "line": 85,
+        "text": "Our goal with building this dataset was to test out robustness and generalizability in computer vision tasks. As a result, the focus was on gathering large quantities of data from different publicly-available internet data sources. The data was gathered in a mostly non-interventionist manner. However, we only crawled websites that had policies against excessively violent and adult images and allowed us to filter out such content. We do not intend for this dataset to be used as the basis for any "
+      },
+      {
+        "line": 93,
+        "text": "We have evaluated the performance of CLIP on a wide range of benchmarks across a variety of computer vision datasets such as OCR to texture recognition to fine-grained classification. The paper describes model performance on the following datasets:"
+      },
+      {
+        "line": 104,
+        "text": "- Oxford-IIIT Pet dataset"
+      },
+      {
+        "line": 121,
+        "text": "- ImageNet"
+      },
+      {
+        "line": 122,
+        "text": "- ImageNet-A"
+      },
+      {
+        "line": 123,
+        "text": "- ImageNet-R"
+      },
+      {
+        "line": 124,
+        "text": "- ImageNet Sketch"
+      },
+      {
+        "line": 125,
+        "text": "- ObjectNet (ImageNet Overlap)"
+      },
+      {
+        "line": 127,
+        "text": "- ImageNet-Vid"
+      },
+      {
+        "line": 137,
+        "text": "We also tested the performance of CLIP on gender, race and age classification using the Fairface dataset (We default to using race categories as they are constructed in the Fairface dataset.) in order to assess quality of performance across different demographics. We found accuracy >96% across all races for gender classification with ‘Middle Eastern’ having the highest accuracy (98.4%) and ‘White’ having the lowest (96.5%). Additionally, CLIP averaged ~93% for racial classification and ~63% for "
+      }
+    ]
+  },
+  {
+    "model_id": "openai/clip-vit-base-patch32",
+    "card": "models/openai/clip-vit-base-patch32/README.md",
+    "sha256": "8f0e8c678e0afe5f384f3bf8a6694c1cb53c41e52f86277967b6c5354cb0f9f4",
+    "arxiv_ids": [
+      "1908.04913",
+      "2103.00020"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+    ],
+    "excerpts": [
+      {
+        "line": 5,
+        "text": "- src: https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+      },
+      {
+        "line": 46,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      },
+      {
+        "line": 81,
+        "text": "The model was trained on publicly available image-caption data. This was done through a combination of crawling a handful of websites and using commonly-used pre-existing image datasets such as [YFCC100M](http://projects.dfki.uni-kl.de/yfcc100m/). A large portion of the data comes from our crawling of the internet. This means that the data is more representative of people and societies most connected to the internet which tend to skew towards more developed nations, and younger, male users."
+      },
+      {
+        "line": 85,
+        "text": "Our goal with building this dataset was to test out robustness and generalizability in computer vision tasks. As a result, the focus was on gathering large quantities of data from different publicly-available internet data sources. The data was gathered in a mostly non-interventionist manner. However, we only crawled websites that had policies against excessively violent and adult images and allowed us to filter out such content. We do not intend for this dataset to be used as the basis for any "
+      },
+      {
+        "line": 93,
+        "text": "We have evaluated the performance of CLIP on a wide range of benchmarks across a variety of computer vision datasets such as OCR to texture recognition to fine-grained classification. The paper describes model performance on the following datasets:"
+      },
+      {
+        "line": 104,
+        "text": "- Oxford-IIIT Pet dataset"
+      },
+      {
+        "line": 121,
+        "text": "- ImageNet"
+      },
+      {
+        "line": 122,
+        "text": "- ImageNet-A"
+      },
+      {
+        "line": 123,
+        "text": "- ImageNet-R"
+      },
+      {
+        "line": 124,
+        "text": "- ImageNet Sketch"
+      },
+      {
+        "line": 125,
+        "text": "- ObjectNet (ImageNet Overlap)"
+      },
+      {
+        "line": 127,
+        "text": "- ImageNet-Vid"
+      },
+      {
+        "line": 137,
+        "text": "We also tested the performance of CLIP on gender, race and age classification using the Fairface dataset (We default to using race categories as they are constructed in the Fairface dataset.) in order to assess quality of performance across different demographics. We found accuracy >96% across all races for gender classification with ‘Middle Eastern’ having the highest accuracy (98.4%) and ‘White’ having the lowest (96.5%). Additionally, CLIP averaged ~93% for racial classification and ~63% for "
+      }
+    ]
+  },
+  {
+    "model_id": "google/siglip-so400m-patch14-384",
+    "card": "models/google/siglip-so400m-patch14-384/README.md",
+    "sha256": "96a172e58539296eadb939acf544287c14e20a0a426fbbff116518c2c8024a8b",
+    "arxiv_ids": [
+      "2209.06794",
+      "2303.15343",
+      "2305.13035"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/model_doc/siglip_table.jpeg",
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+    ],
+    "excerpts": [
+      {
+        "line": 6,
+        "text": "- src: https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+      },
+      {
+        "line": 43,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      },
+      {
+        "line": 68,
+        "text": "url = 'http://images.cocodataset.org/val2017/000000039769.jpg'"
+      },
+      {
+        "line": 82,
+        "text": "SigLIP is pre-trained on the WebLI dataset [(Chen et al., 2023)](https://arxiv.org/abs/2209.06794)."
+      },
+      {
+        "line": 94,
+        "text": "## Evaluation results"
+      },
+      {
+        "line": 96,
+        "text": "Evaluation of SigLIP compared to CLIP is shown below (taken from the paper)."
+      },
+      {
+        "line": 98,
+        "text": "<img src=\"https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/model_doc/siglip_table.jpeg\""
+      }
+    ]
+  },
+  {
+    "model_id": "zer0int/CLIP-GmP-ViT-L-14",
+    "card": "models/zer0int/CLIP-GmP-ViT-L-14/README.md",
+    "sha256": "01423d74c1357374a22a1eb31a7c1f2e8d50332304144f82aafeb893853104a9",
+    "arxiv_ids": [],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 4,
+        "text": "datasets:"
+      },
+      {
+        "line": 58,
+        "text": "- ImageNet/ObjectNet accuracy ~0.91 for both \"SMOOTH\" and \"TEXT\" models (pre-trained: ~0.84)."
+      },
+      {
+        "line": 80,
+        "text": "## A fine-tune of OpenAI / CLIP ViT-L/14 that has an unprecedented ImageNet/ObjectNet accuracy of ~0.90 (original pre-trained model / OpenAI's CLIP: ~0.85)**."
+      }
+    ]
+  },
+  {
+    "model_id": "laion/CLIP-ViT-H-14-laion2B-s32B-b79K",
+    "card": "models/laion/CLIP-ViT-H-14-laion2B-s32B-b79K/README.md",
+    "sha256": "14db420f00ddf78a07194dc4cdc57977d979e0f2c34994137679046defdf6577",
+    "arxiv_ids": [
+      "1910.04867"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+    ],
+    "excerpts": [
+      {
+        "line": 5,
+        "text": "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+      },
+      {
+        "line": 18,
+        "text": "4. [Evaluation](#evaluation)"
+      },
+      {
+        "line": 36,
+        "text": "The OpenAI CLIP paper includes a discussion of potential downstream impacts to provide an example for this sort of analysis. Additionally, the LAION-5B blog (https://laion.ai/blog/laion-5b/) and upcoming paper include additional discussion as it relates specifically to the training dataset."
+      },
+      {
+        "line": 56,
+        "text": "Further the above notice, the LAION-5B dataset used in training of these models has additional considerations, see below."
+      },
+      {
+        "line": 64,
+        "text": "**IMPORTANT NOTE:** The motivation behind dataset creation is to democratize research and experimentation around large-scale multi-modal model training and handling of uncurated, large-scale datasets crawled from publically available internet. Our recommendation is therefore to use the dataset for research purposes. Be aware that this large-scale dataset is uncurated. Keep in mind that the uncurated nature of the dataset means that collected links may lead to strongly discomforting and disturbin"
+      },
+      {
+        "line": 70,
+        "text": "# Evaluation"
+      },
+      {
+        "line": 72,
+        "text": "Evaluation done with code in the [LAION CLIP Benchmark suite](https://github.com/LAION-AI/CLIP_benchmark)."
+      },
+      {
+        "line": 74,
+        "text": "## Testing Data, Factors & Metrics"
+      },
+      {
+        "line": 76,
+        "text": "### Testing Data"
+      },
+      {
+        "line": 78,
+        "text": "The testing is performed with VTAB+ (A combination of VTAB (https://arxiv.org/abs/1910.04867) w/ additional robustness datasets) for classification and COCO and Flickr for retrieval."
+      },
+      {
+        "line": 84,
+        "text": "The model achieves a 78.0 zero-shot top-1 accuracy on ImageNet-1k."
+      },
+      {
+        "line": 86,
+        "text": "An initial round of benchmarks have been performed on a wider range of datasets, currently viewable at https://github.com/LAION-AI/CLIP_benchmark/blob/main/benchmark/results.ipynb"
+      },
+      {
+        "line": 88,
+        "text": "**TODO** - create table for just this model's metrics."
+      },
+      {
+        "line": 101,
+        "text": "title={{LAION}-5B: An open large-scale dataset for training next generation image-text models},"
+      },
+      {
+        "line": 118,
+        "text": "booktitle={Thirty-sixth Conference on Neural Information Processing Systems Datasets and Benchmarks Track},"
+      }
+    ]
+  },
+  {
+    "model_id": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "card": "models/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/README.md",
+    "sha256": "4f23faa276bdeef957a0f7c00088f913214bcaad93d79e7768accb9ab5d0f58e",
+    "arxiv_ids": [],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 26,
+        "text": "[BiomedCLIP](https://aka.ms/biomedclip-paper) is a biomedical vision-language foundation model that is pretrained on [PMC-15M](https://github.com/microsoft/BiomedCLIP_data_pipeline), a dataset of 15 million figure-caption pairs extracted from biomedical research articles in PubMed Central, using contrastive learning."
+      },
+      {
+        "line": 29,
+        "text": "BiomedCLIP establishes new state of the art in a wide range of standard datasets, and substantially outperforms prior VLP approaches:"
+      },
+      {
+        "line": 44,
+        "text": "We have released BiomedCLIP Data Pipeline at [https://github.com/microsoft/BiomedCLIP_data_pipeline](https://github.com/microsoft/BiomedCLIP_data_pipeline), which automatically downloads and processes a set of articles from the PubMed Central Open Access dataset."
+      },
+      {
+        "line": 45,
+        "text": "BiomedCLIP builds upon the PMC-15M dataset, which is a large-scale parallel image-text dataset generated by this data pipeline for biomedical vision-language processing. It contains 15 million figure-caption pairs extracted from biomedical research articles in PubMed Central and covers a diverse range of biomedical image types, such as microscopy, radiography, histology, and more."
+      },
+      {
+        "line": 85,
+        "text": "dataset_url = 'https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/resolve/main/example_data/biomed_image_classification_example_data/'"
+      },
+      {
+        "line": 103,
+        "text": "images = torch.stack([preprocess(Image.open(urlopen(dataset_url + img))) for img in test_imgs]).to(device)"
+      },
+      {
+        "line": 190,
+        "text": "dataset_url = 'https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/resolve/main/example_data/biomed_image_classification_example_data/'"
+      },
+      {
+        "line": 208,
+        "text": "images = torch.stack([preprocess(Image.open(urlopen(dataset_url + img))) for img in test_imgs]).to(device)"
+      },
+      {
+        "line": 247,
+        "text": "**Any** deployed use case of the model --- commercial or otherwise --- is currently out of scope. Although we evaluated the models using a broad set of publicly-available research benchmarks, the models and evaluations are not intended for deployed use cases. Please refer to [the associated paper](https://aka.ms/biomedclip-paper) for more details."
+      },
+      {
+        "line": 271,
+        "text": "Please refer to the corresponding paper, [\"Large-Scale Domain-Specific Pretraining for Biomedical Vision-Language Processing\"](https://aka.ms/biomedclip-paper) for additional details on the model training and evaluation."
+      }
+    ]
+  },
+  {
+    "model_id": "laion/CLIP-ViT-bigG-14-laion2B-39B-b160k",
+    "card": "models/laion/CLIP-ViT-bigG-14-laion2B-39B-b160k/README.md",
+    "sha256": "def887b9bed5aea6d97ef898ade975fa60ad3b44a1cd7a83ec07291ef4963af4",
+    "arxiv_ids": [
+      "1910.04867",
+      "2212.07143"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+    ],
+    "excerpts": [
+      {
+        "line": 5,
+        "text": "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+      },
+      {
+        "line": 18,
+        "text": "4. [Evaluation](#evaluation)"
+      },
+      {
+        "line": 38,
+        "text": "The OpenAI CLIP paper includes a discussion of potential downstream impacts to provide an example for this sort of analysis. Additionally, the LAION-5B blog (https://laion.ai/blog/laion-5b/) and upcoming paper include additional discussion as it relates specifically to the training dataset."
+      },
+      {
+        "line": 58,
+        "text": "Further the above notice, the LAION-5B dataset used in training of these models has additional considerations, see below."
+      },
+      {
+        "line": 67,
+        "text": "**IMPORTANT NOTE:** The motivation behind dataset creation is to democratize research and experimentation around large-scale multi-modal model training and handling of uncurated, large-scale datasets crawled from publically available internet. Our recommendation is therefore to use the dataset for research purposes. Be aware that this large-scale dataset is uncurated. Keep in mind that the uncurated nature of the dataset means that collected links may lead to strongly discomforting and disturbin"
+      },
+      {
+        "line": 73,
+        "text": "# Evaluation"
+      },
+      {
+        "line": 75,
+        "text": "Evaluation done with code in the [LAION CLIP Benchmark suite](https://github.com/LAION-AI/CLIP_benchmark)."
+      },
+      {
+        "line": 77,
+        "text": "## Testing Data, Factors & Metrics"
+      },
+      {
+        "line": 79,
+        "text": "### Testing Data"
+      },
+      {
+        "line": 81,
+        "text": "The testing is performed with VTAB+ (A combination of VTAB (https://arxiv.org/abs/1910.04867) w/ additional robustness datasets) for classification and COCO and Flickr for retrieval."
+      },
+      {
+        "line": 87,
+        "text": "The model achieves a 80.1 zero-shot top-1 accuracy on ImageNet-1k."
+      },
+      {
+        "line": 89,
+        "text": "An initial round of benchmarks have been performed on a wider range of datasets, and will soon be visible at https://github.com/LAION-AI/CLIP_benchmark/blob/main/benchmark/results.ipynb"
+      },
+      {
+        "line": 91,
+        "text": "**TODO** - create table for just this model's metrics."
+      },
+      {
+        "line": 104,
+        "text": "title={{LAION}-5B: An open large-scale dataset for training next generation image-text models},"
+      },
+      {
+        "line": 121,
+        "text": "booktitle={Thirty-sixth Conference on Neural Information Processing Systems Datasets and Benchmarks Track},"
+      }
+    ]
+  },
+  {
+    "model_id": "openai/clip-vit-large-patch14-336",
+    "card": "models/openai/clip-vit-large-patch14-336/README.md",
+    "sha256": "ca4e766becfc53bafde7807bc1029315b7044e5b43f981353dc0de1ab420a4a8",
+    "arxiv_ids": [],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+    ],
+    "excerpts": [
+      {
+        "line": 5,
+        "text": "- src: https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+      },
+      {
+        "line": 18,
+        "text": "This model was trained from scratch on an unknown dataset."
+      },
+      {
+        "line": 19,
+        "text": "It achieves the following results on the evaluation set:"
+      },
+      {
+        "line": 30,
+        "text": "## Training and evaluation data"
+      }
+    ]
+  },
+  {
+    "model_id": "patrickjohncyh/fashion-clip",
+    "card": "models/patrickjohncyh/fashion-clip/README.md",
+    "sha256": "7991e5d764cbff735a1c7c6f4ca7aac04e2533251c9ec5017ce994b51b0d3873",
+    "arxiv_ids": [],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 25,
+        "text": "UPDATE (10/03/23): We have updated the model! We found that [laion/CLIP-ViT-B-32-laion2B-s34B-b79K](https://huggingface.co/laion/CLIP-ViT-B-32-laion2B-s34B-b79K) checkpoint (thanks [Bin](https://www.linkedin.com/in/bin-duan-56205310/)!) worked better than original OpenAI CLIP on Fashion. We thus fine-tune a newer (and better!) version of FashionCLIP (henceforth FashionCLIP 2.0), while keeping the architecture the same. We postulate that the perofrmance gains afforded by `laion/CLIP-ViT-B-32-laio"
+      },
+      {
+        "line": 37,
+        "text": "FashionCLIP is a CLIP-based model developed to produce general product representations for fashion concepts. Leveraging the pre-trained checkpoint (ViT-B/32) released by [OpenAI](https://github.com/openai/CLIP), we train FashionCLIP on a large, high-quality novel fashion dataset to study whether domain specific fine-tuning of CLIP-like models is sufficient to produce product representations that are zero-shot transferable to entirely new datasets and tasks. FashionCLIP was not developed for mode"
+      },
+      {
+        "line": 45,
+        "text": "The model uses a ViT-B/32 Transformer architecture as an image encoder and uses a masked self-attention Transformer as a text encoder. These encoders are trained, starting from a pre-trained checkpoint, to maximize the similarity of (image, text) pairs via a contrastive loss on a fashion dataset containing 800K products."
+      },
+      {
+        "line": 56,
+        "text": "The model was trained on (image, text) pairs obtained from the Farfecth dataset[^1 Awaiting official release.], an English dataset comprising over 800K fashion products, with more than 3K brands across dozens of object types. The image used for encoding is the standard product image, which is a picture of the item over a white background, with no humans. The text used is a concatenation of the _highlight_ (e.g., “stripes”, “long sleeves”, “Armani”) and _short description_ (“80s styled t-shirt”))"
+      },
+      {
+        "line": 64,
+        "text": "Our investigations also suggest that the data used introduces certain limitations in FashionCLIP. From the textual modality, given that most captions derived from the Farfetch dataset are long, we observe that FashionCLIP may be more performant in longer queries than shorter ones. From the image modality, FashionCLIP is also biased towards standard product images (centered, white background)."
+      },
+      {
+        "line": 66,
+        "text": "Model selection, i.e. selecting an appropariate stopping critera during fine-tuning, remains an open challenge. We observed that using loss on an in-domain (i.e. same distribution as test) validation dataset is a poor selection critera when out-of-domain generalization (i.e. across different datasets) is desired, even when the dataset used is relatively diverse and large."
+      },
+      {
+        "line": 87,
+        "text": "abstract=\"The steady rise of online shopping goes hand in hand with the development of increasingly complex ML and NLP models. While most use cases are cast as specialized supervised learning problems, we argue that practitioners would greatly benefit from general and transferable representations of products. In this work, we build on recent developments in contrastive learning to train FashionCLIP, a CLIP-like model adapted for the fashion industry. We demonstrate the effectiveness of the repre"
+      }
+    ]
+  },
+  {
+    "model_id": "openai/clip-vit-base-patch16",
+    "card": "models/openai/clip-vit-base-patch16/README.md",
+    "sha256": "7c3e9381bb204935093ea878541bfa84c9773ab924f0ea93a4f398c78660e197",
+    "arxiv_ids": [
+      "1908.04913",
+      "2103.00020"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+    ],
+    "excerpts": [
+      {
+        "line": 5,
+        "text": "- src: https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+      },
+      {
+        "line": 39,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      },
+      {
+        "line": 66,
+        "text": "The model was trained on publicly available image-caption data. This was done through a combination of crawling a handful of websites and using commonly-used pre-existing image datasets such as [YFCC100M](http://projects.dfki.uni-kl.de/yfcc100m/). A large portion of the data comes from our crawling of the internet. This means that the data is more representative of people and societies most connected to the internet which tend to skew towards more developed nations, and younger, male users."
+      },
+      {
+        "line": 70,
+        "text": "Our goal with building this dataset was to test out robustness and generalizability in computer vision tasks. As a result, the focus was on gathering large quantities of data from different publicly-available internet data sources. The data was gathered in a mostly non-interventionist manner. However, we only crawled websites that had policies against excessively violent and adult images and allowed us to filter out such content. We do not intend for this dataset to be used as the basis for any "
+      },
+      {
+        "line": 77,
+        "text": "We have evaluated the performance of CLIP on a wide range of benchmarks across a variety of computer vision datasets such as OCR to texture recognition to fine-grained classification. The paper describes model performance on the following datasets:"
+      },
+      {
+        "line": 87,
+        "text": "- Oxford-IIIT Pet dataset"
+      },
+      {
+        "line": 104,
+        "text": "- ImageNet"
+      },
+      {
+        "line": 105,
+        "text": "- ImageNet-A"
+      },
+      {
+        "line": 106,
+        "text": "- ImageNet-R"
+      },
+      {
+        "line": 107,
+        "text": "- ImageNet Sketch"
+      },
+      {
+        "line": 108,
+        "text": "- ObjectNet (ImageNet Overlap)"
+      },
+      {
+        "line": 110,
+        "text": "- ImageNet-Vid"
+      },
+      {
+        "line": 119,
+        "text": "We also tested the performance of CLIP on gender, race and age classification using the Fairface dataset (We default to using race categories as they are constructed in the Fairface dataset.) in order to assess quality of performance across different demographics. We found accuracy >96% across all races for gender classification with ‘Middle Eastern’ having the highest accuracy (98.4%) and ‘White’ having the lowest (96.5%). Additionally, CLIP averaged ~93% for racial classification and ~63% for "
+      }
+    ]
+  },
+  {
+    "model_id": "google/medsiglip-448",
+    "card": "models/google/medsiglip-448/README.md",
+    "sha256": "ec00cf7f333526d3e4fbc118a8fa8b484f9e2e55c2576943f558d59f0130d2ae",
+    "arxiv_ids": [
+      "2009.13081",
+      "2102.09542",
+      "2303.15343",
+      "2308.01317",
+      "2405.03162",
+      "2507.05201"
+    ],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 89,
+        "text": "! wget -nc -q https://storage.googleapis.com/dx-scin-public-data/dataset/images/3445096909671059178.png"
+      },
+      {
+        "line": 90,
+        "text": "! wget -nc -q https://storage.googleapis.com/dx-scin-public-data/dataset/images/-5669089898008966381.png"
+      },
+      {
+        "line": 201,
+        "text": "### Key performance metrics"
+      },
+      {
+        "line": 203,
+        "text": "The following table summarizes zero-shot AUCs for Chest X-Ray Findings with"
+      },
+      {
+        "line": 205,
+        "text": "based on CXR evaluation data from ELIXR. In all cases, 518 examples were used"
+      },
+      {
+        "line": 229,
+        "text": "The following table summarizes AUCs for Dermatology, Ophthalmology, and"
+      },
+      {
+        "line": 255,
+        "text": "### Dataset overview"
+      },
+      {
+        "line": 266,
+        "text": "#### Evaluation"
+      },
+      {
+        "line": 268,
+        "text": "MedSigLIP has been evaluated on a comprehensive set of evaluation datasets on 23"
+      },
+      {
+        "line": 269,
+        "text": "tasks across 4 modalities and benchmarked against modality-specific HAI-DEF"
+      },
+      {
+        "line": 274,
+        "text": "MedSigLIP training utilized a combination of public and private datasets."
+      },
+      {
+        "line": 276,
+        "text": "This model was trained on diverse public datasets including MIMIC-CXR (chest"
+      },
+      {
+        "line": 282,
+        "text": "Additionally, multiple diverse proprietary datasets were licensed and"
+      },
+      {
+        "line": 297,
+        "text": "*   [SCIN](https://github.com/google-research-datasets/scin): A collaboration"
+      },
+      {
+        "line": 306,
+        "text": "Subset)](https://catalog.data.gov/dataset/pubmed-central-open-access-subset-pmc-oa):"
+      },
+      {
+        "line": 309,
+        "text": "*   [MedQA](https://arxiv.org/pdf/2009.13081): This dataset was created by a"
+      },
+      {
+        "line": 313,
+        "text": "X-Ray](https://data.mendeley.com/datasets/t9ndx37v5h/1): This dataset is"
+      },
+      {
+        "line": 316,
+        "text": "In addition to the public datasets listed above, MedSigLIP was also trained on"
+      },
+      {
+        "line": 317,
+        "text": "de-identified, licensed datasets or datasets collected internally at Google from"
+      },
+      {
+        "line": 320,
+        "text": "*   **Radiology dataset 1:** De-identified dataset of different CT and MRI"
+      },
+      {
+        "line": 323,
+        "text": "*   **Ophthalmology dataset 1 (EyePACS):** De-identified dataset of fundus"
+      },
+      {
+        "line": 325,
+        "text": "*   **Dermatology dataset 1:** De-identified dataset of teledermatology skin"
+      },
+      {
+        "line": 327,
+        "text": "*   **Dermatology dataset 2:** De-identified dataset of skin cancer images (both"
+      },
+      {
+        "line": 329,
+        "text": "*   **Dermatology dataset 3:** De-identified dataset of non-diseased skin images"
+      },
+      {
+        "line": 331,
+        "text": "*   **Pathology dataset 1:** De-identified dataset of histopathology H\\&E whole"
+      },
+      {
+        "line": 334,
+        "text": "*   **Pathology dataset 2:** De-identified dataset of lung histopathology H\\&E"
+      },
+      {
+        "line": 337,
+        "text": "*   **Pathology dataset 3:** De-identified dataset of prostate and lymph node"
+      },
+      {
+        "line": 340,
+        "text": "*   **Pathology dataset 4:** De-identified dataset of histopathology whole slide"
+      },
+      {
+        "line": 355,
+        "text": "2021.SLAKE: A Semantically-Labeled Knowledge-Enhanced Dataset for Medical"
+      },
+      {
+        "line": 358,
+        "text": "dataset composed of patient data and clinical images collected from"
+      }
+    ]
+  },
+  {
+    "model_id": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K",
+    "card": "models/laion/CLIP-ViT-B-32-laion2B-s34B-b79K/README.md",
+    "sha256": "d0600101ba66849bd84eeae14e0b1ccd56cd962ea94aec5d60c415d9ce4e5f28",
+    "arxiv_ids": [
+      "1910.04867"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+    ],
+    "excerpts": [
+      {
+        "line": 5,
+        "text": "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+      },
+      {
+        "line": 17,
+        "text": "4. [Evaluation](#evaluation)"
+      },
+      {
+        "line": 35,
+        "text": "The OpenAI CLIP paper includes a discussion of potential downstream impacts to provide an example for this sort of analysis. Additionally, the LAION-5B blog (https://laion.ai/blog/laion-5b/) and upcoming paper include additional discussion as it relates specifically to the training dataset."
+      },
+      {
+        "line": 55,
+        "text": "Further the above notice, the LAION-5B dataset used in training of these models has additional considerations, see below."
+      },
+      {
+        "line": 63,
+        "text": "**IMPORTANT NOTE:** The motivation behind dataset creation is to democratize research and experimentation around large-scale multi-modal model training and handling of uncurated, large-scale datasets crawled from publically available internet. Our recommendation is therefore to use the dataset for research purposes. Be aware that this large-scale dataset is uncurated. Keep in mind that the uncurated nature of the dataset means that collected links may lead to strongly discomforting and disturbin"
+      },
+      {
+        "line": 69,
+        "text": "# Evaluation"
+      },
+      {
+        "line": 71,
+        "text": "Evaluation done with code in the [LAION CLIP Benchmark suite](https://github.com/LAION-AI/CLIP_benchmark)."
+      },
+      {
+        "line": 73,
+        "text": "## Testing Data, Factors & Metrics"
+      },
+      {
+        "line": 75,
+        "text": "### Testing Data"
+      },
+      {
+        "line": 77,
+        "text": "The testing is performed with VTAB+ (A combination of VTAB (https://arxiv.org/abs/1910.04867) w/ additional robustness datasets) for classification and COCO and Flickr for retrieval."
+      },
+      {
+        "line": 83,
+        "text": "The model achieves a 66.6 zero-shot top-1 accuracy on ImageNet-1k."
+      },
+      {
+        "line": 85,
+        "text": "An initial round of benchmarks have been performed on a wider range of datasets, currently viewable at https://github.com/LAION-AI/CLIP_benchmark/blob/main/benchmark/results.ipynb"
+      },
+      {
+        "line": 87,
+        "text": "**TODO** - create table for just this model's metrics."
+      }
+    ]
+  },
+  {
+    "model_id": "OFA-Sys/chinese-clip-vit-base-patch16",
+    "card": "models/OFA-Sys/chinese-clip-vit-base-patch16/README.md",
+    "sha256": "c2a74a9831e9620d829678ca4e25c9c309c91945b635f95d77393ed7c634abbd",
+    "arxiv_ids": [
+      "2211.01335"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png",
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/football-match.jpg"
+    ],
+    "excerpts": [
+      {
+        "line": 8,
+        "text": "- src: https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+      },
+      {
+        "line": 11,
+        "text": "- src: https://huggingface.co/datasets/mishig/sample_images/resolve/main/football-match.jpg"
+      },
+      {
+        "line": 20,
+        "text": "This is the base-version of the Chinese CLIP, with ViT-B/16 as the image encoder and RoBERTa-wwm-base as the text encoder. Chinese CLIP is a simple implementation of CLIP on a large-scale dataset of around 200 million Chinese image-text pairs. For more details, please refer to our technical report https://arxiv.org/abs/2211.01335 and our official github repo https://github.com/OFA-Sys/Chinese-CLIP (Welcome to star! 🔥🔥)"
+      }
+    ]
+  },
+  {
+    "model_id": "laion/CLIP-ViT-L-14-DataComp.XL-s13B-b90K",
+    "card": "models/laion/CLIP-ViT-L-14-DataComp.XL-s13B-b90K/README.md",
+    "sha256": "dae51749e117ec55c9d78b71967be59a2424cfd85f9ceb20bb92bc277900cd40",
+    "arxiv_ids": [
+      "2304.14108"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+    ],
+    "excerpts": [
+      {
+        "line": 5,
+        "text": "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+      },
+      {
+        "line": 9,
+        "text": "datasets:"
+      },
+      {
+        "line": 20,
+        "text": "4. [Evaluation](#evaluation)"
+      },
+      {
+        "line": 38,
+        "text": "The OpenAI CLIP paper includes a discussion of potential downstream impacts to provide an example for this sort of analysis. Additionally, the DataComp paper (https://arxiv.org/abs/2304.14108) include additional discussion as it relates specifically to the training dataset."
+      },
+      {
+        "line": 60,
+        "text": "This model was trained with the 1.4 Billion samples of the DataComp-1B dataset (https://arxiv.org/abs/2304.14108)."
+      },
+      {
+        "line": 62,
+        "text": "**IMPORTANT NOTE:** The motivation behind dataset creation is to democratize research and experimentation around large-scale multi-modal model training and handling of uncurated, large-scale datasets crawled from publically available internet. Our recommendation is therefore to use the dataset for research purposes. Be aware that this large-scale dataset is uncurated. Keep in mind that the uncurated nature of the dataset means that collected links may lead to strongly discomforting and disturbin"
+      },
+      {
+        "line": 68,
+        "text": "# Evaluation"
+      },
+      {
+        "line": 70,
+        "text": "Evaluation done on 38 datasets, using the [DataComp repo](https://github.com/mlfoundations/datacomp) and the [LAION CLIP Benchmark](https://github.com/LAION-AI/CLIP_benchmark)."
+      },
+      {
+        "line": 72,
+        "text": "## Testing Data, Factors & Metrics"
+      },
+      {
+        "line": 74,
+        "text": "### Testing Data"
+      },
+      {
+        "line": 76,
+        "text": "The testing is performed on a suite of 38 datasets. See our paper for more details (https://arxiv.org/abs/2304.14108)."
+      },
+      {
+        "line": 80,
+        "text": "The model achieves a 79.2% zero-shot top-1 accuracy on ImageNet-1k. See our paper for more details and results (https://arxiv.org/abs/2304.14108)."
+      },
+      {
+        "line": 93,
+        "text": "title={DataComp: In search of the next generation of multimodal datasets},"
+      }
+    ]
+  },
+  {
+    "model_id": "google/siglip2-base-patch16-224",
+    "card": "models/google/siglip2-base-patch16-224/README.md",
+    "sha256": "39ac3705d62af9ffa1a14675b8ccb220a75f2d81acd530e564a3b1e3dfe418d8",
+    "arxiv_ids": [
+      "2209.06794",
+      "2502.14786"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/bee.jpg",
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/sg2-blog/eval_table.png",
+      "https://huggingface.co/datasets/merve/coco/resolve/main/val2017/000000000285.jpg"
+    ],
+    "excerpts": [
+      {
+        "line": 7,
+        "text": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/bee.jpg"
+      },
+      {
+        "line": 35,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      },
+      {
+        "line": 56,
+        "text": "image = load_image(\"https://huggingface.co/datasets/merve/coco/resolve/main/val2017/000000000285.jpg\")"
+      },
+      {
+        "line": 78,
+        "text": "SigLIP 2 is pre-trained on the WebLI dataset [(Chen et al., 2023)](https://arxiv.org/abs/2209.06794)."
+      },
+      {
+        "line": 84,
+        "text": "## Evaluation results"
+      },
+      {
+        "line": 86,
+        "text": "Evaluation of SigLIP 2 is shown below (taken from the paper)."
+      },
+      {
+        "line": 88,
+        "text": "![Evaluation Table](https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/sg2-blog/eval_table.png)"
+      }
+    ]
+  },
+  {
+    "model_id": "google/tipsv2-b14",
+    "card": "models/google/tipsv2-b14/README.md",
+    "sha256": "1e57a1ed3198d26a0a5ef5ae5f7c32b7fcf844d56ac108ccb1e5116f4bd10895",
+    "arxiv_ids": [
+      "2604.12012"
+    ],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 42,
+        "text": "Images should be tensors in `[0, 1]` range (just `ToTensor()`, no ImageNet normalization)."
+      },
+      {
+        "line": 106,
+        "text": "- **Image preprocessing**: resize to any resolution, convert to `[0, 1]` (no ImageNet normalization)"
+      }
+    ]
+  },
+  {
+    "model_id": "geolocal/StreetCLIP",
+    "card": "models/geolocal/StreetCLIP/README.md",
+    "sha256": "ef7dd669fe72e04bb1eb9e7c67ff69d4c0e3cc7521dde680ff59dcc50c9d636f",
+    "arxiv_ids": [
+      "2302.00275"
+    ],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 31,
+        "text": "Trained on an original dataset of 1.1 million street-level urban and rural geo-tagged images, it achieves"
+      },
+      {
+        "line": 32,
+        "text": "state-of-the-art performance on multiple open-domain image geolocalization benchmarks in zero-shot,"
+      },
+      {
+        "line": 74,
+        "text": "or city level. Given that StreetCLIP was pretrained on a dataset of street-level urban and rural images,"
+      },
+      {
+        "line": 153,
+        "text": "StreetCLIP was trained on an original, unreleased street-level dataset of 1.1 million real-world,"
+      },
+      {
+        "line": 171,
+        "text": "# Evaluation"
+      },
+      {
+        "line": 173,
+        "text": "StreetCLIP was evaluated in zero-shot on two open-domain image geolocalization benchmarks using a"
+      },
+      {
+        "line": 177,
+        "text": "## Testing Data and Metrics"
+      },
+      {
+        "line": 179,
+        "text": "### Testing Data"
+      },
+      {
+        "line": 181,
+        "text": "StreetCLIP was evaluated on the following two open-domain image geolocalization benchmarks."
+      },
+      {
+        "line": 186,
+        "text": "### Metrics"
+      },
+      {
+        "line": 188,
+        "text": "The objective of the listed benchmark datasets is to predict the images' coordinates of origin with as"
+      },
+      {
+        "line": 220,
+        "text": "achieving state-of-the-art performance on a selection of benchmark metrics."
+      }
+    ]
+  },
+  {
+    "model_id": "google/siglip2-so400m-patch14-384",
+    "card": "models/google/siglip2-so400m-patch14-384/README.md",
+    "sha256": "5c02af3cafc849e2acbc03630b4ef9de4cc3c29f8bbef613bf7484fe4be9a897",
+    "arxiv_ids": [
+      "2209.06794",
+      "2502.14786"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/bee.jpg",
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/sg2-blog/eval_table.png",
+      "https://huggingface.co/datasets/merve/coco/resolve/main/val2017/000000000285.jpg"
+    ],
+    "excerpts": [
+      {
+        "line": 7,
+        "text": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/bee.jpg"
+      },
+      {
+        "line": 35,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      },
+      {
+        "line": 56,
+        "text": "image = load_image(\"https://huggingface.co/datasets/merve/coco/resolve/main/val2017/000000000285.jpg\")"
+      },
+      {
+        "line": 78,
+        "text": "SigLIP 2 is pre-trained on the WebLI dataset [(Chen et al., 2023)](https://arxiv.org/abs/2209.06794)."
+      },
+      {
+        "line": 84,
+        "text": "## Evaluation results"
+      },
+      {
+        "line": 86,
+        "text": "Evaluation of SigLIP 2 is shown below (taken from the paper)."
+      },
+      {
+        "line": 88,
+        "text": "![Evaluation Table](https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/sg2-blog/eval_table.png)"
+      }
+    ]
+  },
+  {
+    "model_id": "google/siglip-base-patch16-224",
+    "card": "models/google/siglip-base-patch16-224/README.md",
+    "sha256": "86c231c4a7bf0ee2435295413ad5c7cf567c9426f00b79711ce8eda884b7a8d3",
+    "arxiv_ids": [
+      "2209.06794",
+      "2303.15343"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/model_doc/siglip_table.jpeg",
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+    ],
+    "excerpts": [
+      {
+        "line": 6,
+        "text": "- src: https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+      },
+      {
+        "line": 41,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      },
+      {
+        "line": 66,
+        "text": "url = 'http://images.cocodataset.org/val2017/000000039769.jpg'"
+      },
+      {
+        "line": 80,
+        "text": "SigLIP is pre-trained on the English image-text pairs of the WebLI dataset [(Chen et al., 2023)](https://arxiv.org/abs/2209.06794)."
+      },
+      {
+        "line": 92,
+        "text": "## Evaluation results"
+      },
+      {
+        "line": 94,
+        "text": "Evaluation of SigLIP compared to CLIP is shown below (taken from the paper)."
+      },
+      {
+        "line": 96,
+        "text": "<img src=\"https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/model_doc/siglip_table.jpeg\""
+      }
+    ]
+  },
+  {
+    "model_id": "Marqo/marqo-fashionSigLIP",
+    "card": "models/Marqo/marqo-fashionSigLIP/README.md",
+    "sha256": "34efcd14c3a139d0591a26843ff06692b87726071faca297a3ce154364398977",
+    "arxiv_ids": [],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/Marqo/KAGL",
+      "https://huggingface.co/datasets/Marqo/atlas",
+      "https://huggingface.co/datasets/Marqo/deepfashion-inshop",
+      "https://huggingface.co/datasets/Marqo/deepfashion-multimodal",
+      "https://huggingface.co/datasets/Marqo/fashion200k",
+      "https://huggingface.co/datasets/Marqo/polyvore"
+    ],
+    "excerpts": [
+      {
+        "line": 15,
+        "text": "metrics:"
+      },
+      {
+        "line": 17,
+        "text": "- recall"
+      },
+      {
+        "line": 24,
+        "text": "**Marqo Fashion Siglip 2 is available.** marqo-fashion-SigLip-2 has shown a further 78% improvement in MMR and recall vs marqo-fashion-SigLip. Contact Marqo to learn more: https://www.marqo.ai/book-demo"
+      },
+      {
+        "line": 26,
+        "text": "Marqo-FashionSigLIP is a multimodal embedding model that provides up to [57% improvement in MRR and recall](https://www.marqo.ai/blog/search-model-for-fashion) over [fashion clip](https://huggingface.co/patrickjohncyh/fashion-clip)."
+      },
+      {
+        "line": 137,
+        "text": "## Benchmark Results"
+      },
+      {
+        "line": 138,
+        "text": "Average evaluation results on 6 public multimodal fashion datasets ([Atlas](https://huggingface.co/datasets/Marqo/atlas), [DeepFashion (In-shop)](https://huggingface.co/datasets/Marqo/deepfashion-inshop), [DeepFashion (Multimodal)](https://huggingface.co/datasets/Marqo/deepfashion-multimodal), [Fashion200k](https://huggingface.co/datasets/Marqo/fashion200k), [KAGL](https://huggingface.co/datasets/Marqo/KAGL), and [Polyvore](https://huggingface.co/datasets/Marqo/polyvore)) are reported below:"
+      },
+      {
+        "line": 140,
+        "text": "**Text-To-Image (Averaged across 6 datasets)**"
+      },
+      {
+        "line": 141,
+        "text": "| Model                      | AvgRecall   | Recall@1   | Recall@10   | MRR       |"
+      },
+      {
+        "line": 149,
+        "text": "**Category-To-Product (Averaged across 5 datasets)**"
+      },
+      {
+        "line": 158,
+        "text": "**Sub-Category-To-Product (Averaged across 4 datasets)**"
+      }
+    ]
+  },
+  {
+    "model_id": "timm/ViT-SO400M-14-SigLIP-384",
+    "card": "models/timm/ViT-SO400M-14-SigLIP-384/README.md",
+    "sha256": "477cbd734995f495b7c585b2e0d5b40a2d0b6c659d085c99ec1afdb444ff15c6",
+    "arxiv_ids": [
+      "2303.15343"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/beignets-task-guide.png"
+    ],
+    "excerpts": [
+      {
+        "line": 8,
+        "text": "datasets:"
+      },
+      {
+        "line": 20,
+        "text": "- **Dataset:** WebLI"
+      },
+      {
+        "line": 37,
+        "text": "'https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/beignets-task-guide.png'"
+      },
+      {
+        "line": 63,
+        "text": "'https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/beignets-task-guide.png'"
+      }
+    ]
+  },
+  {
+    "model_id": "zer0int/LongCLIP-GmP-ViT-L-14",
+    "card": "models/zer0int/LongCLIP-GmP-ViT-L-14/README.md",
+    "sha256": "b743d2add35495d3479b75b8c4797bd121b78ea8756b2b67ad31be6b1b83259e",
+    "arxiv_ids": [
+      "2403.15378"
+    ],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 2,
+        "text": "datasets:"
+      },
+      {
+        "line": 79,
+        "text": "Small gain for a diverse and large good quality dataset, but big relative gains for an overfit-prone fine-tune (small batch size, 1 GPU, narrow dataset of e.g. 'sneakers', etc.) are possible!"
+      },
+      {
+        "line": 87,
+        "text": "The fine-tune has an improved ImageNet/ObjectNet accuracy of 0.89 (original Long-CLIP by the authors:~0.81)**."
+      }
+    ]
+  },
+  {
+    "model_id": "google/siglip2-so400m-patch16-naflex",
+    "card": "models/google/siglip2-so400m-patch16-naflex/README.md",
+    "sha256": "1104c24a1af2a8a496146c67581523661277883c8d02f022e216302d61bda49b",
+    "arxiv_ids": [
+      "2209.06794",
+      "2502.14786"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/bee.jpg",
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/sg2-blog/eval_table.png",
+      "https://huggingface.co/datasets/merve/coco/resolve/main/val2017/000000000285.jpg"
+    ],
+    "excerpts": [
+      {
+        "line": 7,
+        "text": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/bee.jpg"
+      },
+      {
+        "line": 35,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      },
+      {
+        "line": 56,
+        "text": "image = load_image(\"https://huggingface.co/datasets/merve/coco/resolve/main/val2017/000000000285.jpg\")"
+      },
+      {
+        "line": 78,
+        "text": "SigLIP 2 is pre-trained on the WebLI dataset [(Chen et al., 2023)](https://arxiv.org/abs/2209.06794)."
+      },
+      {
+        "line": 84,
+        "text": "## Evaluation results"
+      },
+      {
+        "line": 86,
+        "text": "Evaluation of SigLIP 2 is shown below (taken from the paper)."
+      },
+      {
+        "line": 88,
+        "text": "![Evaluation Table](https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/sg2-blog/eval_table.png)"
+      }
+    ]
+  },
+  {
+    "model_id": "laion/CLIP-ViT-L-14-laion2B-s32B-b82K",
+    "card": "models/laion/CLIP-ViT-L-14-laion2B-s32B-b82K/README.md",
+    "sha256": "cce28ea3396104a1d85fafa065584fdd8759b539ac447da4380febca7a9ddbe1",
+    "arxiv_ids": [
+      "1910.04867",
+      "2110.09456",
+      "2111.09883"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+    ],
+    "excerpts": [
+      {
+        "line": 5,
+        "text": "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+      },
+      {
+        "line": 18,
+        "text": "4. [Evaluation](#evaluation)"
+      },
+      {
+        "line": 36,
+        "text": "The OpenAI CLIP paper includes a discussion of potential downstream impacts to provide an example for this sort of analysis. Additionally, the LAION-5B blog (https://laion.ai/blog/laion-5b/) and upcoming paper include additional discussion as it relates specifically to the training dataset."
+      },
+      {
+        "line": 56,
+        "text": "Further the above notice, the LAION-5B dataset used in training of these models has additional considerations, see below."
+      },
+      {
+        "line": 64,
+        "text": "**IMPORTANT NOTE:** The motivation behind dataset creation is to democratize research and experimentation around large-scale multi-modal model training and handling of uncurated, large-scale datasets crawled from publically available internet. Our recommendation is therefore to use the dataset for research purposes. Be aware that this large-scale dataset is uncurated. Keep in mind that the uncurated nature of the dataset means that collected links may lead to strongly discomforting and disturbin"
+      },
+      {
+        "line": 68,
+        "text": "The model was trained on 384 A100 GPUs using 200M sample 'virtual' epochs where dataset shards were sampled with replacement. The model was trained with 160 virtual epochs for a total of 32B samples seen."
+      },
+      {
+        "line": 73,
+        "text": "* different dataset shuffle seed"
+      },
+      {
+        "line": 132,
+        "text": "--dataset-resampled \\"
+      },
+      {
+        "line": 137,
+        "text": "# Evaluation"
+      },
+      {
+        "line": 139,
+        "text": "Evaluation done with code in the [LAION CLIP Benchmark suite](https://github.com/LAION-AI/CLIP_benchmark)."
+      },
+      {
+        "line": 141,
+        "text": "## Testing Data, Factors & Metrics"
+      },
+      {
+        "line": 143,
+        "text": "### Testing Data"
+      },
+      {
+        "line": 145,
+        "text": "The testing is performed with VTAB+ (A combination of VTAB (https://arxiv.org/abs/1910.04867) w/ additional robustness datasets) for classification and COCO and Flickr for retrieval."
+      },
+      {
+        "line": 151,
+        "text": "The model achieves a 75.3 zero-shot top-1 accuracy on ImageNet-1k."
+      },
+      {
+        "line": 153,
+        "text": "An initial round of benchmarks have been performed on a wider range of datasets, currently viewable at https://github.com/LAION-AI/CLIP_benchmark/blob/main/benchmark/results.ipynb"
+      },
+      {
+        "line": 155,
+        "text": "**TODO** - create table for just this model's metrics."
+      },
+      {
+        "line": 168,
+        "text": "title={{LAION}-5B: An open large-scale dataset for training next generation image-text models},"
+      },
+      {
+        "line": 185,
+        "text": "booktitle={Thirty-sixth Conference on Neural Information Processing Systems Datasets and Benchmarks Track},"
+      }
+    ]
+  },
+  {
+    "model_id": "imageomics/bioclip",
+    "card": "models/imageomics/bioclip/README.md",
+    "sha256": "884f7bc0bdb34a44b41d4aab3f25e90abe1513ae1c16436bd05eb20d1ed6ca72",
+    "arxiv_ids": [],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/imageomics/TreeOfLife-10M",
+      "https://huggingface.co/datasets/imageomics/rare-species"
+    ],
+    "excerpts": [
+      {
+        "line": 8,
+        "text": "model_description: \"Foundation model for the tree of life, built using CLIP architecture as a vision model for general organismal biology. It is trained on TreeOfLife-10M, our specially-created dataset covering over 450K taxa--the most biologically diverse ML-ready dataset available to date.\""
+      },
+      {
+        "line": 23,
+        "text": "datasets:"
+      },
+      {
+        "line": 37,
+        "text": "It is trained on [TreeOfLife-10M](https://huggingface.co/datasets/imageomics/TreeOfLife-10M), our specially-created dataset covering over 450K taxa--the most biologically diverse ML-ready dataset available to date."
+      },
+      {
+        "line": 38,
+        "text": "Through rigorous benchmarking on a diverse set of fine-grained biological classification tasks, BioCLIP consistently outperformed existing baselines by 16% to 17% absolute."
+      },
+      {
+        "line": 39,
+        "text": "Through intrinsic evaluation, we found that BioCLIP learned a hierarchical representation aligned to the tree of life, which demonstrates its potential for robust generalizability."
+      },
+      {
+        "line": 48,
+        "text": "We trained the model on [TreeOfLife-10M](https://huggingface.co/datasets/imageomics/TreeOfLife-10M) from OpenAI's ViT-B/16 checkpoint, using [OpenCLIP's](https://github.com/mlfoundations/open_clip) code."
+      },
+      {
+        "line": 111,
+        "text": "This model was trained on [TreeOfLife-10M](https://huggingface.co/datasets/imageomics/TreeOfLife-10M), which is a compilation of images matched to [Linnaean taxonomic rank](https://www.britannica.com/science/taxonomy/The-objectives-of-biological-classification) from kingdom through species. They are also matched with common (vernacular) name of the subject of the image where available. For more information, please see our dataset, [TreeOfLife-10M](https://huggingface.co/datasets/imageomics/TreeO"
+      },
+      {
+        "line": 121,
+        "text": "## Evaluation"
+      },
+      {
+        "line": 123,
+        "text": "### Testing Data"
+      },
+      {
+        "line": 126,
+        "text": "- [Meta-Album](https://paperswithcode.com/dataset/meta-album): Specifically, we used the Plankton, Insects, Insects 2, PlantNet, Fungi, PlantVillage, Medicinal Leaf, and PlantDoc datasets from Set-0 through Set-2 (Set-3 was still not released as of our publication/evaluation (Nov. 2023))."
+      },
+      {
+        "line": 127,
+        "text": "- [Birds 525](https://www.kaggle.com/datasets/gpiosenka/100-bird-species): We evaluated on the 2,625 test images provided with the dataset."
+      },
+      {
+        "line": 128,
+        "text": "- [Rare Species](https://huggingface.co/datasets/imageomics/rare-species): A new dataset we curated for the purpose of testing this model and to contribute to the ML for Conservation community. It consists of 400 species labeled Near Threatened through Extinct in the Wild by the [IUCN Red List](https://www.iucnredlist.org/), with 30 images per species. For more information, see our dataset, [Rare Species](https://huggingface.co/datasets/imageomics/rare-species)."
+      },
+      {
+        "line": 130,
+        "text": "For more information about the contents of these datasets, see Table 2 and associated sections of [our paper](https://doi.org/10.48550/arXiv.2311.18803)."
+      },
+      {
+        "line": 132,
+        "text": "### Metrics"
+      },
+      {
+        "line": 134,
+        "text": "We use top-1 and top-5 accuracy to evaluate models, and validation loss to choose the best performing checkpoints from training."
+      },
+      {
+        "line": 139,
+        "text": "Here are the zero-shot classification results on our benchmark tasks."
+      },
+      {
+        "line": 283,
+        "text": "title={A Step Towards Worldwide Biodiversity Assessment: The {BIOSCAN-1M} Insect Dataset},"
+      },
+      {
+        "line": 284,
+        "text": "booktitle={Advances in Neural Information Processing Systems ({NeurIPS}) Datasets \\& Benchmarks Track},"
+      }
+    ]
+  },
+  {
+    "model_id": "microsoft/LLM2CLIP-EVA02-L-14-336",
+    "card": "models/microsoft/LLM2CLIP-EVA02-L-14-336/README.md",
+    "sha256": "477c13bab83f35765328ff357a32e50b3acd5066d7337a63e838404dbb0d237c",
+    "arxiv_ids": [
+      "2411.04997"
+    ],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 16,
+        "text": "In this paper, we propose LLM2CLIP, a novel approach that embraces the power of LLMs to unlock CLIP’s potential. By fine-tuning the LLM in the caption space with contrastive learning, we extract its textual capabilities into the output embeddings, significantly improving the output layer’s textual discriminability. We then design an efficient training process where the fine-tuned LLM acts as a powerful teacher for CLIP’s visual encoder. Thanks to the LLM’s presence, we can now incorporate longer"
+      },
+      {
+        "line": 27,
+        "text": "- **Pretrain Dataset:** CC3M, CC12M, YFCC15M and Recap-DataComp-1B(30M subset)"
+      }
+    ]
+  },
+  {
+    "model_id": "google/siglip-so400m-patch14-224",
+    "card": "models/google/siglip-so400m-patch14-224/README.md",
+    "sha256": "08e76d6b8631ea02f6898e437e25e114dce41c06138bdae2f97ee400a04fc01e",
+    "arxiv_ids": [
+      "2209.06794",
+      "2303.15343",
+      "2305.13035"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/bee.jpg",
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/model_doc/siglip_table.jpeg"
+    ],
+    "excerpts": [
+      {
+        "line": 7,
+        "text": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/bee.jpg"
+      },
+      {
+        "line": 46,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      },
+      {
+        "line": 71,
+        "text": "url = 'http://images.cocodataset.org/val2017/000000039769.jpg'"
+      },
+      {
+        "line": 85,
+        "text": "SigLIP is pre-trained on the WebLI dataset [(Chen et al., 2023)](https://arxiv.org/abs/2209.06794)."
+      },
+      {
+        "line": 97,
+        "text": "## Evaluation results"
+      },
+      {
+        "line": 99,
+        "text": "Evaluation of SigLIP compared to CLIP is shown below (taken from the paper)."
+      },
+      {
+        "line": 101,
+        "text": "<img src=\"https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/model_doc/siglip_table.jpeg\""
+      }
+    ]
+  },
+  {
+    "model_id": "vinid/plip",
+    "card": "models/vinid/plip/README.md",
+    "sha256": "e6cbc8e8db1d016b66393f38aaacb6a23f96f952aae74c90fd80134dc73cb722",
+    "arxiv_ids": [],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 26,
+        "text": "Please be advised that this function has been developed in compliance with the Twitter policy of data usage and sharing. It is important to note that the results obtained from this function are not intended to constitute medical advice or replace consultation with a qualified medical professional. The use of this function is solely at your own risk and should be consistent with applicable laws, regulations, and ethical considerations. We do not warrant or guarantee the accuracy, completeness, su"
+      }
+    ]
+  },
+  {
+    "model_id": "HuggingFaceM4/siglip-so400m-14-980-flash-attn2-navit",
+    "card": "models/HuggingFaceM4/siglip-so400m-14-980-flash-attn2-navit/README.md",
+    "sha256": "d05945625e379c9cf059dd3678f7cf9fa1e8e991f0685a26a5f41fea6ff3f57d",
+    "arxiv_ids": [
+      "2307.06304"
+    ],
+    "dataset_urls": [],
+    "excerpts": []
+  },
+  {
+    "model_id": "google/siglip-base-patch16-256-multilingual",
+    "card": "models/google/siglip-base-patch16-256-multilingual/README.md",
+    "sha256": "e3a69d04273339b6492f185111f66fb7e9c3e4376f6fb8087f50886291cc7eb0",
+    "arxiv_ids": [
+      "2209.06794",
+      "2303.15343"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/model_doc/siglip_table.jpeg",
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+    ],
+    "excerpts": [
+      {
+        "line": 6,
+        "text": "- src: https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+      },
+      {
+        "line": 41,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      },
+      {
+        "line": 66,
+        "text": "url = 'http://images.cocodataset.org/val2017/000000039769.jpg'"
+      },
+      {
+        "line": 80,
+        "text": "SigLIP is pre-trained on the WebLI dataset without language filter [(Chen et al., 2023)](https://arxiv.org/abs/2209.06794)."
+      },
+      {
+        "line": 92,
+        "text": "## Evaluation results"
+      },
+      {
+        "line": 94,
+        "text": "Evaluation of SigLIP compared to CLIP is shown below (taken from the paper)."
+      },
+      {
+        "line": 96,
+        "text": "<img src=\"https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/model_doc/siglip_table.jpeg\""
+      }
+    ]
+  },
+  {
+    "model_id": "facebook/PE-Core-L14-336",
+    "card": "models/facebook/PE-Core-L14-336/README.md",
+    "sha256": "e44ce76a168da5984d1562e76c4df37533585bbdffaf4b65f8c6f6f0874b3c48",
+    "arxiv_ids": [
+      "2504.13181"
+    ],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 49,
+        "text": "PE core performs particularly well on the _hard_ benchmarks such as ObjectNet and ImageNet-A."
+      }
+    ]
+  },
+  {
+    "model_id": "yuvalkirstain/PickScore_v1",
+    "card": "models/yuvalkirstain/PickScore_v1/README.md",
+    "sha256": "f8c96727315b6912b69f515d8e694f8da238a7b83549425e52bfc4c1ba16f257",
+    "arxiv_ids": [
+      "2305.01569"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/yuvalkirstain/pickapic_v1"
+    ],
+    "excerpts": [
+      {
+        "line": 4,
+        "text": "It can be used as a general scoring function, and for tasks such as human preference prediction, model evaluation, image ranking, and more."
+      },
+      {
+        "line": 5,
+        "text": "See our paper [Pick-a-Pic: An Open Dataset of User Preferences for Text-to-Image Generation](https://arxiv.org/abs/2305.01569) for more details."
+      },
+      {
+        "line": 12,
+        "text": "This model was finetuned from CLIP-H using the [Pick-a-Pic dataset](https://huggingface.co/datasets/yuvalkirstain/pickapic_v1)."
+      },
+      {
+        "line": 19,
+        "text": "- **Paper:** [Pick-a-Pic: An Open Dataset of User Preferences for Text-to-Image Generation](https://arxiv.org/abs/2305.01569)."
+      },
+      {
+        "line": 82,
+        "text": "This model was trained on the [Pick-a-Pic dataset](https://huggingface.co/datasets/yuvalkirstain/pickapic_v1)."
+      },
+      {
+        "line": 96,
+        "text": "title={Pick-a-Pic: An Open Dataset of User Preferences for Text-to-Image Generation},"
+      }
+    ]
+  },
+  {
+    "model_id": "microsoft/colipri",
+    "card": "models/microsoft/colipri/README.md",
+    "sha256": "7855443bdda71b52b89a62880c15f6a4261c80b907e4f441488dfb4352125c4c",
+    "arxiv_ids": [
+      "2510.15042"
+    ],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 124,
+        "text": "Underlying biases of the training datasets may not be well characterized."
+      },
+      {
+        "line": 145,
+        "text": "| Evaluation | [`Standard_NC24ads_A100_v4`](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/nca100v4-series?tabs=sizeaccelerators) | 1 | NVIDIA A100 (80 GB) | 1 |"
+      },
+      {
+        "line": 149,
+        "text": "The main software libraries used in this work were [nnSSL](https://github.com/MIC-DKFZ/nnssl) for training, [TorchIO](https://torchio.org/) for preprocessing and augmentation, [`nifti-zarr-py`](https://github.com/neuroscales/nifti-zarr-py) for data loading, and [nnU-Net](https://github.com/MIC-DKFZ/nnUNet) for segmentation evaluation."
+      }
+    ]
+  },
+  {
+    "model_id": "facebook/metaclip-h14-fullcc2.5b",
+    "card": "models/facebook/metaclip-h14-fullcc2.5b/README.md",
+    "sha256": "e39b35403daba835909d61bf842dfbad4dac1b120d2a3a2092b9571f7cc65abc",
+    "arxiv_ids": [
+      "2103.00020",
+      "2309.16671"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/model_doc/clip_overview.jpg",
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+    ],
+    "excerpts": [
+      {
+        "line": 7,
+        "text": "- src: https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+      },
+      {
+        "line": 22,
+        "text": "<img src=\"https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/model_doc/clip_overview.jpg\""
+      }
+    ]
+  },
+  {
+    "model_id": "google/siglip2-base-patch16-512",
+    "card": "models/google/siglip2-base-patch16-512/README.md",
+    "sha256": "c4baa8dc31bf7b64476f373f2c646c04b0122495de39e1d3a6144c936d5a3ebd",
+    "arxiv_ids": [
+      "2209.06794",
+      "2502.14786"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/bee.jpg",
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/sg2-blog/eval_table.png",
+      "https://huggingface.co/datasets/merve/coco/resolve/main/val2017/000000000285.jpg"
+    ],
+    "excerpts": [
+      {
+        "line": 7,
+        "text": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/bee.jpg"
+      },
+      {
+        "line": 35,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      },
+      {
+        "line": 56,
+        "text": "image = load_image(\"https://huggingface.co/datasets/merve/coco/resolve/main/val2017/000000000285.jpg\")"
+      },
+      {
+        "line": 78,
+        "text": "SigLIP 2 is pre-trained on the WebLI dataset [(Chen et al., 2023)](https://arxiv.org/abs/2209.06794)."
+      },
+      {
+        "line": 84,
+        "text": "## Evaluation results"
+      },
+      {
+        "line": 86,
+        "text": "Evaluation of SigLIP 2 is shown below (taken from the paper)."
+      },
+      {
+        "line": 88,
+        "text": "![Evaluation Table](https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/sg2-blog/eval_table.png)"
+      }
+    ]
+  },
+  {
+    "model_id": "facebook/metaclip-b32-400m",
+    "card": "models/facebook/metaclip-b32-400m/README.md",
+    "sha256": "5befee1f44551fece923a159fdde4da4a6fc4dc56a8a08dcce0d2d54afa09c7b",
+    "arxiv_ids": [
+      "2103.00020",
+      "2309.16671"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/model_doc/clip_overview.jpg",
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+    ],
+    "excerpts": [
+      {
+        "line": 7,
+        "text": "- src: https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+      },
+      {
+        "line": 22,
+        "text": "<img src=\"https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/model_doc/clip_overview.jpg\""
+      }
+    ]
+  },
+  {
+    "model_id": "google/siglip2-so400m-patch16-512",
+    "card": "models/google/siglip2-so400m-patch16-512/README.md",
+    "sha256": "2716634095d82ff1e2759ccddf89c639e8b615345a5c12a8ade39aa1c5b2b407",
+    "arxiv_ids": [
+      "2209.06794",
+      "2502.14786"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/bee.jpg",
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/sg2-blog/eval_table.png",
+      "https://huggingface.co/datasets/merve/coco/resolve/main/val2017/000000000285.jpg"
+    ],
+    "excerpts": [
+      {
+        "line": 7,
+        "text": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/bee.jpg"
+      },
+      {
+        "line": 35,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      },
+      {
+        "line": 56,
+        "text": "image = load_image(\"https://huggingface.co/datasets/merve/coco/resolve/main/val2017/000000000285.jpg\")"
+      },
+      {
+        "line": 78,
+        "text": "SigLIP 2 is pre-trained on the WebLI dataset [(Chen et al., 2023)](https://arxiv.org/abs/2209.06794)."
+      },
+      {
+        "line": 84,
+        "text": "## Evaluation results"
+      },
+      {
+        "line": 86,
+        "text": "Evaluation of SigLIP 2 is shown below (taken from the paper)."
+      },
+      {
+        "line": 88,
+        "text": "![Evaluation Table](https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/sg2-blog/eval_table.png)"
+      }
+    ]
+  },
+  {
+    "model_id": "q-future/one-align",
+    "card": "models/q-future/one-align/README.md",
+    "sha256": "9f31931e427c624388e7bf67dcc069c9c33ad65d7ce207c807b290d5be1b3674",
+    "arxiv_ids": [
+      "2312.17090"
+    ],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 37,
+        "text": "|Datasets | KonIQ (NR-IQA, seen) | SPAQ (NR-IQA, Seen) | KADID (FR-IQA, Seen) | LIVE-C (NR-IQA, *Unseen*) | LIVE (FR-IQA, *Unseen*) | CSIQ (FR-IQA, *Unseen*) | AGIQA (AIGC, *Unseen*)|"
+      },
+      {
+        "line": 45,
+        "text": "| Dataset | AVA_test |"
+      },
+      {
+        "line": 55,
+        "text": "| Datasets | LSVQ_test | LSVQ_1080p | KoNViD-1k | MaxWell_test |"
+      }
+    ]
+  },
+  {
+    "model_id": "google/siglip2-giant-opt-patch16-384",
+    "card": "models/google/siglip2-giant-opt-patch16-384/README.md",
+    "sha256": "48a8c5cd2873b1043f965b020f89da2d601e8213acb7713a1686d985a3c031e4",
+    "arxiv_ids": [
+      "2209.06794",
+      "2502.14786"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/bee.jpg",
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/sg2-blog/eval_table.png",
+      "https://huggingface.co/datasets/merve/coco/resolve/main/val2017/000000000285.jpg"
+    ],
+    "excerpts": [
+      {
+        "line": 7,
+        "text": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/bee.jpg"
+      },
+      {
+        "line": 35,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      },
+      {
+        "line": 56,
+        "text": "image = load_image(\"https://huggingface.co/datasets/merve/coco/resolve/main/val2017/000000000285.jpg\")"
+      },
+      {
+        "line": 78,
+        "text": "SigLIP 2 is pre-trained on the WebLI dataset [(Chen et al., 2023)](https://arxiv.org/abs/2209.06794)."
+      },
+      {
+        "line": 84,
+        "text": "## Evaluation results"
+      },
+      {
+        "line": 86,
+        "text": "Evaluation of SigLIP 2 is shown below (taken from the paper)."
+      },
+      {
+        "line": 88,
+        "text": "![Evaluation Table](https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/sg2-blog/eval_table.png)"
+      }
+    ]
+  },
+  {
+    "model_id": "laion/CLIP-ViT-B-16-laion2B-s34B-b88K",
+    "card": "models/laion/CLIP-ViT-B-16-laion2B-s34B-b88K/README.md",
+    "sha256": "c216aa8cf58ab3cce6f26114cb801d971f652992ccc60272df7f6d1f8964e94f",
+    "arxiv_ids": [
+      "1910.04867"
+    ],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 13,
+        "text": "4. [Evaluation](#evaluation)"
+      },
+      {
+        "line": 29,
+        "text": "The OpenAI CLIP paper includes a discussion of potential downstream impacts to provide an example for this sort of analysis. Additionally, the LAION-5B blog (https://laion.ai/blog/laion-5b/) and upcoming paper include additional discussion as it relates specifically to the training dataset."
+      },
+      {
+        "line": 49,
+        "text": "Further the above notice, the LAION-5B dataset used in training of these models has additional considerations, see below."
+      },
+      {
+        "line": 57,
+        "text": "**IMPORTANT NOTE:** The motivation behind dataset creation is to democratize research and experimentation around large-scale multi-modal model training and handling of uncurated, large-scale datasets crawled from publically available internet. Our recommendation is therefore to use the dataset for research purposes. Be aware that this large-scale dataset is uncurated. Keep in mind that the uncurated nature of the dataset means that collected links may lead to strongly discomforting and disturbin"
+      },
+      {
+        "line": 63,
+        "text": "# Evaluation"
+      },
+      {
+        "line": 65,
+        "text": "Evaluation done with code in the [LAION CLIP Benchmark suite](https://github.com/LAION-AI/CLIP_benchmark)."
+      },
+      {
+        "line": 67,
+        "text": "## Testing Data, Factors & Metrics"
+      },
+      {
+        "line": 69,
+        "text": "### Testing Data"
+      },
+      {
+        "line": 71,
+        "text": "The testing is performed with VTAB+ (A combination of VTAB (https://arxiv.org/abs/1910.04867) w/ additional robustness datasets) for classification and COCO and Flickr for retrieval."
+      },
+      {
+        "line": 76,
+        "text": "The model achieves a 70.2 zero-shot top-1 accuracy on ImageNet-1k."
+      },
+      {
+        "line": 78,
+        "text": "An initial round of benchmarks have been performed on a wider range of datasets, currently viewable at https://github.com/LAION-AI/CLIP_benchmark/blob/main/benchmark/results.ipynb"
+      },
+      {
+        "line": 91,
+        "text": "title={{LAION}-5B: An open large-scale dataset for training next generation image-text models},"
+      },
+      {
+        "line": 108,
+        "text": "booktitle={Thirty-sixth Conference on Neural Information Processing Systems Datasets and Benchmarks Track},"
+      }
+    ]
+  },
+  {
+    "model_id": "timm/ViT-B-16-SigLIP",
+    "card": "models/timm/ViT-B-16-SigLIP/README.md",
+    "sha256": "3f107b93d5752803759965e0fe7e34e04d3dd6bd6fae901151181c2fdcff1288",
+    "arxiv_ids": [
+      "2303.15343"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/beignets-task-guide.png"
+    ],
+    "excerpts": [
+      {
+        "line": 8,
+        "text": "datasets:"
+      },
+      {
+        "line": 20,
+        "text": "- **Dataset:** WebLI"
+      },
+      {
+        "line": 37,
+        "text": "'https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/beignets-task-guide.png'"
+      },
+      {
+        "line": 63,
+        "text": "'https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/beignets-task-guide.png'"
+      }
+    ]
+  },
+  {
+    "model_id": "OFA-Sys/chinese-clip-vit-large-patch14",
+    "card": "models/OFA-Sys/chinese-clip-vit-large-patch14/README.md",
+    "sha256": "f2bd87809769d7a1edcc549a0945b8a51d21718484a83652e41b4b1c776f82b7",
+    "arxiv_ids": [
+      "2211.01335"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png",
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/football-match.jpg"
+    ],
+    "excerpts": [
+      {
+        "line": 8,
+        "text": "- src: https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+      },
+      {
+        "line": 11,
+        "text": "- src: https://huggingface.co/datasets/mishig/sample_images/resolve/main/football-match.jpg"
+      },
+      {
+        "line": 21,
+        "text": "This is the large-version of the Chinese CLIP, with ViT-L/14 as the image encoder and RoBERTa-wwm-base as the text encoder. Chinese CLIP is a simple implementation of CLIP on a large-scale dataset of around 200 million Chinese image-text pairs. For more details, please refer to our technical report https://arxiv.org/abs/2211.01335 and our official github repo https://github.com/OFA-Sys/Chinese-CLIP (Welcome to star! 🔥🔥)"
+      }
+    ]
+  },
+  {
+    "model_id": "google/siglip2-base-patch16-naflex",
+    "card": "models/google/siglip2-base-patch16-naflex/README.md",
+    "sha256": "d4353009ea90b7de43575c4ba7e547e195e3239a62f7746afb16ae4ca7fa390a",
+    "arxiv_ids": [
+      "2209.06794",
+      "2502.14786"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/bee.jpg",
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/sg2-blog/eval_table.png",
+      "https://huggingface.co/datasets/merve/coco/resolve/main/val2017/000000000285.jpg"
+    ],
+    "excerpts": [
+      {
+        "line": 7,
+        "text": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/bee.jpg"
+      },
+      {
+        "line": 35,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      },
+      {
+        "line": 56,
+        "text": "image = load_image(\"https://huggingface.co/datasets/merve/coco/resolve/main/val2017/000000000285.jpg\")"
+      },
+      {
+        "line": 78,
+        "text": "SigLIP 2 is pre-trained on the WebLI dataset [(Chen et al., 2023)](https://arxiv.org/abs/2209.06794)."
+      },
+      {
+        "line": 84,
+        "text": "## Evaluation results"
+      },
+      {
+        "line": 86,
+        "text": "Evaluation of SigLIP 2 is shown below (taken from the paper)."
+      },
+      {
+        "line": 88,
+        "text": "![Evaluation Table](https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/sg2-blog/eval_table.png)"
+      }
+    ]
+  },
+  {
+    "model_id": "Marqo/marqo-fashionCLIP",
+    "card": "models/Marqo/marqo-fashionCLIP/README.md",
+    "sha256": "e641f4b3fa6e470f3d9dc2853064ec3722afb6e3fe16a16950e8933db8cf565c",
+    "arxiv_ids": [],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/Marqo/KAGL",
+      "https://huggingface.co/datasets/Marqo/atlas",
+      "https://huggingface.co/datasets/Marqo/deepfashion-inshop",
+      "https://huggingface.co/datasets/Marqo/deepfashion-multimodal",
+      "https://huggingface.co/datasets/Marqo/fashion200k",
+      "https://huggingface.co/datasets/Marqo/polyvore"
+    ],
+    "excerpts": [
+      {
+        "line": 14,
+        "text": "metrics:"
+      },
+      {
+        "line": 16,
+        "text": "- recall"
+      },
+      {
+        "line": 134,
+        "text": "## Benchmark Results"
+      },
+      {
+        "line": 135,
+        "text": "Average evaluation results on 6 public multimodal fashion datasets ([Atlas](https://huggingface.co/datasets/Marqo/atlas), [DeepFashion (In-shop)](https://huggingface.co/datasets/Marqo/deepfashion-inshop), [DeepFashion (Multimodal)](https://huggingface.co/datasets/Marqo/deepfashion-multimodal), [Fashion200k](https://huggingface.co/datasets/Marqo/fashion200k), [KAGL](https://huggingface.co/datasets/Marqo/KAGL), and [Polyvore](https://huggingface.co/datasets/Marqo/polyvore)) are reported below:"
+      },
+      {
+        "line": 137,
+        "text": "**Text-To-Image (Averaged across 6 datasets)**"
+      },
+      {
+        "line": 138,
+        "text": "| Model                      | AvgRecall   | Recall@1   | Recall@10   | MRR       |"
+      },
+      {
+        "line": 145,
+        "text": "**Category-To-Product (Averaged across 5 datasets)**"
+      },
+      {
+        "line": 153,
+        "text": "**Sub-Category-To-Product (Averaged across 4 datasets)**"
+      }
+    ]
+  },
+  {
+    "model_id": "imageomics/bioclip-2",
+    "card": "models/imageomics/bioclip-2/README.md",
+    "sha256": "807e4daa2b3486bc542a7c796c84a117be02818e671c934a66cd1898c3c098c1",
+    "arxiv_ids": [
+      "2505.23883"
+    ],
+    "dataset_urls": [
+      "http://huggingface.co/datasets/imageomics/TreeOfLife-200M/tree/a8f38b4388579862c56ae57d6f094c2ac0e92e12",
+      "https://huggingface.co/datasets/imageomics/IDLE-OO-Camera-Traps",
+      "https://huggingface.co/datasets/imageomics/TreeOfLife-200M",
+      "https://huggingface.co/datasets/imageomics/TreeOfLife-200M#considerations-for-using-the-data",
+      "https://huggingface.co/datasets/imageomics/rare-species"
+    ],
+    "excerpts": [
+      {
+        "line": 33,
+        "text": "datasets:"
+      },
+      {
+        "line": 59,
+        "text": "BioCLIP 2 is a foundation model for biology organismal images. It is trained on [TreeOfLife-200M](https://huggingface.co/datasets/imageomics/TreeOfLife-200M) on the basis of a [CLIP](https://huggingface.co/laion/CLIP-ViT-L-14-laion2B-s32B-b82K) model (ViT-14/L) pre-trained on LAION-2B."
+      },
+      {
+        "line": 68,
+        "text": "The model is trained on [TreeOfLife-200M](https://huggingface.co/datasets/imageomics/TreeOfLife-200M) (the largest and most diverse available dataset of biology images)."
+      },
+      {
+        "line": 93,
+        "text": "BioCLIP 2 is trained on an imbalanced dataset. Specifically, the TreeOfLife-200M dataset exhibits a long-tailed distribution across taxa."
+      },
+      {
+        "line": 94,
+        "text": "Therefore, the predictions of BioCLIP 2 might be biased toward well-represented species. For more details, see the [discussion in the TreeOfLife-200M dataset card](https://huggingface.co/datasets/imageomics/TreeOfLife-200M#considerations-for-using-the-data)."
+      },
+      {
+        "line": 121,
+        "text": "The model was trained with [TreeOfLife-200M](https://huggingface.co/datasets/imageomics/TreeOfLife-200M) (Revision [a8f38b4](http://huggingface.co/datasets/imageomics/TreeOfLife-200M/tree/a8f38b4388579862c56ae57d6f094c2ac0e92e12))."
+      },
+      {
+        "line": 122,
+        "text": "The dataset consists of nearly 214M images covering 952K taxa."
+      },
+      {
+        "line": 143,
+        "text": "## Evaluation"
+      },
+      {
+        "line": 147,
+        "text": "### Testing Data"
+      },
+      {
+        "line": 151,
+        "text": "* [Meta-Album](https://meta-album.github.io/): We used the Plankton, Insects, Insects2, PlantNet, Fungi, PlantVillage, and Medicinal Leaf datasets from Meta-Album."
+      },
+      {
+        "line": 152,
+        "text": "* [IDLE-OO Camera Traps](https://huggingface.co/datasets/imageomics/IDLE-OO-Camera-Traps): Species identification in camera trap images is a real-world scenario that BioCLIP 2 can be applied to."
+      },
+      {
+        "line": 153,
+        "text": "We collected a class-balanced test set from five LILA-BC camera trap datasets. For more information on this test set, please visit the [dataset page](https://huggingface.co/datasets/imageomics/IDLE-OO-Camera-Traps)."
+      },
+      {
+        "line": 154,
+        "text": "* [Rare Species](https://huggingface.co/datasets/imageomics/rare-species): This dataset was introduced in the first BioCLIP paper."
+      },
+      {
+        "line": 156,
+        "text": "Top-1 accuracy is reported for both zero-shot and few-shot experiments."
+      },
+      {
+        "line": 160,
+        "text": "Then we tested the classifier with 18,901 images from the test set. Accuracy is reported as the metric, where only predicting all the 9 labels correctly counts as success."
+      },
+      {
+        "line": 161,
+        "text": "* [NeWT](https://github.com/visipedia/newt): We used the 164 binary classification tasks proposed in the dataset. Micro-accuracy is reported across all the samples."
+      },
+      {
+        "line": 163,
+        "text": "* [Herbarium19](https://www.kaggle.com/c/herbarium-2019-fgvc6): This is task to discover new species. We implement it as semi-supervised clustering. Clustering accuracy is calculated for the predictions on both seen and unseen classes."
+      },
+      {
+        "line": 164,
+        "text": "* [PlantDoc](https://github.com/pratikkayal/PlantDoc-Dataset): 2,598 images of 13 plant species and up to 17 classes of diseases are included in this dataset. We conducted the experiment in a multi-fold 1-shot learning fashion. Average accuracy over the test samples is reported."
+      },
+      {
+        "line": 166,
+        "text": "More details regarding the evaluation implementation can be referred to in the [paper](https://proceedings.neurips.cc/paper_files/paper/2025/file/94da80cbfe870c1db958c88a8a27018c-Paper-Conference.pdf)."
+      },
+      {
+        "line": 350,
+        "text": "BioCLIP 2 surpasses BioCLIP by 18.0% on zero-shot species classification benchmarks."
+      },
+      {
+        "line": 430,
+        "text": "We would like to thank Zhiyuan Tao, Shuheng Wang, Ziheng Zhang, Zhongwei Wang, and Leanna House for their help with the TreeOfLife-200M dataset, Charles (Chuck) Stewart, Sara Beery, and other [Imageomics Team](https://imageomics.osu.edu/about/team) members for their constructive feedback and Sergiu Sanielevici, Tom Maiden, and TJ Olesky for their dedicated assistance with arranging the necessary computational resources."
+      },
+      {
+        "line": 432,
+        "text": "We are grateful to Kakani Katija and Dirk Steinke for helpful conversations regarding use and integration of FathomNet and BIOSCAN-5M, respectively, as well as Stephen Formel and Markus Döring for GBIF. We thank Marie Grosjean for comparative methods for filtering citizen science images and Dylan Verheul for assistance with acquiring images from Observation.org from GBIF. We thank Suren Byna for a helpful conversation on early dataset design decisions. We thank Doug Johnson for his collaboration"
+      }
+    ]
+  },
+  {
+    "model_id": "BAAI/AltCLIP",
+    "card": "models/BAAI/AltCLIP/README.md",
+    "sha256": "34ef1872e27f96d7f133eeff3396b267c6fb4c47362b4d118594e994d7c4ac06",
+    "arxiv_ids": [
+      "2211.06679"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/ChristophSchuhmann/improved_aesthetics_6plus",
+      "https://huggingface.co/datasets/laion/laion2B-en"
+    ],
+    "excerpts": [
+      {
+        "line": 37,
+        "text": "我们提出了一个简单高效的方法去训练更加优秀的双语CLIP模型。命名为AltCLIP。AltCLIP基于 [Stable Diffusiosn](https://github.com/CompVis/stable-diffusion) 训练，训练数据来自 [WuDao数据集](https://data.baai.ac.cn/details/WuDaoCorporaText) 和 [LIAON](https://huggingface.co/datasets/ChristophSchuhmann/improved_aesthetics_6plus)"
+      },
+      {
+        "line": 44,
+        "text": "We propose a simple and efficient method to train a better bilingual CLIP model. Named AltCLIP. AltCLIP is trained based on [Stable Diffusiosn](https://github.com/CompVis/stable-diffusion) with training data from [WuDao dataset](https://data.baai.ac.cn/details/WuDaoCorporaText) and [Liaon](https://huggingface.co/datasets/laion/laion2B-en)."
+      },
+      {
+        "line": 266,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      }
+    ]
+  },
+  {
+    "model_id": "zer0int/CLIP-SAE-ViT-L-14",
+    "card": "models/zer0int/CLIP-SAE-ViT-L-14/README.md",
+    "sha256": "2a8ddedc91dc234e752672ae9fb8982d5e53ceeb0c977e88845a9522250b3701",
+    "arxiv_ids": [],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 3,
+        "text": "datasets:"
+      },
+      {
+        "line": 26,
+        "text": "- Accuracy ImageNet/ObjectNet [my GmP](https://huggingface.co/zer0int/CLIP-GmP-ViT-L-14): 91% > SAE (this): 89% > OpenAI pre-trained: 84.5%"
+      },
+      {
+        "line": 28,
+        "text": "- And this SAE CLIP has best results for linear probe @ [LAION-AI/CLIP_benchmark](https://github.com/LAION-AI/CLIP_benchmark) (see below)"
+      }
+    ]
+  },
+  {
+    "model_id": "kakaobrain/align-base",
+    "card": "models/kakaobrain/align-base/README.md",
+    "sha256": "d32edf109733e6a5a892f5ec0e82a7a7e6d769d061259db3a8ed065fff5aa0e4",
+    "arxiv_ids": [
+      "2102.05918"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/132_vit_align/align-performance.png",
+      "https://huggingface.co/datasets/kakaobrain/coyo-700m",
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+    ],
+    "excerpts": [
+      {
+        "line": 7,
+        "text": "datasets:"
+      },
+      {
+        "line": 10,
+        "text": "- src: https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+      },
+      {
+        "line": 18,
+        "text": "ALIGN features a dual-encoder architecture with [EfficientNet](https://huggingface.co/docs/transformers/main/en/model_doc/efficientnet#efficientnet) as its vision encoder and [BERT](https://huggingface.co/docs/transformers/main/en/model_doc/bert) as its text encoder, and learns to align visual and text representations with contrastive learning. Unlike previous work, ALIGN leverages a massive noisy dataset and shows that the scale of the corpus can be used to achieve SOTA representations with a s"
+      },
+      {
+        "line": 20,
+        "text": "The code for ALIGN was not publicly released, the base model is converted from the original implementation of the Kakao Brain team. This implementation follows the same architecture and hyperparameters as provided in the original Google model but is trained on the open source [COYO](https://github.com/kakaobrain/coyo-dataset) dataset. Google’s [ALIGN](https://ai.googleblog.com/2021/05/align-scaling-up-visual-and-vision.html) model, while trained on a huge dataset of 1.8 billion image-text pairs,"
+      },
+      {
+        "line": 23,
+        "text": "<img src=\"https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/132_vit_align/align-performance.png\" alt=\"ALIGN performance\"/>"
+      },
+      {
+        "line": 27,
+        "text": "## COYO-700M Dataset"
+      },
+      {
+        "line": 28,
+        "text": "[COYO](https://github.com/kakaobrain/coyo-dataset#dataset-preview) is an image-text dataset of 700 million pairs similar to Google's `ALIGN 1.8B` image-text dataset which is a collection of \"noisy\" alt-text and image pairs from webpages, but open-source. `COYO-700M` and `ALIGN 1.8B` are \"noisy\" because minimal filtering was applied. `COYO` is similar to the other open-source image-text dataset, `LAION` but with the following differences. While `LAION` 2B is a much larger dataset of 2 billion Eng"
+      },
+      {
+        "line": 42,
+        "text": "COYO is available on the hub as a [dataset](https://huggingface.co/datasets/kakaobrain/coyo-700m)."
+      },
+      {
+        "line": 57,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      },
+      {
+        "line": 83,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      },
+      {
+        "line": 110,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      }
+    ]
+  },
+  {
+    "model_id": "google/siglip-so400m-patch16-256-i18n",
+    "card": "models/google/siglip-so400m-patch16-256-i18n/README.md",
+    "sha256": "78ea31ae7e60c4c7e574137a1bd8920d7283860e552ef2de498992ee09ec4d23",
+    "arxiv_ids": [
+      "2209.06794",
+      "2303.15343",
+      "2305.13035"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/model_doc/siglip_table.jpeg",
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+    ],
+    "excerpts": [
+      {
+        "line": 7,
+        "text": "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+      },
+      {
+        "line": 46,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      },
+      {
+        "line": 71,
+        "text": "url = 'http://images.cocodataset.org/val2017/000000039769.jpg'"
+      },
+      {
+        "line": 85,
+        "text": "SigLIP is pre-trained on the WebLI dataset [(Chen et al., 2023)](https://arxiv.org/abs/2209.06794)."
+      },
+      {
+        "line": 97,
+        "text": "## Evaluation results"
+      },
+      {
+        "line": 99,
+        "text": "Evaluation of SigLIP compared to CLIP is shown below (taken from the paper)."
+      },
+      {
+        "line": 101,
+        "text": "<img src=\"https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/model_doc/siglip_table.jpeg\""
+      }
+    ]
+  },
+  {
+    "model_id": "OFA-Sys/chinese-clip-vit-huge-patch14",
+    "card": "models/OFA-Sys/chinese-clip-vit-huge-patch14/README.md",
+    "sha256": "2af0d0b6e669506b801f2910d53f39d1a29189d864a0b44cb7f86c719c145125",
+    "arxiv_ids": [
+      "2211.01335"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png",
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/football-match.jpg"
+    ],
+    "excerpts": [
+      {
+        "line": 8,
+        "text": "- src: https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+      },
+      {
+        "line": 11,
+        "text": "- src: https://huggingface.co/datasets/mishig/sample_images/resolve/main/football-match.jpg"
+      },
+      {
+        "line": 21,
+        "text": "This is the huge-version of the Chinese CLIP, with ViT-H/14 as the image encoder and RoBERTa-wwm-large as the text encoder. Chinese CLIP is a simple implementation of CLIP on a large-scale dataset of around 200 million Chinese image-text pairs. For more details, please refer to our technical report https://arxiv.org/abs/2211.01335 and our official github repo https://github.com/OFA-Sys/Chinese-CLIP (Welcome to star! 🔥🔥)"
+      }
+    ]
+  },
+  {
+    "model_id": "google/siglip-base-patch16-512",
+    "card": "models/google/siglip-base-patch16-512/README.md",
+    "sha256": "b29f1544f8810fa8363ae0ee230b28c37e34f587f04c7dad99059e2cdd8c2848",
+    "arxiv_ids": [
+      "2209.06794",
+      "2303.15343"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/model_doc/siglip_table.jpeg",
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+    ],
+    "excerpts": [
+      {
+        "line": 6,
+        "text": "- src: https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+      },
+      {
+        "line": 41,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      },
+      {
+        "line": 66,
+        "text": "url = 'http://images.cocodataset.org/val2017/000000039769.jpg'"
+      },
+      {
+        "line": 80,
+        "text": "SigLIP is pre-trained on the English image-text pairs of the WebLI dataset [(Chen et al., 2023)](https://arxiv.org/abs/2209.06794)."
+      },
+      {
+        "line": 92,
+        "text": "## Evaluation results"
+      },
+      {
+        "line": 94,
+        "text": "Evaluation of SigLIP compared to CLIP is shown below (taken from the paper)."
+      },
+      {
+        "line": 96,
+        "text": "<img src=\"https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/model_doc/siglip_table.jpeg\""
+      }
+    ]
+  },
+  {
+    "model_id": "timm/ViT-L-16-SigLIP-384",
+    "card": "models/timm/ViT-L-16-SigLIP-384/README.md",
+    "sha256": "dae60ae088a86859eac7c854c5d6919976241191c65a67ab1ea5a76c1b479a82",
+    "arxiv_ids": [
+      "2303.15343"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/beignets-task-guide.png"
+    ],
+    "excerpts": [
+      {
+        "line": 8,
+        "text": "datasets:"
+      },
+      {
+        "line": 20,
+        "text": "- **Dataset:** WebLI"
+      },
+      {
+        "line": 37,
+        "text": "'https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/beignets-task-guide.png'"
+      },
+      {
+        "line": 63,
+        "text": "'https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/beignets-task-guide.png'"
+      }
+    ]
+  },
+  {
+    "model_id": "wisdomik/QuiltNet-B-32",
+    "card": "models/wisdomik/QuiltNet-B-32/README.md",
+    "sha256": "3d12c416771c85e577ebfb539c1dc3d134de02936301b74fb2976504fede149e",
+    "arxiv_ids": [],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 31,
+        "text": "[QuiltNet-B-32](https://github.com/wisdomikezogwo/quilt1m/) is a CLIP ViT-B/32 vision-language foundation model trained on the [Quilt-1M](https://quilt1m.github.io/) dataset curated from representative histopathology videos."
+      },
+      {
+        "line": 33,
+        "text": "QuiltNet establishes new state of the art in a wide range of standard datasets, and substantially outperforms prior VLP approaches:"
+      },
+      {
+        "line": 81,
+        "text": "Further the above notice, the Quilt-1M dataset used in training of these models has additional considerations, see below."
+      },
+      {
+        "line": 85,
+        "text": "This model was trained with [QUILT-1M](https://quilt1m.github.io/) is an image-text dataset for histopathology."
+      },
+      {
+        "line": 86,
+        "text": "Curated from educational videos on Youtube QUILT-1M contributes the largest dataset for vision language modeling in histopathology."
+      },
+      {
+        "line": 88,
+        "text": "**IMPORTANT NOTE:** The motivation behind dataset creation is to democratize research and experimentation around large-scale multi-modal model training and handling of uncurated, large-scale histopathology datasets crawled from publically available internet. Our recommendation is therefore to use the dataset for research purposes."
+      },
+      {
+        "line": 90,
+        "text": "# Evaluation"
+      },
+      {
+        "line": 92,
+        "text": "Evaluation done with code in the [CLIP Benchmark suite](https://github.com/LAION-AI/CLIP_benchmark) and results can be found in the paper on a list of varying histology tasks and datasets."
+      },
+      {
+        "line": 96,
+        "text": "It is important to note that the results obtained from this function are not intended to constitute medical advice or replace consultation with a qualified medical professional. The use of this function is solely at your own risk and should be consistent with applicable laws, regulations, and ethical considerations. We do not warrant or guarantee the accuracy, completeness, suitability, or usefulness of this function for any particular purpose, and we hereby disclaim any liability arising from a"
+      }
+    ]
+  },
+  {
+    "model_id": "laion/CLIP-ViT-g-14-laion2B-s34B-b88K",
+    "card": "models/laion/CLIP-ViT-g-14-laion2B-s34B-b88K/README.md",
+    "sha256": "5b5eb87ea722cff2b113ae50bf69e4cfdd5a554e52b0a8789baef00638b0e34a",
+    "arxiv_ids": [
+      "1910.04867"
+    ],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 17,
+        "text": "4. [Evaluation](#evaluation)"
+      },
+      {
+        "line": 36,
+        "text": "The OpenAI CLIP paper includes a discussion of potential downstream impacts to provide an example for this sort of analysis. Additionally, the LAION-5B blog (https://laion.ai/blog/laion-5b/) and [LAION-5B NeurIPS paper](https://openreview.net/forum?id=M3Y74vmsMcY) include additional discussion as it relates specifically to the training dataset."
+      },
+      {
+        "line": 56,
+        "text": "Further the above notice, the LAION-5B dataset used in training of these models has additional considerations, see below."
+      },
+      {
+        "line": 64,
+        "text": "**IMPORTANT NOTE:** The motivation behind dataset creation is to democratize research and experimentation around large-scale multi-modal model training and handling of uncurated, large-scale datasets crawled from publically available internet. Our recommendation is therefore to use the dataset for research purposes. Be aware that this large-scale dataset is uncurated. Keep in mind that the uncurated nature of the dataset means that collected links may lead to strongly discomforting and disturbin"
+      },
+      {
+        "line": 68,
+        "text": "OpenCLIP ViT-g/14 model was trained on 34.5B samples (135M * 256 checkpoints) from laion2b-en (part of LAION-5B) dataset. Warmup = 13.5k steps, learning rate = 1e-3, cosine annealing schedule, weight decay = 0.2. Global batch size = 88800, number of GPUs = 1480, local batch size = 60"
+      },
+      {
+        "line": 70,
+        "text": "# Evaluation"
+      },
+      {
+        "line": 72,
+        "text": "Evaluation done with code in the [LAION CLIP Benchmark suite](https://github.com/LAION-AI/CLIP_benchmark)."
+      },
+      {
+        "line": 74,
+        "text": "## Testing Data, Factors & Metrics"
+      },
+      {
+        "line": 76,
+        "text": "### Testing Data"
+      },
+      {
+        "line": 78,
+        "text": "The testing is performed with VTAB+ (A combination of VTAB (https://arxiv.org/abs/1910.04867) w/ additional robustness datasets) for classification and COCO and Flickr for retrieval."
+      },
+      {
+        "line": 84,
+        "text": "The model achieves a 78.4 zero-shot top-1 accuracy on ImageNet-1k."
+      },
+      {
+        "line": 86,
+        "text": "An initial round of benchmarks have been performed on a wider range of datasets, currently viewable at https://github.com/LAION-AI/CLIP_benchmark/blob/main/benchmark/results.ipynb"
+      },
+      {
+        "line": 88,
+        "text": "**TODO** - create table for just this model's metrics."
+      },
+      {
+        "line": 105,
+        "text": "title={{LAION}-5{B}: An open large-scale dataset for training next generation image-text models},"
+      },
+      {
+        "line": 107,
+        "text": "booktitle={Thirty-sixth Conference on Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track},"
+      }
+    ]
+  },
+  {
+    "model_id": "woweenie/open-clip-vit-h-nsfw-finetune",
+    "card": "models/woweenie/open-clip-vit-h-nsfw-finetune/README.md",
+    "sha256": "57b298ed487293cac47b785250e087d07dc71037dea3693b232eb84188a44767",
+    "arxiv_ids": [],
+    "dataset_urls": [],
+    "excerpts": []
+  },
+  {
+    "model_id": "qihoo360/fg-clip2-base",
+    "card": "models/qihoo360/fg-clip2-base/README.md",
+    "sha256": "6a45e6023625052c2d68f116c598fb48e2a9e8eb2f711b32f88d39435ef6d02f",
+    "arxiv_ids": [
+      "2505.05071",
+      "2510.10921"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/qihoo360/FineHARD"
+    ],
+    "excerpts": [
+      {
+        "line": 18,
+        "text": "Across 29 datasets and 8 diverse tasks, it consistently surpasses recent strong baselines such as SigLIP 2 and MetaCLIP 2, achieving the best reported performance to date in both languages."
+      },
+      {
+        "line": 26,
+        "text": "[![HF-data](https://img.shields.io/badge/Benchmark-Collection🤗-yellow.svg)](https://huggingface.co/collections/qihoo360/fg-clip-2-68ecbf9c548623bb78bc7913)"
+      },
+      {
+        "line": 36,
+        "text": "[![HF-data](https://img.shields.io/badge/Data-FineHARD🤗-yellow.svg)](https://huggingface.co/datasets/qihoo360/FineHARD)"
+      },
+      {
+        "line": 238,
+        "text": "This project utilizes certain datasets and checkpoints that are subject to their respective original licenses. Users must comply with all terms and conditions of these original licenses."
+      }
+    ]
+  },
+  {
+    "model_id": "flax-community/clip-rsicd-v2",
+    "card": "models/flax-community/clip-rsicd-v2/README.md",
+    "sha256": "7cce0d198b78c81a52c3179321693603252739666a6652c08b1af0661b51ee8a",
+    "arxiv_ids": [],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 22,
+        "text": "We release several checkpoints for `clip-rsicd` model. Refer to [our github repo](https://github.com/arampacha/CLIP-rsicd#evaluation-results) for performance metrics on zero-shot classification for each of those."
+      },
+      {
+        "line": 87,
+        "text": "The model was trained on publicly available remote sensing image captions datasets. Namely [RSICD](https://github.com/201528014227051/RSICD_optimal), [UCM](https://mega.nz/folder/wCpSzSoS#RXzIlrv--TDt3ENZdKN8JA) and [Sydney](https://mega.nz/folder/pG4yTYYA#4c4buNFLibryZnlujsrwEQ). More information on the datasets used can be found on [our project page](https://github.com/arampacha/CLIP-rsicd#dataset)."
+      }
+    ]
+  },
+  {
+    "model_id": "OFA-Sys/chinese-clip-vit-large-patch14-336px",
+    "card": "models/OFA-Sys/chinese-clip-vit-large-patch14-336px/README.md",
+    "sha256": "fecd86c1c35d05463cf5097f52738cb3686838a28a4a17e101b7c20c0f5063d9",
+    "arxiv_ids": [
+      "2211.01335"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png",
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/football-match.jpg"
+    ],
+    "excerpts": [
+      {
+        "line": 8,
+        "text": "- src: https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+      },
+      {
+        "line": 11,
+        "text": "- src: https://huggingface.co/datasets/mishig/sample_images/resolve/main/football-match.jpg"
+      },
+      {
+        "line": 21,
+        "text": "This is the large-version of the Chinese CLIP, with ViT-L/14@336px as the image encoder and RoBERTa-wwm-base as the text encoder. Chinese CLIP is a simple implementation of CLIP on a large-scale dataset of around 200 million Chinese image-text pairs. For more details, please refer to our technical report https://arxiv.org/abs/2211.01335 and our official github repo https://github.com/OFA-Sys/Chinese-CLIP (Welcome to star! 🔥🔥)"
+      }
+    ]
+  },
+  {
+    "model_id": "zer0int/LongCLIP-SAE-ViT-L-14",
+    "card": "models/zer0int/LongCLIP-SAE-ViT-L-14/README.md",
+    "sha256": "77390cb332ff3ddb75b3b7703cd9f83d7819141f243f401176634782c8755015",
+    "arxiv_ids": [
+      "2403.15378"
+    ],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 2,
+        "text": "datasets:"
+      }
+    ]
+  },
+  {
+    "model_id": "laion/CLIP-convnext_xxlarge-laion2B-s34B-b82K-augreg-soup",
+    "card": "models/laion/CLIP-convnext_xxlarge-laion2B-s34B-b82K-augreg-soup/README.md",
+    "sha256": "01a201848062c3224e786c8426cb49d76877afd779184e55c7cf22989688f320",
+    "arxiv_ids": [
+      "1910.04867",
+      "2210.08402"
+    ],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 17,
+        "text": "4. [Evaluation](#evaluation)"
+      },
+      {
+        "line": 27,
+        "text": "| Model | Dataset | Resolution | AugReg | Top-1 ImageNet Zero-Shot (%) |"
+      },
+      {
+        "line": 41,
+        "text": "* A non-ViT image tower CLIP model (with no previous image tower pretrain) achieving > 79% ImageNet top-1 zero-shot"
+      },
+      {
+        "line": 70,
+        "text": "The OpenAI CLIP paper includes a discussion of potential downstream impacts to provide an example for this sort of analysis. Additionally, the LAION-5B blog (https://laion.ai/blog/laion-5b/) and upcoming paper include additional discussion as it relates specifically to the training dataset."
+      },
+      {
+        "line": 90,
+        "text": "Further the above notice, the LAION-5B dataset used in training of these models has additional considerations, see below."
+      },
+      {
+        "line": 98,
+        "text": "**IMPORTANT NOTE:** The motivation behind dataset creation is to democratize research and experimentation around large-scale multi-modal model training and handling of uncurated, large-scale datasets crawled from publically available internet. Our recommendation is therefore to use the dataset for research purposes. Be aware that this large-scale dataset is uncurated. Keep in mind that the uncurated nature of the dataset means that collected links may lead to strongly discomforting and disturbin"
+      },
+      {
+        "line": 104,
+        "text": "Many difficulties w/ both model numerical stability and cluster stability and performance were encountered while training this model. Initial attempts to train with float16 AMP and default adam beta2 resulted in loss spikes and eventually NaN blow ups. `beta2` was reduced to 0.97 which helped, but the loss / zs curves were not tracking as expected. After switching to PyTorch nightlies, it was possible to use bfloat16 + AMP for training (as with rececnt H/14, g/14, and G/14 models), beta2 was ret"
+      },
+      {
+        "line": 129,
+        "text": "--dataset-type webdataset \\"
+      },
+      {
+        "line": 133,
+        "text": "--dataset-resampled \\"
+      },
+      {
+        "line": 165,
+        "text": "--dataset-type webdataset \\"
+      },
+      {
+        "line": 169,
+        "text": "--dataset-resampled \\"
+      },
+      {
+        "line": 185,
+        "text": "# Evaluation"
+      },
+      {
+        "line": 187,
+        "text": "Evaluation done with code in the [LAION CLIP Benchmark suite](https://github.com/LAION-AI/CLIP_benchmark)."
+      },
+      {
+        "line": 189,
+        "text": "## Testing Data, Factors & Metrics"
+      },
+      {
+        "line": 191,
+        "text": "### Testing Data"
+      },
+      {
+        "line": 193,
+        "text": "The testing is performed with VTAB+ (A combination of VTAB (https://arxiv.org/abs/1910.04867) w/ additional robustness datasets) for classification and COCO and Flickr for retrieval."
+      },
+      {
+        "line": 197,
+        "text": "These models achieve between 79.1 and 79.4 top-1 zero-shot accuracy on ImageNet-1k."
+      },
+      {
+        "line": 205,
+        "text": "An initial round of benchmarks have been performed on a wider range of datasets, to be viewable at https://github.com/LAION-AI/CLIP_benchmark/blob/main/benchmark/results.ipynb"
+      },
+      {
+        "line": 218,
+        "text": "title={{LAION}-5B: An open large-scale dataset for training next generation image-text models},"
+      },
+      {
+        "line": 235,
+        "text": "booktitle={Thirty-sixth Conference on Neural Information Processing Systems Datasets and Benchmarks Track},"
+      },
+      {
+        "line": 301,
+        "text": "title = \t {Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time},"
+      }
+    ]
+  },
+  {
+    "model_id": "flaviagiammarino/pubmed-clip-vit-base-patch32",
+    "card": "models/flaviagiammarino/pubmed-clip-vit-base-patch32/README.md",
+    "sha256": "a8dc9bec8ed2910981f8a0c1933b669b9d34c1c12c83cc834475968c0709f213",
+    "arxiv_ids": [
+      "2112.13906"
+    ],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 18,
+        "text": "PubMedCLIP was trained on the [Radiology Objects in COntext (ROCO)](https://github.com/razorx89/roco-dataset) dataset, a large-scale multimodal medical imaging dataset."
+      },
+      {
+        "line": 19,
+        "text": "The ROCO dataset includes diverse imaging modalities (such as X-Ray, MRI, ultrasound, fluoroscopy, etc.) from various human body regions (such as head, spine, chest, abdomen, etc.)"
+      }
+    ]
+  },
+  {
+    "model_id": "laion/CLIP-convnext_large_d_320.laion2B-s29B-b131K-ft-soup",
+    "card": "models/laion/CLIP-convnext_large_d_320.laion2B-s29B-b131K-ft-soup/README.md",
+    "sha256": "78e84ce7b035eba08ca8c742a44834f84b52e3308eff64ad412ac23194bf68a1",
+    "arxiv_ids": [
+      "1910.04867",
+      "2201.03545",
+      "2210.08402"
+    ],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 16,
+        "text": "4. [Evaluation](#evaluation)"
+      },
+      {
+        "line": 35,
+        "text": "| Model | Dataset | Resolution | AugReg | Top-1 ImageNet Zero-Shot (%) |"
+      },
+      {
+        "line": 51,
+        "text": "The OpenAI CLIP paper includes a discussion of potential downstream impacts to provide an example for this sort of analysis. Additionally, the LAION-5B blog (https://laion.ai/blog/laion-5b/) and upcoming paper include additional discussion as it relates specifically to the training dataset."
+      },
+      {
+        "line": 71,
+        "text": "Further the above notice, the LAION-5B dataset used in training of these models has additional considerations, see below."
+      },
+      {
+        "line": 79,
+        "text": "**IMPORTANT NOTE:** The motivation behind dataset creation is to democratize research and experimentation around large-scale multi-modal model training and handling of uncurated, large-scale datasets crawled from publically available internet. Our recommendation is therefore to use the dataset for research purposes. Be aware that this large-scale dataset is uncurated. Keep in mind that the uncurated nature of the dataset means that collected links may lead to strongly discomforting and disturbin"
+      },
+      {
+        "line": 95,
+        "text": "--dataset-type webdataset \\"
+      },
+      {
+        "line": 101,
+        "text": "--dataset-resampled \\"
+      },
+      {
+        "line": 114,
+        "text": "# Evaluation"
+      },
+      {
+        "line": 116,
+        "text": "Evaluation done with code in the [LAION CLIP Benchmark suite](https://github.com/LAION-AI/CLIP_benchmark)."
+      },
+      {
+        "line": 118,
+        "text": "## Testing Data, Factors & Metrics"
+      },
+      {
+        "line": 120,
+        "text": "### Testing Data"
+      },
+      {
+        "line": 122,
+        "text": "The testing is performed with VTAB+ (A combination of VTAB (https://arxiv.org/abs/1910.04867) w/ additional robustness datasets) for classification and COCO and Flickr for retrieval."
+      },
+      {
+        "line": 126,
+        "text": "The models achieve between 75.9 and 76.9 top-1 zero-shot accuracy on ImageNet-1k."
+      },
+      {
+        "line": 131,
+        "text": "An initial round of benchmarks have been performed on a wider range of datasets, to be viewable at https://github.com/LAION-AI/CLIP_benchmark/blob/main/benchmark/results.ipynb"
+      },
+      {
+        "line": 144,
+        "text": "title={{LAION}-5B: An open large-scale dataset for training next generation image-text models},"
+      },
+      {
+        "line": 161,
+        "text": "booktitle={Thirty-sixth Conference on Neural Information Processing Systems Datasets and Benchmarks Track},"
+      },
+      {
+        "line": 196,
+        "text": "title = \t {Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time},"
+      }
+    ]
+  },
+  {
+    "model_id": "google/siglip2-large-patch16-512",
+    "card": "models/google/siglip2-large-patch16-512/README.md",
+    "sha256": "68eac36d1bff0fa7db220f39e16672371e03586623d743f4fbf3fc80c0279663",
+    "arxiv_ids": [
+      "2209.06794",
+      "2502.14786"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/bee.jpg",
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/sg2-blog/eval_table.png",
+      "https://huggingface.co/datasets/merve/coco/resolve/main/val2017/000000000285.jpg"
+    ],
+    "excerpts": [
+      {
+        "line": 7,
+        "text": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/bee.jpg"
+      },
+      {
+        "line": 35,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      },
+      {
+        "line": 56,
+        "text": "image = load_image(\"https://huggingface.co/datasets/merve/coco/resolve/main/val2017/000000000285.jpg\")"
+      },
+      {
+        "line": 78,
+        "text": "SigLIP 2 is pre-trained on the WebLI dataset [(Chen et al., 2023)](https://arxiv.org/abs/2209.06794)."
+      },
+      {
+        "line": 84,
+        "text": "## Evaluation results"
+      },
+      {
+        "line": 86,
+        "text": "Evaluation of SigLIP 2 is shown below (taken from the paper)."
+      },
+      {
+        "line": 88,
+        "text": "![Evaluation Table](https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/sg2-blog/eval_table.png)"
+      }
+    ]
+  },
+  {
+    "model_id": "Xenova/clip-vit-base-patch32",
+    "card": "models/Xenova/clip-vit-base-patch32/README.md",
+    "sha256": "19c2ef35fa89966c7fa7aa30666b4e3aeef4b075461626be55e6037133cc6aa4",
+    "arxiv_ids": [],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/Xenova/transformers.js-docs/resolve/main/tiger.jpg"
+    ],
+    "excerpts": [
+      {
+        "line": 20,
+        "text": "const url = 'https://huggingface.co/datasets/Xenova/transformers.js-docs/resolve/main/tiger.jpg';"
+      }
+    ]
+  },
+  {
+    "model_id": "facebook/PE-Core-G14-448",
+    "card": "models/facebook/PE-Core-G14-448/README.md",
+    "sha256": "c4ddea1d955e073fee7b84d337eef9f15eab5979707976a5546bb5b184ee656a",
+    "arxiv_ids": [
+      "2504.13181"
+    ],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 50,
+        "text": "PE core performs particularly well on the _hard_ benchmarks such as ObjectNet and ImageNet-A."
+      }
+    ]
+  },
+  {
+    "model_id": "apple/MobileCLIP-S2-OpenCLIP",
+    "card": "models/apple/MobileCLIP-S2-OpenCLIP/README.md",
+    "sha256": "936c5c9184d8543d3ca4b850b8fb0064314b72db47b5cb422b28768de6ec9f35",
+    "arxiv_ids": [
+      "2103.00020",
+      "2303.15343",
+      "2309.17425",
+      "2311.17049"
+    ],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 18,
+        "text": "![MobileCLIP Performance Figure](fig_accuracy_latency.png)"
+      },
+      {
+        "line": 24,
+        "text": "* `MobileCLIP-B`(LT) attains zero-shot ImageNet performance of **77.2%** which is significantly better than recent works like [DFN](https://arxiv.org/abs/2309.17425) and [SigLIP](https://arxiv.org/abs/2303.15343) with similar architectures or even [OpenAI's ViT-L/14@336](https://arxiv.org/abs/2103.00020)."
+      },
+      {
+        "line": 28,
+        "text": "| Model                                                     | # Seen <BR>Samples (B) | # Params (M) <BR> (img + txt) | Latency (ms) <BR> (img + txt) | IN-1k Zero-Shot <BR> Top-1 Acc. (%) | Avg. Perf. (%) <BR> on 38 datasets |"
+      }
+    ]
+  },
+  {
+    "model_id": "intfloat/mmE5-mllama-11b-instruct",
+    "card": "models/intfloat/mmE5-mllama-11b-instruct/README.md",
+    "sha256": "d7faf90c7827990e3233d45aebaaa7a600206028b52e02144e197893317e348d",
+    "arxiv_ids": [
+      "2502.08468"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/Haon-Chen/XTD-10",
+      "https://huggingface.co/datasets/TIGER-Lab/MMEB-eval,",
+      "https://huggingface.co/datasets/intfloat/mmE5-MMEB-hardneg,",
+      "https://huggingface.co/datasets/intfloat/mmE5-synthetic"
+    ],
+    "excerpts": [
+      {
+        "line": 29,
+        "text": "- Train data: https://huggingface.co/datasets/intfloat/mmE5-MMEB-hardneg, https://huggingface.co/datasets/intfloat/mmE5-synthetic"
+      },
+      {
+        "line": 30,
+        "text": "- Eval data: https://huggingface.co/datasets/TIGER-Lab/MMEB-eval, https://huggingface.co/datasets/Haon-Chen/XTD-10"
+      },
+      {
+        "line": 33,
+        "text": "Our model achieves SOTA performance on MMEB benchmark."
+      }
+    ]
+  },
+  {
+    "model_id": "timm/ViT-SO400M-14-SigLIP",
+    "card": "models/timm/ViT-SO400M-14-SigLIP/README.md",
+    "sha256": "f2d874a26ff7afbae28dcb1571263a1956a70213c1aaa151f8e97c2094c9b7d1",
+    "arxiv_ids": [
+      "2303.15343"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/beignets-task-guide.png"
+    ],
+    "excerpts": [
+      {
+        "line": 8,
+        "text": "datasets:"
+      },
+      {
+        "line": 20,
+        "text": "- **Dataset:** WebLI"
+      },
+      {
+        "line": 37,
+        "text": "'https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/beignets-task-guide.png'"
+      },
+      {
+        "line": 63,
+        "text": "'https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/beignets-task-guide.png'"
+      }
+    ]
+  },
+  {
+    "model_id": "google/tipsv2-l14",
+    "card": "models/google/tipsv2-l14/README.md",
+    "sha256": "9a3d666916a03208fcb951cce6014112dda796faea2f2f6add797cd40bd493bd",
+    "arxiv_ids": [
+      "2604.12012"
+    ],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 42,
+        "text": "Images should be tensors in `[0, 1]` range (just `ToTensor()`, no ImageNet normalization)."
+      },
+      {
+        "line": 106,
+        "text": "- **Image preprocessing**: resize to any resolution, convert to `[0, 1]` (no ImageNet normalization)"
+      }
+    ]
+  },
+  {
+    "model_id": "google/tipsv2-g14",
+    "card": "models/google/tipsv2-g14/README.md",
+    "sha256": "028b616d08aeaec02cde9ae8e47e4f46921e42c3aebd8f8a2bca1c1bf8a42a2c",
+    "arxiv_ids": [
+      "2604.12012"
+    ],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 42,
+        "text": "Images should be tensors in `[0, 1]` range (just `ToTensor()`, no ImageNet normalization)."
+      },
+      {
+        "line": 106,
+        "text": "- **Image preprocessing**: resize to any resolution, convert to `[0, 1]` (no ImageNet normalization)"
+      }
+    ]
+  },
+  {
+    "model_id": "lyua1225/clip-huge-zh-75k-steps-bs4096",
+    "card": "models/lyua1225/clip-huge-zh-75k-steps-bs4096/README.md",
+    "sha256": "b83c322749b64bef4064647768c5977b2bc19bde05c80a19e1829a68e848213c",
+    "arxiv_ids": [],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 27,
+        "text": "Note: Because of smaller dataset size, batch size and steps, this model is still far away from expected performance and convergence. It is only expected as the middle result for stable diffusion 2 text encoder. You are very welcome to do further training based on this model to enhance its 'CLIP' performance."
+      }
+    ]
+  },
+  {
+    "model_id": "UCSC-VLAA/ViT-L-16-HTxt-Recap-CLIP",
+    "card": "models/UCSC-VLAA/ViT-L-16-HTxt-Recap-CLIP/README.md",
+    "sha256": "b27717dc9ead6afc9ed53517dd176efd757ab437da8d3b5d965f1380c22be206",
+    "arxiv_ids": [
+      "2406.08478"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/UCSC-VLAA/Recap-DataComp-1B",
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/beignets-task-guide.png"
+    ],
+    "excerpts": [
+      {
+        "line": 7,
+        "text": "datasets:"
+      },
+      {
+        "line": 17,
+        "text": "- **Dataset:** https://huggingface.co/datasets/UCSC-VLAA/Recap-DataComp-1B"
+      },
+      {
+        "line": 34,
+        "text": "'https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/beignets-task-guide.png'"
+      },
+      {
+        "line": 52,
+        "text": "This model is trained on image-text dataset with LLaVA-1.5-LLaMA3-8B generated captions, which may still contain biases and inaccuracies inherent in the original web-crawled data."
+      },
+      {
+        "line": 53,
+        "text": "Users should be aware of the bias, risks, or limitations when using this model. check the [dataset card](https://huggingface.co/datasets/UCSC-VLAA/Recap-DataComp-1B) page for more details."
+      }
+    ]
+  },
+  {
+    "model_id": "facebook/metaclip-2-worldwide-huge-quickgelu",
+    "card": "models/facebook/metaclip-2-worldwide-huge-quickgelu/README.md",
+    "sha256": "0569952006921d88655c97486e5077d0b4c70013ee4b34da3e7137538527aa0a",
+    "arxiv_ids": [],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 40,
+        "text": "results = clip(\"http://images.cocodataset.org/val2017/000000039769.jpg\", candidate_labels=labels)"
+      },
+      {
+        "line": 56,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      }
+    ]
+  },
+  {
+    "model_id": "Bingsu/clip-vit-large-patch14-ko",
+    "card": "models/Bingsu/clip-vit-large-patch14-ko/README.md",
+    "sha256": "19faed0ae86151ab64c5ef28ba3d7ea6e5bb437e661103fbb643ff38bfda203f",
+    "arxiv_ids": [
+      "2004.09813"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+    ],
+    "excerpts": [
+      {
+        "line": 3,
+        "text": "- src: https://huggingface.co/datasets/mishig/sample_images/resolve/main/cat-dog-music.png"
+      },
+      {
+        "line": 34,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      },
+      {
+        "line": 56,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      }
+    ]
+  },
+  {
+    "model_id": "philschmid/clip-zero-shot-image-classification",
+    "card": "models/philschmid/clip-zero-shot-image-classification/README.md",
+    "sha256": "33361b094a30993159e6acf19e7cb5a8f782f844bd464a5510a84097ff67b69c",
+    "arxiv_ids": [],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/mishig/sample_images/resolve/main/palace.jpg"
+    ],
+    "excerpts": [
+      {
+        "line": 31,
+        "text": "!wget https://huggingface.co/datasets/mishig/sample_images/resolve/main/palace.jpg"
+      }
+    ]
+  },
+  {
+    "model_id": "OysterQAQ/DanbooruCLIP",
+    "card": "models/OysterQAQ/DanbooruCLIP/README.md",
+    "sha256": "4cbb20d1452647b61739e76f5b56439f8105de250f918080a746d58ead61800f",
+    "arxiv_ids": [],
+    "dataset_urls": [],
+    "excerpts": [
+      {
+        "line": 125,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      }
+    ]
+  },
+  {
+    "model_id": "google/siglip2-base-patch32-256",
+    "card": "models/google/siglip2-base-patch32-256/README.md",
+    "sha256": "6eed8501b5d87ea439336a98a9567bcd46b05a3562b36d1207c0f21c6da6b38b",
+    "arxiv_ids": [
+      "2209.06794",
+      "2502.14786"
+    ],
+    "dataset_urls": [
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/bee.jpg",
+      "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/sg2-blog/eval_table.png",
+      "https://huggingface.co/datasets/merve/coco/resolve/main/val2017/000000000285.jpg"
+    ],
+    "excerpts": [
+      {
+        "line": 7,
+        "text": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/bee.jpg"
+      },
+      {
+        "line": 35,
+        "text": "url = \"http://images.cocodataset.org/val2017/000000039769.jpg\""
+      },
+      {
+        "line": 56,
+        "text": "image = load_image(\"https://huggingface.co/datasets/merve/coco/resolve/main/val2017/000000000285.jpg\")"
+      },
+      {
+        "line": 78,
+        "text": "SigLIP 2 is pre-trained on the WebLI dataset [(Chen et al., 2023)](https://arxiv.org/abs/2209.06794)."
+      },
+      {
+        "line": 84,
+        "text": "## Evaluation results"
+      },
+      {
+        "line": 86,
+        "text": "Evaluation of SigLIP 2 is shown below (taken from the paper)."
+      },
+      {
+        "line": 88,
+        "text": "![Evaluation Table](https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/sg2-blog/eval_table.png)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "evaluation_images": 50000,
+  "top1_percent": 81.472,
+  "top5_percent": 95.646,
+  "correct_top1": 40736,
+  "correct_top5": 47823,
+  "keras_metric_raw_percent": {
+    "top1": 81.47199749946594,
+    "top5": 95.64599990844727
+  },
+  "predictions_sha256": "808341c55352a2c094bba0580f6095196903ced15b36a48419badcd4af0dae09",
+  "official_reproduction_verified": false,
+  "difference_pp_vs_keras_reference": {
+    "top1": -0.1280000000000001,
+    "top5": -0.054000000000002046
+  }
+}

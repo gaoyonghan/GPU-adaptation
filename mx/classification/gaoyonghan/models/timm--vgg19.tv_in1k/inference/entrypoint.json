@@ -1,0 +1,14 @@
+{
+  "sequence": 306,
+  "model_id": "timm/vgg19.tv_in1k",
+  "task": "classification",
+  "timm_name": "vgg19.tv_in1k",
+  "num_classes": 1000,
+  "weights": "weights",
+  "dataset_root": "dataset/imagenet1k_val",
+  "batch_size": 64,
+  "device": "cuda:0",
+  "platform": "metax",
+  "environment": "e07",
+  "state": "runnable"
+}

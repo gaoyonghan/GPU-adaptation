@@ -1,0 +1,127 @@
+from types import SimpleNamespace
+from collections import Counter
+import re
+import time
+
+
+MODEL_ID = "dima806/face_emotions_image_detection"
+IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
+
+
+def dataset_manifest(data_dir, id_to_label, limit):
+    label_to_id = {label.strip().casefold(): index for index, label in id_to_label.items()}
+    if len(label_to_id) != len(id_to_label):
+        raise ValueError(f"模型类别名称存在歧义：{id_to_label}")
+    samples = []
+    for path in sorted(data_dir.rglob("*")):
+        if path.suffix.lower() not in IMAGE_EXTENSIONS or not path.is_file():
+            continue
+        relative = path.relative_to(data_dir)
+        if any(part.startswith(".") or part == "__MACOSX" for part in relative.parts):
+            continue
+        source_label = path.parent.name
+        label_key = re.sub(r"^\d+\.\s*", "", source_label).strip().casefold()
+        if label_key not in label_to_id:
+            raise ValueError(f"图片父目录无法匹配模型标签：{relative}。请指定正确的 --data-dir。")
+        samples.append({"sample_id": relative.as_posix(), "label": label_to_id[label_key],
+                        "source_label": source_label})
+    if not samples:
+        raise ValueError(f"{data_dir} 中没有已解压的图片。请先解压数据集并检查路径。")
+    return samples[:limit] if limit is not None else samples
+
+
+def infer(args, model, processor, samples):
+    import torch
+    from PIL import Image
+    from torchvision.transforms import Compose, Normalize, Resize, ToTensor
+    from tqdm.auto import tqdm
+
+    if not torch.cuda.is_available():
+        raise RuntimeError("当前 Python 环境无法访问 MX GPU，请使用 eval_mx 解释器。")
+    device = torch.device("cuda:0")
+    model.to(device).eval()
+    size = processor.size["height"]
+    transform = Compose([Resize((size, size)), ToTensor(),
+                         Normalize(mean=processor.image_mean, std=processor.image_std)])
+    predictions = []
+    torch.cuda.synchronize(device)
+    start = time.perf_counter()
+    with torch.inference_mode(), tqdm(total=len(samples), desc="表情分类评测") as progress:
+        for offset in range(0, len(samples), args.batch_size):
+            batch = samples[offset:offset + args.batch_size]
+            images = []
+            for sample in batch:
+                path = args.data_dir / sample["sample_id"]
+                with Image.open(path) as image:
+                    images.append(transform(image.convert("RGB")))
+            pixels = torch.stack(images).to(device)
+            logits = model(pixel_values=pixels).logits.float().cpu()
+            # 同分时优先较小的输出 ID，与原笔记本的 argmax 一致。
+            ranking = logits.argsort(dim=1, descending=True, stable=True)
+            ranked_scores = logits.gather(1, ranking).tolist()
+            for sample, ids, scores in zip(batch, ranking.tolist(), ranked_scores, strict=True):
+                predictions.append({"sample_id": sample["sample_id"], "prediction": ids[0],
+                                    "topk": ids, "scores": scores})
+            progress.update(len(batch))
+    torch.cuda.synchronize(device)
+    return predictions, time.perf_counter() - start
+
+
+def run(ctx):
+    MODEL_ID = ctx.model_id
+    MODEL_DIR = ctx.weights
+    DATA_DIR = ctx.data
+    run_dir = ctx.run
+    contract = ctx.contract
+    limit = 10 if ctx.phase == "smoke" else None
+    args = SimpleNamespace(model_dir=MODEL_DIR, data_dir=DATA_DIR, batch_size=32, limit=limit)
+    model_config = contract["read"](args.model_dir / "config.json")
+    id_to_label = {int(index): str(label) for index, label in model_config["id2label"].items()}
+    if sorted(id_to_label) != list(range(len(id_to_label))) or not id_to_label:
+        raise ValueError(f"模型配置中的输出类别 ID 不连续：{id_to_label}")
+    samples = dataset_manifest(args.data_dir, id_to_label, args.limit)
+    counts = Counter(id_to_label[sample["label"]] for sample in samples)
+    print("本次评测样本：", len(samples), dict(counts), flush=True)
+
+    from transformers import ViTForImageClassification, ViTImageProcessor
+
+    processor = ViTImageProcessor.from_pretrained(args.model_dir, local_files_only=True)
+    model = ViTForImageClassification.from_pretrained(
+        args.model_dir, local_files_only=True, use_safetensors=True,
+    )
+    if model.config.num_labels != len(id_to_label):
+        raise ValueError("模型输出维度与 id2label 的类别数量不一致")
+    predictions, elapsed = infer(args, model, processor, samples)
+
+    annotation = {
+        "schema": "model-eval/classification-annotations/v1",
+        "categories": [{"id": index, "name": label} for index, label in sorted(id_to_label.items())],
+        "samples": samples,
+    }
+    prediction_path = run_dir / "native_predictions.json"
+    annotation_path = run_dir / "classification_annotations.json"
+    contract["write"](prediction_path, predictions)
+    contract["write"](annotation_path, annotation)
+    contract["write"](run_dir / "results.json", {
+        "model": MODEL_ID, "samples": len(samples), "batch_size": args.batch_size,
+        "device": "cuda:0", "total_seconds": elapsed,
+        "measurement": "image read, author validation transforms, transfer, inference and prediction capture",
+    })
+    bundle = run_dir / "score_classification"
+    contract["publish"](bundle, annotation, predictions, {"phase": ctx.phase,
+        "model": {"model_id": MODEL_ID, "path": str(args.model_dir.resolve())},
+        "dataset": {"name": "Local face emotion images (OAHEGA candidate)",
+                    "path": str(args.data_dir.resolve()),
+                    "split": "first_n_local_images" if args.limit is not None else "all_local_images"},
+        "qualification": "independent_local_evaluation",
+        "limitations": [
+            "Labels come from local image parent directories mapped to the checkpoint's id2label.",
+            "The original resampled Kaggle split and overlap with model training data are unverified.",
+        ],
+        "selection": {"scored_images": len(samples), "limit": args.limit},
+        "conversion": {"score_type": "logit", "ranking": "descending_logit_stable_class_order"},
+        "source": {
+            "predictions": {"path": str(prediction_path), "sha256": contract["file_hash"](prediction_path)},
+            "ground_truth": {"path": str(annotation_path), "sha256": contract["file_hash"](annotation_path)},
+        },
+    })

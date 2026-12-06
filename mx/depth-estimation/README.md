@@ -1,0 +1,26 @@
+# depth-estimation
+
+收录 22 个有全量评测记录的模型。按负责人选择模型，进入模型 README 查看完整命令。
+
+- [Intel/dpt-hybrid-midas](zehong/models/Intel--dpt-hybrid-midas/README.md)
+- [Intel/dpt-large](zehong/models/Intel--dpt-large/README.md)
+- [Intel/zoedepth-nyu-kitti](zehong/models/Intel--zoedepth-nyu-kitti/README.md)
+- [LiheYoung/depth-anything-large-hf](zehong/models/LiheYoung--depth-anything-large-hf/README.md)
+- [LiheYoung/depth-anything-small-hf](zehong/models/LiheYoung--depth-anything-small-hf/README.md)
+- [LiheYoung/depth_anything_vitl14](zehong/models/LiheYoung--depth_anything_vitl14/README.md)
+- [apple/DepthPro](zehong/models/apple--DepthPro/README.md)
+- [apple/DepthPro-hf](zehong/models/apple--DepthPro-hf/README.md)
+- [depth-anything/DA3-SMALL](zehong/models/depth-anything--DA3-SMALL/README.md)
+- [depth-anything/DA3NESTED-GIANT-LARGE](zehong/models/depth-anything--DA3NESTED-GIANT-LARGE/README.md)
+- [depth-anything/DA3NESTED-GIANT-LARGE-1.1](zehong/models/depth-anything--DA3NESTED-GIANT-LARGE-1.1/README.md)
+- [depth-anything/Depth-Anything-V2-Base](zehong/models/depth-anything--Depth-Anything-V2-Base/README.md)
+- [depth-anything/Depth-Anything-V2-Large](zehong/models/depth-anything--Depth-Anything-V2-Large/README.md)
+- [depth-anything/Depth-Anything-V2-Large-hf](zehong/models/depth-anything--Depth-Anything-V2-Large-hf/README.md)
+- [depth-anything/Depth-Anything-V2-Small](zehong/models/depth-anything--Depth-Anything-V2-Small/README.md)
+- [depth-anything/Depth-Anything-V2-Small-hf](zehong/models/depth-anything--Depth-Anything-V2-Small-hf/README.md)
+- [jingheya/lotus-depth-g-v1-0](zehong/models/jingheya--lotus-depth-g-v1-0/README.md)
+- [prs-eth/marigold-depth-lcm-v1-0](zehong/models/prs-eth--marigold-depth-lcm-v1-0/README.md)
+- [prs-eth/marigold-depth-v1-0](zehong/models/prs-eth--marigold-depth-v1-0/README.md)
+- [prs-eth/marigold-depth-v1-1](zehong/models/prs-eth--marigold-depth-v1-1/README.md)
+- [tencent/DepthCrafter](zehong/models/tencent--DepthCrafter/README.md)
+- [vinvino02/glpn-nyu](zehong/models/vinvino02--glpn-nyu/README.md)

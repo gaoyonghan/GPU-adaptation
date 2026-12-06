@@ -1,0 +1,25 @@
+{
+  "model_id": "facebook/mask2former-swin-large-cityscapes-semantic",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Cityscapes",
+      "metric": "mIoU",
+      "value": 0.833617736673356,
+      "evaluated_samples": 500,
+      "split": [
+        "val"
+      ],
+      "source_sha256": "3681e0931a296f7707da3a92a8d04726295ca3b047a8575af94bee93053cf966",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I75"
+      }
+    }
+  ]
+}

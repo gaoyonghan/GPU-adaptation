@@ -1,0 +1,23 @@
+{
+  "model_id": "apple/AIM-3B",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "ACC",
+      "value": 0.83298,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "9f3a3b40719d963fa293c0b3797479cd6ca09c5393357fa546eac415435948ea",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K222"
+      }
+    }
+  ]
+}

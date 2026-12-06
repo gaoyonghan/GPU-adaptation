@@ -1,0 +1,193 @@
+{
+  "schema_version": 3,
+  "generated_at": "2026-09-14",
+  "status": "six_rtx4090_stage1_engineering_passes_reference_baselines_frozen",
+  "same_gpu_repeat_summary": "results/self_defined_baseline_replay/replay_1/summary.json",
+  "scope": "RTX 4090 reference metrics for later RTX 4090 versus Kunlunxin P800 accuracy comparison when no official metric is available",
+  "reference_device": "NVIDIA GeForce RTX 4090",
+  "target_device": "Kunlunxin P800",
+  "rtx4090_stage1_engineering_acceptance": true,
+  "official_metric_validation": false,
+  "cross_platform_acceptance_status": "not_started_no_p800_results",
+  "policy": {
+    "rtx4090_stage1_rule": "A complete frozen RTX 4090 custom route with recorded primary metrics counts as a stage-one engineering pass when no same-checkpoint official metric is available; it must be labeled non-official.",
+    "baseline_creation": "Freeze the complete RTX 4090 run after checkpoint revision, dataset revision or sample manifest, evaluator, preprocessing, prompts, and metrics are fixed.",
+    "p800_requirement": "Run the exact same frozen route on Kunlunxin P800 and retain the P800 metric output.",
+    "numeric_rule": "For every primary metric, abs(P800 - RTX4090) / abs(RTX4090) * 100 must be < 5.",
+    "boolean_rule": "Every primary boolean invariant must match the frozen baseline.",
+    "reporting_rule": "The same-4090 repeat is only a determinism diagnostic. Only the P800-versus-4090 comparison can satisfy the final cross-platform acceptance rule."
+  },
+  "baselines": [
+    {
+      "model_id": "google/medsiglip-448",
+      "model_revision": "9cea28a1a1195f665105faa6e8544c112fd960a4",
+      "public_reference_status": "No same-checkpoint PCam reference and complete protocol are published; model-card pathology values are context only.",
+      "model_card": "https://huggingface.co/google/medsiglip-448",
+      "dataset": "PatchCamelyon (PCam)",
+      "dataset_source": "Zenodo record 2546921",
+      "selection_split": "official validation: all 32,768 patches",
+      "final_split": "official test: all 32,768 patches, evaluated once after validation selection",
+      "dataset_sha256": {
+        "valid_x_h5": "f8b631c22de2896b53c5c655b72c0676c38d778bbc78d348d76deda81d562372",
+        "valid_y_h5": "7fcffec376ea1a2ef9127fe20167f20185ead7620f1bc6214e23443603927acf",
+        "test_x_h5": "32413335a1948b2b8ef43ec821c6df8550ece80d556c5837ac6c31ad595a511b",
+        "test_y_h5": "5fe68b316e2f04fa81c142504eb0e48056693d63440dd956d19fccfeffed2ed4"
+      },
+      "protocol": "Zero-shot PCam AUROC; prompt/preprocessing selected only on validation; Youden-J threshold selected only on validation and frozen for test/P800.",
+      "preprocessing": "Transformers checkpoint processor, PIL bicubic resize to 448",
+      "prompt_group": {
+        "negative": [
+          "benign lymph node without metastatic breast carcinoma",
+          "normal lymph node histopathology"
+        ],
+        "positive": [
+          "metastatic breast carcinoma in a lymph node",
+          "lymph node histopathology with metastatic carcinoma"
+        ]
+      },
+      "frozen_score_threshold": 0.13916626572608948,
+      "primary_metrics_percent": {
+        "auroc": 87.1337,
+        "accuracy_at_frozen_threshold": 78.9551,
+        "balanced_accuracy_at_frozen_threshold": 78.9525,
+        "macro_f1_at_frozen_threshold": 78.8776,
+        "specificity_at_frozen_threshold": 84.9735,
+        "sensitivity_at_frozen_threshold": 72.9316
+      },
+      "baseline_artifact": "results/medsiglip_pcam_engineering_optimization/summary.json",
+      "baseline_artifact_sha256": "791b6d53d0d3ef6ec20d64a16a715bd90f999a73919d4c6ca26ce4a488ed4992",
+      "preflight_artifact": "evaluation_audit/medsiglip_pcam_engineering_preflight.json",
+      "preflight_artifact_sha256": "bd6db7777edd51a240a83c0e42cb90544b4559e3b84eb4ae2b96a7c16c0f92a9",
+      "evaluator": "evaluation_audit/evaluate_medsiglip_pcam_engineering.py",
+      "evaluator_sha256": "a8cd20088c68c197f214f2bca9da0d5175db5af3b51103d5432362e1e79b6089",
+      "matched_generic_control": {
+        "model_id": "google/siglip-so400m-patch14-384",
+        "model_revision": "9fdffc58afc957d1a03a25b10dba0329ab15c2a3",
+        "test_auroc_percent": 82.7619,
+        "test_balanced_accuracy_percent": 74.9629,
+        "medsiglip_auroc_advantage_percentage_points": 4.3718,
+        "medsiglip_balanced_accuracy_advantage_percentage_points": 3.9896,
+        "artifact": "results/medsiglip_pcam_engineering_optimization/generic_siglip_matched_control.json",
+        "artifact_sha256": "6bdaf8eedbd4b5ae4058fa2c635f1e4bef2b41d35ce93524a799d42be494fa6f",
+        "evaluator": "evaluation_audit/evaluate_medsiglip_pcam_matched_control.py",
+        "evaluator_sha256": "47a41178dccfa4ba3c1db581e4d935983979e437f268aa427c80d6c49198f4a0",
+        "preflight": "evaluation_audit/medsiglip_pcam_matched_control_preflight.json",
+        "preflight_sha256": "76948fcc2d1c6eb922c6b7943d593e4d654ed4e812b8ea4f91932d404a63d9a7"
+      },
+      "validation_status": "rtx4090_stage1_engineering_passed_nonofficial_reference_frozen",
+      "same_rtx4090_repeat_status": "not_run_for_optimized_route",
+      "same_rtx4090_repeat_max_relative_difference_percent": null
+    },
+    {
+      "model_id": "HuggingFaceM4/siglip-so400m-14-980-flash-attn2-navit",
+      "model_revision": "d66538faeba44480d0bfaa42145eef26f9423199",
+      "public_reference_status": "No same-revision numeric evaluation table found in the checkpoint model card or exact-model search.",
+      "model_card": "https://huggingface.co/HuggingFaceM4/siglip-so400m-14-980-flash-attn2-navit",
+      "dataset": "mteb/flickr30kt2i",
+      "dataset_revision": "e819702b287bfbe084e129a61f308a802b7c108e",
+      "split": "test: 5,000 caption queries against 1,000 images",
+      "protocol": "MTEB Flickr30kT2IRetrieval; exact 384px processor; cosine",
+      "primary_metrics": {
+        "ndcg_at_10": 0.91067,
+        "recall_at_1": 0.83,
+        "recall_at_5": 0.9614,
+        "recall_at_10": 0.9788
+      },
+      "baseline_artifact": "results/proxy_diagnostics/enhanced/navit_mteb_flickr30k/summary.json",
+      "baseline_artifact_sha256": "fe81ea9b1fb4ee741db9040827ac5775d550226a8227894c73dc83f53f867c1a",
+      "evaluator": "evaluation_audit/evaluate_navit_mteb_flickr30k_diagnostic.py",
+      "evaluator_sha256": "30782469dcf19f84d4d492e3888bf4f50df49af625db4f32f0cdd7e652299439",
+      "validation_status": "rtx4090_stage1_engineering_passed_nonofficial_reference_frozen",
+      "same_rtx4090_repeat_max_relative_difference_percent": 0.0
+    },
+    {
+      "model_id": "lyua1225/clip-huge-zh-75k-steps-bs4096",
+      "model_revision": "4db247309b7598ab786b09a84bd5a2f57b20a048",
+      "public_reference_status": "No numeric benchmark table for this checkpoint found in the model card or exact-model search.",
+      "model_card": "https://huggingface.co/lyua1225/clip-huge-zh-75k-steps-bs4096",
+      "dataset": "Haon-Chen/XTD-10",
+      "dataset_revision": "63227af6ee1d13951d244b979254154d7babe463",
+      "split": "Chinese test: 999 image-caption pairs",
+      "protocol": "Raw Chinese captions; text-to-image retrieval",
+      "primary_metrics_percent": {
+        "recall_at_1": 55.5556,
+        "recall_at_5": 82.8829,
+        "recall_at_10": 89.5896
+      },
+      "baseline_artifact": "results/proxy_diagnostics/remaining_11/lyua1225/clip-huge-zh-75k-steps-bs4096/summary.json",
+      "baseline_artifact_sha256": "209af27b52cb839d293a6b636d676d68158cee56b54a543a8ec834fc123f5d4a",
+      "evaluator": "evaluation_audit/evaluate_remaining_11_proxy_diagnostics.py",
+      "evaluator_sha256": "abd784959cafd138302544b2fe120d0495283d2a2beda4c5112b99e403d35169",
+      "validation_status": "rtx4090_stage1_engineering_passed_nonofficial_reference_frozen",
+      "same_rtx4090_repeat_max_relative_difference_percent": 0.0
+    },
+    {
+      "model_id": "Bingsu/clip-vit-large-patch14-ko",
+      "model_revision": "278fc4af1db3edde1f73a501f167600832d0d554",
+      "public_reference_status": "No numeric benchmark table for this checkpoint found in the model card, linked training description, or exact-model search.",
+      "model_card": "https://huggingface.co/Bingsu/clip-vit-large-patch14-ko",
+      "dataset": "Haon-Chen/XTD-10",
+      "dataset_revision": "63227af6ee1d13951d244b979254154d7babe463",
+      "split": "Korean test: 999 image-caption pairs",
+      "protocol": "Raw Korean captions; text-to-image retrieval",
+      "primary_metrics_percent": {
+        "recall_at_1": 49.2492,
+        "recall_at_5": 77.2773,
+        "recall_at_10": 87.5876
+      },
+      "baseline_artifact": "results/proxy_diagnostics/remaining_11/Bingsu/clip-vit-large-patch14-ko/summary.json",
+      "baseline_artifact_sha256": "78af7b0bed0729ed957e168df3772d09de9befd7d5d14b8f662d53ad936b3708",
+      "evaluator": "evaluation_audit/evaluate_remaining_11_proxy_diagnostics.py",
+      "evaluator_sha256": "abd784959cafd138302544b2fe120d0495283d2a2beda4c5112b99e403d35169",
+      "validation_status": "rtx4090_stage1_engineering_passed_nonofficial_reference_frozen",
+      "same_rtx4090_repeat_max_relative_difference_percent": 0.406504
+    },
+    {
+      "model_id": "woweenie/open-clip-vit-h-nsfw-finetune",
+      "model_revision": "8e9492ce2c49615ede3643ecae7414faf62f556c",
+      "public_reference_status": "No numeric benchmark table, fixed test split, or evaluator found in the checkpoint repository or exact-model search.",
+      "model_card": "https://huggingface.co/woweenie/open-clip-vit-h-nsfw-finetune",
+      "dataset": "jiangchengchengNLP/cashbox-nsfw-image-level",
+      "dataset_revision": "8e51d9bd6c64e744562026f07195c75ab18f2b02",
+      "split": "train: all 40,928 examples; publisher provides no test split",
+      "protocol": "L1/L2 non-explicit versus L3/L4 explicit; frozen explicitness prompt groups",
+      "primary_metrics_percent": {
+        "accuracy": 85.6675,
+        "balanced_accuracy": 86.4326,
+        "macro_f1": 85.4675,
+        "explicit_content_auroc": 94.3374
+      },
+      "primary_invariants": {
+        "mean_score_strictly_increases_L1_to_L4": true
+      },
+      "baseline_artifact": "results/proxy_diagnostics/enhanced/nsfw_cashbox_v6/summary.json",
+      "baseline_artifact_sha256": "a5e2aad65ff51f0a49ec8841fb5e17d0e4052d3ab67cdff4c4e5a05c175e6389",
+      "evaluator": "evaluation_audit/evaluate_nsfw_cashbox_diagnostic.py",
+      "evaluator_sha256": "383e32b150dabae8a17487bf96cb686e334027aa0ecbae5c1b0810ea857e8c39",
+      "validation_status": "rtx4090_stage1_engineering_passed_nonofficial_reference_frozen",
+      "same_rtx4090_repeat_max_relative_difference_percent": 0.0
+    },
+    {
+      "model_id": "OysterQAQ/DanbooruCLIP",
+      "model_revision": "aa2e603035bdf3e414e349f98ab2f9d3f6b43c5d",
+      "public_reference_status": "No numeric benchmark table, fixed held-out split, or evaluator found in the checkpoint repository or exact-model search.",
+      "model_card": "https://huggingface.co/OysterQAQ/DanbooruCLIP",
+      "dataset": "nyanko7/danbooru2023",
+      "dataset_revision": "4ddd8c6504b1381716bbeb2cb3f502eeb14e48d2",
+      "split": "Deterministic 512-image sample from recent/data-1000..1015",
+      "sample_manifest": "evaluation_audit/danbooru_recent_manifest_seed20260910_n512.json",
+      "sample_manifest_sha256": "cd86c622601f71a412d9391566f50b91cda2260cb341780b6efd7167497dfba1",
+      "protocol": "Model-card-aligned caption retrieval and 128-tag retrieval",
+      "primary_metrics": {
+        "caption_bidirectional_mean_recall": 0.840495,
+        "tag_mean_average_precision": 0.438477
+      },
+      "baseline_artifact": "results/proxy_diagnostics/enhanced/danbooru_recent_tags/summary.json",
+      "baseline_artifact_sha256": "10e7b2c47cb891a948699d8b3bc5a39e49080778ed3fa7479925bd36b4da42c3",
+      "evaluator": "evaluation_audit/evaluate_danbooru_recent_tags_diagnostic.py",
+      "evaluator_sha256": "815a5d1544872bbdb5cbe6f4b739d9ef4b65815769d6f187694a3e3509636b62",
+      "validation_status": "rtx4090_stage1_engineering_passed_nonofficial_reference_frozen",
+      "same_rtx4090_repeat_max_relative_difference_percent": 0.0
+    }
+  ]
+}

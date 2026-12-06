@@ -1,0 +1,28 @@
+{
+  "model_id": "briaai/RMBG-1.4",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "DIS5K",
+      "metric": "IoU",
+      "value": 0.9545327249547294,
+      "evaluated_samples": 2000,
+      "split": [
+        "DIS-TE1",
+        "DIS-TE2",
+        "DIS-TE3",
+        "DIS-TE4"
+      ],
+      "source_sha256": "bafda434c1abe822a1a3309c5da06a98922ff473c87826e81bc6f70562ee127d",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I9"
+      }
+    }
+  ]
+}

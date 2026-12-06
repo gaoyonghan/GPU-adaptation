@@ -1,0 +1,23 @@
+{
+  "model_id": "histai/SPIDER-colorectal-model",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "histai/SPIDER-colorectal · 官方 slide-level test · 13,193 张，5x5 上下文",
+      "metric": "ACC",
+      "value": 0.9154096869552035,
+      "evaluated_samples": 13193,
+      "split": null,
+      "source_sha256": "a8753e524cb05f9be67a59e1c755f81a6f4aac6a2334ac12fc9995af28c11666",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K116"
+      }
+    }
+  ]
+}

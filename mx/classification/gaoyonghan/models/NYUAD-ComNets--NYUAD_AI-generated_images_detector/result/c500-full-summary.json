@@ -1,0 +1,23 @@
+{
+  "model_id": "NYUAD-ComNets/NYUAD_AI-generated_images_detector",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Synthbuster DALL·E3/SDXL + RAISE",
+      "metric": "ACC",
+      "value": 0.8133333333333334,
+      "evaluated_samples": 900,
+      "split": null,
+      "source_sha256": "85fe3c0567b321aee86319cda4605e1f483aaeb2170e04bf9c95d7883abf56a2",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K3"
+      }
+    }
+  ]
+}

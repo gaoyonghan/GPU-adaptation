@@ -1,0 +1,23 @@
+{
+  "model_id": "apineda88/helloworld_model",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Oxford-IIIT Pet",
+      "metric": "ACC",
+      "value": 0.9157808667211774,
+      "evaluated_samples": 3669,
+      "split": null,
+      "source_sha256": "71a21e9c7f95cf7d5392100bc52955fc50f4fcfd27f66f0d3cd3d6ef3183f353",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K29"
+      }
+    }
+  ]
+}

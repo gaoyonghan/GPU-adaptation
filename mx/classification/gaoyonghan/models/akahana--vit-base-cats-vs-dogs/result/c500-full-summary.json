@@ -1,0 +1,26 @@
+{
+  "model_id": "akahana/vit-base-cats-vs-dogs",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Cats vs Dogs · train 分层抽取 20%，seed=42 · 4,682 张，非官方 test",
+      "metric": "ACC",
+      "value": 0.9908158906450235,
+      "evaluated_samples": 4682,
+      "split": null,
+      "source_sha256": "e36dcadda5de23b880dc48899bb450114366ea05c1093b65cbe7c358f47542c0",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K125"
+      },
+      "scope_note": "原报告或统计表标记为筛选子集或诊断",
+      "scope_relation": "reported_c500_evaluation",
+      "a100_alignment": "unverified"
+    }
+  ]
+}

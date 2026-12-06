@@ -1,0 +1,23 @@
+{
+  "model_id": "ufal/vit-historical-page",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "historical-page-public-sample",
+      "metric": "ACC",
+      "value": 0.7816593886462883,
+      "evaluated_samples": 229,
+      "split": null,
+      "source_sha256": "ab51a7365027d127e9f95c8c3e1f8254e5ebed800e1d3675fe6736192919e9d8",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K237"
+      }
+    }
+  ]
+}

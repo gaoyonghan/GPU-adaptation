@@ -1,0 +1,23 @@
+{
+  "model_id": "facebook/detr-resnet-50",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "COCO 2017 Detection",
+      "metric": "AP",
+      "value": 0.4206890529606573,
+      "evaluated_samples": 5000,
+      "split": null,
+      "source_sha256": "67cbd817bbfa89347fb2d828ccd02762ad077799e1e343126666de859dab094e",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K2"
+      }
+    }
+  ]
+}

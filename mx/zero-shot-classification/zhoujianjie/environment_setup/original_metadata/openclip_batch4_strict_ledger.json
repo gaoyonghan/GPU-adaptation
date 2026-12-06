@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-09-03T21:13:06.028047+08:00",
+  "scope": [
+    "ImageNet-O",
+    "Country211",
+    "CLEVR Counts",
+    "CLEVR Distance",
+    "Food-101"
+  ],
+  "acceptance_rule": "same checkpoint/dataset/protocol/metric; Top-1 relative error <= 5%",
+  "models_all_pass": 4,
+  "models_total": 5,
+  "metrics_passed": 24,
+  "metrics_total": 25,
+  "rows": [
+    {
+      "model_id": "openai/clip-vit-large-patch14",
+      "passed_metrics": 4,
+      "total_metrics": 5,
+      "all_pass": false,
+      "max_relative_error_percent": 20.36945406564407,
+      "failures": [
+        {
+          "dataset": "CLEVR Distance",
+          "measured_acc1_percent": 16.093333333333334,
+          "official_acc1_percent": 20.21,
+          "relative_error_percent": 20.36945406564407
+        }
+      ],
+      "summary": "evaluation_audit/results/openclip_new_suite_official/vit_l_14_openai_official_original__summary.json"
+    },
+    {
+      "model_id": "timm/ViT-B-16-SigLIP",
+      "passed_metrics": 5,
+      "total_metrics": 5,
+      "all_pass": true,
+      "max_relative_error_percent": 0.17988100179880864,
+      "failures": [],
+      "summary": "evaluation_audit/results/openclip_new_suite_official/vit_b_16_siglip_webli__summary.json"
+    },
+    {
+      "model_id": "timm/ViT-L-16-SigLIP-384",
+      "passed_metrics": 5,
+      "total_metrics": 5,
+      "all_pass": true,
+      "max_relative_error_percent": 0.1444390948483444,
+      "failures": [],
+      "summary": "evaluation_audit/results/openclip_new_suite_official/vit_l_16_siglip_384_webli__summary.json"
+    },
+    {
+      "model_id": "timm/ViT-SO400M-14-SigLIP",
+      "passed_metrics": 5,
+      "total_metrics": 5,
+      "all_pass": true,
+      "max_relative_error_percent": 0.2850356294536756,
+      "failures": [],
+      "summary": "evaluation_audit/results/openclip_new_suite_official/vit_so400m_14_siglip_webli__summary.json"
+    },
+    {
+      "model_id": "timm/ViT-SO400M-14-SigLIP-384",
+      "passed_metrics": 5,
+      "total_metrics": 5,
+      "all_pass": true,
+      "max_relative_error_percent": 0.2702038811102909,
+      "failures": [],
+      "summary": "evaluation_audit/results/openclip_new_suite_official/vit_so400m_14_siglip_384_webli__summary.json"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "model": "local-dir:/data2/gaoyonghan/gpu/model/timm/convnext_tiny.fb_in22k",
+  "top1": 53.5115,
+  "top1_err": 46.4885,
+  "top5": 81.4354,
+  "top5_err": 18.5646,
+  "param_count": 44.62,
+  "img_size": 224,
+  "crop_pct": 0.875,
+  "interpolation": "bicubic",
+  "scoring_source": "Unmodified pinned timm.validate",
+  "units": "top1/top5 in percent",
+  "reference_comparison": "not_officially_comparable"
+}

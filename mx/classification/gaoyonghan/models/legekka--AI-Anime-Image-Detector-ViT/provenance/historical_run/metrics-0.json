@@ -1,0 +1,57 @@
+{
+  "model_number": 76,
+  "model_id": "legekka/AI-Anime-Image-Detector-ViT",
+  "dataset": "AnimeDL-2M local prepared test subset",
+  "shards": [
+    "0050",
+    "0110",
+    "0240"
+  ],
+  "per_shard_per_label": 500,
+  "images": 3000,
+  "confusion_matrix_real_ai": [
+    [
+      1421,
+      79
+    ],
+    [
+      378,
+      1122
+    ]
+  ],
+  "accuracy": 0.8476666666666667,
+  "precision_ai": 0.9342214820982515,
+  "recall_ai": 0.748,
+  "f1_ai": 0.8308034061458719,
+  "by_generator": {
+    "human": {
+      "correct": 1421,
+      "images": 1500,
+      "accuracy": 0.9473333333333334
+    },
+    "FLUX1": {
+      "correct": 229,
+      "images": 490,
+      "accuracy": 0.4673469387755102
+    },
+    "SDXL": {
+      "correct": 470,
+      "images": 491,
+      "accuracy": 0.9572301425661914
+    },
+    "SD": {
+      "correct": 423,
+      "images": 519,
+      "accuracy": 0.815028901734104
+    }
+  },
+  "device": "cpu",
+  "load_seconds": 0.6580087780021131,
+  "forward_seconds": 319.64272058807546,
+  "preprocess_seconds": 132.23486401601986,
+  "total_seconds": 452.64862772400375,
+  "scope": "balanced local test-shard subset; excludes inpainting",
+  "officially_comparable": false,
+  "manifest_sha256": "3aee9e7dc1e3c4932336d2c7ded0736acd4a6e65708f73e6af2a3c15c29745e7",
+  "predictions_sha256": "c17698cdcbabbc120bbd11c45a956e261b2025d77672f51f1b33a864f18dde16"
+}

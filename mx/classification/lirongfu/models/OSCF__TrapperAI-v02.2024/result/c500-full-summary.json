@@ -1,0 +1,23 @@
+{
+  "model_id": "OSCF/TrapperAI-v02.2024",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Animal15",
+      "metric": "ACC",
+      "value": 0.35340314136125656,
+      "evaluated_samples": 382,
+      "split": null,
+      "source_sha256": "b6b9a0f219702053c6e3a400ab8dcdf4408a1ce4be20d1dde1b6cf77c7c631de",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K228"
+      }
+    }
+  ]
+}

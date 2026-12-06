@@ -1,0 +1,93 @@
+{
+  "already_completed": 10,
+  "artifact": {
+    "hf_revision_detected": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+    "model_path": "/data2/gaoyonghan/gpu/model/google/owlv2-base-patch16-ensemble",
+    "weight_bytes": 619918824,
+    "weight_etag": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7",
+    "weight_file": "model.safetensors"
+  },
+  "batch_size": 1,
+  "completed_at": "2026-09-03T07:47:20.110925+00:00",
+  "dataset": {
+    "annotation_sha256": "5cae9a3c79aadb667550c2b5dcf7f4d86e059a41ec91ef690225b667e28e9ba5",
+    "detected_categories": 1203,
+    "detected_images": 19809,
+    "key": "lvis_v1_val",
+    "spec": {
+      "annotation_archive": "lvis_v1_val/lvis_v1_val.json.zip",
+      "annotation_member": "lvis_v1_val.json",
+      "categories": 1203,
+      "image_archives": [
+        "COCO2017/train2017.zip",
+        "COCO2017/val2017.zip"
+      ],
+      "images": 19809,
+      "metric": "official lvis-api LVISEval bbox AP, max_dets=300",
+      "name": "LVIS v1.0",
+      "official_url": "https://www.lvisdataset.org/dataset",
+      "split": "val"
+    }
+  },
+  "device": "cuda:0",
+  "dtype": "float32",
+  "duplicate_rows_ignored": 0,
+  "elapsed_seconds_this_invocation": 2233.5141477079596,
+  "host": "ubuntu-Precision-7920-Tower",
+  "max_detections": 300,
+  "metrics_written": true,
+  "model": {
+    "dataset": "lvis_v1_val",
+    "family": "owl",
+    "fidelity": "official_protocol_adapter",
+    "hf_revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+    "key": "owlv2-base-patch16-ensemble",
+    "known_differences": [
+      "所固定 Scenic evaluator 会丢弃 label index 0；适配器逐字义复刻该行为并在运行记录中保留。",
+      "本适配器显式关闭 HF 默认灰色补边，改用所固定 Scenic evaluator 的黑色 pad_value=0.0。",
+      "模型名中的 ensemble 是权重集成，和评估时七提示词集成不是同一件事。"
+    ],
+    "legacy_result": {
+      "AP_percent": 3.2,
+      "classification": "invalid_protocol_single_prompt_boxes_not_unpadded"
+    },
+    "official_reference": {
+      "metrics_percent": {},
+      "scope": "weight-ensemble checkpoint identified by official config; consult paper Figure 5",
+      "source": "https://github.com/google-research/scenic/blob/main/scenic/projects/owl_vit/configs/owl_v2_clip_b16.py"
+    },
+    "official_source": {
+      "config": "scenic/projects/owl_vit/configs/owl_v2_clip_b16.py",
+      "inference_script": "scenic/projects/owl_vit/evaluator.py",
+      "native_checkpoint": "owl2-b16-960-st-ngrams-curated-ft-lvisbase-ens-cold-weight-05_209b65b",
+      "repository": "https://github.com/google-research/scenic/tree/main/scenic/projects/owl_vit",
+      "revision": "a179cefc7fd0a48676c15aa45b31c469e0dfc07d"
+    },
+    "protocol": {
+      "image_preprocess": "Scenic ResizeWithPad to 960x960 with black padding, CLIP normalization",
+      "metric": "LVIS v1 bbox AP and APr",
+      "prompt_ensemble": "average class logits across seven templates, then sigmoid",
+      "queries": "1203 LVIS class names, canonicalized; seven CLIP_BEST_PROMPT_TEMPLATES",
+      "selection": "global top 300 box-class pairs; classes are non-exclusive; unpad boxes; mirror evaluator's label-index-0 skip"
+    },
+    "repo_id": "google/owlv2-base-patch16-ensemble",
+    "runner": "scenic_owl_lvis",
+    "sequence": 65,
+    "weight_format": "Hugging Face PyTorch conversion of a Scenic OWLv2 weight-ensemble checkpoint"
+  },
+  "peak_gpu_memory_bytes": 1969803776,
+  "prediction_count": 5940418,
+  "processed_image_count": 19809,
+  "protocol_fingerprint": "3729be17a3f0bb091522907f027fb9fdfe18c0d4d2c6f31b39cedda234f502e0",
+  "selected_image_count": 19809,
+  "started_at": "2026-09-03T07:10:02.772266+00:00",
+  "state": "complete",
+  "unique_prediction_image_count": 19809,
+  "versions": {
+    "Pillow": "11.1.0",
+    "numpy": "1.26.4",
+    "python": "3.11.16",
+    "torch": "2.5.1+cu124",
+    "transformers": "4.50.0"
+  }
+}

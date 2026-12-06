@@ -1,0 +1,29 @@
+{
+  "status": "verified_validation_only",
+  "dataset": "CRC-VAL-HE-7K",
+  "dataset_record": "Zenodo:1214456 version v0.1",
+  "split": "official independent validation set",
+  "image_count": 7180,
+  "class_counts": {
+    "ADI": 1338,
+    "BACK": 847,
+    "DEB": 339,
+    "LYM": 634,
+    "MUC": 1035,
+    "MUS": 592,
+    "NORM": 741,
+    "STR": 421,
+    "TUM": 1233
+  },
+  "retained_image_bytes": 1092768980,
+  "image_manifest_sha256": "e07c34e713f6f69efc47d90401264cb71154bd927ea3333b5d164e46355132b6",
+  "source_url": "https://zenodo.org/records/1214456/files/CRC-VAL-HE-7K.zip?download=1",
+  "source_archive_bytes": 800276929,
+  "source_archive_md5": "2fd1651b4f94ebd818ebf90ad2b6ce06",
+  "source_archive_sha256": "1bcb631804a7136dbea427bc83826f2b6b6f61939470d8aec4aede93bfaaf1af",
+  "train_payload_downloaded": false,
+  "excluded_source_archives": [
+    "NCT-CRC-HE-100K.zip",
+    "NCT-CRC-HE-100K-NONORM.zip"
+  ]
+}

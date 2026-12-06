@@ -1,0 +1,43 @@
+{
+  "metrics": {
+    "AP": 0.6286668676350806,
+    "AP50": 0.9313654298257061,
+    "AP75": 0.7274438361778092,
+    "AP_small": 0.6326732673267327,
+    "AP_medium": 0.6255254105069945,
+    "AP_large": 0.6702103180731508,
+    "AR1": 0.5884368308351178,
+    "AR10": 0.6978586723768736,
+    "AR100": 0.6997858672376873,
+    "AR_small": 0.6333333333333333,
+    "AR_medium": 0.6937965260545905,
+    "AR_large": 0.7426229508196721
+  },
+  "metrics_percent": {
+    "AP": 62.86668676350806,
+    "AP50": 93.13654298257062,
+    "AP75": 72.74438361778091,
+    "AP_small": 63.26732673267327,
+    "AP_medium": 62.55254105069945,
+    "AP_large": 67.02103180731508,
+    "AR1": 58.84368308351178,
+    "AR10": 69.78586723768736,
+    "AR100": 69.97858672376873,
+    "AR_small": 63.33333333333333,
+    "AR_medium": 69.37965260545906,
+    "AR_large": 74.26229508196721
+  },
+  "official_reference": {
+    "metric": "AP",
+    "value_percent": 67.35,
+    "note": "model card test mAP@0.5:0.95"
+  },
+  "reference_check": {
+    "classification": "does_not_match_reference",
+    "metric": "AP",
+    "actual_percent": 62.86668676350806,
+    "reference_percent": 67.35,
+    "difference_percent_points": -4.483313236491931,
+    "tolerance_percent_points": 1.5
+  }
+}

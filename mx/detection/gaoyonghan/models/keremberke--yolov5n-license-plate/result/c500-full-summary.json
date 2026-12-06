@@ -1,0 +1,23 @@
+{
+  "model_id": "keremberke/yolov5n-license-plate",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "Vehicle Registration Plates v1",
+      "metric": "AP50",
+      "value": 0.9700962029546646,
+      "evaluated_samples": 1765,
+      "split": null,
+      "source_sha256": "2894f69cd60ad263900aa33a19c7ecee755cc1f9e3c2c502460ce80c8b632c05",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K58"
+      }
+    }
+  ]
+}

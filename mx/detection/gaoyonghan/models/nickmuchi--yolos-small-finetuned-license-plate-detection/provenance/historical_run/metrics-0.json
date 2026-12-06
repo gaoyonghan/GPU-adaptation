@@ -1,0 +1,44 @@
+{
+  "metrics": {
+    "AP": 0.49915573440247035,
+    "AP50": 0.8794625405490638,
+    "AP75": 0.5302877116653049,
+    "AP_small": 0.17169536318368772,
+    "AP_medium": 0.5795718004248602,
+    "AP_large": 0.7258333175747819,
+    "AR1": 0.5456185567010309,
+    "AR10": 0.6255154639175258,
+    "AR100": 0.6713917525773196,
+    "AR_small": 0.3527472527472527,
+    "AR_medium": 0.753125,
+    "AR_large": 0.8682926829268292,
+    "per_class_AP": {
+      "license plate": 0.49915573440247035
+    }
+  },
+  "unit": "fraction_0_to_1",
+  "coverage": {
+    "model_labels": {
+      "0": "name",
+      "1": "license-plates"
+    },
+    "mapping": {
+      "1": 1
+    },
+    "covered_labels": [
+      "license-plates"
+    ],
+    "missing_labels": [
+      "name"
+    ],
+    "covered_count": 1,
+    "total_model_classes": 2,
+    "gt_instances_per_class": {
+      "license plate": 388
+    }
+  },
+  "evaluation_images": 350,
+  "annotation_sha256": "31f0a433734c36e2d586cb2f106943d7cbd6dfd22a8922742c78fdb46985181a",
+  "protocol_fingerprint": "e7f8ac213f24c69dcfd51e3d7a8e488e2f7d7ffe96a01bff600678a909d55d72",
+  "reference_check": "not_officially_comparable"
+}

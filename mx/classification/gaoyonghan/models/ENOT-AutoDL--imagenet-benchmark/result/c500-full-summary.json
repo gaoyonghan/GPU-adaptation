@@ -1,0 +1,23 @@
+{
+  "model_id": "ENOT-AutoDL/imagenet-benchmark",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "ACC",
+      "value": 0.75488,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "35107ed8b9699193be2bfeef2873c4abe6d9964bf7f313c71676ae7a0eaffb42",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K22"
+      }
+    }
+  ]
+}

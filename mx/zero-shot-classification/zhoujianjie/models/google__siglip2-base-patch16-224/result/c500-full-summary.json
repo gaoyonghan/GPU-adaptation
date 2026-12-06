@@ -1,0 +1,23 @@
+{
+  "model_id": "google/siglip2-base-patch16-224",
+  "task": "zero-shot-classification",
+  "contributor": "zhoujianjie",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ILSVRC/imagenet-1k validation",
+      "metric": "ACC",
+      "value": 0.78448,
+      "evaluated_samples": 50000,
+      "split": "validation",
+      "source_sha256": "676979c52a08bd78ff85182a64dd823704e62e313172c16554a4b76355495e59",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "zero-shot-image-classification",
+        "cell": "I20"
+      }
+    }
+  ]
+}

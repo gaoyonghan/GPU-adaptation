@@ -1,0 +1,23 @@
+{
+  "model_id": "edadaltocg/resnet18_cifar10",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "CIFAR-10 test · 10,000 张",
+      "metric": "ACC",
+      "value": 0.95,
+      "evaluated_samples": 10000,
+      "split": null,
+      "source_sha256": "05747de7c854b454ca6cd25bab1c0901db00622257f21f637e3c6e179f0a48c2",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K85"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "model_id": "fashn-ai/fashn-human-parser",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ATR · author_seed42_holdout",
+      "metric": "mIoU",
+      "value": 0.8084320456256254,
+      "evaluated_samples": 107,
+      "split": [
+        "author_seed42_holdout"
+      ],
+      "source_sha256": "fc71fb6993939ff0c404f8df2de3ce3dc57daba30225170d8820fc74b36cb120",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I106"
+      }
+    }
+  ]
+}

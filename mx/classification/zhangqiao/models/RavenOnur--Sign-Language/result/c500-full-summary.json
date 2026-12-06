@@ -1,0 +1,23 @@
+{
+  "model_id": "RavenOnur/Sign-Language",
+  "task": "classification",
+  "contributor": "zhangqiao",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "datamunge/sign-language-mnist · test",
+      "metric": "ACC",
+      "value": 0.11015058561070831,
+      "evaluated_samples": 7172,
+      "split": null,
+      "source_sha256": "61ab982cc9313743c2b02db2868b44c01e4db8f9385df63f51dacc45715885f3",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K307"
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# A100 installed overlay snapshot. Not a complete standalone environment.
+# Uses shared system Python/PyTorch; package pins must be reconciled before standalone installation.
+tokenizers==0.22.2
+transformers==4.57.1

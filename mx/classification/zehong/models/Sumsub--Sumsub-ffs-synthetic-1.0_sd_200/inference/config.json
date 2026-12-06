@@ -1,0 +1,17 @@
+{
+  "kind": "sumsub",
+  "repo": "Sumsub/Sumsub-ffs-synthetic-1.0_sd_200",
+  "data_repo": "detection-datasets/coco",
+  "dataset": "../../../../dataset/coco/arrow_val",
+  "split": "val",
+  "rows": 4952,
+  "column": "label",
+  "mapping": {
+    "0": 0
+  },
+  "labels": [
+    "by human",
+    "by ai"
+  ],
+  "device": "cuda:0"
+}

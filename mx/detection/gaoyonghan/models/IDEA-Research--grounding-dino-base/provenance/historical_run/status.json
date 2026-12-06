@@ -1,0 +1,35 @@
+{
+  "already_completed": 10,
+  "batch_size": 1,
+  "completed_at": "2026-09-02T08:47:56.756517+00:00",
+  "dataset": "coco",
+  "dataset_image_count": 5000,
+  "device": "cuda:0",
+  "dtype": "float32",
+  "elapsed_seconds_this_invocation": 1743.1803225900512,
+  "host": "ubuntu-Precision-7920-Tower",
+  "max_detections": 300,
+  "metrics_written": true,
+  "model": {
+    "dataset": "coco",
+    "family": "grounding_dino",
+    "key": "grounding-dino-base",
+    "repo_id": "IDEA-Research/grounding-dino-base"
+  },
+  "model_path": "/data2/gaoyonghan/gpu/model/IDEA-Research/grounding-dino-base",
+  "model_revision": "12bdfa3120f3e7ec7b434d90674b3396eccf88eb",
+  "peak_gpu_memory_bytes": 2643886592,
+  "prediction_count": 1500000,
+  "processed_image_count": 5000,
+  "protocol_note": "OWL/OWLv2 use one deterministic prompt per LVIS category; this is a reproducible Transformers baseline, not Scenic multi-template Fixed-AP.",
+  "score_threshold": 0.0,
+  "selected_image_count": 5000,
+  "started_at": "2026-09-02T08:18:49.578311+00:00",
+  "state": "complete",
+  "versions": {
+    "Pillow": "11.1.0",
+    "python": "3.11.16",
+    "torch": "2.5.1+cu124",
+    "transformers": "4.50.0"
+  }
+}

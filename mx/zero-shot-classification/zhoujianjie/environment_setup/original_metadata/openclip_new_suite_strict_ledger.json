@@ -1,0 +1,209 @@
+{
+  "generated_at": "2026-09-04T13:48:36+08:00",
+  "scope": "11 downloaded official OpenCLIP/DataComp classification datasets",
+  "acceptance_rule": "same checkpoint/dataset/protocol/main metric; relative error <= 5%",
+  "models_all_pass": 5,
+  "models_total": 8,
+  "metrics_passed": 85,
+  "metrics_total": 88,
+  "rows": [
+    {
+      "model_id": "laion/CLIP-ViT-B-16-laion2B-s34B-b88K",
+      "passed_metrics": 11,
+      "total_metrics": 11,
+      "all_pass": true,
+      "max_relative_error_percent": 2.901371719290145,
+      "failures": [],
+      "summary": "evaluation_audit/results/openclip_new_suite_official/vit_b_16_laion2b_s34b_b88k__summary.json"
+    },
+    {
+      "model_id": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K",
+      "passed_metrics": 11,
+      "total_metrics": 11,
+      "all_pass": true,
+      "max_relative_error_percent": 3.5898644251869567,
+      "failures": [],
+      "summary": "evaluation_audit/results/openclip_new_suite_official/vit_b_32_laion2b_s34b_b79k__summary.json"
+    },
+    {
+      "model_id": "laion/CLIP-ViT-H-14-laion2B-s32B-b79K",
+      "passed_metrics": 10,
+      "total_metrics": 11,
+      "all_pass": false,
+      "max_relative_error_percent": 7.233712236998359,
+      "failures": [
+        {
+          "model": "laion/CLIP-ViT-H-14-laion2B-s32B-b79K",
+          "checkpoint_revision": "1c2b8495b28150b8a4922ee1c8edee224c284c0c",
+          "checkpoint_sha256": "0084e75319a50ad85ef45377bad5bc38f2f58824459eb690048d51c9f8863be5",
+          "checkpoint_config": "/home/dell/Projects/hengxiang/models/laion/CLIP-ViT-H-14-laion2B-s32B-b79K/open_clip_config.json",
+          "loader_architecture": "ViT-H-14",
+          "checkpoint_native_preprocessing": {
+            "image_size": 224,
+            "mean": [
+              0.48145466,
+              0.4578275,
+              0.40821073
+            ],
+            "std": [
+              0.26862954,
+              0.26130258,
+              0.27577711
+            ],
+            "quick_gelu": false
+          },
+          "dataset": "SVHN",
+          "dataset_revision": "d6a7f60bb3cc618822299cc0d0e1951f104204df",
+          "dataset_path": "/home/dell/Projects/hengxiang/datasets/evaluation/openclip_suite_test_only/svhn",
+          "protocol": "pinned CLIP Benchmark with local-checkpoint metadata adapter, WDS test, embedded classnames/prompts, checkpoint-native preprocessing, AMP",
+          "published_metric": "acc1_percent",
+          "reference": 52.52,
+          "diagnostics_only": [
+            "acc5",
+            "mean_per_class_recall"
+          ],
+          "status": "RUNNABLE",
+          "missing": [],
+          "measured_official_metric_percent": 56.31914566687154,
+          "relative_error_percent": 7.233712236998359,
+          "strict_pass": false,
+          "diagnostic_metrics": {
+            "acc5_percent": 88.69084204056546,
+            "mean_per_class_recall_percent": 56.0015452118651
+          },
+          "raw_result": "/home/dell/Projects/hengxiang/evaluation_audit/results/openclip_new_suite_official/vit_h_14_laion2b_s32b_b79k__svhn.json"
+        }
+      ],
+      "summary": "evaluation_audit/results/openclip_new_suite_official/vit_h_14_laion2b_s32b_b79k__summary.json"
+    },
+    {
+      "model_id": "laion/CLIP-ViT-L-14-DataComp.XL-s13B-b90K",
+      "passed_metrics": 11,
+      "total_metrics": 11,
+      "all_pass": true,
+      "max_relative_error_percent": 4.903568575167734,
+      "failures": [],
+      "summary": "evaluation_audit/results/openclip_new_suite_official/vit_l_14_datacomp_xl_s13b_b90k__summary.json"
+    },
+    {
+      "model_id": "laion/CLIP-ViT-L-14-laion2B-s32B-b82K",
+      "passed_metrics": 10,
+      "total_metrics": 11,
+      "all_pass": false,
+      "max_relative_error_percent": 12.300849275642614,
+      "failures": [
+        {
+          "model": "laion/CLIP-ViT-L-14-laion2B-s32B-b82K",
+          "checkpoint_revision": "1627032197142fbe2a7cfec626f4ced3ae60d07a",
+          "checkpoint_sha256": "7d129ed747e0ed53e82dfcc140382b51be66b56e6a9bdc3258afd2846e3bb019",
+          "checkpoint_config": "/home/dell/Projects/hengxiang/models/laion/CLIP-ViT-L-14-laion2B-s32B-b82K/open_clip_config.json",
+          "loader_architecture": "ViT-L-14",
+          "checkpoint_native_preprocessing": {
+            "image_size": 224,
+            "mean": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "std": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "quick_gelu": false
+          },
+          "dataset": "SVHN",
+          "dataset_revision": "d6a7f60bb3cc618822299cc0d0e1951f104204df",
+          "dataset_path": "/home/dell/Projects/hengxiang/datasets/evaluation/openclip_suite_test_only/svhn",
+          "protocol": "pinned CLIP Benchmark with local-checkpoint metadata adapter, WDS test, embedded classnames/prompts, checkpoint-native preprocessing, AMP",
+          "published_metric": "acc1_percent",
+          "reference": 40.87,
+          "diagnostics_only": [
+            "acc5",
+            "mean_per_class_recall"
+          ],
+          "status": "RUNNABLE",
+          "missing": [],
+          "measured_official_metric_percent": 45.89735709895513,
+          "relative_error_percent": 12.300849275642614,
+          "strict_pass": false,
+          "diagnostic_metrics": {
+            "acc5_percent": 81.5419483712354,
+            "mean_per_class_recall_percent": 48.3846705298426
+          },
+          "raw_result": "/home/dell/Projects/hengxiang/evaluation_audit/results/openclip_new_suite_official/vit_l_14_laion2b_s32b_b82k__svhn.json"
+        }
+      ],
+      "summary": "evaluation_audit/results/openclip_new_suite_official/vit_l_14_laion2b_s32b_b82k__summary.json"
+    },
+    {
+      "model_id": "laion/CLIP-ViT-bigG-14-laion2B-39B-b160k",
+      "passed_metrics": 10,
+      "total_metrics": 11,
+      "all_pass": false,
+      "max_relative_error_percent": 10.175420224736166,
+      "failures": [
+        {
+          "model": "laion/CLIP-ViT-bigG-14-laion2B-39B-b160k",
+          "checkpoint_revision": "743c27bd53dfe508a0ade0f50698f99b39d03bec",
+          "checkpoint_sha256": "db71bd27925917762c506c1b8a08e191d236e5586b5cd99f77d11aced578ec34",
+          "checkpoint_config": "/home/dell/Projects/hengxiang/models/laion/CLIP-ViT-bigG-14-laion2B-39B-b160k/open_clip_config.json",
+          "loader_architecture": "ViT-bigG-14",
+          "checkpoint_native_preprocessing": {
+            "image_size": 224,
+            "mean": [
+              0.48145466,
+              0.4578275,
+              0.40821073
+            ],
+            "std": [
+              0.26862954,
+              0.26130258,
+              0.27577711
+            ],
+            "quick_gelu": false
+          },
+          "dataset": "SVHN",
+          "dataset_revision": "d6a7f60bb3cc618822299cc0d0e1951f104204df",
+          "dataset_path": "/home/dell/Projects/hengxiang/datasets/evaluation/openclip_suite_test_only/svhn",
+          "protocol": "pinned CLIP Benchmark with local-checkpoint metadata adapter, WDS test, embedded classnames/prompts, checkpoint-native preprocessing, AMP",
+          "published_metric": "acc1_percent",
+          "reference": 69.61,
+          "diagnostics_only": [
+            "acc5",
+            "mean_per_class_recall"
+          ],
+          "status": "RUNNABLE",
+          "missing": [],
+          "measured_official_metric_percent": 62.526889981561155,
+          "relative_error_percent": 10.175420224736166,
+          "strict_pass": false,
+          "diagnostic_metrics": {
+            "acc5_percent": 93.43884449907806,
+            "mean_per_class_recall_percent": 56.57917395372809
+          },
+          "raw_result": "/home/dell/Projects/hengxiang/evaluation_audit/results/openclip_new_suite_official/vit_bigg_14_laion2b_s39b_b160k__svhn.json"
+        }
+      ],
+      "summary": "evaluation_audit/results/openclip_new_suite_official/vit_bigg_14_laion2b_s39b_b160k__summary.json"
+    },
+    {
+      "model_id": "laion/CLIP-ViT-g-14-laion2B-s34B-b88K",
+      "passed_metrics": 11,
+      "total_metrics": 11,
+      "all_pass": true,
+      "max_relative_error_percent": 4.206637304872533,
+      "failures": [],
+      "summary": "evaluation_audit/results/openclip_new_suite_official/vit_g_14_laion2b_s34b_b88k__summary.json"
+    },
+    {
+      "model_id": "laion/CLIP-convnext_xxlarge-laion2B-s34B-b82K-augreg-soup",
+      "passed_metrics": 11,
+      "total_metrics": 11,
+      "all_pass": true,
+      "max_relative_error_percent": 0.417129988092327,
+      "failures": [],
+      "summary": "evaluation_audit/results/openclip_new_suite_official/convnext_xxlarge_laion2b_s34b_b82k_augreg_soup__summary.json"
+    }
+  ]
+}

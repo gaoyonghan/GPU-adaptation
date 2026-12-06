@@ -1,0 +1,23 @@
+{
+  "model_id": "edadaltocg/resnet18_cifar100",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "cifar100",
+      "metric": "ACC",
+      "value": 0.7926,
+      "evaluated_samples": 10000,
+      "split": null,
+      "source_sha256": "474f241aa4aea991189f262e4b20cff866355b0c6588b51f2c4d6d9e0cc25c69",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K182"
+      }
+    }
+  ]
+}

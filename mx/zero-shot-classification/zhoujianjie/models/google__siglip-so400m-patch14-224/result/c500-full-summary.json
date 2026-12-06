@@ -1,0 +1,23 @@
+{
+  "model_id": "google/siglip-so400m-patch14-224",
+  "task": "zero-shot-classification",
+  "contributor": "zhoujianjie",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K validation",
+      "metric": "Top-1 ACC",
+      "value": 0.81994,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "9ae253ec6547e6890c5125556d0b0e9b591c04698fb7e4177d656331f9e6c7ea",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "zero-shot-image-classification",
+        "cell": "I32"
+      }
+    }
+  ]
+}

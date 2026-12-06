@@ -1,0 +1,23 @@
+{
+  "model_id": "skylord/swin-finetuned-food101",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Food-101 test · HF 名称 validation · 25,250 张",
+      "metric": "ACC",
+      "value": 0.9214257425742575,
+      "evaluated_samples": 25250,
+      "split": null,
+      "source_sha256": "f791837dabd8fec52137bc9c56514eb0012f57b849f4ea8bd1c9d8c1281f0225",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K105"
+      }
+    }
+  ]
+}

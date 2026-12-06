@@ -1,0 +1,23 @@
+{
+  "model_id": "prithivMLmods/Multilabel-GeoSceneNet",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Multilabel-GeoSceneNet-16K",
+      "metric": "ACC",
+      "value": 0.9244682841639119,
+      "evaluated_samples": 16033,
+      "split": null,
+      "source_sha256": "fc2daa1e5edd1a9be6c098993a88bd8715e0a904e562387de5cbd1f00ad6b407",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K246"
+      }
+    }
+  ]
+}

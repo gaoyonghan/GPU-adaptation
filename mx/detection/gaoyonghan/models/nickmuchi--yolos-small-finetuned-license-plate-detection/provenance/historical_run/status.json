@@ -1,0 +1,141 @@
+{
+  "model_id": "nickmuchi/yolos-small-finetuned-license-plate-detection",
+  "sequence": 28,
+  "task": "bbox",
+  "state": "complete",
+  "protocol": {
+    "model_id": "nickmuchi/yolos-small-finetuned-license-plate-detection",
+    "task": {
+      "key": "bbox",
+      "dataset_id": "roboflow_licenseplates_v2_valid",
+      "runner": "hf_object_detection",
+      "weight_file": "pytorch_model.bin",
+      "model_label_aliases": {
+        "license-plates": "license plate"
+      }
+    },
+    "dataset": {
+      "name": "License Plates Recognition v2",
+      "relation": "public_replacement",
+      "split": "validation",
+      "expected_images": null,
+      "expected_categories": 1,
+      "kind": "coco_directory",
+      "path": "roboflow_licenseplates_v2_valid/valid",
+      "annotation": "_annotations.coco.json",
+      "images": ".",
+      "category_collapse": {
+        "0": "license plate",
+        "License-Plates": "license plate"
+      },
+      "evaluator": "pycocotools COCOeval bbox"
+    },
+    "weight_sha256": "5fadf96eec33231694338fcbfae136a3060041c80cfafc427e60f0555397c13b",
+    "device": "cuda:1",
+    "dtype": "float32",
+    "input_size": "model image processor configuration",
+    "conf": 0.001,
+    "nms_iou": 0.7,
+    "prediction_max_det": 300,
+    "COCO_maxDets": [
+      1,
+      10,
+      100
+    ],
+    "runtime_versions": {
+      "python": "3.11.16",
+      "torch": "2.5.1+cu121",
+      "torchvision": "0.20.1+cu121",
+      "transformers": "4.50.0",
+      "huggingface-hub": "0.29.3",
+      "ultralytics": null,
+      "yolov5": null,
+      "pycocotools": "2.0.8",
+      "Pillow": "11.1.0",
+      "numpy": "1.26.4",
+      "scipy": "1.12.0",
+      "pyarrow": "19.0.1",
+      "onnxruntime-gpu": null,
+      "tensorflow": null,
+      "rfdetr": null,
+      "vis4d": null,
+      "lvis": null
+    },
+    "runner_sha256": "166c80d5179b72ba36b3c6eef76833b0a97d0428e7556f46b346388e527a549d",
+    "core_sha256": "5c35f210f04d5ba2173edc0528b5869c0ab9137eecf08847d3c7a414af10ce3f",
+    "fidelity": "reference_baseline",
+    "dataset_relation": "public_replacement"
+  },
+  "protocol_fingerprint": "e7f8ac213f24c69dcfd51e3d7a8e488e2f7d7ffe96a01bff600678a909d55d72",
+  "smoke_passed": true,
+  "started_at": 1788599178.110624,
+  "annotation_sha256": "31f0a433734c36e2d586cb2f106943d7cbd6dfd22a8922742c78fdb46985181a",
+  "coverage": {
+    "model_labels": {
+      "0": "name",
+      "1": "license-plates"
+    },
+    "mapping": {
+      "1": 1
+    },
+    "covered_labels": [
+      "license-plates"
+    ],
+    "missing_labels": [
+      "name"
+    ],
+    "covered_count": 1,
+    "total_model_classes": 2,
+    "gt_instances_per_class": {
+      "license plate": 388
+    }
+  },
+  "total_images": 350,
+  "completed_images": 350,
+  "metrics": {
+    "metrics": {
+      "AP": 0.49915573440247035,
+      "AP50": 0.8794625405490638,
+      "AP75": 0.5302877116653049,
+      "AP_small": 0.17169536318368772,
+      "AP_medium": 0.5795718004248602,
+      "AP_large": 0.7258333175747819,
+      "AR1": 0.5456185567010309,
+      "AR10": 0.6255154639175258,
+      "AR100": 0.6713917525773196,
+      "AR_small": 0.3527472527472527,
+      "AR_medium": 0.753125,
+      "AR_large": 0.8682926829268292,
+      "per_class_AP": {
+        "license plate": 0.49915573440247035
+      }
+    },
+    "unit": "fraction_0_to_1",
+    "coverage": {
+      "model_labels": {
+        "0": "name",
+        "1": "license-plates"
+      },
+      "mapping": {
+        "1": 1
+      },
+      "covered_labels": [
+        "license-plates"
+      ],
+      "missing_labels": [
+        "name"
+      ],
+      "covered_count": 1,
+      "total_model_classes": 2,
+      "gt_instances_per_class": {
+        "license plate": 388
+      }
+    },
+    "evaluation_images": 350,
+    "annotation_sha256": "31f0a433734c36e2d586cb2f106943d7cbd6dfd22a8922742c78fdb46985181a",
+    "protocol_fingerprint": "e7f8ac213f24c69dcfd51e3d7a8e488e2f7d7ffe96a01bff600678a909d55d72",
+    "reference_check": "not_officially_comparable"
+  },
+  "peak_gpu_memory_bytes": 179499008,
+  "elapsed_seconds": 23.719278812408447
+}

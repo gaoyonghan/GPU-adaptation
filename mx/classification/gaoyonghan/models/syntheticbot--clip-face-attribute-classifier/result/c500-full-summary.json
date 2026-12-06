@@ -1,0 +1,49 @@
+{
+  "model_id": "syntheticbot/clip-face-attribute-classifier",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "FairFace validation · 10,954 张 · 标签顺序按模型对齐",
+      "metric": "性别\n准确率",
+      "value": 0.9636662406426876,
+      "evaluated_samples": 10954,
+      "split": null,
+      "source_sha256": "b5a40c770c9a30064278ea80d195f5dc3333a29acd77649cc6990fcd30b1a7cd",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K118"
+      }
+    },
+    {
+      "dataset": "FairFace validation · 10,954 张 · 标签顺序按模型对齐",
+      "metric": "种族\n准确率",
+      "value": 0.7324265108636114,
+      "evaluated_samples": 10954,
+      "split": null,
+      "source_sha256": "b5a40c770c9a30064278ea80d195f5dc3333a29acd77649cc6990fcd30b1a7cd",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K119"
+      }
+    },
+    {
+      "dataset": "FairFace validation · 10,954 张 · 标签顺序按模型对齐",
+      "metric": "年龄\n准确率",
+      "value": 0.5916560160671901,
+      "evaluated_samples": 10954,
+      "split": null,
+      "source_sha256": "b5a40c770c9a30064278ea80d195f5dc3333a29acd77649cc6990fcd30b1a7cd",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K120"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "model_id": "dima806/face_emotions_image_detection",
+  "generated_at_utc": "2026-11-29T06:03:06.221007+00:00",
+  "generation_id": "2026-11-29T06:03:06.221007+00:00",
+  "schema": "mx-provenance/layout/v1",
+  "model_directory": "/mnt/data/shuaige/model_inference_for_adaptation/classification/zyk/models/dima806--face_emotions_image_detection",
+  "project_directory": "/mnt/data/shuaige/model_inference_for_adaptation",
+  "declared_repository": "https://huggingface.co/dima806/face_emotions_image_detection",
+  "repository_revision": null,
+  "note": "Repository URL is declared metadata; file hashes do not establish upstream revision.",
+  "source_sha256": {
+    "inference/entrypoint.json": "0949d92ca613c408c16cc9aafa53b0d4a8ca8b5c1e7991e58327ceb5817ef5eb",
+    "inference/native.py": "571dd49ff4912400245613c9610e9715ef7c3d63112854dcebf6f261d25b8ee8",
+    "inference/output_format/classification.py": "46b6962d28defa6bbdebf8637e165b324087a58e49f27f309eb5a0fff2d4daac",
+    "inference.py": "bbdb1a30ccf138c62d80b7bb95cfe8a0c5d371ee65cf1a252d7ce75d7afee3d9",
+    "weights/README.md": "4575577a1e252fab9ecc7f1297a9c6e9bc4024569eba19e2c243ef92d44d534d",
+    "weights/config.json": "b50040120d66a8630d62a9e6af299e3ab0bb5bf02848482cde05f95991f86b61",
+    "weights/model.safetensors": "a650d6fe7034f5cdb38f611d367f591a6927cde3684aa813bd0f1346e9239c64",
+    "weights/preprocessor_config.json": "a34861a24e781942424ad790b82bc99348404a2e64ea882de88c40905851698d"
+  },
+  "hash_errors": [],
+  "existing_weight_record_sha256": "8ab21f6e2aae1c0fba55dd227e0b2be061a49d32e9eb23e50cefa30b568379f8",
+  "upstream_identity_verified": false
+}

@@ -1,0 +1,27 @@
+{
+  "model_id": "Sumsub/Sumsub-ffs-synthetic-1.0_mj_200",
+  "generated_at_utc": "2026-11-29T06:03:05.448891+00:00",
+  "generation_id": "2026-11-29T06:03:05.448891+00:00",
+  "schema": "mx-provenance/layout/v1",
+  "model_directory": "/mnt/data/shuaige/model_inference_for_adaptation/classification/zyk/models/Sumsub--Sumsub-ffs-synthetic-1.0_mj_200",
+  "project_directory": "/mnt/data/shuaige/model_inference_for_adaptation",
+  "declared_repository": "https://huggingface.co/Sumsub/Sumsub-ffs-synthetic-1.0_mj_200",
+  "repository_revision": null,
+  "note": "Repository URL is declared metadata; file hashes do not establish upstream revision.",
+  "source_sha256": {
+    "inference/entrypoint.json": "2d1f3061310392f8179355855687a4510081e7ab264ead9d88b95165d23dc658",
+    "inference/native.py": "487627c721c60d631a37a18c939930d6854b029a29735ae6a34a185796a47814",
+    "inference/output_format/classification.py": "46b6962d28defa6bbdebf8637e165b324087a58e49f27f309eb5a0fff2d4daac",
+    "inference.py": "bbdb1a30ccf138c62d80b7bb95cfe8a0c5d371ee65cf1a252d7ce75d7afee3d9",
+    "weights/README.md": "6bdfe01b16d55d8ae7ed0c4b0939a46617e982bb0944c2b64bbec97f07655bf1",
+    "weights/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "weights/config.json": "c8fc4852d715c353367869d9ca4adb8d061df44c9e3803ad72f08a076400624f",
+    "weights/midjourney200M.pt": "7a689a102e0f54967d2e670a0652bd1d440bc7874ae7cdce77e2a1ccc7ad3f0f",
+    "weights/midjourney200M.py": "2a299753f809ed4f7b6f100571ed316cf9b3629fb3a609bff4c3fef00953aad0",
+    "weights/pipeline.py": "1dbfc9a68816b308513b528fdcfe14f48a20f85c2819fd0565cf1c739a611291",
+    "weights/requirements.txt": "773ffaec92913a9824b784a4e5986c91ce49d26cd1af264e5c2a574a9afea48a"
+  },
+  "hash_errors": [],
+  "existing_weight_record_sha256": "95f30852660e8eab50394e4fcdc8adf34098638c8f8246d7d5c86bb2555149aa",
+  "upstream_identity_verified": false
+}

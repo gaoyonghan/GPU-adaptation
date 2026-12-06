@@ -1,0 +1,23 @@
+{
+  "model_id": "varun1505/face-characteristics",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "facial_skin_conditions_v2",
+      "metric": "ACC",
+      "value": 0.4666666666666667,
+      "evaluated_samples": 30,
+      "split": null,
+      "source_sha256": "f6d6a085adc10cb1a4eef4283f34d2b8cd52585563968ae3b2ce12265984f4b7",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K206"
+      }
+    }
+  ]
+}

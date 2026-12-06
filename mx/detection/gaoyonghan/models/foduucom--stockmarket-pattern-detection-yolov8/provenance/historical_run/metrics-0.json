@@ -1,0 +1,67 @@
+{
+  "metrics": {
+    "AP": 0.4881487843846986,
+    "AP50": 0.6463018861335174,
+    "AP75": 0.6027723617254663,
+    "AP_small": null,
+    "AP_medium": 0.30414244847668287,
+    "AP_large": 0.5487450418361072,
+    "AR1": 0.5826142907226886,
+    "AR10": 0.6546610794183862,
+    "AR100": 0.6546610794183862,
+    "AR_small": null,
+    "AR_medium": 0.5206645021645021,
+    "AR_large": 0.6821905591504894,
+    "per_class_AP": {
+      "Head and shoulders bottom": 0.5936558439032262,
+      "Head and shoulders top": 0.5584224859424708,
+      "M_Head": 0.5308911467047477,
+      "StockLine": null,
+      "Triangle": 0.22795491413548133,
+      "W_Bottom": 0.5298195312375669
+    }
+  },
+  "unit": "fraction_0_to_1",
+  "coverage": {
+    "model_labels": {
+      "0": "Head and shoulders bottom",
+      "1": "Head and shoulders top",
+      "2": "M_Head",
+      "3": "StockLine",
+      "4": "Triangle",
+      "5": "W_Bottom"
+    },
+    "mapping": {
+      "0": 1,
+      "1": 2,
+      "2": 3,
+      "3": 4,
+      "4": 5,
+      "5": 6
+    },
+    "covered_labels": [
+      "Head and shoulders bottom",
+      "Head and shoulders top",
+      "M_Head",
+      "Triangle",
+      "W_Bottom"
+    ],
+    "missing_labels": [
+      "StockLine"
+    ],
+    "covered_count": 5,
+    "total_model_classes": 6,
+    "gt_instances_per_class": {
+      "Head and shoulders bottom": 51,
+      "Head and shoulders top": 59,
+      "M_Head": 57,
+      "StockLine": 0,
+      "Triangle": 7,
+      "W_Bottom": 69
+    }
+  },
+  "evaluation_images": 159,
+  "annotation_sha256": "5f96e3b9f9dd7902728b66ec94c3400d850fa9702a7b4867211a0f74b17b35b6",
+  "protocol_fingerprint": "d87d371ea56805b588c0e4a430f88e7a2abc6af8d5a695fa8d59c4aef09021d6",
+  "reference_check": "not_officially_comparable"
+}

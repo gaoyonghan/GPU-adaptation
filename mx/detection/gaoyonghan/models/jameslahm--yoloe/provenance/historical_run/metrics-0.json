@@ -1,0 +1,49 @@
+{
+  "metrics": {
+    "AP": 0.20550000000000002,
+    "AP50": 0.2781,
+    "AP75": 0.2227,
+    "APs": 0.1359,
+    "APm": 0.2862,
+    "APl": 0.38780000000000003,
+    "APr": 0.1841,
+    "APc": 0.20170000000000002,
+    "APf": 0.21289999999999998
+  },
+  "metrics_percent": {
+    "AP": 20.55,
+    "AP50": 27.810000000000002,
+    "AP75": 22.27,
+    "APs": 13.59,
+    "APm": 28.62,
+    "APl": 38.78,
+    "APr": 18.41,
+    "APc": 20.17,
+    "APf": 21.29
+  },
+  "official_reference": {
+    "metric": "AP",
+    "value_percent": 20.6
+  },
+  "reference_check": {
+    "classification": "matches_reference",
+    "metric": "AP",
+    "actual_percent": 20.55,
+    "reference_percent": 20.6,
+    "difference_percent_points": -0.05000000000000071,
+    "tolerance_percent_points": 1.0
+  },
+  "official_command": [
+    "/home/ubuntu/gaoyonghan/miniconda3/envs/object-detection-yoloe-v2/bin/python",
+    "/home/ubuntu/gaoyonghan/gpu/official_sources/object_detection/yoloe/tools/eval_open_ended.py",
+    "--json",
+    "/home/ubuntu/gaoyonghan/gpu/results/object_detection_official_v3_repairs/_prepared_datasets/yoloe_lvis_minival/lvis/annotations/lvis_v1_minival.json",
+    "--pred",
+    "/home/ubuntu/gaoyonghan/gpu/results/object_detection_official_v3_repairs/m23-yoloe/native/full/predictions.json",
+    "--names",
+    "/home/ubuntu/gaoyonghan/gpu/official_sources/object_detection/yoloe/tools/ram_tag_list.txt",
+    "--devices",
+    "0",
+    "--fixed"
+  ]
+}

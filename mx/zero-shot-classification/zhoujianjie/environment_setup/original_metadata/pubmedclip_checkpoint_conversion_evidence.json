@@ -1,0 +1,22 @@
+{
+  "purpose": "checkpoint_conversion_mapping_evidence_only",
+  "generated_at": "2026-09-05T22:02:53+08:00",
+  "status": "passed",
+  "author_checkpoint": "sarahESL/PubMedCLIP@c5885a5c0ba8ac8d86341e57c8466e49783874c1:PubMedCLIP_ViT32.pth",
+  "author_checkpoint_sha256": "56d244ea2e547b59fd0357eb17d481240eeb21590e5bae2c91ea0a55de82d9c6",
+  "community_checkpoint": "flaviagiammarino/pubmed-clip-vit-base-patch32@26c0c67f6da303ad2a38909130bd35744ea93517",
+  "community_checkpoint_sha256": "4daa7650d2b47e55c37b5ca7dcabe826fd82407c26028a574bcc422f35a94aa4",
+  "conversion_script": "models/flaviagiammarino/pubmed-clip-vit-base-patch32/scripts/pt_model.py",
+  "author_tensor_count": 302,
+  "translated_tensor_count": 398,
+  "hf_tensor_count": 400,
+  "ignored_serialized_buffers": [
+    "text_model.embeddings.position_ids",
+    "vision_model.embeddings.position_ids"
+  ],
+  "missing": [],
+  "unexpected": [],
+  "mismatches": [],
+  "maximum_absolute_error": 0.0,
+  "conclusion": "Every model tensor equals the author ViT32 checkpoint after the published deterministic key/QKV/projection conversion."
+}

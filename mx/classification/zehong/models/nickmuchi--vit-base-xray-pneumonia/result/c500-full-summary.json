@@ -1,0 +1,23 @@
+{
+  "model_id": "nickmuchi/vit-base-xray-pneumonia",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "chest_xray_pneumonia",
+      "metric": "ACC",
+      "value": 0.9006410256410257,
+      "evaluated_samples": 624,
+      "split": null,
+      "source_sha256": "3bc5f2a7199f86adf4c620badab2653e106605db3b59f8bc56dddaaf71831810",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K177"
+      }
+    }
+  ]
+}

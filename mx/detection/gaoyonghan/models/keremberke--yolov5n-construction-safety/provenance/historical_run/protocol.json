@@ -1,0 +1,548 @@
+{
+  "sequence": 60,
+  "model_id": "keremberke/yolov5n-construction-safety",
+  "weight_sha256": "3ce9a9eaf22c56759786ff7a52952d0d09c38877a53ce3eb016db2b2baceb989",
+  "archive_sha256": "7332feb6f5abd953e579d71f5b450b1cde4976d0aa8eb5982cc2ca0db45a7935",
+  "annotation_source": "Original data/valid.zip/_annotations.coco.json",
+  "dataset_relation": "original validation source",
+  "source_images": [
+    {
+      "image_id": 0,
+      "source_file": "RPReplay_Final1667001201_MP4-159_jpg.rf.0398c75b250d3c14669a9cd97c8e736d.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/0.jpg",
+      "image_sha256": "65d4c30a8fd6e3a9b14968d01fd7ec6c9145512bf9d6f4d933513ee27174131b",
+      "label_sha256": "7334f9bac89ef264a67399e044cbfc1e890131abaeed9b5adf4059c7f4b1387d",
+      "GT_count": 1
+    },
+    {
+      "image_id": 1,
+      "source_file": "-2061-_png_jpg.rf.09eddcbd771490afd877db8907f83e47.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/1.jpg",
+      "image_sha256": "571b4576712cb0975f89f6249afd7b2caf4d0c012ca47b5c07b99fecc65ac37d",
+      "label_sha256": "81c7c964d6dc6a066c1eabc578f4373efb1052213fbb57e136444964c5414fa7",
+      "GT_count": 16
+    },
+    {
+      "image_id": 2,
+      "source_file": "-819-_png_jpg.rf.0cc68af322e89f1dbcc7ad9e9fcf03d6.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/2.jpg",
+      "image_sha256": "13160ac9596db90f26223786b149c97bb9ff076ca63062d9e8aff8a498b3b44f",
+      "label_sha256": "185eea2ce2a71101f954f56d95bdd97fe1f046e5d4a5aac63e24d83ff158c19b",
+      "GT_count": 2
+    },
+    {
+      "image_id": 3,
+      "source_file": "Mask-detector1_mov-46_jpg.rf.2122d830c41384952c89ef8cd23734ca.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/3.jpg",
+      "image_sha256": "f3ce5aa7be8d6fb9953ca6b7c2031fe7d700a54fbd736056459334ddb3090ac0",
+      "label_sha256": "2209caca8edee9c243757ec7aac716a89119c336035555c84208b95a68096745",
+      "GT_count": 1
+    },
+    {
+      "image_id": 4,
+      "source_file": "construction-1023-_jpg.rf.10ea2a0d607573c1c90d7c38bacf2f04.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/4.jpg",
+      "image_sha256": "72cb8a854467952e0da25d8296bbd0c4dcc9f581daaf17af45968c01ef3e1278",
+      "label_sha256": "bc4e216b4d096f7bc64837a79634b3b304bd24060911be27b5e733e522c1c0cc",
+      "GT_count": 1
+    },
+    {
+      "image_id": 5,
+      "source_file": "-3766-_png_jpg.rf.27816c050d38c21d9422335dd8033e6e.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/5.jpg",
+      "image_sha256": "b07ab1ba444b5c3b1a7ccd7f9c3508620caffbc1f57595756fad017f3e34ced6",
+      "label_sha256": "234cf0fe59d0234e3346d730a4cfa141901ada19577eb620c99a942bcf4f862d",
+      "GT_count": 9
+    },
+    {
+      "image_id": 6,
+      "source_file": "construction-277-_jpg.rf.164841203ca0de35e9ae70ce45e27ab0.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/6.jpg",
+      "image_sha256": "624ee8ed16d399f8ede1a99b4c81cd7a708405624e664791bdc192b0cb804525",
+      "label_sha256": "3b793979285d9eb18bf0c42debc80dbfb9a75c6027b8ff707310bed8eac3c507",
+      "GT_count": 1
+    },
+    {
+      "image_id": 7,
+      "source_file": "-4441-_png_jpg.rf.27eaca8d2567fcf18923a3ab1f9bef87.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/7.jpg",
+      "image_sha256": "d39e4c15885c74fbcfed5294dd66e4cb6adc49984d7db4c37038c787c3dd7ae8",
+      "label_sha256": "5bfdd9cfda50d1d1855a1878dfd750581a6b4f06b4346119e6f3e210b65624f8",
+      "GT_count": 1
+    },
+    {
+      "image_id": 8,
+      "source_file": "construction-2-_mp4-149_jpg.rf.3107e72d8000eb7a0fdaafc886b155ff.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/8.jpg",
+      "image_sha256": "185cf65205a8f25e632bb1e9b87bfd45d9d2149987c8d7bcccf1aef920d10c6a",
+      "label_sha256": "07d9860b945d23424863db5977e58c4f59f27616bef2c53c340a9c970f4206aa",
+      "GT_count": 1
+    },
+    {
+      "image_id": 9,
+      "source_file": "005897_jpg.rf.4051c72e2ac8ca65ecbf279da1dda407.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/9.jpg",
+      "image_sha256": "93a2c5e5a5d6a5411591237822d0366a4fdb63b02dc076e02a0fa57bafd3a0c3",
+      "label_sha256": "a30311fb1f3064dcd3cac3c390d8341aa4f51c7e45dee621b7966a70ecb63781",
+      "GT_count": 6
+    },
+    {
+      "image_id": 10,
+      "source_file": "-4906-_png_jpg.rf.4178cd72d8387c1f10f9a90db4a0d706.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/10.jpg",
+      "image_sha256": "00d80a06fc82ab2a714ae5e037f6428fded70089227ca93648e33b4e03b7de18",
+      "label_sha256": "9f7adbc5a38c37da47ef06343eba39fa95a15aec87aac4ed38220b6e60472d3e",
+      "GT_count": 2
+    },
+    {
+      "image_id": 11,
+      "source_file": "-4695-_png_jpg.rf.32464f311c54a2d785858676bd6a0495.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/11.jpg",
+      "image_sha256": "533aafb91ca307ad49dd5def26dea772554bfc72da9e2f81d8ceb4badb267883",
+      "label_sha256": "ad251a8ace747d201c632381d325c46f95a9ae6f79a2d8aa6be7ae37150e5a4a",
+      "GT_count": 4
+    },
+    {
+      "image_id": 12,
+      "source_file": "001753_jpg.rf.4a32692fa7d27bab3aaa7f9fb7fbb907.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/12.jpg",
+      "image_sha256": "322ad3738e3ba07a498f58b891db1c30fc1420924b88d14cebe5fc66e7e5fa9d",
+      "label_sha256": "3b67cd2c6db43cb3bcdc774049668e9d82a881132c388c7074a6405890b3d17c",
+      "GT_count": 5
+    },
+    {
+      "image_id": 13,
+      "source_file": "-211-_png_jpg.rf.63b7213fc11cd2d7db6d8fff0e490d2c.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/13.jpg",
+      "image_sha256": "9fce006bd2e842dfc05773b57bcd6ab2b5887796a0f659a57982b228c0eb904d",
+      "label_sha256": "b8ba89e049bfe5ca56926c33879089cb934bac020af23440231958251fd7e6e3",
+      "GT_count": 10
+    },
+    {
+      "image_id": 14,
+      "source_file": "-3424-_png_jpg.rf.6a83dd450fdc1cd74a28258e81642b7b.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/14.jpg",
+      "image_sha256": "b75f92d9a132c973a71f2941b379177f104083880bf78b4509a45f5255c9979c",
+      "label_sha256": "9d4d7e2840efec071b264257a5025cded0f18c1fd79193ee67b2afb35aed8eea",
+      "GT_count": 1
+    },
+    {
+      "image_id": 15,
+      "source_file": "construction-823-_jpg.rf.67b2bbd92d1b54bbe2793211afde926e.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/15.jpg",
+      "image_sha256": "d1f4078d86b767d253bf88c728fc6afa674741cfad953388259cdd135f9af060",
+      "label_sha256": "0e7055a9eb60eb3ac4474b331824797b875eb616d09ca42e69486497337e0538",
+      "GT_count": 1
+    },
+    {
+      "image_id": 16,
+      "source_file": "construction-1-_mp4-147_jpg.rf.6593d553fd4c445c810aedcc8f9bf5b0.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/16.jpg",
+      "image_sha256": "4bc53762fdc6392b4f15bc689bdae6cab8f9951b69aeb41826cb088761f9b701",
+      "label_sha256": "aef17788b11853572c97ac1ba016088dc410e110a06917297736a3c15277e77f",
+      "GT_count": 1
+    },
+    {
+      "image_id": 17,
+      "source_file": "-635-_png_jpg.rf.6dfb11f67f4f173c08476994e20fe730.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/17.jpg",
+      "image_sha256": "1c56894ca6e4e67ab91ad555b20cb82dbf06035cb69c0f717cdf10b6b5794ee2",
+      "label_sha256": "778d625029f77d98950dbcdee106b209ed6aabd7995d595940fad12feaf26432",
+      "GT_count": 1
+    },
+    {
+      "image_id": 18,
+      "source_file": "000700_jpg.rf.7dc8396cba0d495a66ba59299ab53855.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/18.jpg",
+      "image_sha256": "a55110a19f2694f0247f11caf34a41eb5c88dbba68dbce058d5204e26e09cede",
+      "label_sha256": "821c1b469ffd5702220f3042696746950383d23c3c368774d903447951e1f796",
+      "GT_count": 3
+    },
+    {
+      "image_id": 19,
+      "source_file": "construction-711-_jpg.rf.77b288caac9e41588cc6cd4db14a6285.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/19.jpg",
+      "image_sha256": "336e70372d1f99a394d73e4e6a5537bdd0962faa3a78c052974f3ece4a61e2c8",
+      "label_sha256": "5579a70079e591598e73365816214ebfd8c528a5a3d283acc4c1618a5e0a3fdd",
+      "GT_count": 1
+    },
+    {
+      "image_id": 20,
+      "source_file": "-960-_png_jpg.rf.80074888e199f5fb4391a1004e9a4bd4.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/20.jpg",
+      "image_sha256": "3f4b076866b2d9ba032eb3cd0ff65598a8bbda747ca3459e2eefa277360d0c99",
+      "label_sha256": "00fbdcda070690a30bda0201dcfd39ccde9becb406fc4f9d112c1fdb8a4c906e",
+      "GT_count": 2
+    },
+    {
+      "image_id": 21,
+      "source_file": "006534_jpg.rf.82327442eeb4854d22de5399624aff90.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/21.jpg",
+      "image_sha256": "09f7c326dd56a60c1877b3d3d30c2716eb649b9091397e3f4a27ba19363052ab",
+      "label_sha256": "a827d1adec6ad2405f9fbf19aab6f72ba16bb76de9c9a56bab9ef55d18f995c4",
+      "GT_count": 2
+    },
+    {
+      "image_id": 22,
+      "source_file": "000219_jpg.rf.829945cd669a8da01e10d27681725006.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/22.jpg",
+      "image_sha256": "ecccab326646f41fdd15b245d31f300c34f6339ff834736abc2a8ccf4c65d804",
+      "label_sha256": "a54aa4a1af753b69737d3e590e0ac16363a5dcc18a3d7b5653053825bd775d65",
+      "GT_count": 4
+    },
+    {
+      "image_id": 23,
+      "source_file": "-3154-_png_jpg.rf.85ae285d9d0e6e3c3b71313a85ccde76.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/23.jpg",
+      "image_sha256": "ba44aff68a2c06e48e248cb194d848eecf14c308cd06221fa06a9590a6a38ef4",
+      "label_sha256": "9c42ec02b7f9ce87c42b4b00779597392b2f9db430669d0d9697c72f53cab08b",
+      "GT_count": 1
+    },
+    {
+      "image_id": 24,
+      "source_file": "006567_jpg.rf.959f0bff8eea28880bae65e1f07402b0.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/24.jpg",
+      "image_sha256": "503e8fde87b7e6196727d089aa681320eceebc5edb6434d7982973063784a6cb",
+      "label_sha256": "b1442041d3743161a8804b8a6211f0696d0f9f4bfb5098311d3fa76820bb0907",
+      "GT_count": 13
+    },
+    {
+      "image_id": 25,
+      "source_file": "ppe_1228_jpg.rf.90554aeeeeafa328aec907dc7d87d7d4.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/25.jpg",
+      "image_sha256": "c32ee006f7695aa9e12684aff6f75ccd87532983fb9b4e9c32357d46d36adb36",
+      "label_sha256": "02de79688043c777e654f32a0d745dbded1ff4849ef05c0a61da3b5d002c142b",
+      "GT_count": 1
+    },
+    {
+      "image_id": 26,
+      "source_file": "00596_jpg.rf.95cef7ecdb1b732b53701d9f8b57a4be.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/26.jpg",
+      "image_sha256": "0a74d41263b2988528690e8dc453093fcaed00a34947e6c5b802d9f3043ab3eb",
+      "label_sha256": "58f4b1607614154581358f4f6dbbbfadd5dc002ebe61d718e754fbc726c78605",
+      "GT_count": 3
+    },
+    {
+      "image_id": 27,
+      "source_file": "construction-4-_mp4-20_jpg.rf.8b3b9e107fdf02c01246518f001cc0a6.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/27.jpg",
+      "image_sha256": "74f3ddb022835a84ba95ea01a549f56f5f4d9da85a5218a13bf5d5d69db83040",
+      "label_sha256": "a03698a8490acd962a5d3163066803d4ea0f443280965835a6c29f6d6388addf",
+      "GT_count": 2
+    },
+    {
+      "image_id": 28,
+      "source_file": "001806_jpg.rf.962450655bd1348013051d15eff0bd12.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/28.jpg",
+      "image_sha256": "f217a33eb24f8a59790491c05c02aae1a29fab15ccc7db0f09988de6ef3242d5",
+      "label_sha256": "687679f26fd74379954ad09f6218e9d1b43bb471304c55001e8528ac99165b76",
+      "GT_count": 10
+    },
+    {
+      "image_id": 29,
+      "source_file": "construction-196-_jpg.rf.96341695372747431392150ae3ba2b62.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/29.jpg",
+      "image_sha256": "a071a0bd496b18b8cfe0247bdb39f91a4db2002f674c5bb513046e5f35721507",
+      "label_sha256": "48b84d729123e5df11c712b737dcbe10a918e38a9fde669fd930b4fd26388cfb",
+      "GT_count": 1
+    },
+    {
+      "image_id": 30,
+      "source_file": "construction-1114-_jpg.rf.97d2433dc4accad606ca3a42bdbe6b63.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/30.jpg",
+      "image_sha256": "3decf4ab7abd89a3d94797aa99e33564c5c6674475579a210bf84b77d200c836",
+      "label_sha256": "7bdb7d1b36bac30e5020a2e389a9ea21d7b684292d3a839f40b060cf987da958",
+      "GT_count": 1
+    },
+    {
+      "image_id": 31,
+      "source_file": "006197_jpg.rf.9773d2f2f2ad969ee16ea9e47f4e8026.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/31.jpg",
+      "image_sha256": "5c93b6865952b77c06d0157458493c6deaf8257aaff8d06a4c3124fa2ba59b2a",
+      "label_sha256": "0c7be4f31405f710c77e5b3549eaf3affe4fb1b589002252520614c55a7e9059",
+      "GT_count": 4
+    },
+    {
+      "image_id": 32,
+      "source_file": "front_crawling_00076_jpg.rf.981fd566e2f08ec76f2b7089d17aec75.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/32.jpg",
+      "image_sha256": "696d3f25a6aae9c0daaefd1f47126ae8fc65657a09243faf274767550d9e9ea1",
+      "label_sha256": "a8abd777210c6455f01da024653a6602ef2d6bc3fb4cc984fb6e00b635029c3d",
+      "GT_count": 1
+    },
+    {
+      "image_id": 33,
+      "source_file": "-1989-_png_jpg.rf.a17e552b24187f6f85b1dc2adc6fbe6a.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/33.jpg",
+      "image_sha256": "e8c35d0b30dbda3506f67ae2267e734b8c45f2f447d7d11c2266e70b4b4525a4",
+      "label_sha256": "c984a94b9025121b2e64967f0cc33ed922bfdcf4583beffbe6ece097cb3fc5de",
+      "GT_count": 26
+    },
+    {
+      "image_id": 34,
+      "source_file": "005349_jpg.rf.a62d12cc06039a78ee2da134616119f3.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/34.jpg",
+      "image_sha256": "26e984a674bf3525b52b1fdc809cb16b904699784d5bdefbc8a558d0356eb216",
+      "label_sha256": "fadceea77cd2d84ecaf9733c12a87b0f9a95a8fb18e1e7aeeaf235b48d8d0cfc",
+      "GT_count": 1
+    },
+    {
+      "image_id": 35,
+      "source_file": "construction-9-_jpg.rf.a09651a49936bc367da6f023dbfeba4c.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/35.jpg",
+      "image_sha256": "5f8b942a9151e1ecf33aba91eb16acff3bf26750a3f8dc55d339b23a08f8a623",
+      "label_sha256": "045f1f526c3915743b912a3db992e74b1bfa1f7ef09088b3f82cc8d6c075ac72",
+      "GT_count": 1
+    },
+    {
+      "image_id": 36,
+      "source_file": "-4615-_png_jpg.rf.b6c366abd9e23e7e9b32b20a838c2aee.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/36.jpg",
+      "image_sha256": "0cbca74a12a88a2ccefed16d280d3fb2488ed6ea88da602bc360e3b9cd8bbb04",
+      "label_sha256": "e03857afc35049b540928eade1fa38df2485a4664f71f6322c76876015c0cb71",
+      "GT_count": 2
+    },
+    {
+      "image_id": 37,
+      "source_file": "construction-3-_mp4-219_jpg.rf.b812bb3bfd8c0e04be4793a9695e65e6.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/37.jpg",
+      "image_sha256": "8e39cf90de9ca52ce6ef5b69d527bdb1a111a1cbda244785ba7dffb5eea7ea71",
+      "label_sha256": "50464f576d700a91197762c0304bb9ab4a33c6e29e1df47069f124ddc86bd45c",
+      "GT_count": 2
+    },
+    {
+      "image_id": 38,
+      "source_file": "IMG_1491_mp4-0_jpg.rf.b3279b5d609298629408e34c19746454.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/38.jpg",
+      "image_sha256": "ce1b21b7fd164fd44c03a179d9c8573f4739a642bf791a5e34d1a77bf15b4fff",
+      "label_sha256": "83b27c7e4eff41750bb40e9da8b4041a41114ff2a65a4315769442b05609a9b7",
+      "GT_count": 1
+    },
+    {
+      "image_id": 39,
+      "source_file": "-1429-_png_jpg.rf.b87c0cd3dc8957f20c19ab1d3e7cf4a6.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/39.jpg",
+      "image_sha256": "d9d6b548d121d094e8c8739e0b1b4f694b84effb5b0045291c767536a9e10514",
+      "label_sha256": "65050b360c42a52f20459d516d48989d5aa517ed0398c5c8bdab2301b5e31f46",
+      "GT_count": 13
+    },
+    {
+      "image_id": 40,
+      "source_file": "000769_jpg.rf.bcbef18f0b9e8ad7ab31057fac8679b9.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/40.jpg",
+      "image_sha256": "be1287358d1d0a0ea2d73fadaa8a1ac875051d082bb9e07514c43341cdf9c6d9",
+      "label_sha256": "c5f17767486612dddaef321544d288041623103bc1adcb9ff837d3aa0da20e11",
+      "GT_count": 8
+    },
+    {
+      "image_id": 41,
+      "source_file": "construction-1027-_jpg.rf.bd8c749510cc886f6f2735fee2691b39.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/41.jpg",
+      "image_sha256": "2f0072367f1185601aa647e573aba155c9c5a5656549562bf1bc748ba08b3de3",
+      "label_sha256": "426172156f1a37599459f1d840f26efa4fccb32910be94ae406364a60d24fc73",
+      "GT_count": 1
+    },
+    {
+      "image_id": 42,
+      "source_file": "-1969-_png_jpg.rf.c383b0a9a12f96b66d8089f4b4cb8b5c.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/42.jpg",
+      "image_sha256": "cd5ea28dd7e75fc84ec677972c20ae8722805f01adbb4ebe5a6b977968fbb752",
+      "label_sha256": "229914f5bafe1f95e12e110671653c46d56e941f560d5775b01558338e027e8d",
+      "GT_count": 5
+    },
+    {
+      "image_id": 43,
+      "source_file": "-2653-_png_jpg.rf.c655efed8514dcc50653208b376c5630.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/43.jpg",
+      "image_sha256": "b69801a160735cf495d0bb3d0d77f5fa2c04b7a896ca9bbe526136b44cc06e4e",
+      "label_sha256": "e27ff5f948f38c698d879642c6365ba0d89ecb9ffe091eab94cae9b0c1715979",
+      "GT_count": 2
+    },
+    {
+      "image_id": 44,
+      "source_file": "helmet999939_jpg.rf.c667b976d357ac84e5ca128824a6d753.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/44.jpg",
+      "image_sha256": "74ed5e60a551d3f47d320143ed2447109b0d9b5130a0ae246ec006b9b2505ef8",
+      "label_sha256": "a9a5603e918de3bb99f4256f988b360d8fc5cc863756284f177dbfc27f4cfc29",
+      "GT_count": 1
+    },
+    {
+      "image_id": 45,
+      "source_file": "ppe_0355_jpg.rf.cfa066e02e546147182bc856af6661b3.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/45.jpg",
+      "image_sha256": "117b59e57e3e97766366e4d03310b9dd4c6ef29f92c2b099302a1051a6ce61be",
+      "label_sha256": "3c71f1d6bf34d52284c6f7df15823ab6e6e4ebb0547db2cdb7f045ee61df821b",
+      "GT_count": 3
+    },
+    {
+      "image_id": 46,
+      "source_file": "image_140_jpg.rf.e7727a5a4bd52d812adbd6f5d2fea6d9.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/46.jpg",
+      "image_sha256": "2d351be145ba2fa30dc91d87ff96053c747d17ae579f0558c9a801a67e256342",
+      "label_sha256": "0b3b10a9aed21b81f45b5ac45d0be7155e682bebeefa2483e83dafbc22c1cf4c",
+      "GT_count": 1
+    },
+    {
+      "image_id": 47,
+      "source_file": "-1079-_png_jpg.rf.eae5c731d79f3b240ce6b5ae84589e49.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/47.jpg",
+      "image_sha256": "98c3bc800f83611296305673ee66a6088198b9269231d525073218b9a4126b16",
+      "label_sha256": "28b2f832bffdbf81bb5fda26f546fd68a6f0d05eb38b455a6a88036dea037a72",
+      "GT_count": 17
+    },
+    {
+      "image_id": 48,
+      "source_file": "construction-1037-_jpg.rf.e8b16dd9cf3aa9d5b7e8f06e4aa90ed1.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/48.jpg",
+      "image_sha256": "afb25c816379f7737c24d1adce14f814823f461f224401ac9e6450654eab0779",
+      "label_sha256": "1069f18e89c690b29c66e43050db24d3f0505b27f3d6193a9335cc8d6beeb18e",
+      "GT_count": 1
+    },
+    {
+      "image_id": 49,
+      "source_file": "construction-2-_mp4-38_jpg.rf.f1f3b80d851d53c1317c0bb51aab1235.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/49.jpg",
+      "image_sha256": "85db01cd984df6067f53341c4b5d8c3a64845f8a4e23c89b6fce7b59ba114d93",
+      "label_sha256": "3b1186a5dbabbeb6368da4be5d5536dd06517b821cbb0b183af1538ab63223bb",
+      "GT_count": 2
+    },
+    {
+      "image_id": 50,
+      "source_file": "youtube-51_jpg.rf.f6457e4a4f8ce4dda9747c0718df30e8.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/50.jpg",
+      "image_sha256": "ec66e3995fc7aa4d0fb5217f10aaa62cf6867b9ab59959cd0c195dbcdc2fdc08",
+      "label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "GT_count": 0
+    },
+    {
+      "image_id": 51,
+      "source_file": "construction-274-_jpg.rf.f6308784eae993c645d510b056d4fb39.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/51.jpg",
+      "image_sha256": "80af3cef0caa72ca99480563c1338a386d5b4cea03b75582c667a59c9a240587",
+      "label_sha256": "b129af3606f6cf3b98c957c1e8e04c5b2eb8d1e6e0ba3d51279b83b1b4deb8ce",
+      "GT_count": 3
+    },
+    {
+      "image_id": 52,
+      "source_file": "003677_jpg.rf.f80ec1c051cafb49c4364ede484aa36a.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/52.jpg",
+      "image_sha256": "073fd73f8a2f27d6a421cc457962652e3ee2aa5bbaa203abc25d66db86743cc5",
+      "label_sha256": "9580649f5cc56584db14741e064e40b331cc11c28446fb98ce80cd074398de39",
+      "GT_count": 4
+    },
+    {
+      "image_id": 53,
+      "source_file": "-2502-_png_jpg.rf.fcaff461dab39511e10c78e836cd90b9.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/53.jpg",
+      "image_sha256": "2b7c80ffd43a40b6178129aebc986a679a1768104c2dbd78fbc4a112d028678d",
+      "label_sha256": "f5775e04499bfc7206c53b87c777adcb57ece0c9a85e72b9bf069429ddc48fa6",
+      "GT_count": 3
+    },
+    {
+      "image_id": 54,
+      "source_file": "construction-3-_mp4-21_jpg.rf.f90d04a7fe8ee4d1d3331050b4e64e1b.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/54.jpg",
+      "image_sha256": "6baef27f445035e06781300a35edd7e25e5777e71b299dd8fcee39c97682ffda",
+      "label_sha256": "2772a202aa25ccadca003ce34068feb7a3a6407782d9e06ebfa34612408a5b42",
+      "GT_count": 2
+    },
+    {
+      "image_id": 55,
+      "source_file": "003067_jpg.rf.ff1334470a933f45561be704450a4470.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/55.jpg",
+      "image_sha256": "6cd30fd5dcbc976f7be8f5f0471b16c317cde9d407fb979fccce11c0d723172c",
+      "label_sha256": "530da39d67fb2e86039cabdc519b7b9678d8f659bcafcfe9e6b68d63016ace3d",
+      "GT_count": 8
+    },
+    {
+      "image_id": 56,
+      "source_file": "IMG_3094_mp4-3_jpg.rf.f82fc911f5ca8731dd454d552be7b1d2.jpg",
+      "image": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/dataset/images/valid/56.jpg",
+      "image_sha256": "872dc11ddbe6211dc579b1b03b098e765bff790b7840a73f6969f3e9282aa54b",
+      "label_sha256": "c5e41b41e88a076277095841f0d7dd9834fff60e851d632ad639ff45cf3541bf",
+      "GT_count": 1
+    }
+  ],
+  "model_names": {
+    "0": "Barricade",
+    "1": "Dumpster",
+    "2": "EXCAVATORS",
+    "3": "Gloves",
+    "4": "Hardhat",
+    "5": "Mask",
+    "6": "NO-Hardhat",
+    "7": "NO-Mask",
+    "8": "NO-Safety Vest",
+    "9": "Person",
+    "10": "Safety Net",
+    "11": "Safety Shoes",
+    "12": "Safety Vest",
+    "13": "dump truck",
+    "14": "mini-van",
+    "15": "truck",
+    "16": "wheel loader"
+  },
+  "options": {
+    "data": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/full/run_20260915_140531_562592/data.yaml",
+    "weights": "/data2/gaoyonghan/gpu/model/keremberke/yolov5n-construction-safety/best.pt",
+    "batch_size": 16,
+    "imgsz": 640,
+    "conf_thres": 0.001,
+    "iou_thres": 0.6,
+    "max_det": 300,
+    "task": "val",
+    "device": "0",
+    "workers": 0,
+    "single_cls": false,
+    "augment": false,
+    "half": true,
+    "plots": false,
+    "save_json": false,
+    "project": "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/full",
+    "name": "run_20260915_140531_562592",
+    "exist_ok": true
+  },
+  "loader": {
+    "rect": true,
+    "pad": 0.5,
+    "stride": 32
+  },
+  "multi_label_nms": true,
+  "packages": {
+    "yolov5-7.0.6-py36.py37.py38-none-any.whl": "2f03334b7d1c53f6dd438b9c3853f529db84e3e0a5d650be82d0d350194d0930",
+    "m60_ipython_runtime.zip": "4042fb0d695a5b48579c9d26dfb17306ce204367027079464870d1dac453ffe8"
+  },
+  "software": {
+    "yolov5": "7.0.6",
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121",
+    "numpy": "1.26.4",
+    "Pillow": "11.1.0",
+    "ipython": "8.12.3"
+  },
+  "training_record": {
+    "epochs": 163,
+    "batch_size": 8,
+    "imgsz": 640,
+    "seed": 0
+  },
+  "reference_AP50": 0.36535576104287554,
+  "reference_url": "https://huggingface.co/keremberke/yolov5n-construction-safety",
+  "limitations": [
+    "Unmodified yolov5-pip 7.0.6 val.run; no project NMS, matching or AP calculation.",
+    "Batch16 is twice checkpoint training batch8 as original train.py validation; FP16 follows original best-model validation. Other dependencies are reused, not a full historical environment recreation.",
+    "Native validation conf.001/IoU.6/multi_label=True; card conf.25/IoU.45 is a display example, not the benchmark.",
+    "COCO xywh -> YOLO normalized xywh only, round-trip checked; original numeric class IDs and image bytes retained.",
+    "Six of seventeen categories have no GT in full valid. Report null for their AP, not zero or the overall AP fallback.",
+    "save_json=False avoids the package hard-coded COCO scoring path; native exporter is called via observation callback.",
+    "Checkpoint upload credentials, if present, are excluded from protocol; only four safe training fields are recorded."
+  ],
+  "source_sha256": {
+    "/home/ubuntu/文档/ChatGPT/gpu/official_object_detection_eval/run_m60_native.py": "c34744b94388c3ba85f893e2b0cc94b71386b11bbb144d9d5ddc9cacc40dab04",
+    "/home/ubuntu/文档/ChatGPT/gpu/official_object_detection_eval/run_m60_native.sh": "aa87d1ded52b94b5002b8901e7ade9f0b6a70b907c0f9cd4e850e1a651e26cfa",
+    "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/runtime/yolov5/val.py": "494ef06b8151897c77abb7bd0d0db0490da83118e6e0592aa633b58a7eff44a4",
+    "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/runtime/yolov5/utils/dataloaders.py": "cb3dfb34a5207a9f9098facc33e98fc865572778ab7fa72f4b5b037bf479de61",
+    "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/runtime/yolov5/utils/metrics.py": "8eb8cf7f358009c834af8526b45a0cbfd6b5daad0ee326dcbca3a6ad9bb6bf07",
+    "/home/ubuntu/gaoyonghan/gpu/results/m60_native706_v1/runtime/yolov5/utils/general.py": "94036201f4d16bb3d465fc8797c65cc158c4243bf6c3ef025c151901f138742a"
+  }
+}

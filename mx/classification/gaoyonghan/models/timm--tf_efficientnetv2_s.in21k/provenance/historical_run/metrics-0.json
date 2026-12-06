@@ -1,0 +1,14 @@
+{
+  "model": "local-dir:/data2/gaoyonghan/gpu/model/timm/tf_efficientnetv2_s.in21k",
+  "top1": 52.7067,
+  "top1_err": 47.2933,
+  "top5": 80.6987,
+  "top5_err": 19.3013,
+  "param_count": 48.16,
+  "img_size": 384,
+  "crop_pct": 1.0,
+  "interpolation": "bicubic",
+  "scoring_source": "Unmodified pinned timm.validate",
+  "units": "top1/top5 in percent",
+  "reference_comparison": "not_officially_comparable"
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "eslamxm/vit-base-food101",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Food-101",
+      "metric": "ACC",
+      "value": 0.888039603960396,
+      "evaluated_samples": 25250,
+      "split": null,
+      "source_sha256": "6889b8703c552734ffaf5ecf6e23d3e6cb35d06d80103e90d960e8ce1896d0e1",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K179"
+      }
+    }
+  ]
+}

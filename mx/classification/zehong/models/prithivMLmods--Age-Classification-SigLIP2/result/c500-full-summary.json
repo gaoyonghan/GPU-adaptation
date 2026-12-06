@@ -1,0 +1,23 @@
+{
+  "model_id": "prithivMLmods/Age-Classification-SigLIP2",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Age-Classification-Set · train",
+      "metric": "ACC",
+      "value": 0.9108119478334035,
+      "evaluated_samples": 19016,
+      "split": null,
+      "source_sha256": "533a7343b4c4e82ca6134df50efeefb43fae0df7c397d29f473f55854c141260",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K304"
+      }
+    }
+  ]
+}

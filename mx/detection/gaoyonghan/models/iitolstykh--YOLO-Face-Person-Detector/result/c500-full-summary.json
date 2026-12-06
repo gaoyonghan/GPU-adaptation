@@ -1,0 +1,23 @@
+{
+  "model_id": "iitolstykh/YOLO-Face-Person-Detector",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "COCO-WholeBody v1.0",
+      "metric": "AP50",
+      "value": 0.844473433818461,
+      "evaluated_samples": 5000,
+      "split": null,
+      "source_sha256": "62177af83df0d34d118e4ebefa834e083dc44613996d9f43b552b11313157dda",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K68"
+      }
+    }
+  ]
+}

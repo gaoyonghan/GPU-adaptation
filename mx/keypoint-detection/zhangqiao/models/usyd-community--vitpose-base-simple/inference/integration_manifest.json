@@ -1,0 +1,32 @@
+{
+  "state": "validated",
+  "task": "pose",
+  "model": "usyd-community_vitpose-base-simple",
+  "source": "/root/Keypoint_Detection/zhangqiao/records/legacy_layout/usyd-community_vitpose-base-simple",
+  "destination": "/root/Keypoint_Detection/zhangqiao/models/usyd-community_vitpose-base-simple",
+  "historical_result": "result/run_001",
+  "fresh_result": "result/integration_check",
+  "validation": {
+    "full_rescore": true,
+    "fresh_inference": true,
+    "scope": "5_images",
+    "comparison": {
+      "instances": 19,
+      "exact_prediction_rows": 19,
+      "max_keypoint_or_score_abs_difference": 0.0,
+      "baseline_metric_max_abs_difference": 0.0,
+      "note": "Small-subset final batch differs in size from full historical batch; numerical differences retained."
+    },
+    "post_archive_fresh_inference_and_scoring": true
+  },
+  "cuda": "prepared_not_hardware_validated",
+  "evaluator_sha256": "94b2a584a8d54af5f67a862c0feb795c638be79196939519a0581c4aefe45b20",
+  "active_code_sha256": {
+    "inference.py": "16264cd6ee384ac7d511446de26b45c266b01053ec6cc4885cea6b7152df81ae",
+    "inference/device_runtime.py": "2f1065763102d87d77bb20d1bddb0245c332852eb01e941cc64861d39fbb862c",
+    "inference/predict.py": "8b3f80fa0f32b61c83da3ac2a81cf810e0f1d8d7e7ae6979de63090c8d91f0c5",
+    "inference/output_format.py": "6c65546ba681dab3b1c8494aa8867f622e0ca713b6af782e02682790331d924f",
+    "inference/run_pipeline.py": "3ab10578556bf4d8e1d3e3c10c88d5a88a34aa1296f76742ed02265575ced7d9",
+    "inference/common.py": "6cd6ad698a2c95a2aa0f1a47cede486a8f3373bb95988c6892a93594d3a57976"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "apple/mobilevit-small",
+  "task": "classification",
+  "contributor": "wangxu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K validation",
+      "metric": "ACC",
+      "value": 0.7812,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "76d62340cc2bc2b8ea6b0f1c75f204b7a8c9f556783456539bd861a940be0dec",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K266"
+      }
+    }
+  ]
+}

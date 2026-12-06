@@ -1,0 +1,23 @@
+{
+  "model_id": "aspis/swin-finetuned-food101",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Food-101",
+      "metric": "ACC",
+      "value": 0.9201980198019802,
+      "evaluated_samples": 25250,
+      "split": null,
+      "source_sha256": "125a5e6080209c2c75a7f55d409123f62008a4918bdac2ebdd419798ad2e2b39",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K178"
+      }
+    }
+  ]
+}

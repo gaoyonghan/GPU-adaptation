@@ -1,0 +1,23 @@
+{
+  "model_id": "google/vit-hybrid-base-bit-384",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "ACC",
+      "value": 0.84998,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "1cf818a77bda9b321ee7d25478ce13d74d920f36c1bd3f63e650727c654a2496",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K59"
+      }
+    }
+  ]
+}

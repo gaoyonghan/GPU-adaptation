@@ -1,0 +1,23 @@
+{
+  "model_id": "farleyknight-org-username/vit-base-mnist",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "MNIST test · 10,000 张",
+      "metric": "ACC",
+      "value": 0.9922,
+      "evaluated_samples": 10000,
+      "split": null,
+      "source_sha256": "8c3b950bfd9906491be45d7a965eacaaa3a779a51908051a5b2e82769e93f977",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K107"
+      }
+    }
+  ]
+}

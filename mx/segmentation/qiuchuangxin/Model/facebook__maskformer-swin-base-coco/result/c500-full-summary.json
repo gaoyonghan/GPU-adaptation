@@ -1,0 +1,26 @@
+{
+  "model_id": "facebook/maskformer-swin-base-coco",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "COCO · val2017",
+      "metric": "Mask AP@[.50:.95]",
+      "value": 0.3935628383168443,
+      "evaluated_samples": 5000,
+      "split": [
+        "val2017"
+      ],
+      "source_sha256": "cc04b6165c5fcc6c849977f6f30695c8b551cd305b42467d8b6e4dd65db27ea3",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I113"
+      },
+      "metric_group": "native_instance_metrics"
+    }
+  ]
+}

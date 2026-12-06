@@ -1,0 +1,23 @@
+{
+  "model_id": "IDEA-Research/grounding-dino-base",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "COCO2017",
+      "metric": "AP",
+      "value": 0.5689925776878678,
+      "evaluated_samples": 5000,
+      "split": null,
+      "source_sha256": "21b97211f1ec3dbb2d97d2e15a4e22507cf50bbc2d9764e0eb02f3eba7041ca2",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "zeroshot obejct detection",
+        "cell": "K2"
+      }
+    }
+  ]
+}

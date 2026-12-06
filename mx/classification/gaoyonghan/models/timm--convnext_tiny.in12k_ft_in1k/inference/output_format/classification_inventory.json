@@ -1,0 +1,12 @@
+{
+  "models": [
+    {
+      "sequence": 301,
+      "model_id": "timm/convnext_tiny.in12k_ft_in1k",
+      "adapter": "native_labels",
+      "num_classes": 1000,
+      "expected_images": 50000,
+      "state": "integrated"
+    }
+  ]
+}

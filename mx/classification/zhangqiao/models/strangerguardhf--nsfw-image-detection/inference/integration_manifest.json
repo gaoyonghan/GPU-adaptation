@@ -1,0 +1,204 @@
+{
+  "source_root": "/root/Image_Classification/strangerguardhf_nsfw-image-detection",
+  "copied_files": [
+    {
+      "source": "/root/Image_Classification/strangerguardhf_nsfw-image-detection/model.safetensors",
+      "destination": "weights/model.safetensors",
+      "sha256": "846e9b76948a5c2e2cd44f91698a79b18850db6ba57d840233aa92a792b3a28f"
+    },
+    {
+      "source": "/root/Image_Classification/strangerguardhf_nsfw-image-detection/config.json",
+      "destination": "weights/config.json",
+      "sha256": "c63b1308a8cf3c115d3dcf60d89f6150c26070d084c2871d02a174ec2f671447"
+    },
+    {
+      "source": "/root/Image_Classification/strangerguardhf_nsfw-image-detection/preprocessor_config.json",
+      "destination": "weights/preprocessor_config.json",
+      "sha256": "20bfc620d7cf3b035bac4b4f036d6108ecad36905ef5d8bf788c534803ca3191"
+    },
+    {
+      "source": "/root/Image_Classification/strangerguardhf_nsfw-image-detection/runs/mlu590-full/annotations.json",
+      "destination": "result/run_001/annotations.json",
+      "sha256": "39feae9ea95f6f2ff8eaf42c72ee74606bf235a302d7a3e34cfc3e569f06a42f"
+    },
+    {
+      "source": "/root/Image_Classification/strangerguardhf_nsfw-image-detection/runs/mlu590-full/forward_timing.json",
+      "destination": "result/run_001/forward_timing.json",
+      "sha256": "8d54e4688094de4f22c07c34706a4d4e76c9eb12669018bf5df6846caf463fc4"
+    },
+    {
+      "source": "/root/Image_Classification/strangerguardhf_nsfw-image-detection/runs/mlu590-full/metrics.json",
+      "destination": "result/run_001/metrics.json",
+      "sha256": "c086b4efc2c068faeb7275426190719cfad5f316d13db6a52be30b64f99de120"
+    },
+    {
+      "source": "/root/Image_Classification/strangerguardhf_nsfw-image-detection/runs/mlu590-full/predictions.json",
+      "destination": "result/run_001/predictions.json",
+      "sha256": "9be957bbaac087386a5980b0474d5a59bd3802e75b95ef460b5cb9b2757fbba0"
+    },
+    {
+      "source": "/root/Image_Classification/strangerguardhf_nsfw-image-detection/runs/mlu590-full/protocol.json",
+      "destination": "result/run_001/protocol.json",
+      "sha256": "44e9b3a753c08c284d54e75481a2c1e671db8e0c1b8d726e3b2463444a9542b3"
+    }
+  ],
+  "company_evaluator_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5",
+  "entrypoint_sha256": "c46e1716c83719986af0d3dd027850aba2bc8e129cc692f17b67ce7769c2fc55",
+  "worker_sha256": "5052b9f52551656ecdee980843e054f1d75449208499a4d17c87feb746821424",
+  "full_inference_rerun": true,
+  "cuda_a100_hardware_tested": false,
+  "actual_full_mlu_validation": {
+    "successful": true,
+    "images": 26483,
+    "categories": 5,
+    "batch_size": 32,
+    "actual_input_size": [
+      3,
+      256,
+      256
+    ],
+    "company_evaluator_cli_passed": true,
+    "top1": 0.9137559944115092,
+    "different_top1_predictions": 0,
+    "maximum_absolute_saved_score_difference": 0.0,
+    "prediction_file_byte_identical_to_history": true,
+    "physical_card": 1,
+    "forward_timing": {
+      "scope": "model forward with device synchronization",
+      "timed_images": 26483,
+      "forward_seconds": 36.39453708380461,
+      "mean_forward_ms_per_image": 1.374260358864351,
+      "device": "MLU590-M9D",
+      "dtype": "torch.float32",
+      "batch_size": 32
+    }
+  },
+  "cuda_command_checked": true,
+  "original_source_files_unchanged": true,
+  "performance_measurement_context": {
+    "post_run_card0_utilization_percent": 99,
+    "own_worker_had_finished_when_load_checked": true,
+    "other_inference_workload_observed": true,
+    "measurement_is_not_an_isolated_performance_benchmark": true,
+    "causal_note": "Other active workload was observed. No isolated speed retest was performed.",
+    "other_job_physical_device_paths": [
+      "/dev/cambricon_dev0",
+      "/dev/cambricon_ctl",
+      "/dev/cambricon_ipcm0"
+    ],
+    "other_job_uses_physical_card0": true
+  },
+  "performance_history": [
+    {
+      "physical_card": 0,
+      "scope": "full_uploaded_dataset",
+      "images": 26483,
+      "forward_timing": {
+        "scope": "model forward with device synchronization",
+        "timed_images": 26483,
+        "forward_seconds": 571.5342701077461,
+        "mean_forward_ms_per_image": 21.581175475125406,
+        "device": "MLU590-M9D",
+        "dtype": "torch.float32",
+        "batch_size": 32
+      },
+      "status": {
+        "state": "completed",
+        "status": "completed",
+        "task": "classification",
+        "model": "strangerguardhf/nsfw-image-detection",
+        "device": "mlu:0",
+        "runtime": "docker",
+        "phase": "full",
+        "command": [
+          "docker",
+          "run",
+          "--rm",
+          "--network",
+          "none",
+          "--shm-size",
+          "4g",
+          "--device",
+          "/dev/cambricon_dev0:/dev/cambricon_dev0",
+          "--device",
+          "/dev/cambricon_ctl",
+          "--device",
+          "/dev/cambricon_ipcm0:/dev/cambricon_ipcm0",
+          "--mount",
+          "type=bind,source=/root/Image_Classification1,target=/project",
+          "--mount",
+          "type=bind,source=/root/Datasets/NSFW-MultiDomain-Classification,target=/dataset,readonly",
+          "--mount",
+          "type=bind,source=/root/Image_Classification1/zhangqiao/models/strangerguardhf_nsfw-image-detection/weights,target=/weights,readonly",
+          "--workdir",
+          "/project",
+          "-e",
+          "HF_HUB_OFFLINE=1",
+          "-e",
+          "TRANSFORMERS_OFFLINE=1",
+          "-e",
+          "PYTHONDONTWRITEBYTECODE=1",
+          "-e",
+          "PYTHONUNBUFFERED=1",
+          "zhangqiao-mlu590-classification:1.0",
+          "python",
+          "-B",
+          "/project/zhangqiao/models/strangerguardhf_nsfw-image-detection/inference/run_pipeline.py",
+          "--model-dir",
+          "/weights",
+          "--dataset",
+          "/dataset",
+          "--output",
+          "/project/zhangqiao/models/strangerguardhf_nsfw-image-detection/.inference-y0aeadqn/run",
+          "--batch-size",
+          "32",
+          "--limit",
+          "0",
+          "--device",
+          "mlu:0",
+          "--evaluate"
+        ],
+        "output_root": "/root/Image_Classification1/zhangqiao/models/strangerguardhf_nsfw-image-detection/result/run_001",
+        "started_at": "2026-11-15T15:12:25.160123+00:00",
+        "return_code": 0,
+        "finished_at": "2026-11-15T15:26:50.167724+00:00",
+        "wall_seconds": 865.0076867900789
+      },
+      "performance_measurement_context": {
+        "post_run_card0_utilization_percent": 99,
+        "own_worker_had_finished_when_load_checked": true,
+        "other_inference_workload_observed": true,
+        "measurement_is_not_an_isolated_performance_benchmark": true,
+        "causal_note": "Other active workload was observed. No isolated speed retest was performed.",
+        "other_job_physical_device_paths": [
+          "/dev/cambricon_dev0",
+          "/dev/cambricon_ctl",
+          "/dev/cambricon_ipcm0"
+        ],
+        "other_job_uses_physical_card0": true
+      }
+    }
+  ],
+  "idle_card_full_validation": {
+    "physical_card": 1,
+    "observed_before_run_utilization_percent": 0,
+    "observed_before_run_used_memory_mib": 0,
+    "images": 26483,
+    "same_metrics_and_saved_predictions_as_previous": true,
+    "same_prediction_file_as_original": true,
+    "forward_timing": {
+      "scope": "model forward with device synchronization",
+      "timed_images": 26483,
+      "forward_seconds": 36.39453708380461,
+      "mean_forward_ms_per_image": 1.374260358864351,
+      "device": "MLU590-M9D",
+      "dtype": "torch.float32",
+      "batch_size": 32
+    },
+    "wall_seconds": 332.78675642982125,
+    "previous_shared_card0_mean_forward_ms_per_image": 21.581175475125406,
+    "previous_shared_to_current_time_ratio": 15.703847772309656,
+    "note": "Card 1 was observed idle before launch. Its Docker binding is recorded in status.json. This ratio compares the two measured load conditions, not hardware capability."
+  },
+  "current_result_physical_card": 1
+}

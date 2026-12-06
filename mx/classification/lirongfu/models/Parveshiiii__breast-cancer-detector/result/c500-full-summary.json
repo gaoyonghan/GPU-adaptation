@@ -1,0 +1,23 @@
+{
+  "model_id": "Parveshiiii/breast-cancer-detector",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "breast_external_benchmark",
+      "metric": "ACC",
+      "value": 0.9611801242236024,
+      "evaluated_samples": 644,
+      "split": null,
+      "source_sha256": "3b2f9f0c9c4c6c6d55ec97c823eb2eb082ddd0ad20968cd94cea8e8b1cbb550c",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K259"
+      }
+    }
+  ]
+}

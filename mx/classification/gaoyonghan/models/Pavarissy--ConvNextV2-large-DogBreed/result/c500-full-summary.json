@@ -1,0 +1,23 @@
+{
+  "model_id": "Pavarissy/ConvNextV2-large-DogBreed",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Udacity dogImages/test",
+      "metric": "ACC",
+      "value": 0.9138755980861244,
+      "evaluated_samples": 836,
+      "split": null,
+      "source_sha256": "310c5446a0f2e178a51a61eca92498812a8106bcabaafa663891a10153a812cd",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K303"
+      }
+    }
+  ]
+}

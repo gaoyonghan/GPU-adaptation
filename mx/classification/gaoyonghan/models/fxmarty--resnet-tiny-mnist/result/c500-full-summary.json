@@ -1,0 +1,23 @@
+{
+  "model_id": "fxmarty/resnet-tiny-mnist",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "MNIST test · 10,000 张",
+      "metric": "ACC",
+      "value": 0.9882,
+      "evaluated_samples": 10000,
+      "split": null,
+      "source_sha256": "e2815576d1c808c6d496f313d3e4438343abc3562ceb93c9761a9c2b1acfa702",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K130"
+      }
+    }
+  ]
+}

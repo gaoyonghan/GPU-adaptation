@@ -1,0 +1,33 @@
+{
+  "model_id": "Sumsub/Sumsub-ffs-synthetic-1.0_mj_200",
+  "generated_at_utc": "2026-11-29T06:03:05.448891+00:00",
+  "generation_id": "2026-11-29T06:03:05.448891+00:00",
+  "schema": "mx-provenance/validation/v1",
+  "status": "artifact_checks_passed",
+  "checks": {
+    "source_hashes_complete": true,
+    "weight_files_present": true,
+    "completed_full_run": true,
+    "bundle_integrity": true,
+    "metrics_match_bundle": true,
+    "reference_sample_count": true,
+    "top1_recomputed": true
+  },
+  "errors": [],
+  "metrics": {
+    "accuracy": 0.9396,
+    "top1_accuracy": 0.9396,
+    "top5_accuracy": null,
+    "balanced_accuracy": 0.9396,
+    "macro_precision_over_evaluated_target_classes": 1.0,
+    "macro_recall_over_evaluated_target_classes": 0.9396,
+    "macro_f1_over_evaluated_target_classes": 0.9688595586718911,
+    "weighted_f1": 0.9688595586718911
+  },
+  "original_notebook_prediction_agreement": "not_checked",
+  "explanation": "Artifact checks do not prove agreement with the original notebook.",
+  "metrics_sha256": "1ad89d24ec0c14e4aef5b1d88fe6889ec950b14c8cf2ad39b46daf7c4d83c730",
+  "metric_status": {
+    "top5_accuracy": "not_applicable_fewer_than_five_classes"
+  }
+}

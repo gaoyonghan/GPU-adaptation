@@ -1,0 +1,23 @@
+{
+  "model_id": "gtfintechlab/ipomine-yolov8-classifier",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "IPO Images",
+      "metric": "ACC",
+      "value": 0.928,
+      "evaluated_samples": 5000,
+      "split": null,
+      "source_sha256": "2300547d6eae257efe77cfe1399ff193312655a3c483820b3132ec78c27849a8",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K258"
+      }
+    }
+  ]
+}

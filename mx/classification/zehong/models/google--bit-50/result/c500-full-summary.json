@@ -1,0 +1,23 @@
+{
+  "model_id": "google/bit-50",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1k",
+      "metric": "ACC",
+      "value": 0.80372,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "877b512acce44ecbd8e60a4278b90eef372372150aac0fe3ddecba4ce66cd93f",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K132"
+      }
+    }
+  ]
+}

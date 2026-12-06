@@ -1,0 +1,30 @@
+{
+  "status": "verified_validation_only",
+  "checkpoint": "qihoo360/fg-clip2-base",
+  "checkpoint_revision": "430fbc8a912c86fd4de601381b6245a0edab22f0",
+  "dataset_repo": "qihoo360/BoxClass-CN",
+  "dataset_revision": "0f448205fd23effb68b3486c8f83c1eb2cd72500",
+  "split": "validation",
+  "evaluator_commit": "b1af1cda8ae62089664251670c7819b25e07a0bc",
+  "official_reference": {
+    "metric": "Top-1 accuracy",
+    "percent": 60.7
+  },
+  "counts": {
+    "categories": 566,
+    "images": 24221,
+    "annotations": 66258
+  },
+  "retained_image_bytes": 3326652187,
+  "image_manifest_sha256": "efb82d41dd91c923b311949468fe119bfd72954fed77304967b4b3d67c56c283",
+  "annotation_sha256": "2eacf902ec1cd43146b2ca91ff8ca633a46690391fd0fcff7ad7c108f8b237d4",
+  "source_urls": {
+    "images.zip": "https://huggingface.co/datasets/qihoo360/BoxClass-CN/resolve/0f448205fd23effb68b3486c8f83c1eb2cd72500/images.zip?download=true",
+    "valid_category_data_total_zh.json": "https://huggingface.co/datasets/qihoo360/BoxClass-CN/resolve/0f448205fd23effb68b3486c8f83c1eb2cd72500/valid_category_data_total_zh.json?download=true"
+  },
+  "source_sha256": {
+    "images.zip": "ebb2d9e32bc0dba7ea10e03a080d84f0df8c6bfff7322a7106f34304cab9c4bc",
+    "valid_category_data_total_zh.json": "2eacf902ec1cd43146b2ca91ff8ca633a46690391fd0fcff7ad7c108f8b237d4"
+  },
+  "train_payload_downloaded": false
+}

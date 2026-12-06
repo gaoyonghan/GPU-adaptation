@@ -1,0 +1,25 @@
+{
+  "model_id": "ChongCong/Medical-SAM3",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "ccr-segmentation-e07-smoke:ejjxlxxa",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "CVC-ClinicDB · test",
+      "metric": "前景 IoU（全局）",
+      "value": 0.8029782123661453,
+      "evaluated_samples": 61,
+      "split": [
+        "test"
+      ],
+      "source_sha256": "380c5824da89c5964c75842b3c7ce05835e98e1ca67d3d6996b4085eec1d0395",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I250"
+      }
+    }
+  ]
+}

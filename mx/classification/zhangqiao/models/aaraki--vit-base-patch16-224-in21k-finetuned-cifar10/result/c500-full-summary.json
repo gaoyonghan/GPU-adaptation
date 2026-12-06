@@ -1,0 +1,23 @@
+{
+  "model_id": "aaraki/vit-base-patch16-224-in21k-finetuned-cifar10",
+  "task": "classification",
+  "contributor": "zhangqiao",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "cifar10 · test",
+      "metric": "ACC",
+      "value": 0.9788,
+      "evaluated_samples": 10000,
+      "split": null,
+      "source_sha256": "f72c5d65da384e3d596745fbb5500b7f803ed95670a8e10311cedbdb6ab4ca55",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K261"
+      }
+    }
+  ]
+}

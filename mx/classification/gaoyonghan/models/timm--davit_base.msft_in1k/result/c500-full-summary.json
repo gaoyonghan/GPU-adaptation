@@ -1,0 +1,23 @@
+{
+  "model_id": "timm/davit_base.msft_in1k",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K val · 50,000 张",
+      "metric": "ACC",
+      "value": 0.84648,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "f4069da3c6c12c9a9b39c35fdcceb8d2d81a2fbd19899725ab6fd3a03ff63d78",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K109"
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "status": "verified_official_evaluation_benchmark",
+  "dataset": "imageomics/rare-species",
+  "revision": "7e984e1f68ab70170e7913286ad1ff1a0e5ac370",
+  "doi": "10.57967/hf/1981",
+  "official_usage": "BioCLIP Rare Species testing benchmark",
+  "repository_split_label": "train (packaging convention; not model-training usage)",
+  "rows": 11983,
+  "classes": 400,
+  "parquet_bytes": 4322391527,
+  "training_corpus_downloaded": false,
+  "excluded_training_corpora": [
+    "imageomics/TreeOfLife-10M",
+    "imageomics/TreeOfLife-200M"
+  ],
+  "files": [
+    {
+      "path": "data/train-00000-of-00009.parquet",
+      "bytes": 473608667,
+      "sha256": "d28db0af4bb2c78bef2cf15d33d81448686f3f6f37835a7d96973d70d642eb83"
+    },
+    {
+      "path": "data/train-00001-of-00009.parquet",
+      "bytes": 494324616,
+      "sha256": "e1c6aa302f1335323fd36ea3a952261fa402c04d84bf94e7a3ad317857221121"
+    },
+    {
+      "path": "data/train-00002-of-00009.parquet",
+      "bytes": 520855368,
+      "sha256": "6aeba00f28a062f48232edadba5adb29bbf078c2ba8cd2afe3577b7eeece0fcc"
+    },
+    {
+      "path": "data/train-00003-of-00009.parquet",
+      "bytes": 473593692,
+      "sha256": "889958487498d5e24e82226249ff06f3fd639412da1de726bde297156e9064af"
+    },
+    {
+      "path": "data/train-00004-of-00009.parquet",
+      "bytes": 472244387,
+      "sha256": "44a5ef40ca907fe9514646321ede41621aa22ebcc9d0350fd8068a6fdf15676d"
+    },
+    {
+      "path": "data/train-00005-of-00009.parquet",
+      "bytes": 467824829,
+      "sha256": "b49df16ef6e5ec4d380aee0c9ac7e2ff2e877c0219dc71081caa557e012b3878"
+    },
+    {
+      "path": "data/train-00006-of-00009.parquet",
+      "bytes": 480674068,
+      "sha256": "105741c6a8405ca6040f2cea44d295e941838384424ed66ace540783041d9b77"
+    },
+    {
+      "path": "data/train-00007-of-00009.parquet",
+      "bytes": 456748320,
+      "sha256": "c45f27a7a19ffc8418fa6c0df279bf7040c5656eb3b34d2a2bbe4f94290438b2"
+    },
+    {
+      "path": "data/train-00008-of-00009.parquet",
+      "bytes": 482517580,
+      "sha256": "074f8fe42ee078484d0db8090340d2af835749926d10ca878cb0f52de82bd593"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "model_id": "facebook/dino-vits8",
+  "task": "image-feature-extraction",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "余弦相似度",
+      "value": 0.9999976622038202,
+      "evaluated_samples": 1000,
+      "split": null,
+      "source_sha256": "d8a666dbe7874420aa187b14d10b7b1a385223b43b7243a405db9806f3bf8245",
+      "source_filename": "comparison_summary.json",
+      "workbook": {
+        "sheet": "feature extraction",
+        "cell": "I14"
+      }
+    }
+  ],
+  "evaluation_scope": {
+    "protocol": "complete_a100_input_manifest",
+    "baseline_directory": "image-feature-extraction/zehong/models/facebook--dino-vits8/result/comparison_001/a100",
+    "baseline_manifest_sha256": "0bb6256649fa206dcb5608112f025b21c62a8d8c515fe9b627968a5bceb41db5",
+    "matched_images": 1000,
+    "invalid_images": 0,
+    "comparison_mode": "whole_system",
+    "implementation_comparison": {
+      "matches": true,
+      "different_fields": [],
+      "baseline": {
+        "source": "huggingface",
+        "id": "facebook/dino-vits8",
+        "revision": "local-content-v1",
+        "checkpoint_files": {
+          "config.json": "a26f8b0332037b3aed527801b1a7ad8aea312a131bd756ea869c3e3650f62e92",
+          "location.json": "eccc4011712fa625b29d2d9ba1334b806f459acc640a480fd105ec9444c073db",
+          "model.safetensors": "87f9945d7793843d3d8d2b213cbce5fbc6983e277d145060b5035d45450dc452",
+          "preprocessor_config.json": "9aeed79a026ac4b19019db7586de87d71f876f6165452fcdd7312036ef30b764"
+        }
+      },
+      "candidate": {
+        "source": "huggingface",
+        "id": "facebook/dino-vits8",
+        "revision": "local-content-v1",
+        "checkpoint_files": {
+          "config.json": "a26f8b0332037b3aed527801b1a7ad8aea312a131bd756ea869c3e3650f62e92",
+          "location.json": "eccc4011712fa625b29d2d9ba1334b806f459acc640a480fd105ec9444c073db",
+          "model.safetensors": "87f9945d7793843d3d8d2b213cbce5fbc6983e277d145060b5035d45450dc452",
+          "preprocessor_config.json": "9aeed79a026ac4b19019db7586de87d71f876f6165452fcdd7312036ef30b764"
+        }
+      },
+      "strict": false
+    },
+    "numerical_comparison": {
+      "matches": false,
+      "baseline": {
+        "precision": "none",
+        "parameter_dtypes": [
+          "torch.float32"
+        ],
+        "seed": 0,
+        "math": {
+          "matmul_reduced_precision": false,
+          "conv_reduced_precision": true
+        }
+      },
+      "candidate": {
+        "precision": "none",
+        "parameter_dtypes": [
+          "torch.float32"
+        ],
+        "seed": 0,
+        "math": {
+          "matmul_reduced_precision": true,
+          "conv_reduced_precision": true
+        }
+      },
+      "differences_explicitly_allowed": false,
+      "policy": "record differences; whole-system comparison allows different execution policies"
+    },
+    "input_comparison": {
+      "preprocessing_matches": false,
+      "processor_files_match": true,
+      "matched_tensor_images": 1000,
+      "different_tensor_images": 0,
+      "difference_counts": {
+        "input_tensor_sha256": 0,
+        "input_shapes": 0,
+        "input_dtypes": 0
+      },
+      "hash_policy": "processor and input tensor hashes are diagnostic only",
+      "interpretation": "Output differences may include preprocessing numerical differences"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "metadome/face_shape_classification",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Kaggle Face Shape Dataset",
+      "metric": "ACC",
+      "value": 0.523,
+      "evaluated_samples": 1000,
+      "split": null,
+      "source_sha256": "69d40b83f6fc976cd4ca5c54f34d9e99e1c71720fdc6df2cf317c7f32c3b7dbb",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K23"
+      }
+    }
+  ]
+}

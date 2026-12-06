@@ -1,0 +1,23 @@
+{
+  "model_id": "dima806/animal_151_types_image_detection",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "animals141",
+      "metric": "ACC",
+      "value": 0.9933774834437086,
+      "evaluated_samples": 1812,
+      "split": null,
+      "source_sha256": "7e0eb75cde8e0d0355fd17aee1a9a0864d7781a601a89b0e28af75e33a03123a",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K220"
+      }
+    }
+  ]
+}

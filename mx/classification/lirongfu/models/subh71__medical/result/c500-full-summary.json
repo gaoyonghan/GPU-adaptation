@@ -1,0 +1,23 @@
+{
+  "model_id": "subh71/medical",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "chest_ct",
+      "metric": "ACC",
+      "value": 0.8169491525423729,
+      "evaluated_samples": 295,
+      "split": null,
+      "source_sha256": "36bf27b534704ed05179f5ed23da3ab22a05bb6e6f779cdc31bf823d4d7f25df",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K223"
+      }
+    }
+  ]
+}

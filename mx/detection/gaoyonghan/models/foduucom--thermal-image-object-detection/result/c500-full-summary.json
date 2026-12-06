@@ -1,0 +1,23 @@
+{
+  "model_id": "foduucom/thermal-image-object-detection",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e27",
+  "measurements": [
+    {
+      "dataset": "FLIR ADAS Thermal eight-class subset",
+      "metric": "AP50",
+      "value": 0.20409408224052117,
+      "evaluated_samples": 1144,
+      "split": null,
+      "source_sha256": "0c4bfdd95084b98b095f17db40d8620ad5da65aca1a09b010cea10258885457e",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K60"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "model_id": "CynthiaCR/emotions_classifier",
+  "generated_at_utc": "2026-11-29T06:03:03.604775+00:00",
+  "generation_id": "2026-11-29T06:03:03.604775+00:00",
+  "schema": "mx-provenance/layout/v1",
+  "model_directory": "/mnt/data/shuaige/model_inference_for_adaptation/classification/zyk/models/CynthiaCR--emotions_classifier",
+  "project_directory": "/mnt/data/shuaige/model_inference_for_adaptation",
+  "declared_repository": "https://huggingface.co/CynthiaCR/emotions_classifier",
+  "repository_revision": null,
+  "note": "Repository URL is declared metadata; file hashes do not establish upstream revision.",
+  "source_sha256": {
+    "inference/cpu_convert.py": "171be8a42583b4037e6aaf3122e2c940415e9fe0ae691a15ef257fb05ccdc240",
+    "inference/entrypoint.json": "882d469fc231f125d64ab0267335eca0dbe83f7886a6725820f5192ffb5ac06f",
+    "inference/native.py": "a30f6d5f3a1e9dec443c333f93511b84998bbcae0c7fa73c89fd1f4fed35c583",
+    "inference/output_format/classification.py": "46b6962d28defa6bbdebf8637e165b324087a58e49f27f309eb5a0fff2d4daac",
+    "inference.py": "bbdb1a30ccf138c62d80b7bb95cfe8a0c5d371ee65cf1a252d7ce75d7afee3d9",
+    "weights/README.md": "c8b9faa99fcaaa18977a6709d071564bf6009bb50dd28761657e38dfa2847355",
+    "weights/config.json": "23bb4ae92fffa58e490e9f5e71fb5937c9a70ac9966d17c262dffdf5b624914c",
+    "weights/preprocessor_config.json": "a34861a24e781942424ad790b82bc99348404a2e64ea882de88c40905851698d",
+    "weights/tf_model.h5": "3fde90c77fa8c725b0813ae6b7b91a5a590c4653fdfc4d1d54efc6a5d326bc2d"
+  },
+  "hash_errors": [],
+  "existing_weight_record_sha256": "30b5647bdef00f00ef5139ccf0e0f14cffa81647cad5cadaa4cb776284809370",
+  "upstream_identity_verified": false
+}

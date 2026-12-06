@@ -1,0 +1,61 @@
+{
+  "sequence": 48,
+  "model_id": "nvidia/nemotron-graphic-elements-v1",
+  "source_revision": "4a76546bb1bb4cbab3401361c91cf01706321805",
+  "weight_sha256": "580b566b6746a5f1f045e1b935a5d7e3eed18d2e8a5d731246c4011243d2caa6",
+  "annotation_sha256": "0242187a2dbb373336ef6f0d8b1ca5721154d72508b389021c9765803638b6c2",
+  "source_manifest_sha256": "3c761e6468d53fd7be30e4797aa5179b82ac037cbbdf92f80ef5ec60baf2d393",
+  "native_source_sha256": {
+    "nemotron_graphic_elements_v1/__init__.py": "380ce32c3dedc66df80e675eed3959736223804cafd87c413e13fd994992160f",
+    "nemotron_graphic_elements_v1/graphic_element_v1.py": "e8db061dd90e98872e3a83c90f5356f4df4226feb00ba21d51e7d8e6d70f792d",
+    "nemotron_graphic_elements_v1/model.py": "f6bb526cf55ae6f658f9037ed879b7c65bf9d3071e0bc2fb4905f1d1c7914706",
+    "nemotron_graphic_elements_v1/post_processing/graphic_elt_pp.py": "92e416b1bdd62c5e28efdbde987d098b137a2f2a5f8495d30494b7df3eba2165",
+    "nemotron_graphic_elements_v1/utils.py": "af98119d1978a4ae1c38d24da38fe863e2000b3a051fff6b670bdfee8da52999",
+    "nemotron_graphic_elements_v1/yolox/__init__.py": "a3941c9e59a166d28c527dc5f7324da4855c5563a666ddf164d9a98a040ca0e9",
+    "nemotron_graphic_elements_v1/yolox/boxes.py": "f6483ce6945e1d9495da052c1f7e3753938a20f58c560fb4de5af58a5ae74b8e",
+    "nemotron_graphic_elements_v1/yolox/darknet.py": "d704461c10c6c14848541dd520501f7aaf6e120502135907dc0164e45856f686",
+    "nemotron_graphic_elements_v1/yolox/network_blocks.py": "89dbab2fb3f2a39c47a711be8f6068551796f9a3c840cc6881ffab92941b1dfd",
+    "nemotron_graphic_elements_v1/yolox/yolo_fpn.py": "f9efd613aa411c47681d0bd8eab1d32b32ccd5c45004de7d8892a1bcbdfb842c",
+    "nemotron_graphic_elements_v1/yolox/yolo_head.py": "af842e99ae568c8f0dbe5bd63ff8802fa8c6a8ffdca223d3ae818ced5a7d9a2c",
+    "nemotron_graphic_elements_v1/yolox/yolo_pafpn.py": "070b72df826f7a25e681f7dfe08007a203d8c14602127ef0f8815afc8ee429a8",
+    "nemotron_graphic_elements_v1/yolox/yolox.py": "efa925b05259fada76f424c93a9fb66b38d0d000da85c7513513e85e0d8be939",
+    "setup.py": "866a27448ff84444067a072234eda42695e91a9429ded3d7c88e7f1e7eb660ae"
+  },
+  "software": {
+    "torch": "2.5.1+cu124",
+    "torchvision": "0.20.1+cu124",
+    "numpy": "1.26.4",
+    "Pillow": "11.1.0",
+    "pycocotools": "2.0.8",
+    "huggingface-hub": "0.24.7"
+  },
+  "images": 560,
+  "factory": "Unmodified NVIDIA define_model(\"graphic_element_v1\")",
+  "offline_weights": "Official HF cache resolves main to pinned revision and symlinks original checked local weights; no download or source monkeypatch.",
+  "input_size": [
+    1024,
+    1024
+  ],
+  "conf": 0.01,
+  "iou": 0.25,
+  "class_agnostic_nms": true,
+  "extra_postprocess_threshold": 0.1,
+  "dtype": "torch.float32",
+  "device": "cuda:0",
+  "physical_device": "0",
+  "batch_size": 1,
+  "evaluator": "pycocotools COCOeval bbox, IoU .50:.05:.95, maxDets [1,10,100]",
+  "official_comparable": false,
+  "previous_result": "/home/ubuntu/gaoyonghan/gpu/results/remaining25_supplemental_20260905/m48-cached-val560-native10",
+  "limitations": [
+    "NVIDIA publishes minimal inference code, not its complete benchmark evaluator. This is not a new claim of official score reproduction.",
+    "Previous run manually constructed the same Exp/model/strict checkpoint/wrapper. Factory rerun should be comparable; no threshold sweep.",
+    "Only normalized native xyxy to pixel COCO xywh and class-ID encoding are project conversion; no extra NMS or clipping.",
+    "Original GT coordinates, including 12 out-of-image boxes, remain unchanged."
+  ],
+  "project_source_sha256": {
+    "/home/ubuntu/文档/ChatGPT/gpu/remaining_detection_eval/run_m48_native.py": "a1fb3d0042276957f20e417947dce79430029f3eb8eeae39712f75a3df4b551d",
+    "/home/ubuntu/文档/ChatGPT/gpu/remaining_detection_eval/run_m48_native.sh": "62a60f180fc0f2f62e071583e778b20045bf5460d1822d8a5e5aa3342b0a32ef",
+    "/home/ubuntu/文档/ChatGPT/gpu/remaining_detection_eval/supplemental_20260905/model48/run.py": "70e3f059acedb208ace64f79f866a99d180e84d47bce5c17e0cebfc04b00e0b2"
+  }
+}

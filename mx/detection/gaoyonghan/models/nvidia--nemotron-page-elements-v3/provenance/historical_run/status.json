@@ -1,0 +1,219 @@
+{
+  "model_id": "nvidia/nemotron-page-elements-v3",
+  "sequence": 22,
+  "task": "doclaynet",
+  "state": "complete",
+  "protocol": {
+    "model_id": "nvidia/nemotron-page-elements-v3",
+    "task": {
+      "key": "doclaynet",
+      "dataset_id": "nemotron_doclaynet",
+      "weight_file": "nemotron_page_elements_v3/weights.pth",
+      "runner": "nemotron_native",
+      "package": "nemotron_page_elements_v3",
+      "config_module": "page_element_v3",
+      "protocol_overrides": {
+        "conf": 0.01,
+        "nms_iou": 0.5,
+        "prediction_max_det": null,
+        "normalize_boxes": true,
+        "per_class_thresholds": {
+          "table": 0.1,
+          "chart": 0.01,
+          "infographic": 0.01,
+          "title": 0.1,
+          "text": 0.1,
+          "header_footer": 0.1
+        },
+        "postprocess": "official YoloXWrapper + postprocess_preds_page_element; excludes optional extraction-system heuristics"
+      }
+    },
+    "dataset": {
+      "kind": "coco_single_zip",
+      "archive": "doclaynet_test/DocLayNet_core.zip",
+      "annotation_member": "COCO/test.json",
+      "split": "test",
+      "expected_images": 4999,
+      "relation": "public_replacement",
+      "category_collapse": {
+        "Table": "table",
+        "Title": "title",
+        "Section-header": "title",
+        "Page-header": "header_footer",
+        "Page-footer": "header_footer",
+        "Text": "text",
+        "List-item": "text",
+        "Caption": "text",
+        "Footnote": "text"
+      }
+    },
+    "weight_sha256": "0e88dacee9851d0422ce27d434e8c9150fba8851e32a7e8912bccd5f0c3b6cc4",
+    "device": "cuda:1",
+    "dtype": "float32",
+    "input_size": 1024,
+    "conf": 0.01,
+    "nms_iou": 0.5,
+    "prediction_max_det": null,
+    "COCO_maxDets": [
+      1,
+      10,
+      100
+    ],
+    "runtime_versions": {
+      "python": "3.11.16",
+      "torch": "2.5.1+cu121",
+      "torchvision": "0.20.1+cu121",
+      "transformers": "4.50.0",
+      "huggingface-hub": "0.29.3",
+      "ultralytics": null,
+      "yolov5": null,
+      "pycocotools": "2.0.8",
+      "Pillow": "11.1.0",
+      "numpy": "1.26.4",
+      "scipy": "1.12.0",
+      "pyarrow": "19.0.1",
+      "onnxruntime-gpu": null,
+      "tensorflow": null,
+      "rfdetr": null,
+      "vis4d": null,
+      "lvis": null
+    },
+    "runner_sha256": "79a11b48aadcd2cf5a4d733f752e1dcee2c260e778b9de2a0c787628cbe0c744",
+    "core_sha256": "5c35f210f04d5ba2173edc0528b5869c0ab9137eecf08847d3c7a414af10ce3f",
+    "fidelity": "reference_baseline",
+    "dataset_relation": "public_replacement",
+    "adapter_sha256": "ed32a634a6c1714fb9fd2b7381f7bc41b01c9f48528cfa08f5e2283e359203ae",
+    "local_configs_sha256": {
+      "config.json": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "normalize_boxes": true,
+    "per_class_thresholds": {
+      "table": 0.1,
+      "chart": 0.01,
+      "infographic": 0.01,
+      "title": 0.1,
+      "text": 0.1,
+      "header_footer": 0.1
+    },
+    "postprocess": "official YoloXWrapper + postprocess_preds_page_element; excludes optional extraction-system heuristics",
+    "native_source_sha256": {
+      "page_element_v3.py": "eed4ab2bfb48423ee66b57b91859c57b5d440819d060f86d5251003d72386d23",
+      "utils.py": "c67f7e4fc252d9dced154f0cde85f6e5267bab8f5f31dcef2c3ed1e3dc4864ef",
+      "model.py": "8e4e629dbfd48adfc128f817103dcfe648ea51ffcf48de8cc6c9f17935faeedf",
+      "post_processing/wbf.py": "521ec2dd8b2b32f98919f4b05eb8e9d23560da104360f5fbfadcb3d0a72e9e05",
+      "post_processing/__init__.py": "6ffcc2d5c54c66015b9b27a9c1455c9d97a65b292933ce926235b9fb564b6465",
+      "post_processing/text_pp.py": "fee8717221be2e946981f41c897bb98c3bde640e1c1290e87d6be825ce926040",
+      "post_processing/page_elt_pp.py": "c9f9fc08e236f92440ffa69ec8dd0e9148e3589beeec95480ba753f282c480af",
+      "yolox/yolo_pafpn.py": "1209050c0cab88ecaf34f4a3e4c04b40b21dd48d0c9445c9b705c34fecca39a5",
+      "yolox/yolo_head.py": "e17d2aef838a81ca5da617063ef75dc9b3f699c711d28cd203489123fe624a9b",
+      "yolox/darknet.py": "08fd97ac679a558e42f2f683df0b05205b61d81c93490ac806594c20df3c9d6e",
+      "yolox/yolox.py": "16c4e612e331cf337b1a2af2efc5ed4292b63347426804883c5f01f8d9a4e09b",
+      "yolox/yolo_fpn.py": "f98dbaca01b3524ec5e9db4e6ef8d862bd686143f3c22716a2a8d4f920b83392",
+      "yolox/boxes.py": "7d4cb1d5615009c3e25f918060f5471310b9c7445ab58b6160f10671ef09bb8d",
+      "yolox/network_blocks.py": "9da361f9fea7797d5af112feb4e09a89f9b3d9318513502064e9ff6e8baa4a1c"
+    }
+  },
+  "protocol_fingerprint": "3004868697e49e1c29304a414163019203dbf84d42dbfd5fe2d2cd1d219347e7",
+  "smoke_passed": true,
+  "started_at": 1788601831.6528845,
+  "annotation_sha256": "8ccd18cefdeaf7b70eb8ee5fd159b8d898e3bddb2e132f5554819b33daaf601d",
+  "coverage": {
+    "model_labels": {
+      "0": "table",
+      "1": "chart",
+      "2": "title",
+      "3": "infographic",
+      "4": "text",
+      "5": "header_footer"
+    },
+    "mapping": {
+      "0": 6,
+      "2": 5,
+      "4": 1,
+      "5": 3
+    },
+    "covered_labels": [
+      "table",
+      "title",
+      "text",
+      "header_footer"
+    ],
+    "missing_labels": [
+      "chart",
+      "infographic"
+    ],
+    "covered_count": 4,
+    "total_model_classes": 6,
+    "gt_instances_per_class": {
+      "text": 42392,
+      "header_footer": 7360,
+      "title": 8885,
+      "table": 2394
+    }
+  },
+  "total_images": 4999,
+  "completed_images": 4999,
+  "metrics": {
+    "metrics": {
+      "AP": 0.16775784016388715,
+      "AP50": 0.32664847412983017,
+      "AP75": 0.14424971222280236,
+      "AP_small": 0.06091615972172728,
+      "AP_medium": 0.08573736053948847,
+      "AP_large": 0.14430565222513458,
+      "AR1": 0.14022531966995716,
+      "AR10": 0.2569631806448937,
+      "AR100": 0.2580394296623916,
+      "AR_small": 0.09704087667802748,
+      "AR_medium": 0.1449216011782522,
+      "AR_large": 0.24396864460398587,
+      "per_class_AP": {
+        "text": 0.035730192969360856,
+        "header_footer": 0.09999505203867784,
+        "title": 0.11446343468080784,
+        "table": 0.420842680966702
+      }
+    },
+    "unit": "fraction_0_to_1",
+    "coverage": {
+      "model_labels": {
+        "0": "table",
+        "1": "chart",
+        "2": "title",
+        "3": "infographic",
+        "4": "text",
+        "5": "header_footer"
+      },
+      "mapping": {
+        "0": 6,
+        "2": 5,
+        "4": 1,
+        "5": 3
+      },
+      "covered_labels": [
+        "table",
+        "title",
+        "text",
+        "header_footer"
+      ],
+      "missing_labels": [
+        "chart",
+        "infographic"
+      ],
+      "covered_count": 4,
+      "total_model_classes": 6,
+      "gt_instances_per_class": {
+        "text": 42392,
+        "header_footer": 7360,
+        "title": 8885,
+        "table": 2394
+      }
+    },
+    "evaluation_images": 4999,
+    "annotation_sha256": "8ccd18cefdeaf7b70eb8ee5fd159b8d898e3bddb2e132f5554819b33daaf601d",
+    "protocol_fingerprint": "3004868697e49e1c29304a414163019203dbf84d42dbfd5fe2d2cd1d219347e7",
+    "reference_check": "not_officially_comparable"
+  },
+  "peak_gpu_memory_bytes": 466653184,
+  "elapsed_seconds": 186.90963745117188
+}

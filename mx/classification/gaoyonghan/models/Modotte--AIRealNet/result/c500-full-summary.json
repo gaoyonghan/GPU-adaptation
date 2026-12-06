@@ -1,0 +1,23 @@
+{
+  "model_id": "Modotte/AIRealNet",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "OPENFAKE · core/test 固定抽样",
+      "metric": "ACC",
+      "value": 0.7471,
+      "evaluated_samples": 10000,
+      "split": null,
+      "source_sha256": "c15bd07e365bfb0249530de3cec0993d89fc6ccd15ea21b67bcd106702eab6e6",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K42"
+      }
+    }
+  ]
+}

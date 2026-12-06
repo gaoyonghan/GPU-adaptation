@@ -1,0 +1,62 @@
+{
+  "model_id": "qihoo360/360LayoutAnalysis",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "检测批测清单 publaynet_val · paper_on_academic",
+      "metric": "AP",
+      "value": 0.3578851095138074,
+      "evaluated_samples": 215,
+      "split": null,
+      "source_sha256": "4a8c62f2f80e6fc41c62dbf0aadd2a86cff2ffd93d3a187b239b27a33eb3f88a",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K49"
+      }
+    },
+    {
+      "dataset": "检测批测清单 publaynet_val · paper_on_textbook",
+      "metric": "AP",
+      "value": 0.1976924728721144,
+      "evaluated_samples": 159,
+      "split": null,
+      "source_sha256": "b6bfec942bbbffe26266358056259c797cbd53d142457a4b12e567fd6b6eeb5a",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K50"
+      }
+    },
+    {
+      "dataset": "检测批测清单 publaynet_val · report_on_academic",
+      "metric": "AP",
+      "value": 0.3969437573059376,
+      "evaluated_samples": 215,
+      "split": null,
+      "source_sha256": "e39fc803a882b5bd918fc65cf6c0ff90cbb91116e73993420b345285e226d439",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K51"
+      }
+    },
+    {
+      "dataset": "检测批测清单 publaynet_val · report_on_textbook",
+      "metric": "AP",
+      "value": 0.2695216279478116,
+      "evaluated_samples": 159,
+      "split": null,
+      "source_sha256": "aa1222d9b79c08a1adedc9a7131e7c294f3093b81a99a27aae049f886ab3360b",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K52"
+      }
+    }
+  ]
+}

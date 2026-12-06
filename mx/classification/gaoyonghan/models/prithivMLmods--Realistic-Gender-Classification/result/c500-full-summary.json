@@ -1,0 +1,23 @@
+{
+  "model_id": "prithivMLmods/Realistic-Gender-Classification",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Realistic Portrait Gender · 发布的训练分片",
+      "metric": "ACC",
+      "value": 0.970625,
+      "evaluated_samples": 3200,
+      "split": null,
+      "source_sha256": "b70c9c2745ad22f42c54e1515e35f28daabd5eccf88bd0633a6bc3ed6b96b620",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K41"
+      }
+    }
+  ]
+}

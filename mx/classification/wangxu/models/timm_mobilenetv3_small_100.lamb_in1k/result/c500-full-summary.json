@@ -1,0 +1,23 @@
+{
+  "model_id": "timm/mobilenetv3_small_100.lamb_in1k",
+  "task": "classification",
+  "contributor": "wangxu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K validation",
+      "metric": "ACC",
+      "value": 0.67648,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "bccc420773ae6d6a1858974080648758ad8918d3cff4145506a292c4bcb4bf86",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K317"
+      }
+    }
+  ]
+}

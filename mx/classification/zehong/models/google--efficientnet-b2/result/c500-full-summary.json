@@ -1,0 +1,23 @@
+{
+  "model_id": "google/efficientnet-b2",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1k",
+      "metric": "ACC",
+      "value": 0.78266,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "e95a64ab8298a8d69aef1891b6aac3b51bf0af284ad2de4723958809b97193a8",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K143"
+      }
+    }
+  ]
+}

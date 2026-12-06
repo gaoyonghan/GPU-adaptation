@@ -1,0 +1,138 @@
+{
+  "model_id": "iitolstykh/YOLO-Face-Person-Detector",
+  "sequence": 55,
+  "task": "person_face",
+  "state": "complete",
+  "protocol": {
+    "model_id": "iitolstykh/YOLO-Face-Person-Detector",
+    "task": {
+      "key": "person_face",
+      "dataset_id": "wholebody_face_person",
+      "weight_file": "yolov8x_person_face.pt",
+      "runner": "ultralytics_detection"
+    },
+    "dataset": {
+      "kind": "wholebody_face_person",
+      "annotation": "coco_wholebody_val/coco_wholebody_val_v1.0.json",
+      "image_archive": "COCO2017/val2017.zip",
+      "expected_images": 5000,
+      "split": "val2017",
+      "relation": "public_replacement",
+      "invalid_face_policy": "No positive face label when face_valid=false; enclosing person box treated as face crowd region to ignore unannotated faces."
+    },
+    "weight_sha256": "2620f45609a65f909eb876bd7401308b5a8f3843ad5a03cb7416066a3e492989",
+    "device": "cuda:0",
+    "dtype": "float32",
+    "input_size": 640,
+    "conf": 0.001,
+    "nms_iou": 0.7,
+    "prediction_max_det": 300,
+    "COCO_maxDets": [
+      1,
+      10,
+      100
+    ],
+    "runtime_versions": {
+      "python": "3.11.16",
+      "torch": "2.5.1+cu124",
+      "torchvision": "0.20.1+cu124",
+      "transformers": "4.50.0",
+      "huggingface-hub": "0.24.7",
+      "ultralytics": "8.4.0",
+      "yolov5": "7.0.14",
+      "pycocotools": "2.0.8",
+      "Pillow": "11.1.0",
+      "numpy": "1.26.4",
+      "scipy": "1.12.0",
+      "pyarrow": "19.0.1",
+      "onnxruntime-gpu": null,
+      "tensorflow": null,
+      "rfdetr": null,
+      "vis4d": null,
+      "lvis": null
+    },
+    "runner_sha256": "79a11b48aadcd2cf5a4d733f752e1dcee2c260e778b9de2a0c787628cbe0c744",
+    "core_sha256": "5c35f210f04d5ba2173edc0528b5869c0ab9137eecf08847d3c7a414af10ce3f",
+    "fidelity": "reference_baseline",
+    "dataset_relation": "public_replacement",
+    "adapter_sha256": "43368c7fe4074b9da4674027c893ad43bdec977fddfc27fba4ac1b3f83c8f820",
+    "local_configs_sha256": {
+      "config.json": "f7f163ed1a25d8c0ce91511044fd4736e7ae249704750b31de160177d5e33f7c"
+    }
+  },
+  "protocol_fingerprint": "4fadfa2fdeef9a85a424b7c88c317ac8ea0ba694957f26b65bf1b1ff055ab0e1",
+  "smoke_passed": true,
+  "started_at": 1788602624.7622557,
+  "annotation_sha256": "f420f13b8a4452aa27885c73fc821e50f61340b478d809514e3ad4ae4f6f3a12",
+  "coverage": {
+    "model_labels": {
+      "0": "person",
+      "1": "face"
+    },
+    "mapping": {
+      "0": 1,
+      "1": 2
+    },
+    "covered_labels": [
+      "person",
+      "face"
+    ],
+    "missing_labels": [],
+    "covered_count": 2,
+    "total_model_classes": 2,
+    "gt_instances_per_class": {
+      "person": 11004,
+      "face": 11002
+    }
+  },
+  "total_images": 5000,
+  "completed_images": 5000,
+  "metrics": {
+    "metrics": {
+      "AP": 0.45562349442882727,
+      "AP50": 0.844454001387109,
+      "AP75": 0.36895082517498906,
+      "AP_small": 0.2710337341600973,
+      "AP_medium": 0.4975085485588085,
+      "AP_large": 0.6163534217185822,
+      "AR1": 0.22509507535039605,
+      "AR10": 0.48623510425424393,
+      "AR100": 0.5414514362340523,
+      "AR_small": 0.3752812287069693,
+      "AR_medium": 0.5929856862164933,
+      "AR_large": 0.6917495414295677,
+      "per_class_AP": {
+        "person": 0.4939979763686109,
+        "face": 0.41724901248904367
+      }
+    },
+    "unit": "fraction_0_to_1",
+    "coverage": {
+      "model_labels": {
+        "0": "person",
+        "1": "face"
+      },
+      "mapping": {
+        "0": 1,
+        "1": 2
+      },
+      "covered_labels": [
+        "person",
+        "face"
+      ],
+      "missing_labels": [],
+      "covered_count": 2,
+      "total_model_classes": 2,
+      "gt_instances_per_class": {
+        "person": 11004,
+        "face": 11002
+      }
+    },
+    "evaluation_images": 5000,
+    "annotation_sha256": "f420f13b8a4452aa27885c73fc821e50f61340b478d809514e3ad4ae4f6f3a12",
+    "protocol_fingerprint": "4fadfa2fdeef9a85a424b7c88c317ac8ea0ba694957f26b65bf1b1ff055ab0e1",
+    "reference_check": "not_officially_comparable"
+  },
+  "peak_gpu_memory_bytes": 509628928,
+  "elapsed_seconds": 131.97021508216858
+}

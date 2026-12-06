@@ -1,0 +1,106 @@
+{
+  "metrics": {
+    "precision": 0.7840806436219684,
+    "recall": 0.37524711293594915,
+    "AP50": 0.36535782939427164,
+    "AP": 0.22859866218223443
+  },
+  "per_class": {
+    "Barricade": {
+      "GT": 0,
+      "AP": null,
+      "AP50": null
+    },
+    "Dumpster": {
+      "GT": 0,
+      "AP": null,
+      "AP50": null
+    },
+    "EXCAVATORS": {
+      "GT": 3,
+      "AP": 0.5003530851063831,
+      "AP50": 0.8300000000000002
+    },
+    "Gloves": {
+      "GT": 5,
+      "AP": 0.0,
+      "AP50": 0.0
+    },
+    "Hardhat": {
+      "GT": 115,
+      "AP": 0.25859789814052003,
+      "AP50": 0.66058212953689
+    },
+    "Mask": {
+      "GT": 0,
+      "AP": null,
+      "AP50": null
+    },
+    "NO-Hardhat": {
+      "GT": 9,
+      "AP": 0.6130785186840694,
+      "AP50": 0.8316638655462183
+    },
+    "NO-Mask": {
+      "GT": 14,
+      "AP": 0.047551615125615135,
+      "AP50": 0.08867465909090909
+    },
+    "NO-Safety Vest": {
+      "GT": 14,
+      "AP": 0.0,
+      "AP50": 0.0
+    },
+    "Person": {
+      "GT": 23,
+      "AP": 0.005269432201397631,
+      "AP50": 0.019068928379237276
+    },
+    "Safety Net": {
+      "GT": 0,
+      "AP": null,
+      "AP50": null
+    },
+    "Safety Shoes": {
+      "GT": 13,
+      "AP": 0.0,
+      "AP50": 0.0
+    },
+    "Safety Vest": {
+      "GT": 6,
+      "AP": 0.0023055510638297872,
+      "AP50": 0.003842585106382979
+    },
+    "dump truck": {
+      "GT": 8,
+      "AP": 0.3656169944735989,
+      "AP50": 0.5901039556773502
+    },
+    "mini-van": {
+      "GT": 0,
+      "AP": null,
+      "AP50": null
+    },
+    "truck": {
+      "GT": 0,
+      "AP": null,
+      "AP50": null
+    },
+    "wheel loader": {
+      "GT": 11,
+      "AP": 0.7218121892091648,
+      "AP50": 0.995
+    }
+  },
+  "unit": "fraction_0_to_1",
+  "evaluation_images": 57,
+  "GT_instances": 221,
+  "reference_AP50": 0.36535576104287554,
+  "AP50_difference_percentage_points": 0.00020683513961006206,
+  "evaluator": "unmodified yolov5 7.0.6 val.run / ap_per_class",
+  "timings_ms": [
+    0.18785292642158374,
+    4.292446270323636,
+    3.124856112296121
+  ]
+}

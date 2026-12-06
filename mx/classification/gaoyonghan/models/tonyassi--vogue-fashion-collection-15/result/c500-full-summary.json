@@ -1,0 +1,23 @@
+{
+  "model_id": "tonyassi/vogue-fashion-collection-15",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Vogue Runway · published train（同源评测）",
+      "metric": "ACC",
+      "value": 0.9736141729585251,
+      "evaluated_samples": 87547,
+      "split": null,
+      "source_sha256": "b2ae8692e57b89d15a6568ab936440cd275f327d183f4568b3069c4b0ad83d81",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K33"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "Diginsa/Plant-Disease-Detection-Project",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "PlantVillage color_test",
+      "metric": "ACC",
+      "value": 0.9771220468764591,
+      "evaluated_samples": 10709,
+      "split": null,
+      "source_sha256": "adff08b4affee3aad3a0d8e2b2566f9571019d41f4df14c43d18d3d05b3d4a7b",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "apple/mobilevit-x-small",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K val · 50,000 张",
+      "metric": "ACC",
+      "value": 0.74584,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "94e6861dfb5841aa61fc89ce5a0cc3526dbaa8ebed99568e181757362a08b935",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K82"
+      }
+    }
+  ]
+}

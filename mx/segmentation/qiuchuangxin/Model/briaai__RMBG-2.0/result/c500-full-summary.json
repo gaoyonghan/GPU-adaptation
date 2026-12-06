@@ -1,0 +1,28 @@
+{
+  "model_id": "briaai/RMBG-2.0",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "ccr-segmentation-e07-smoke:ejjxlxxa",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "DIS5K",
+      "metric": "IoU",
+      "value": 0.9493524416475588,
+      "evaluated_samples": 2000,
+      "split": [
+        "DIS-TE1",
+        "DIS-TE2",
+        "DIS-TE3",
+        "DIS-TE4"
+      ],
+      "source_sha256": "53b9c91e6d84b24427d8ca40cb41effc95682b03bc06be217e6f90be67db9862",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I17"
+      }
+    }
+  ]
+}

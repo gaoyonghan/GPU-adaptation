@@ -1,0 +1,23 @@
+{
+  "model_id": "Zigeng/SlimSAM-uniform-77",
+  "task": "mask-generation",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-mask",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "SA-1B public shard",
+      "metric": "mIoU",
+      "value": 0.6493874518088427,
+      "evaluated_samples": 1133700,
+      "split": null,
+      "source_sha256": "233189766126e5b7cb3bfd588b078795051c2111c2b30eaeb4ec0db721041a4c",
+      "source_filename": "record.json",
+      "workbook": {
+        "sheet": "mask-generation",
+        "cell": "I22"
+      }
+    }
+  ]
+}

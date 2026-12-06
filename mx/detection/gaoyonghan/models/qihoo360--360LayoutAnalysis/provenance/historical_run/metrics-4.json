@@ -1,0 +1,79 @@
+{
+  "metrics": {
+    "AP": 0.30601633787234506,
+    "AP50": 0.4285074682872179,
+    "AP75": 0.3291623484704558,
+    "AP_small": 0.05616503885279704,
+    "AP_medium": 0.1288738552636555,
+    "AP_large": 0.3339069840075706,
+    "AR1": 0.2216500249483139,
+    "AR10": 0.41273415655369233,
+    "AR100": 0.466943612861429,
+    "AR_small": 0.12712267175649003,
+    "AR_medium": 0.2525309778866972,
+    "AR_large": 0.49590217453706664,
+    "per_class_AP": {
+      "Text": 0.36227570144320614,
+      "Title": 0.3120662824626914,
+      "Figure": 0.32755307507316545,
+      "Figure caption": 0.054439958490497424,
+      "Table": 0.7064414382883311,
+      "Table caption": 0.23608417679760685,
+      "Header": 0.22327988083715122,
+      "Footer": 0.22599018958611117
+    }
+  },
+  "unit": "fraction_0_to_1",
+  "coverage": {
+    "model_labels": {
+      "0": "Text",
+      "1": "Title",
+      "2": "Header",
+      "3": "Footer",
+      "4": "Figure",
+      "5": "Table",
+      "6": "Toc",
+      "7": "Figure caption",
+      "8": "Table caption"
+    },
+    "mapping": {
+      "0": 1,
+      "1": 2,
+      "2": 7,
+      "3": 8,
+      "4": 3,
+      "5": 5,
+      "7": 4,
+      "8": 6
+    },
+    "covered_labels": [
+      "Text",
+      "Title",
+      "Header",
+      "Footer",
+      "Figure",
+      "Table",
+      "Figure caption",
+      "Table caption"
+    ],
+    "missing_labels": [
+      "Toc"
+    ],
+    "covered_count": 8,
+    "total_model_classes": 9,
+    "gt_instances_per_class": {
+      "Text": 17835,
+      "Title": 5756,
+      "Figure": 2700,
+      "Figure caption": 2037,
+      "Table": 1980,
+      "Table caption": 1801,
+      "Header": 3235,
+      "Footer": 3244
+    }
+  },
+  "evaluation_images": 1651,
+  "annotation_sha256": "a5af3a04c0b76489c9df20a12b577caa8c0683347084272eeaadb677d08ca23a",
+  "protocol_fingerprint": "879d36e2b55abc8f265f631bf406ff1aa02c9fc9d24fbeb2380887fc4be8b5ca",
+  "reference_check": "not_officially_comparable"
+}

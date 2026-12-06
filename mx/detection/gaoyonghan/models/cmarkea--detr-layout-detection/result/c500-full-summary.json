@@ -1,0 +1,23 @@
+{
+  "model_id": "cmarkea/detr-layout-detection",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "DocLayNet",
+      "metric": "AP",
+      "value": 0.48392556262053893,
+      "evaluated_samples": 4999,
+      "split": null,
+      "source_sha256": "e6c82b1837b833c249c934ccba2b61b662c2b3328085f97d4e3b7acacadf42ab",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K53"
+      }
+    }
+  ]
+}

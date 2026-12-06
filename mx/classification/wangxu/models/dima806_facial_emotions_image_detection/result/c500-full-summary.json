@@ -1,0 +1,23 @@
+{
+  "model_id": "dima806/facial_emotions_image_detection",
+  "task": "classification",
+  "contributor": "wangxu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "FER2013 · PrivateTest",
+      "metric": "ACC",
+      "value": 0.8838116466982446,
+      "evaluated_samples": 3589,
+      "split": null,
+      "source_sha256": "62b530f0e7c1a8b47b792ab6fffa839925b41659540dca34825ae3ef8669b0bd",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K275"
+      }
+    }
+  ]
+}

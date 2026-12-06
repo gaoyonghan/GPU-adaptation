@@ -1,0 +1,23 @@
+{
+  "model_id": "mrm8488/convnext-tiny-finetuned-eurosat",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "EuroSAT demo",
+      "metric": "ACC",
+      "value": 0.9828148148148148,
+      "evaluated_samples": 27000,
+      "split": null,
+      "source_sha256": "f928328d0b693bc7f946c4b76f3a4dd9fff682522874700e5b41f84f8afd410f",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K55"
+      }
+    }
+  ]
+}

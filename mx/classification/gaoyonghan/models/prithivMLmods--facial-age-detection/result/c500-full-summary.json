@@ -1,0 +1,23 @@
+{
+  "model_id": "prithivMLmods/facial-age-detection",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Face-Age-10K",
+      "metric": "ACC",
+      "value": 0.8224768139661757,
+      "evaluated_samples": 9165,
+      "split": null,
+      "source_sha256": "65fabe1e5f46b774c2d7e585c7d573a423ee46f5b3664607bc120bea5c5c8902",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K30"
+      }
+    }
+  ]
+}

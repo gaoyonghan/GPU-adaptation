@@ -1,0 +1,23 @@
+{
+  "model_id": "timm/edgenext_small.usi_in1k",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K validation",
+      "metric": "ACC",
+      "value": 0.8107,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "754f10e0917253d694db2d09cb69aad3676b89a4a8dccdf5a4343d6a48aa32f6",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K315"
+      }
+    }
+  ]
+}

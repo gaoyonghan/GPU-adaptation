@@ -1,0 +1,65 @@
+{
+  "status": "strict_official_mapping",
+  "model": {
+    "model_id": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "revision": "9f341de24bfb00180f1b847274256e9b65a3a32e",
+    "local_dir": "models/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "checkpoint_sha256": "52cc993c5c5ff962bd0c60931874bc001e7e9b41666a385530f4a036294576be",
+    "config_sha256": "9a41f334a8c444678772c0ebb9ab854c97ab350bced3a17b803e258d39c23dc0",
+    "text_encoder_config_revision": "d673b8835373c6fa116d6d8006b33d48734e305d",
+    "text_encoder_config_sha256": "56bab767c02bc792897638feb8addc06d483d9c73769a5f554bbabea1f5507a1"
+  },
+  "dataset": {
+    "name": "PatchCamelyon (PCam)",
+    "split": "test",
+    "rows": 32768,
+    "classes": 2,
+    "local_root": "datasets/evaluation/biomedclip_pcam_official_original",
+    "manifest": "evaluation_audit/biomedclip_pcam_official_manifest.json"
+  },
+  "official_code": {
+    "elevater_repo": "https://github.com/Computer-Vision-in-the-Wild/Elevater_Toolkit_IC",
+    "elevater_commit": "00d0af78559d5f3d800ae4668210e6bd1f2f84b9",
+    "elevater_local_dir": "evaluation_audit/reference_code/Elevater_Toolkit_IC",
+    "dataset_repo": "https://github.com/Computer-Vision-in-the-Wild/DataDownload",
+    "dataset_commit": "1a86d059bfbe770d75c35f94fffd3e59004761ae",
+    "dataset_local_dir": "evaluation_audit/reference_code/ELEVATER_DataDownload"
+    ,
+    "pcam_repo": "https://github.com/basveeling/pcam",
+    "pcam_commit": "521af5fc74c20cc6df83974f20abb1d394797612",
+    "pcam_local_dir": "evaluation_audit/reference_code/pcam_official"
+  },
+  "protocol": {
+    "task": "zero-shot binary image classification",
+    "classes_in_label_order": [
+      "normal lymph node",
+      "lymph node metastasis"
+    ],
+    "templates": [
+      "this is an image of {}",
+      "{} presented in image"
+    ],
+    "prompt_source": "BiomedCLIP paper Supplementary Table 10 (verified against arXiv TeX source)",
+    "preprocessing": "published OpenCLIP checkpoint preprocessing: 224px, mean [0.48145466, 0.4578275, 0.40821073], std [0.26862954, 0.26130258, 0.27577711]",
+    "classifier": "mean of L2-normalized text embeddings across the two templates; L2-normalized image embeddings; cosine-similarity argmax"
+  },
+  "metrics": {
+    "Top-1 accuracy": {
+      "same_checkpoint_reference_percent": 73.41,
+      "acceptance_status": "official_validation",
+      "source": "BiomedCLIP paper Supplementary Table 5, image size 224px"
+    },
+    "Top-5 accuracy": {
+      "same_checkpoint_reference_percent": null,
+      "acceptance_status": "not_applicable",
+      "reason": "binary classification has only two classes"
+    }
+  },
+  "official_reference_sources": [
+    "https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "https://arxiv.org/abs/2303.00915",
+    "https://github.com/Computer-Vision-in-the-Wild/Elevater_Toolkit_IC",
+    "https://github.com/basveeling/pcam",
+    "https://zenodo.org/records/2546921"
+  ]
+}

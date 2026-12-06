@@ -1,0 +1,59 @@
+{
+  "generated_at": "2026-09-10T14:23:20+08:00",
+  "status": "PASS_SELF_BASELINE_PREFLIGHT",
+  "errors": [],
+  "model_to_dataset_to_reference": [
+    {
+      "checkpoint": "HuggingFaceM4/siglip-so400m-14-980-flash-attn2-navit@d66538faeba44480d0bfaa42145eef26f9423199",
+      "dataset": "mteb/flickr30kt2i@e819702b287bfbe084e129a61f308a802b7c108e",
+      "split": "test: 5,000 caption queries against 1,000 images",
+      "protocol": "MTEB Flickr30kT2IRetrieval; exact 384px processor; cosine",
+      "reference": "self-defined frozen first-run baseline",
+      "tolerance": "all primary numeric metrics <=5% relative error; boolean invariants identical",
+      "official_acceptance": false,
+      "replay_output": "results/self_defined_baseline_replay/replay_1/HuggingFaceM4/siglip-so400m-14-980-flash-attn2-navit/summary.json"
+    },
+    {
+      "checkpoint": "lyua1225/clip-huge-zh-75k-steps-bs4096@4db247309b7598ab786b09a84bd5a2f57b20a048",
+      "dataset": "Haon-Chen/XTD-10@63227af6ee1d13951d244b979254154d7babe463",
+      "split": "Chinese test: 999 image-caption pairs",
+      "protocol": "Raw Chinese captions; text-to-image retrieval",
+      "reference": "self-defined frozen first-run baseline",
+      "tolerance": "all primary numeric metrics <=5% relative error; boolean invariants identical",
+      "official_acceptance": false,
+      "replay_output": "results/self_defined_baseline_replay/replay_1/lyua1225/clip-huge-zh-75k-steps-bs4096/summary.json"
+    },
+    {
+      "checkpoint": "Bingsu/clip-vit-large-patch14-ko@278fc4af1db3edde1f73a501f167600832d0d554",
+      "dataset": "Haon-Chen/XTD-10@63227af6ee1d13951d244b979254154d7babe463",
+      "split": "Korean test: 999 image-caption pairs",
+      "protocol": "Raw Korean captions; text-to-image retrieval",
+      "reference": "self-defined frozen first-run baseline",
+      "tolerance": "all primary numeric metrics <=5% relative error; boolean invariants identical",
+      "official_acceptance": false,
+      "replay_output": "results/self_defined_baseline_replay/replay_1/Bingsu/clip-vit-large-patch14-ko/summary.json"
+    },
+    {
+      "checkpoint": "woweenie/open-clip-vit-h-nsfw-finetune@8e9492ce2c49615ede3643ecae7414faf62f556c",
+      "dataset": "jiangchengchengNLP/cashbox-nsfw-image-level@8e51d9bd6c64e744562026f07195c75ab18f2b02",
+      "split": "train: all 40,928 examples; publisher provides no test split",
+      "protocol": "L1/L2 non-explicit versus L3/L4 explicit; frozen explicitness prompt groups",
+      "reference": "self-defined frozen first-run baseline",
+      "tolerance": "all primary numeric metrics <=5% relative error; boolean invariants identical",
+      "official_acceptance": false,
+      "replay_output": "results/self_defined_baseline_replay/replay_1/woweenie/open-clip-vit-h-nsfw-finetune/summary.json"
+    },
+    {
+      "checkpoint": "OysterQAQ/DanbooruCLIP@aa2e603035bdf3e414e349f98ab2f9d3f6b43c5d",
+      "dataset": "nyanko7/danbooru2023@4ddd8c6504b1381716bbeb2cb3f502eeb14e48d2",
+      "split": "Deterministic 512-image sample from recent/data-1000..1015",
+      "protocol": "Model-card-aligned caption retrieval and 128-tag retrieval",
+      "reference": "self-defined frozen first-run baseline",
+      "tolerance": "all primary numeric metrics <=5% relative error; boolean invariants identical",
+      "official_acceptance": false,
+      "replay_output": "results/self_defined_baseline_replay/replay_1/OysterQAQ/DanbooruCLIP/summary.json"
+    }
+  ],
+  "model_count": 5,
+  "official_acceptance_impact": false
+}

@@ -1,0 +1,25 @@
+{
+  "model_id": "bwittmann/vesselFM",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "ccr-segmentation-e07-smoke:ejjxlxxa",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "OCTA · public_manual_test",
+      "metric": "前景 IoU（全局）",
+      "value": 0.30653419440304686,
+      "evaluated_samples": 960,
+      "split": [
+        "public_manual_test"
+      ],
+      "source_sha256": "5a815f552a58699123155e8daaa4b58483a8e88f22b72fac13aa9861e3d3c9ac",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I239"
+      }
+    }
+  ]
+}

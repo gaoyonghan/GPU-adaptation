@@ -1,0 +1,23 @@
+{
+  "model_id": "timm/inception_v4.tf_in1k",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "ACC",
+      "value": 0.80136,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "bcd1161f662d1f98d2a971ec5131d3954dc8a650e30dd8063e3f631927bcb718",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K204"
+      }
+    }
+  ]
+}

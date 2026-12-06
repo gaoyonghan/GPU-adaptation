@@ -1,0 +1,176 @@
+{
+  "status": "completed",
+  "started_at": "2026-10-09T04:38:30.517935+00:00",
+  "model": "OWL-ViT L/14",
+  "repo_id": "google/owlvit-large-patch14",
+  "weight_provenance": "official_hf_reverse_converted_roundtrip_exact",
+  "execution_path": "upstream_evaluator",
+  "environment_fidelity": "reconstructed_compatible_pins",
+  "compatibility_adjustments": [
+    "lvis 0.5.3: replace removed np.float dtype alias with builtin float; numerical behavior unchanged",
+    "TFDS materialization narrowed to validation only; upstream LVIS example generator and evaluator input are unchanged",
+    "tensorflow-cpu provides import tensorflow; Scenic package metadata still reports tensorflow distribution as absent",
+    "verified local OpenAI CLIP vocabulary injected to bypass the 2022 helper re-downloading an existing identical file"
+  ],
+  "result_validation": "within_declared_tolerance",
+  "scenic_revision": "08ee9dc4288a1a103df053915fd92e755a6b05da",
+  "checkpoint_path": "/home/ubuntu/gaoyonghan/gpu/native_owlvit_l14/data/checkpoint_hf_roundtrip",
+  "checkpoint_conversion": {
+    "status": "verified",
+    "source": "google/owlvit-large-patch14",
+    "source_weight_file": "/data2/gaoyonghan/gpu/model/google/owlvit-large-patch14/pytorch_model.bin",
+    "source_weight_sha256": "9be842266b5eae392bd07454c249c0213bfd3fc2fe8b8748cc5a5bea9a273c07",
+    "source_format": "Hugging Face PyTorch",
+    "target_format": "Scenic 2022 pre-Optax Flax checkpoint (optimizer.target)",
+    "mapping_basis": "exact inverse of Hugging Face official convert_owlvit_original_flax_to_hf.py",
+    "scenic_revision": "08ee9dc4288a1a103df053915fd92e755a6b05da",
+    "converted_tensor_count": 603,
+    "roundtrip_exact": true,
+    "roundtrip_max_abs_error": 0.0,
+    "ignored_hf_tensors": [
+      "owlvit.text_model.embeddings.position_ids",
+      "owlvit.vision_model.embeddings.position_ids",
+      "owlvit.visual_projection.weight"
+    ],
+    "checkpoint_path": "/home/ubuntu/gaoyonghan/gpu/native_owlvit_l14/data/checkpoint_hf_roundtrip/checkpoint_0",
+    "notes": [
+      "HF position_ids are derived buffers, not learned Scenic parameters.",
+      "HF visual_projection is unused by the Scenic detection graph.",
+      "Native Scenic ViT-L/14 uses 12 text attention heads; the current HF config says 16, but head count is not encoded in projection tensor shapes."
+    ]
+  },
+  "source_hf_weights": "/data2/gaoyonghan/gpu/model/google/owlvit-large-patch14/pytorch_model.bin",
+  "tokenizer_vocabulary": {
+    "path": "/home/ubuntu/gaoyonghan/miniconda3/envs/owlvit-scenic-native/lib/python3.10/site-packages/clip/bpe_simple_vocab_16e6.txt.gz",
+    "sha256": "924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a"
+  },
+  "dataset": {
+    "tfds_name": "lvis",
+    "split": "validation",
+    "tfds_data_dir": "/home/ubuntu/gaoyonghan/gpu/native_owlvit_l14/data/tfds",
+    "images": 19809,
+    "categories": 1203,
+    "annotation_zip_sha256": "5cae9a3c79aadb667550c2b5dcf7f4d86e059a41ec91ef690225b667e28e9ba5",
+    "preparation": {
+      "status": "verified",
+      "tfds_name": "lvis",
+      "tfds_version": "1.3.0",
+      "data_dir": "/home/ubuntu/gaoyonghan/gpu/native_owlvit_l14/data/tfds/lvis/1.3.0",
+      "prepared_splits": {
+        "validation": 19809
+      },
+      "categories": 1203,
+      "generation": "upstream TFDS LVIS Builder._generate_examples",
+      "scope_adjustment": "Materialized validation only; evaluator input records are unchanged.",
+      "source_archives": {
+        "train_images": "/data2/gaoyonghan/gpu/dataset/COCO2017/train2017.zip",
+        "validation_images": "/data2/gaoyonghan/gpu/dataset/COCO2017/val2017.zip",
+        "validation_annotation": "/data2/gaoyonghan/gpu/dataset/lvis_v1_val/lvis_v1_val.json.zip"
+      }
+    }
+  },
+  "protocol": {
+    "config": "clip_l14",
+    "data_format": "lvis",
+    "label_shift": 1,
+    "top_k": 300,
+    "metric": "official lvis-api bbox"
+  },
+  "official_reference_percent": {
+    "AP": 34.6,
+    "APr": 31.2
+  },
+  "official_references_percent": [
+    {
+      "id": "scenic_readme_checkpoint_table",
+      "metrics": {
+        "AP": 34.6,
+        "APr": 31.2
+      }
+    }
+  ],
+  "versions": {
+    "jax": "0.4.23",
+    "jaxlib": "0.4.23+cuda12.cudnn89",
+    "flax": "0.8.2",
+    "tensorflow-cpu": "2.15.1",
+    "tensorflow-datasets": "4.9.4",
+    "lvis": "0.5.3"
+  },
+  "command": [
+    "/home/ubuntu/gaoyonghan/miniconda3/envs/owlvit-scenic-native/bin/python",
+    "/home/ubuntu/文档/ChatGPT/idea 2/outputs/model_eval_portable_v4/project/backends/owlvit_scenic_native/launch_official_evaluator.py",
+    "--alsologtostderr=true",
+    "--config=/home/ubuntu/gaoyonghan/gpu/official_sources/scenic-08ee9dc4/scenic/projects/owl_vit/configs/clip_l14.py",
+    "--checkpoint_path=/home/ubuntu/gaoyonghan/gpu/native_owlvit_l14/data/checkpoint_hf_roundtrip",
+    "--output_dir=/data2/gaoyonghan/env/model_eval_portable_v4/results_repaired_20261009/m070_native_20261009/m070",
+    "--tfds_name=lvis",
+    "--split=validation",
+    "--annotations_path=/home/ubuntu/gaoyonghan/gpu/native_owlvit_l14/data/annotations/lvis_v1_val.json",
+    "--data_format=lvis",
+    "--platform=gpu",
+    "--tfds_data_dir=/home/ubuntu/gaoyonghan/gpu/native_owlvit_l14/data/tfds",
+    "--tfds_download_dir=/home/ubuntu/gaoyonghan/gpu/native_owlvit_l14/data/downloads",
+    "--num_example_images_to_save=0",
+    "--label_shift=1"
+  ],
+  "finished_at": "2026-10-09T06:02:13.692942+00:00",
+  "exit_code": 0,
+  "official_results_file": "/data2/gaoyonghan/env/model_eval_portable_v4/results_repaired_20261009/m070_native_20261009/m070/clip_l14/lvis/results_validation.json",
+  "official_results_sha256": "8f248c931f86d073708a20752ef5b40a900e3b6b47870e45660744c46485b820",
+  "metrics_raw": {
+    "AP": 0.33828265731715756,
+    "AP50": 0.4826977675056129,
+    "AP75": 0.3710025099209549,
+    "APs": 0.24341544641019447,
+    "APm": 0.42382350130320606,
+    "APl": 0.5434479436767402,
+    "APr": 0.3187574016061468,
+    "APc": 0.3253408241386724,
+    "APf": 0.3613078526584789,
+    "AR@300": 0.46130617678485647,
+    "ARs@300": 0.30728885237515274,
+    "ARm@300": 0.5633794381661906,
+    "ARl@300": 0.7172955983972664
+  },
+  "metrics_percent": {
+    "AP": 33.82826573171576,
+    "APr": 31.87574016061468
+  },
+  "reference_comparisons": [
+    {
+      "reference_id": "scenic_readme_checkpoint_table",
+      "metrics_percent": {
+        "AP": 34.6,
+        "APr": 31.2
+      },
+      "difference_percent_points": {
+        "AP": -0.7717342682842414,
+        "APr": 0.67574016061468
+      },
+      "within_tolerance": true
+    }
+  ],
+  "matched_official_reference_ids": [
+    "scenic_readme_checkpoint_table"
+  ],
+  "difference_percent_points": {
+    "AP": -0.7717342682842414,
+    "APr": 0.67574016061468
+  },
+  "prediction_validation": {
+    "status": "verified",
+    "file": "/data2/gaoyonghan/env/model_eval_portable_v4/results_repaired_20261009/m070_native_20261009/m070/clip_l14/lvis/predictions_validation.json",
+    "file_size_bytes": 1539922653,
+    "sha256": "a1ecf9b9cb3aac66daf727dce50b51c4a1fcff57195d34cb70c0c7f4628ef54b",
+    "predictions": 5936534,
+    "unique_images": 19809,
+    "min_per_image": 276,
+    "max_per_image": 300,
+    "category_id_min": 2,
+    "category_id_max": 1203,
+    "unique_categories_with_predictions": 1202,
+    "invalid_numeric_records": 0,
+    "upstream_class_zero_filter": "Scenic 08ee9dc format_predictions uses `if not label: continue`; with label_shift=1 this intentionally omits category_id=1."
+  }
+}

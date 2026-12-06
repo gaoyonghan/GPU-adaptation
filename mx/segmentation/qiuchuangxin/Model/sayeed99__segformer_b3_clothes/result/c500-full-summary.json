@@ -1,0 +1,25 @@
+{
+  "model_id": "sayeed99/segformer_b3_clothes",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "human_parsing_dataset",
+      "metric": "mIoU",
+      "value": 0.5637772050639422,
+      "evaluated_samples": 107,
+      "split": [
+        "author_seed42_holdout"
+      ],
+      "source_sha256": "ce892e33684d5ff8e5302443da5bbe9949d55ab375bdaac4a6aa47dd3a2409a7",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I76"
+      }
+    }
+  ]
+}

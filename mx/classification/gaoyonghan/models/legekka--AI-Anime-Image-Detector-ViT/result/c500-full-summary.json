@@ -1,0 +1,23 @@
+{
+  "model_id": "legekka/AI-Anime-Image-Detector-ViT",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "AnimeDL-2M prepared test（剔除局部修补，替代评测）",
+      "metric": "ACC",
+      "value": 0.8476666666666667,
+      "evaluated_samples": 3000,
+      "split": null,
+      "source_sha256": "4a9becb92e181ed3efc895474d8b64843bc628be7aa977729e7cb095c8779aaf",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K7"
+      }
+    }
+  ]
+}

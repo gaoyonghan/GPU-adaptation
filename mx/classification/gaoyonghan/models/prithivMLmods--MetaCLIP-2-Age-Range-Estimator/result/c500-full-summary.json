@@ -1,0 +1,23 @@
+{
+  "model_id": "prithivMLmods/MetaCLIP-2-Age-Range-Estimator",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261118",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Age Classification · 发布的训练集",
+      "metric": "ACC",
+      "value": 0.9564051325199832,
+      "evaluated_samples": 19016,
+      "split": null,
+      "source_sha256": "daa9c7ad61333b3b7b387f912ac108719932f7f13cbe076e3225885ffe0a4fe4",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K44"
+      }
+    }
+  ]
+}

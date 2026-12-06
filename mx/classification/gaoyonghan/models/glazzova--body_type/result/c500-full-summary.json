@@ -1,0 +1,26 @@
+{
+  "model_id": "glazzova/body_type",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "body_type 项目替代集 proxy174",
+      "metric": "ACC",
+      "value": 0.3611111111111111,
+      "evaluated_samples": 36,
+      "split": null,
+      "source_sha256": "440590a3255e4670ae4deeb84105b819206ad576dfef672a52d5b1d7c5d285a9",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K35"
+      },
+      "scope_note": "原报告标明子集、代理样本或诊断用途",
+      "scope_relation": "reported_c500_evaluation",
+      "a100_alignment": "unverified"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "prithivMLmods/Mnist-Digits-SigLIP2",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "MNIST",
+      "metric": "ACC",
+      "value": 0.9927833333333334,
+      "evaluated_samples": 60000,
+      "split": null,
+      "source_sha256": "7f8ddd1a182d36b0215a8f32e43a444eee0fe15daa3f27ae6bdc76c61a0c9185",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K243"
+      }
+    }
+  ]
+}

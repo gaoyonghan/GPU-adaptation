@@ -1,0 +1,23 @@
+{
+  "model_id": "Suzana/new-york-tokyo-london",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "KartaView",
+      "metric": "ACC",
+      "value": 0.6133720930232558,
+      "evaluated_samples": 1376,
+      "split": null,
+      "source_sha256": "84fe5ad3a2efadd740c4c4af28ea09abd5d5ea0602c7466695506d46ef3e1969",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K48"
+      }
+    }
+  ]
+}

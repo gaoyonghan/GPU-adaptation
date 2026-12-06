@@ -1,0 +1,23 @@
+{
+  "model_id": "jozhang97/deta-swin-large",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "COCO 2017 Detection",
+      "metric": "AP",
+      "value": 0.6256825909714919,
+      "evaluated_samples": 5000,
+      "split": null,
+      "source_sha256": "599f175d1e4fe4ef08c9655a369504ad39119791845d842b23f69985a1e71073",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K70"
+      }
+    }
+  ]
+}

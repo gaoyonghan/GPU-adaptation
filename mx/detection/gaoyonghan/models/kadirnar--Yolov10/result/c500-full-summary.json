@@ -1,0 +1,23 @@
+{
+  "model_id": "kadirnar/Yolov10",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e24",
+  "measurements": [
+    {
+      "dataset": "COCO 2017 Detection",
+      "metric": "AP",
+      "value": 0.38530693915975556,
+      "evaluated_samples": 5000,
+      "split": null,
+      "source_sha256": "d6a3dcfd03531c2043de9643ce5cebf8dbb29dedd8260c674c09944a77a6f714",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K25"
+      }
+    }
+  ]
+}

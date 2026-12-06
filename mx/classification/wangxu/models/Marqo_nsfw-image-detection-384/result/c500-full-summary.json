@@ -1,0 +1,23 @@
+{
+  "model_id": "Marqo/nsfw-image-detection-384",
+  "task": "classification",
+  "contributor": "wangxu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "SamoXXX/MV-VDB-photos-small",
+      "metric": "ACC",
+      "value": 0.9741818181818183,
+      "evaluated_samples": 11000,
+      "split": null,
+      "source_sha256": "cd190ded8a096e2354469d909773afff1e677e077e810482947967dc524bd9f3",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K287"
+      }
+    }
+  ]
+}

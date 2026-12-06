@@ -1,0 +1,94 @@
+{
+  "model_id": "bioptimus/H-optimus-0",
+  "task": "image-feature-extraction",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "CRC-VAL-HE-7K",
+      "metric": "余弦相似度",
+      "value": 0.9999997454713665,
+      "evaluated_samples": 1000,
+      "split": null,
+      "source_sha256": "965b60f4415389607b19e40967e81daedf6aa74df10e3d3347546c2b10b5818d",
+      "source_filename": "comparison_summary.json",
+      "workbook": {
+        "sheet": "feature extraction",
+        "cell": "I23"
+      }
+    }
+  ],
+  "evaluation_scope": {
+    "protocol": "complete_a100_input_manifest",
+    "baseline_directory": "image-feature-extraction/zehong/models/bioptimus--H-optimus-0/result/comparison_001/a100",
+    "baseline_manifest_sha256": "c42975e0b34a7ac145ac58e5b47bba2bc88892320f73bd535d472c5afde7ba26",
+    "matched_images": 1000,
+    "invalid_images": 0,
+    "comparison_mode": "whole_system",
+    "implementation_comparison": {
+      "matches": true,
+      "different_fields": [],
+      "baseline": {
+        "source": "huggingface",
+        "id": "bioptimus/H-optimus-0",
+        "revision": "weights",
+        "checkpoint_files": {
+          "config.json": "b9322cf0dc4750e6bf94d208a5f6d682cf4673bdc3ab5b6e3aad36eafeacb15c",
+          "pytorch_model.bin": "bf47b8467403079798661601b6ab06533be789da48d3f8b510aaefe2fbc55cd3"
+        }
+      },
+      "candidate": {
+        "source": "huggingface",
+        "id": "bioptimus/H-optimus-0",
+        "revision": "weights",
+        "checkpoint_files": {
+          "config.json": "b9322cf0dc4750e6bf94d208a5f6d682cf4673bdc3ab5b6e3aad36eafeacb15c",
+          "pytorch_model.bin": "bf47b8467403079798661601b6ab06533be789da48d3f8b510aaefe2fbc55cd3"
+        }
+      },
+      "strict": false
+    },
+    "numerical_comparison": {
+      "matches": true,
+      "baseline": {
+        "precision": "amp-fp16",
+        "parameter_dtypes": [
+          "torch.float32"
+        ],
+        "seed": 0,
+        "math": {
+          "matmul_reduced_precision": false,
+          "conv_reduced_precision": true
+        }
+      },
+      "candidate": {
+        "precision": "amp-fp16",
+        "parameter_dtypes": [
+          "torch.float32"
+        ],
+        "seed": 0,
+        "math": {
+          "matmul_reduced_precision": false,
+          "conv_reduced_precision": true
+        }
+      },
+      "differences_explicitly_allowed": false,
+      "policy": "record differences; whole-system comparison allows different execution policies"
+    },
+    "input_comparison": {
+      "preprocessing_matches": true,
+      "processor_files_match": true,
+      "matched_tensor_images": 1000,
+      "different_tensor_images": 0,
+      "difference_counts": {
+        "input_tensor_sha256": 0,
+        "input_shapes": 0,
+        "input_dtypes": 0
+      },
+      "hash_policy": "processor and input tensor hashes are diagnostic only",
+      "interpretation": "Output differences may include preprocessing numerical differences"
+    }
+  }
+}

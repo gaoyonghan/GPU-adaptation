@@ -1,0 +1,23 @@
+{
+  "model_id": "nateraw/vit-base-patch16-224-cifar10",
+  "task": "classification",
+  "contributor": "zhangqiao",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "cifar10 · test",
+      "metric": "ACC",
+      "value": 0.9852,
+      "evaluated_samples": 10000,
+      "split": null,
+      "source_sha256": "2b8ef3efc59b21614a1914d7938f0917aecd1e82023b8f1ae39bbf140897bb14",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K298"
+      }
+    }
+  ]
+}

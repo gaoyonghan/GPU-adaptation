@@ -1,0 +1,23 @@
+{
+  "model_id": "foduucom/table-detection-and-extraction",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "TableBorderNet",
+      "metric": "AP50",
+      "value": 0.9593356167040583,
+      "evaluated_samples": 70,
+      "split": null,
+      "source_sha256": "4f828ce835221288f7387cb6bf544b9fe06fff7acfec6216a1f47de14821620a",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K15"
+      }
+    }
+  ]
+}

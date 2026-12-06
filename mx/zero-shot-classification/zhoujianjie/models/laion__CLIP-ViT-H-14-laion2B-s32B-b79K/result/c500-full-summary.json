@@ -1,0 +1,23 @@
+{
+  "model_id": "laion/CLIP-ViT-H-14-laion2B-s32B-b79K",
+  "task": "zero-shot-classification",
+  "contributor": "zhoujianjie",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K validation",
+      "metric": "Top-1 ACC",
+      "value": 0.7794,
+      "evaluated_samples": 50000,
+      "split": "validation",
+      "source_sha256": "6b0c76b92a48027e1981c4d34a568317af1317cda5bafbfa0ece170f447264e1",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "zero-shot-image-classification",
+        "cell": "I8"
+      }
+    }
+  ]
+}

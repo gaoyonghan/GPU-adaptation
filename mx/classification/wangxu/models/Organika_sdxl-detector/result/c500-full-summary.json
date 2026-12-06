@@ -1,0 +1,23 @@
+{
+  "model_id": "Organika/sdxl-detector",
+  "task": "classification",
+  "contributor": "wangxu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "CIFAKE · test",
+      "metric": "ACC",
+      "value": 0.5741,
+      "evaluated_samples": 20000,
+      "split": "test",
+      "source_sha256": "e5f3e845e547e37cbcd603a31e9b1586b8be6aa32dce1b6a573264ba06c2ddd0",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K302"
+      }
+    }
+  ]
+}

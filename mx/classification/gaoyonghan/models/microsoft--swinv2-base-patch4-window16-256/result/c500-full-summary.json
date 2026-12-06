@@ -1,0 +1,23 @@
+{
+  "model_id": "microsoft/swinv2-base-patch4-window16-256",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "ACC",
+      "value": 0.84686,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "985aa91a507c161b14f6b0311cc6444d0935e0534e282cfe614251f4c8ee08e7",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K57"
+      }
+    }
+  ]
+}

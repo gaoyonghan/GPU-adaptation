@@ -1,0 +1,23 @@
+{
+  "model_id": "google/owlv2-base-patch16-ensemble",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "LVIS v1",
+      "metric": "AP",
+      "value": 0.15242835414247247,
+      "evaluated_samples": 19809,
+      "split": null,
+      "source_sha256": "a9e86c343907dca1fefbfa935a84df69ab5d2c80dd885e8e9a2b8740bc92418b",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "zeroshot obejct detection",
+        "cell": "K4"
+      }
+    }
+  ]
+}

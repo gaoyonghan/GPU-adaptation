@@ -1,0 +1,23 @@
+{
+  "model_id": "dima806/fairface_gender_image_detection",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "fairface_gender_image_detection",
+      "metric": "ACC",
+      "value": 0.9343,
+      "evaluated_samples": 10000,
+      "split": null,
+      "source_sha256": "ee96311d12a1e7d560eab0a9124f2f0fe754ccfcf84dfdcb351986e6149efb29",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K172"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "capcheck/ai-image-detection",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "CIFAKE",
+      "metric": "ACC",
+      "value": 0.9840968193638727,
+      "evaluated_samples": 19996,
+      "split": null,
+      "source_sha256": "d3780b77d3fa10955dd3ddb2070cbfb5cc007d8ac02ffd3b00473ddf3898b71b",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K254"
+      }
+    }
+  ]
+}

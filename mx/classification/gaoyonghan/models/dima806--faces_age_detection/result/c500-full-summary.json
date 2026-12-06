@@ -1,0 +1,23 @@
+{
+  "model_id": "dima806/faces_age_detection",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "FairFace validation · 10,954 张 · 年龄映射 0-29 / 30-59 / 60+",
+      "metric": "ACC",
+      "value": 0.5894650356034326,
+      "evaluated_samples": 10954,
+      "split": null,
+      "source_sha256": "310ed3b8185a7e289396eeb40f9df55fb12cf78ec05440eed3c5979f54c2bff7",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K91"
+      }
+    }
+  ]
+}

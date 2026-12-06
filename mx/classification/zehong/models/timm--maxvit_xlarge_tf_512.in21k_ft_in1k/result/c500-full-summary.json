@@ -1,0 +1,23 @@
+{
+  "model_id": "timm/maxvit_xlarge_tf_512.in21k_ft_in1k",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1k",
+      "metric": "ACC",
+      "value": 0.8822,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "355e5ab8d392394147ba7a28c2ebfad027c8cfbb18e79fa7ae5af5c4998471a8",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K161"
+      }
+    }
+  ]
+}

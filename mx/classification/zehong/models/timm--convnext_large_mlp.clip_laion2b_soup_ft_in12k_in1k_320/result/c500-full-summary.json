@@ -1,0 +1,23 @@
+{
+  "model_id": "timm/convnext_large_mlp.clip_laion2b_soup_ft_in12k_in1k_320",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1k",
+      "metric": "ACC",
+      "value": 0.87966,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "4ff929338fce1cb1d401e301b2931178e41d9ad0ffa2f1274a42f6fdf65dea26",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K152"
+      }
+    }
+  ]
+}

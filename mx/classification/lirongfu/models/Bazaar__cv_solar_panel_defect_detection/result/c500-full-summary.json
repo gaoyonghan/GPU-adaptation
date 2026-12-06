@@ -1,0 +1,23 @@
+{
+  "model_id": "Bazaar/cv_solar_panel_defect_detection",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "elpv-el-defects",
+      "metric": "ACC",
+      "value": 0.962890625,
+      "evaluated_samples": 512,
+      "split": null,
+      "source_sha256": "0135c9d68d569845e077b0181894661a714ce20a8193e5227cee84856790faa2",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K210"
+      }
+    }
+  ]
+}

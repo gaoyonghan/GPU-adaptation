@@ -1,0 +1,23 @@
+{
+  "model_id": "kittendev/YOLOv8m-smoke-detection",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "Smoke100 v4",
+      "metric": "AP50",
+      "value": 0.9897430592890287,
+      "evaluated_samples": 4322,
+      "split": null,
+      "source_sha256": "bbb5ed413bc8b606ace3335f2ca6469a27575cb9221a58d08d5d9c87a334c136",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K71"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "rizvandwiki/gender-classification",
+  "task": "classification",
+  "contributor": "wangxu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "FairFace · validation",
+      "metric": "ACC",
+      "value": 0.8016249771772869,
+      "evaluated_samples": 10954,
+      "split": "validation",
+      "source_sha256": "8f0d1eca814a3f8041b434ca980faf5f35b5311e4b564908b0aa0166e1f97ea3",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K308"
+      }
+    }
+  ]
+}

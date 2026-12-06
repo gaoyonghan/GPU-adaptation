@@ -1,0 +1,17 @@
+{
+  "accuracy": 0.3557086848045622,
+  "balanced_accuracy": 0.4350959853406526,
+  "macro_f1_over_retained_mapped_classes": 0.37711104778763443,
+  "macro_precision_over_retained_mapped_classes": 0.3966505101841727,
+  "macro_recall_over_retained_mapped_classes": 0.4350959853406526,
+  "weighted_f1": 0.3730070105069145,
+  "images": 8417,
+  "excluded_images": 2537,
+  "excluded_source_labels": [
+    "10-19",
+    "3-9"
+  ],
+  "mapping_note": "Excluded FairFace source ages 3-9 and 10-19; retained 0-2, 20-69 and more than 70 with the previously defined merged mapping.",
+  "source": "Existing completed predictions rescored; no model inference rerun.",
+  "dataset_relation": "public_replacement"
+}

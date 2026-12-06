@@ -1,0 +1,23 @@
+{
+  "model_id": "ShimaGh/Brain-Tumor-Detection",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "brain_tumor_binary",
+      "metric": "ACC",
+      "value": 0.8975308641975308,
+      "evaluated_samples": 810,
+      "split": null,
+      "source_sha256": "d664db981a110d530f625b878a60cfe8e340a8942bc3fbef756794cf963537f1",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K224"
+      }
+    }
+  ]
+}

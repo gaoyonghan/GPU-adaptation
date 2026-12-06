@@ -1,0 +1,23 @@
+{
+  "model_id": "cafeai/cafe_style",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "cafe_style_classsfication · 本地全部 250 张，5 类 · 无独立 test",
+      "metric": "ACC",
+      "value": 0.492,
+      "evaluated_samples": 250,
+      "split": null,
+      "source_sha256": "c0378af4760854160ddacc9cfd7a1de6725019193fdc765eb59d0197e3147b9f",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K108"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "nvidia/mit-b3",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K val · 50,000 张",
+      "metric": "ACC",
+      "value": 0.81354,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "76d3048a7ae2dfe50635ac8a766aa4312d19e14012b16426a6977cdb268827a2",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K103"
+      }
+    }
+  ]
+}

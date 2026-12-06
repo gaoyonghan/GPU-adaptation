@@ -1,0 +1,23 @@
+{
+  "model_id": "glazzova/body_complexion",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "body_shape_v2",
+      "metric": "ACC",
+      "value": 0.3023975251353442,
+      "evaluated_samples": 1293,
+      "split": null,
+      "source_sha256": "a6b6e2836aa31197d2d5634f308870336bf1d8055168c14c6b093dc604f0393b",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K227"
+      }
+    }
+  ]
+}

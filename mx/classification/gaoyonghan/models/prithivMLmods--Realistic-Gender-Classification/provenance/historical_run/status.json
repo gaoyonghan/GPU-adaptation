@@ -1,0 +1,224 @@
+{
+  "sequence": 180,
+  "model_id": "prithivMLmods/Realistic-Gender-Classification",
+  "variant": null,
+  "phase": "full",
+  "protocol_fingerprint": "88a7e9a4e41eb890244fff135963060ed9c680e97099fe1af99c3eede208002e",
+  "protocol": {
+    "model": "21991a7a3e945582139fa9c2bc380128f37463af820caf17ba825d959ac0e81c",
+    "code": {
+      "run_model.py": "8b61859273a256a4401a98181b66a0b3a487793a85c3fcf7d1f84491e2e0d5c1",
+      "common.py": "87e119ea13cd713bb054693dae0e04b7064b4fd683c8479b7715fd9b3883d045",
+      "prepare.py": "ceed5fdaa05e599a9fa51defe7c8077d149a8c4cd4c4c2eb22714adfad0450bf",
+      "dispatch.py": "1daae0db4b8505244c7bf60a5b6495c75fecc1383332a324aef1b975424dbe19",
+      "timing.py": "db23cf873121e5e9345f23488d02d7757560a25084f330a56e38d5969d448342",
+      "native_js.mjs": "0248698e4b94dd21738c8dc1214bf61d77938c49d45e5c7168ba194de25607c4"
+    },
+    "environment": {
+      "python": "3.11.16 (main, Aug 27 2026, 14:44:21) [GCC 14.3.0]",
+      "versions": {
+        "torch": "2.5.1+cu121",
+        "torchvision": "0.20.1+cu121",
+        "transformers": "4.50.0",
+        "timm": "1.0.15",
+        "Pillow": "11.1.0",
+        "numpy": "1.26.4",
+        "scikit-learn": "1.5.2",
+        "pyarrow": "19.0.1"
+      },
+      "cuda_runtime": "12.1",
+      "cuda_available": true
+    },
+    "device": "cuda:1",
+    "batch_size": 1,
+    "warmup": 10,
+    "workers": 2,
+    "variant": null
+  },
+  "model_manifest": {
+    "sequence": 180,
+    "model_id": "prithivMLmods/Realistic-Gender-Classification",
+    "model_path": "/data2/gaoyonghan/gpu/model/prithivMLmods/Realistic-Gender-Classification",
+    "revision": "f2651e15953b3779aea922a73f6b016c66e8b05b",
+    "task_type": "image-classification",
+    "status": "not_started",
+    "official_model_card": "https://huggingface.co/prithivMLmods/Realistic-Gender-Classification",
+    "official_reference": {
+      "source": "https://huggingface.co/prithivMLmods/Realistic-Gender-Classification",
+      "local_card_sha256": "262d996247dc7c3e7da112ff98016a2894f974b7c311619c6ebb11c640d4ef9f",
+      "model_index": null,
+      "text_report_values": {
+        "accuracy": 0.9706,
+        "macro_f1": 0.9706,
+        "weighted_f1": 0.9706
+      },
+      "units": "fractions for extracted accuracy/F1; original model-index units as published",
+      "comparison": "Manual protocol review required; no automatic drop calculation",
+      "note": "Card reports retained as provenance, not proof that local data/split/framework exactly reproduces the reported run."
+    },
+    "reference_comparison": "manual_reference_required",
+    "known_differences": [
+      "Full-precision probabilities retained for metrics; publisher demo rounds probabilities to three decimals only for Gradio display. Display rounding is not used to rank classes.",
+      "Local checkpoint and publisher inference components retained. Offline file paths, eval mode, batching, timing observation and reference scoring are external orchestration."
+    ],
+    "config": {
+      "architectures": [
+        "SiglipForImageClassification"
+      ],
+      "id2label": {
+        "0": "female portrait",
+        "1": "male portrait"
+      },
+      "initializer_factor": 1.0,
+      "label2id": {
+        "female portrait": 0,
+        "male portrait": 1
+      },
+      "model_type": "siglip",
+      "problem_type": "single_label_classification",
+      "text_config": {
+        "attention_dropout": 0.0,
+        "hidden_act": "gelu_pytorch_tanh",
+        "hidden_size": 768,
+        "intermediate_size": 3072,
+        "layer_norm_eps": 1e-06,
+        "max_position_embeddings": 64,
+        "model_type": "siglip_text_model",
+        "num_attention_heads": 12,
+        "num_hidden_layers": 12,
+        "projection_size": 768,
+        "torch_dtype": "float32",
+        "vocab_size": 256000
+      },
+      "torch_dtype": "float32",
+      "transformers_version": "4.50.0",
+      "vision_config": {
+        "attention_dropout": 0.0,
+        "hidden_act": "gelu_pytorch_tanh",
+        "hidden_size": 768,
+        "image_size": 224,
+        "intermediate_size": 3072,
+        "layer_norm_eps": 1e-06,
+        "model_type": "siglip_vision_model",
+        "num_attention_heads": 12,
+        "num_channels": 3,
+        "num_hidden_layers": 12,
+        "patch_size": 16,
+        "torch_dtype": "float32"
+      }
+    },
+    "preprocessing": {
+      "do_convert_rgb": null,
+      "do_normalize": true,
+      "do_rescale": true,
+      "do_resize": true,
+      "image_mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "image_processor_type": "SiglipImageProcessor",
+      "image_std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "processor_class": "SiglipProcessor",
+      "resample": 2,
+      "rescale_factor": 0.00392156862745098,
+      "size": {
+        "height": 224,
+        "width": 224
+      }
+    },
+    "architecture": [
+      "SiglipForImageClassification"
+    ],
+    "files": {
+      "model.safetensors": {
+        "size": 371567992,
+        "sha256": "1c77b2ee28f2a7dc4dff3adaec8d7fe8efe7bea2491eb14fd61c990cc62b5c4a"
+      },
+      "config.json": {
+        "size": 1147,
+        "sha256": "16951226ce21df7e56c48e0ac21d312fa0f96c031f14a9c02290c5d613262454"
+      },
+      "preprocessor_config.json": {
+        "size": 394,
+        "sha256": "9b36b57ebaf20f09bf4c22100ccc21877ea6bfe5aead0c00c59f8af8ccefacfc"
+      },
+      "README.md": {
+        "size": 3898,
+        "sha256": "262d996247dc7c3e7da112ff98016a2894f974b7c311619c6ebb11c640d4ef9f"
+      }
+    },
+    "weight": "model.safetensors",
+    "backend": "hf_published",
+    "environment": "shared_hf",
+    "dataset_relation": "original_protocol_incomplete",
+    "split": "published Train shards; no independent test",
+    "excluded_source_labels": {},
+    "images": 3200,
+    "covered_target_classes": 2,
+    "num_output_classes": 2,
+    "label_mapping": {
+      "0": "female portrait",
+      "1": "male portrait"
+    },
+    "scoring": "reference",
+    "evaluator": "sklearn reference scoring",
+    "fidelity": "reference_baseline",
+    "case_type": "special",
+    "special_tags": [
+      "framework_numeric_difference",
+      "official_evaluator_missing"
+    ],
+    "inference_entry": "publisher_transformers_model_and_processor",
+    "default_batch_size": 1,
+    "dtype": "float32",
+    "warmup_batches": 10,
+    "index": "/home/ubuntu/文档/ChatGPT/gpu/classification171_200_eval/indices/180.jsonl",
+    "index_sha256": "7f40f43a12f15652a6519cdc6a4816e6e215e4772412838aabbe837ecc8868d2",
+    "data_containers": {
+      "/home/ubuntu/文档/ChatGPT/gpu/datasets_171_200/portrait_gender/raw/dataset/Realistic-Portrait-Gender-Train (1).parquet": {
+        "size": 545140122,
+        "mtime_ns": 1790018458381300034
+      },
+      "/home/ubuntu/文档/ChatGPT/gpu/datasets_171_200/portrait_gender/raw/dataset/Realistic-Portrait-Gender-Train (2).parquet": {
+        "size": 543781034,
+        "mtime_ns": 1790018596481769958
+      },
+      "/home/ubuntu/文档/ChatGPT/gpu/datasets_171_200/portrait_gender/raw/dataset/Realistic-Portrait-Gender-Train (3).parquet": {
+        "size": 547361727,
+        "mtime_ns": 1790018558455089848
+      },
+      "/home/ubuntu/文档/ChatGPT/gpu/datasets_171_200/portrait_gender/raw/dataset/Realistic-Portrait-Gender-Train (4).parquet": {
+        "size": 542148285,
+        "mtime_ns": 1790018564443196944
+      },
+      "/home/ubuntu/文档/ChatGPT/gpu/datasets_171_200/portrait_gender/raw/dataset/Realistic-Portrait-Gender-Train (5).parquet": {
+        "size": 536098009,
+        "mtime_ns": 1790018640712561030
+      },
+      "/home/ubuntu/文档/ChatGPT/gpu/datasets_171_200/portrait_gender/raw/dataset/Realistic-Portrait-Gender-Train (6).parquet": {
+        "size": 536345918,
+        "mtime_ns": 1790018730536167524
+      },
+      "/home/ubuntu/文档/ChatGPT/gpu/datasets_171_200/portrait_gender/raw/dataset/Realistic-Portrait-Gender-Train (7).parquet": {
+        "size": 535969374,
+        "mtime_ns": 1790055768389619560
+      },
+      "/home/ubuntu/文档/ChatGPT/gpu/datasets_171_200/portrait_gender/raw/dataset/Realistic-Portrait-Gender-Train (8).parquet": {
+        "size": 537053705,
+        "mtime_ns": 1790055818868512698
+      }
+    },
+    "protocol_fingerprint": "21991a7a3e945582139fa9c2bc380128f37463af820caf17ba825d959ac0e81c"
+  },
+  "status": "complete",
+  "gpu_at_start": "0, GPU-edb63bcd-7ac5-4284-b9ea-825830b8ebba, NVIDIA GeForce RTX 4090, 580.126.09, 753 MiB, 38 %\n1, GPU-a11f730c-a975-2bf0-b765-3c24d83b7104, NVIDIA GeForce RTX 4090, 580.126.09, 133 MiB, 18 %",
+  "full_evaluation": true,
+  "images": 3200,
+  "timing_file": "/home/ubuntu/gaoyonghan/gpu/results/classification171_200_v1/full/m180/timing.json",
+  "run_wall_seconds_this_segment": 168.73815912706777
+}

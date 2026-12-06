@@ -1,0 +1,16 @@
+{
+  "accuracy": 0.7617021276595745,
+  "balanced_accuracy": 0.7287087912087913,
+  "macro_f1_over_retained_mapped_classes": 0.7708996316140813,
+  "macro_precision_over_retained_mapped_classes": 0.8459571119417666,
+  "macro_recall_over_retained_mapped_classes": 0.7287087912087913,
+  "weighted_f1": 0.7862317106171962,
+  "images": 1175,
+  "excluded_images": 364,
+  "excluded_source_labels": [
+    "American craftsman style"
+  ],
+  "mapping_note": "Excluded source class American craftsman style; scored Queen Anne architecture→3 and Tudor Revival architecture→4.",
+  "source": "Existing completed predictions rescored; no model inference rerun.",
+  "dataset_relation": "public_replacement"
+}

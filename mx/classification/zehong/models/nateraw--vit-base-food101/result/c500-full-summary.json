@@ -1,0 +1,23 @@
+{
+  "model_id": "nateraw/vit-base-food101",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Food-101",
+      "metric": "ACC",
+      "value": 0.8153663366336633,
+      "evaluated_samples": 25250,
+      "split": null,
+      "source_sha256": "a545d7bbc5e2448557d91e392b04af2a116c1c6928a158dba4f7c881925f507e",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K180"
+      }
+    }
+  ]
+}

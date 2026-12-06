@@ -1,0 +1,26 @@
+{
+  "model_id": "itsomk/chexpert-densenet121",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "CheXpert-v1.0-small · valid.csv",
+      "metric": "平均 AUROC（13 个可计算标签）",
+      "value": 0.7602697850822058,
+      "evaluated_samples": 234,
+      "split": null,
+      "source_sha256": "013b45d43d767c12247d2e5cc30692a85ed03c34341e513a82ab19acd58cc093",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K188"
+      },
+      "scope_note": "原报告标明子集、代理样本或诊断用途",
+      "scope_relation": "reported_c500_evaluation",
+      "a100_alignment": "unverified"
+    }
+  ]
+}

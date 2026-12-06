@@ -1,0 +1,23 @@
+{
+  "model_id": "timm/naflexvit_base_patch16_par_gap.e300_s576_in1k",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "ACC",
+      "value": 0.83688,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "3e83e55b5f8e8b04c0a15b26300a012f8800879c94f9d02579c1ca128092fe10",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K250"
+      }
+    }
+  ]
+}

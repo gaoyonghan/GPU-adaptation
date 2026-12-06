@@ -1,0 +1,23 @@
+{
+  "model_id": "mrm8488/vit-base-patch16-224_finetuned-kvasirv2-colonoscopy",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Kvasir-v2 (San-D/Kvasir_V2) · 本地 train 全部 800 张 · 测试候选集，非独立 test",
+      "metric": "ACC",
+      "value": 0.97,
+      "evaluated_samples": 800,
+      "split": null,
+      "source_sha256": "404ed0430126de122cbbe35f59db5ad7c6dafa22aa3e981e8a53ee4d0ecedb56",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K128"
+      }
+    }
+  ]
+}

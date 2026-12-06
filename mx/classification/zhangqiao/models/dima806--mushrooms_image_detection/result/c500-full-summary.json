@@ -1,0 +1,23 @@
+{
+  "model_id": "dima806/mushrooms_image_detection",
+  "task": "classification",
+  "contributor": "zhangqiao",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "thehir0/mushroom-species · uploaded_images_no_explicit_split",
+      "metric": "ACC",
+      "value": 0.9307332454576,
+      "evaluated_samples": 77382,
+      "split": null,
+      "source_sha256": "0eb4ca7fcf7c719d8338a5ec22bf81fdcf55df438e998fd95b93b6f7b5c87592",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K277"
+      }
+    }
+  ]
+}

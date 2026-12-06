@@ -1,0 +1,23 @@
+{
+  "model_id": "prithivMLmods/Bone-Fracture-Detection",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "bone-fracture-detection",
+      "metric": "ACC",
+      "value": 0.8303057655421415,
+      "evaluated_samples": 8863,
+      "split": null,
+      "source_sha256": "b2dd29402ece9b93517c37206814a6570c47c5fc874be85eaf9ac53f46bd2846",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K247"
+      }
+    }
+  ]
+}

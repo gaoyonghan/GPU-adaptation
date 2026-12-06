@@ -1,0 +1,23 @@
+{
+  "model_id": "Xenova/facial_emotions_image_detection",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Facial Emotion Expressions · validation（单一目录树）",
+      "metric": "ACC",
+      "value": 0.878431927540334,
+      "evaluated_samples": 7066,
+      "split": null,
+      "source_sha256": "30bad463050864a57b976c8a46a37007aa1caa3fe53cb8f87a53bf595d2c22b3",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K34"
+      }
+    }
+  ]
+}

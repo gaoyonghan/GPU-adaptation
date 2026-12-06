@@ -1,0 +1,23 @@
+{
+  "model_id": "foduucom/stockmarket-pattern-detection-yolov8",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "Stock stock-pxex9",
+      "metric": "AP50",
+      "value": 0.6465250674615275,
+      "evaluated_samples": 159,
+      "split": null,
+      "source_sha256": "527df99b981d0513fe47efdee3ee47961d546858b204eea16f1ba1f378c806c3",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K4"
+      }
+    }
+  ]
+}

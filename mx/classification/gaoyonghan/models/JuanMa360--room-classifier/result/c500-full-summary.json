@@ -1,0 +1,23 @@
+{
+  "model_id": "JuanMa360/room-classifier",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "house-rooms · 本地全部 5,250 张，无独立 test · 共同 5 类 logits 子集",
+      "metric": "ACC",
+      "value": 0.7822857142857143,
+      "evaluated_samples": 5250,
+      "split": null,
+      "source_sha256": "946158b25f62fabde823f149c481a0fef1846ac1612ee40233aaec8df5d26bd7",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K112"
+      }
+    }
+  ]
+}

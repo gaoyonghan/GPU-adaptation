@@ -1,0 +1,26 @@
+{
+  "model_id": "microsoft/swin-large-patch4-window12-384-in22k",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K val → ImageNet-22K（999 类 × 5 张，替代评测）",
+      "metric": "ACC",
+      "value": 0.43823823823823826,
+      "evaluated_samples": 4995,
+      "split": null,
+      "source_sha256": "2b4dbc44c178a272e69cc2649a1550062237159d0d2a1bbf751eb016cd111bd2",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K16"
+      },
+      "scope_note": "原报告或统计表标记为筛选子集或诊断",
+      "scope_relation": "reported_c500_evaluation",
+      "a100_alignment": "unverified"
+    }
+  ]
+}

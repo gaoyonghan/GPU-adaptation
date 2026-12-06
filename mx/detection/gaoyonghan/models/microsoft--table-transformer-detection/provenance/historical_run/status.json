@@ -1,0 +1,144 @@
+{
+  "model_key": "m02-table-transformer-detection",
+  "model_id": "microsoft/table-transformer-detection",
+  "sequence": 2,
+  "state": "complete",
+  "protocol_fingerprint": "33022ed7ff0c358b7000fbfcaff10f02487b5fccb6c5817481447670fcc73d02",
+  "run_fingerprint": "94a88448fda7c2d7667239f69e280b86378dbe70c2455f03a6b09311deeb8839",
+  "manifest_snapshot": {
+    "sequence": 2,
+    "model_id": "microsoft/table-transformer-detection",
+    "model_key": "m02-table-transformer-detection",
+    "task_type": "object-detection",
+    "model": {
+      "local_path": "/data2/gaoyonghan/gpu/model/microsoft/table-transformer-detection",
+      "weight_file": "model.safetensors",
+      "weight_size_bytes": 115317516,
+      "weight_sha256": null,
+      "hf_revision": null,
+      "native_weight_relation": "official/model-card local checkpoint"
+    },
+    "official_sources": {
+      "model_card": "https://huggingface.co/microsoft/table-transformer-detection",
+      "repository": "https://github.com/microsoft/table-transformer",
+      "fixed_revision": "16d124f",
+      "paper": null,
+      "runtime_entrypoint": "src/main.py --mode eval --data_type detection"
+    },
+    "dataset": {
+      "id": "pubtables_detection_test",
+      "name": "PubTables-1M Detection",
+      "relation": "original_exact",
+      "version": "pubtables_detection_test: 官方test",
+      "split": "official test",
+      "expected_images": null,
+      "expected_categories": 1,
+      "annotation_sha256": null,
+      "annotation_hash_note": "computed from the resolved/converted annotation and written to status.json at runtime",
+      "spreadsheet_status": "是",
+      "spreadsheet_reason": "9"
+    },
+    "protocol": {
+      "runner": "hf_object_detection",
+      "label_mapping": "model label names matched to dataset category names",
+      "input_size": "model image processor configuration",
+      "resize_crop_pad_normalize": "local AutoImageProcessor configuration",
+      "dtype": "float32 by default; override is recorded",
+      "batch_size": 1,
+      "score_threshold": 0,
+      "nms_iou": null,
+      "max_detections": 300,
+      "box_format": "model-native output restored to original pixels, exported as COCO xywh",
+      "evaluator": "Table Transformer detection COCO bbox AP",
+      "metric": "bbox AP@[0.50:0.95] unless official task-specific evaluator is stated",
+      "official_reference": null,
+      "comparison_tolerance_percent": null
+    },
+    "fidelity": "official_protocol_adapter",
+    "case_type": "special",
+    "special_tags": [],
+    "known_differences": [
+      "使用 PubTables-1M Detection 官方 test（57,125 张整页图）；不能用 Structure 裁剪表格集代替。HF 权重通过官方 Table Transformer/COCO 检测协议适配。"
+    ],
+    "official_audit_note": "P1｜作者/论文使用的官方数据与划分已确认：PubTables-1M Detection；当前已下载，可按原协议评测。划分：pubtables_detection_test: 官方test。依据：https://github.com/microsoft/table-transformer",
+    "execution_state": "ready",
+    "next_action": "先运行10张冒烟；通过后以同一协议指纹全量断点续跑。",
+    "protocol_fingerprint": "33022ed7ff0c358b7000fbfcaff10f02487b5fccb6c5817481447670fcc73d02",
+    "green_dataset_confirmed": true,
+    "environment": "hf"
+  },
+  "runtime_versions": {
+    "python": "3.11.16",
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121",
+    "transformers": "4.50.0",
+    "huggingface-hub": "0.29.3",
+    "ultralytics": null,
+    "yolov5": null,
+    "pycocotools": "2.0.8",
+    "Pillow": "11.1.0",
+    "numpy": "1.26.4",
+    "scipy": "1.12.0",
+    "pyarrow": "19.0.1",
+    "onnxruntime-gpu": null,
+    "tensorflow": null,
+    "rfdetr": null,
+    "vis4d": null,
+    "lvis": null
+  },
+  "official_source_revision": "16d124f616109746b7785f03085100f1f6247575",
+  "environment_profile": "hf",
+  "official_source_packages": null,
+  "device": "cuda:0",
+  "dtype": "float32",
+  "batch_size": 1,
+  "max_images": 0,
+  "started_at_unix": 1788619282.4118009,
+  "completed_images": 57125,
+  "total_images": 57125,
+  "class_mapping": {
+    "0": 1,
+    "1": 2
+  },
+  "dataset_snapshot": {
+    "images": 57125,
+    "annotations": 68037,
+    "categories": 2,
+    "annotation_sha256": "9f1ef6cc336de2381da7875d45c2858fe31ebe763bdf2451b9175e4ba6b80e6c"
+  },
+  "metrics": {
+    "metrics": {
+      "AP": 0.9681602299979504,
+      "AP50": 0.9950291424636071,
+      "AP75": 0.9892121609164042,
+      "AP_small": -1.0,
+      "AP_medium": 0.5788300102633955,
+      "AP_large": 0.9682292103331914,
+      "AR1": 0.9011020134472834,
+      "AR10": 0.9841910297746713,
+      "AR100": 0.9842295004186108,
+      "AR_small": -1.0,
+      "AR_medium": 0.6351145038167939,
+      "AR_large": 0.9845729144606912
+    },
+    "metrics_percent": {
+      "AP": 96.81602299979504,
+      "AP50": 99.5029142463607,
+      "AP75": 98.92121609164042,
+      "AP_small": -100.0,
+      "AP_medium": 57.88300102633956,
+      "AP_large": 96.82292103331915,
+      "AR1": 90.11020134472834,
+      "AR10": 98.41910297746713,
+      "AR100": 98.42295004186109,
+      "AR_small": -100.0,
+      "AR_medium": 63.51145038167939,
+      "AR_large": 98.45729144606912
+    },
+    "official_reference": null,
+    "reference_check": {
+      "classification": "manual_reference_required"
+    }
+  },
+  "elapsed_seconds": 3249.335141181946
+}

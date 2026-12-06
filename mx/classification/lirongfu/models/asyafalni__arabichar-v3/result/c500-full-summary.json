@@ -1,0 +1,23 @@
+{
+  "model_id": "asyafalni/arabichar-v3",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Arabic Handwritten Characters (AHCD)",
+      "metric": "ACC",
+      "value": 0.9773809523809524,
+      "evaluated_samples": 3360,
+      "split": null,
+      "source_sha256": "de870b8e936f4a5db12a9f44e97f487215b373551fdf81fca11df01a965723b8",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K212"
+      }
+    }
+  ]
+}

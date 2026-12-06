@@ -1,0 +1,23 @@
+{
+  "model_id": "TahaDouaji/detr-doc-table-detection",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "ICDAR2019 cTDaR Track A",
+      "metric": "AP",
+      "value": 0.6568263045015547,
+      "evaluated_samples": 439,
+      "split": null,
+      "source_sha256": "ae56db4642f99e3510bcbd64a74a2c478a0cd141c069cde523a597710966cb08",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K22"
+      }
+    }
+  ]
+}

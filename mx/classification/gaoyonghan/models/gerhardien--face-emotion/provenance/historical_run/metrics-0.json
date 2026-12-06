@@ -1,0 +1,41 @@
+{
+  "accuracy": 0.7563315425940138,
+  "balanced_accuracy": 0.7286040395183215,
+  "macro_f1_over_evaluated_target_classes": 0.7322876388080886,
+  "macro_precision_over_evaluated_target_classes": 0.7470341884525336,
+  "macro_recall_over_evaluated_target_classes": 0.7286040395183215,
+  "weighted_f1": 0.7542626315964784,
+  "weighted_precision": 0.7611331759557992,
+  "weighted_recall": 0.7563315425940138,
+  "micro_f1": 0.7563315425940138,
+  "cross_entropy_reference": 0.6577015751703721,
+  "units": "fractions, not percent",
+  "per_class": {
+    "0": {
+      "precision": 0.7735583684950773,
+      "recall": 0.5741127348643006,
+      "f1": 0.6590772917914919,
+      "support": 958
+    },
+    "1": {
+      "precision": 0.8981277533039648,
+      "recall": 0.919391206313416,
+      "f1": 0.9086350974930362,
+      "support": 1774
+    },
+    "2": {
+      "precision": 0.6382411725516323,
+      "recall": 0.7769667477696675,
+      "f1": 0.7008046817849305,
+      "support": 1233
+    },
+    "3": {
+      "precision": 0.6782094594594594,
+      "recall": 0.6439454691259021,
+      "f1": 0.6606334841628959,
+      "support": 1247
+    }
+  },
+  "scoring_source": "scikit-learn; publisher model inference retained; not a publisher end-to-end evaluator",
+  "reference_comparison": "not_officially_comparable"
+}

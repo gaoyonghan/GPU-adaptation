@@ -1,0 +1,33 @@
+{
+  "model_id": "Pavarissy/ConvNextV2-large-DogBreed",
+  "generated_at_utc": "2026-11-29T06:03:03.943189+00:00",
+  "generation_id": "2026-11-29T06:03:03.943189+00:00",
+  "schema": "mx-provenance/validation/v1",
+  "status": "artifact_checks_passed",
+  "checks": {
+    "source_hashes_complete": true,
+    "weight_files_present": true,
+    "completed_full_run": true,
+    "bundle_integrity": true,
+    "metrics_match_bundle": true,
+    "reference_sample_count": true,
+    "top1_recomputed": true
+  },
+  "errors": [],
+  "metrics": {
+    "accuracy": 0.9138755980861244,
+    "top1_accuracy": 0.9138755980861244,
+    "top5_accuracy": null,
+    "balanced_accuracy": 0.900453514739229,
+    "macro_precision_over_evaluated_target_classes": 0.9173035402358711,
+    "macro_recall_over_evaluated_target_classes": 0.900453514739229,
+    "macro_f1_over_evaluated_target_classes": 0.9003050994077321,
+    "weighted_f1": 0.9120410311091461
+  },
+  "original_notebook_prediction_agreement": "not_checked",
+  "explanation": "Artifact checks do not prove agreement with the original notebook.",
+  "metrics_sha256": "be0ee341774c87254b0fb2a4bb2806a536d60f12bb9a2df95b60ed84f0e6358b",
+  "metric_status": {
+    "top5_accuracy": "unavailable_native_output_missing_top5"
+  }
+}

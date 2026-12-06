@@ -1,0 +1,23 @@
+{
+  "model_id": "allenai/WildDet3D",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e30",
+  "measurements": [
+    {
+      "dataset": "WildDet3D-Bench val",
+      "metric": "2D Box AP",
+      "value": 0.03897475903268958,
+      "evaluated_samples": 2470,
+      "split": null,
+      "source_sha256": "480310a5e47e6ed45116c6d3134ee06f3cda89bf13d844b0d1fe27b21de7c3de",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K35"
+      }
+    }
+  ]
+}

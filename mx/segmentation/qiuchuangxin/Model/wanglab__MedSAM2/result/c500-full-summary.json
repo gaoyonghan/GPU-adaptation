@@ -1,0 +1,25 @@
+{
+  "model_id": "wanglab/MedSAM2",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "ccr-segmentation-e07-smoke:ejjxlxxa",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "CAMUS · subgroup_testing",
+      "metric": "mIoU",
+      "value": 0.8671825423783573,
+      "evaluated_samples": 1968,
+      "split": [
+        "subgroup_testing"
+      ],
+      "source_sha256": "837e349208acafb02f93a247c2a87152d6cb28caf5d6b40658ff079c8bc4c0e9",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I69"
+      }
+    }
+  ]
+}

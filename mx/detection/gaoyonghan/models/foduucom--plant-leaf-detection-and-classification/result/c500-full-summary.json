@@ -1,0 +1,23 @@
+{
+  "model_id": "foduucom/plant-leaf-detection-and-classification",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e27",
+  "measurements": [
+    {
+      "dataset": "PlantDoc Object Detection",
+      "metric": "AP50",
+      "value": 0.4015414762681923,
+      "evaluated_samples": 237,
+      "split": null,
+      "source_sha256": "0318edcb94fc29e58b617169195196895a6508e6f3ef7c1d8284085547add639",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K42"
+      }
+    }
+  ]
+}

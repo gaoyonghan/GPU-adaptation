@@ -1,0 +1,25 @@
+{
+  "model_id": "skytnt/anime-seg",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "anime-segmentation",
+      "metric": "IoU",
+      "value": 0.9234742500973168,
+      "evaluated_samples": 460,
+      "split": [
+        "validation_seed1_frozen"
+      ],
+      "source_sha256": "a68b026c39f5c5e0f430dad77b4de6a9697b032a8a6580e1d07800d0aded33e8",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I65"
+      }
+    }
+  ]
+}

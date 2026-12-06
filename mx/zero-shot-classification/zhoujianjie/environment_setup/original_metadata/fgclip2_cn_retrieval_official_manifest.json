@@ -1,0 +1,129 @@
+{
+  "generated_at": "2026-09-02T18:55:06+08:00",
+  "status": "downloaded_verified",
+  "model": {
+    "id": "qihoo360/fg-clip2-base",
+    "revision": "430fbc8a912c86fd4de601381b6245a0edab22f0"
+  },
+  "official_evaluator": {
+    "repo": "https://github.com/360CVGroup/FG-CLIP",
+    "commit": "b1af1cda8ae62089664251670c7819b25e07a0bc",
+    "script": "evaluation_audit/reference_code/FG-CLIP/fgclip2/eval/long_trans_cn.py",
+    "launcher": "evaluation_audit/reference_code/FG-CLIP/scripts/eval/eval.sh"
+  },
+  "protocol": "one-to-one Chinese long-caption retrieval; normalized embeddings; I2T and T2I top-1",
+  "training_corpus_downloaded": false,
+  "datasets": {
+    "LIT-CN": {
+      "repo": "qihoo360/LIT-CN",
+      "revision": "1ab6430190c50c4f7ce60608608a73295f79f074",
+      "usage": "official FG-CLIP 2 evaluation benchmark (repository may mechanically expose one split named train)",
+      "metric_references_percent": {
+        "I2T_top1": 82.4,
+        "T2I_top1": 81.1
+      },
+      "caption_rows": 33011,
+      "unique_image_paths": 33011,
+      "duplicate_caption_path_count": 0,
+      "duplicate_caption_paths": [],
+      "files": [
+        {
+          "path": "README.md",
+          "bytes": 7306,
+          "sha256": "ef8bb6d093550d6f5d9bd2d9a6789575030e2b92ff9d457d7df9f721674d0260"
+        },
+        {
+          "path": "image_caption.txt",
+          "bytes": 18788796,
+          "sha256": "d85148862e1f11e72a33a45c1ee277ae8524e3f96171b0dce210880b1e466088"
+        },
+        {
+          "path": "images.zip",
+          "bytes": 2600464769,
+          "sha256": "99268c4a7ff1a92b25e7536cc6ada9ac89e1f81e17185218b9ad547b2dc52b98",
+          "zip_members": 33011
+        }
+      ],
+      "status": "downloaded_verified"
+    },
+    "DCI-CN": {
+      "repo": "qihoo360/DCI-CN",
+      "revision": "41f2b06080677245effd8d1bac6471f5947dd9a0",
+      "usage": "official FG-CLIP 2 evaluation benchmark (repository may mechanically expose one split named train)",
+      "metric_references_percent": {
+        "I2T_top1": 53.9,
+        "T2I_top1": 55.7
+      },
+      "caption_rows": 7812,
+      "unique_image_paths": 7805,
+      "duplicate_caption_path_count": 7,
+      "duplicate_caption_paths": [
+        "images/sa_1547583.jpg",
+        "images/sa_1547885.jpg",
+        "images/sa_1548665.jpg",
+        "images/sa_1548820.jpg",
+        "images/sa_1549167.jpg",
+        "images/sa_1549772.jpg",
+        "images/sa_1554106.jpg"
+      ],
+      "files": [
+        {
+          "path": "README.md",
+          "bytes": 6820,
+          "sha256": "509d481b7fc87a8c412df3ffe096429e478b653b8a228d2b1509f55db35ac419"
+        },
+        {
+          "path": "image_caption.txt",
+          "bytes": 4318567,
+          "sha256": "7599f7c7da7aa91039a7279b1c1a8ca7553f51650d00a1597df2e43631f474b6"
+        },
+        {
+          "path": "images/images_1.zip",
+          "bytes": 4124319315,
+          "sha256": "9e3b6bbe78747c74a12192d9b54895e187f0a37b2e2d230df583260e791e7dee",
+          "zip_members": 4084
+        },
+        {
+          "path": "images/images_2.zip",
+          "bytes": 3754354970,
+          "sha256": "1d686645bd7886ed9e7f5c9ea1b3441b9513dd30d6203a11c89edb18cd940186",
+          "zip_members": 3721
+        }
+      ],
+      "status": "downloaded_verified"
+    },
+    "DOCCI-CN": {
+      "repo": "qihoo360/DOCCI-CN",
+      "revision": "ba2931b0a1df1d0391b64699e22e74b0de19ce82",
+      "usage": "official FG-CLIP 2 evaluation benchmark (repository may mechanically expose one split named train)",
+      "metric_references_percent": {
+        "I2T_top1": 71.2,
+        "T2I_top1": 75.4
+      },
+      "caption_rows": 5000,
+      "unique_image_paths": 5000,
+      "duplicate_caption_path_count": 0,
+      "duplicate_caption_paths": [],
+      "files": [
+        {
+          "path": "README.md",
+          "bytes": 6799,
+          "sha256": "9c8fcb779e8ce4dcb508cf8ee2dd3279817004025dfb2c89fd2b46cb67c93a84"
+        },
+        {
+          "path": "image_caption.txt",
+          "bytes": 2779754,
+          "sha256": "8696dd9248c08107ad77f59b64ee30e74288e5ac44207b2b14ede83a3f99465c"
+        },
+        {
+          "path": "images.zip",
+          "bytes": 2559054460,
+          "sha256": "6a4f4f0ecc74e454702ffe6a24d5a32cf826fbeddc0aaf13cced1052d5befe72",
+          "zip_members": 5000
+        }
+      ],
+      "status": "downloaded_verified"
+    }
+  },
+  "total_bytes": 13064101556
+}

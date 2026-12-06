@@ -1,0 +1,23 @@
+{
+  "model_id": "microsoft/swinv2-base-patch4-window12-192-22k",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1k",
+      "metric": "ACC",
+      "value": 0.82442,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "211398e800254c4c735405950bb4eec15ea11378b5ad5a2566c2c67479a4625d",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K148"
+      }
+    }
+  ]
+}

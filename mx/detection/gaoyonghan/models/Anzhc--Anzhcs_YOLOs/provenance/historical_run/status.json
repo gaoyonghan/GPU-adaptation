@@ -1,0 +1,54 @@
+{
+  "state": "complete",
+  "fingerprint": "8c73e62b1bffdd73310e4f54494a1737da46b4b5948bebd963c53d6cbf0dadf1",
+  "protocol": {
+    "model": "/data2/gaoyonghan/gpu/model/Anzhc/Anzhcs_YOLOs/Anzhc Face seg 640 v4 y11n.pt",
+    "weight_sha256": "1e77ad7bd349babd8a4a90478bfc965348642b63a8d95d3b43ee13db42fd0a64",
+    "script_sha256": "0cb7facbfa9f738bbaf4cfb43a25bb2b711d2de5b193e95ed5118d22d214bbb2",
+    "dataset": "LaPa",
+    "split": "test",
+    "image_count": 2000,
+    "gt_sha256": "395d7911a976c8f1e080f385396cafb28984742f38f36fa49c2479bba883e187",
+    "face_labels": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "excluded_labels": [
+      0,
+      10
+    ],
+    "bbox_source": "tight external bbox of merged GT mask",
+    "imgsz": 640,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "retina_masks": true,
+    "half": false,
+    "augment": false,
+    "rect": true,
+    "device": "cuda:0",
+    "torch": "2.5.1+cu124",
+    "ultralytics": "8.4.0",
+    "numpy": "1.26.4",
+    "pycocotools": "2.0.8",
+    "evaluation": "COCOeval bbox/segm; maxDets=[1,10,100]; IoU=.50:.05:.95",
+    "relation": "public_replacement",
+    "official_comparable": false,
+    "limitations": [
+      "Real target-face parsing images, not anime or multi-face benchmark.",
+      "Labels 1..9 union is our frozen mapping, not verified private GT boundary.",
+      "Native Ultralytics inference, custom GT/export adapter, COCO scoring.",
+      "Other unannotated faces may count as false positives; inspect samples.",
+      "No claim of private training-data independence or official metric reproduction."
+    ]
+  },
+  "all_model_tasks_complete": false,
+  "completed_images": 2000
+}

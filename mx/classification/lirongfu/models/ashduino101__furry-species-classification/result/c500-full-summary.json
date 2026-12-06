@@ -1,0 +1,23 @@
+{
+  "model_id": "ashduino101/furry-species-classification",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Animal15",
+      "metric": "ACC",
+      "value": 0.589273112208892,
+      "evaluated_samples": 1417,
+      "split": null,
+      "source_sha256": "219172f8387ead588c74919d44338dd2b72a2d75a0f923614b966b3768340181",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K203"
+      }
+    }
+  ]
+}

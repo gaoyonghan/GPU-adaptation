@@ -1,0 +1,23 @@
+{
+  "model_id": "dima806/closed_eyes_image_detection",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "publisher PreparedData/test",
+      "metric": "ACC",
+      "value": 0.9827894501564596,
+      "evaluated_samples": 4474,
+      "split": null,
+      "source_sha256": "b29886ee83eb4c4146f24284de1ed00fa30de096bb97f8e44856a140220b3f34",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K32"
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "models": {
+    "imageomics/bioclip": {
+      "revision": "ce901ab3c6a913f9e9ef94ce6d27761069f4f01c",
+      "local_dir": "models/imageomics/bioclip"
+    },
+    "imageomics/bioclip-2": {
+      "revision": "2957b322090f9cb17ae72c71981c7218a28d81e0",
+      "local_dir": "models/imageomics/bioclip-2"
+    }
+  },
+  "dataset": {
+    "id": "imageomics/IDLE-OO-Camera-Traps",
+    "revision": "45e92a37e2713db9a42997594a775e6163231e02",
+    "split": "data/test",
+    "images": 2586,
+    "local_dir": "datasets/evaluation/idle_oo_camera_traps_test_hf"
+  },
+  "evaluator": {
+    "repository": "https://github.com/Imageomics/bioclip-2",
+    "commit": "49e1cf50e0341ed41d13353d23cbf963bdb1293a",
+    "module": "src.evaluation.classification",
+    "text_type": "taxon_com",
+    "templates": "openai_imagenet_template",
+    "classification_tasks": ["zero_shot", "few_shot"],
+    "few_shot_folds": 5,
+    "few_shot_k": [1, 5],
+    "separate_training_split_required": false
+  },
+  "official_references_percent": {
+    "metric": "Top-1 species classification accuracy",
+    "aggregation": "unweighted mean across five IDLE-OO camera-trap subsets",
+    "by_model": {
+      "imageomics/bioclip": {
+        "zero_shot": {"desert-lion": 47.2, "ENA24": 42.5, "island": 19.0, "orinoquia": 27.1, "ohio-small-animals": 23.1, "mean": 31.8},
+        "one_shot": {"desert-lion": 39.9, "ENA24": 34.4, "island": 45.7, "orinoquia": 27.5, "ohio-small-animals": 27.5, "mean": 35.0},
+        "five_shot": {"desert-lion": 62.5, "ENA24": 57.0, "island": 63.2, "orinoquia": 44.6, "ohio-small-animals": 44.0, "mean": 54.3}
+      },
+      "imageomics/bioclip-2": {
+        "zero_shot": {"desert-lion": 58.8, "ENA24": 68.5, "island": 42.3, "orinoquia": 47.9, "ohio-small-animals": 51.5, "mean": 53.8},
+        "one_shot": {"desert-lion": 54.3, "ENA24": 48.6, "island": 49.5, "orinoquia": 43.1, "ohio-small-animals": 45.0, "mean": 48.1},
+        "five_shot": {"desert-lion": 73.4, "ENA24": 73.4, "island": 70.7, "orinoquia": 59.4, "ohio-small-animals": 61.8, "mean": 67.7}
+      }
+    }
+  },
+  "diagnostic_only": {
+    "metrics": ["Top-3 accuracy", "Top-5 accuracy"],
+    "reason": "the official evaluator emits them, but no same-checkpoint IDLE-OO Top-3/Top-5 reference is published"
+  },
+  "evidence": {
+    "paper": "NeurIPS 2025 BioCLIP 2 paper, Table 1 and Appendix F.4 Table 7",
+    "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/94da80cbfe870c1db958c88a8a27018c-Paper-Conference.pdf",
+    "model_card_note": "The pinned model card says 53.9 for zero-shot Camera Trap, while the paper's detailed subset values and both paper tables give 53.8. Strict acceptance uses the detailed paper reference."
+  }
+}

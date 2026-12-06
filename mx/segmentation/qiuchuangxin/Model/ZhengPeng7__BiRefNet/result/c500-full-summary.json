@@ -1,0 +1,25 @@
+{
+  "model_id": "ZhengPeng7/BiRefNet",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "ccr-segmentation-e07-smoke:ejjxlxxa",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "DIS5K · DIS-VD",
+      "metric": "前景 IoU（全局）",
+      "value": 0.8392555578457882,
+      "evaluated_samples": 470,
+      "split": [
+        "DIS-VD"
+      ],
+      "source_sha256": "94bec4764588b6a377c63ac3bd75f5cfb642913cef5b18fe4abced893291ab02",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I18"
+      }
+    }
+  ]
+}

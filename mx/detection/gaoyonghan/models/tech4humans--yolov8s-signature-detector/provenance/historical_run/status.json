@@ -1,0 +1,156 @@
+{
+  "model_key": "m16-yolov8s-signature-detector",
+  "model_id": "tech4humans/yolov8s-signature-detector",
+  "sequence": 16,
+  "state": "complete",
+  "protocol_fingerprint": "be7e7b6512becd0d3b9d57f76672a19763f84b1b89298be551683efa6cb95c18",
+  "run_fingerprint": "a87bb8616d950064028326df00c896c5ba88950363a0f076526a93d21b57f634",
+  "manifest_snapshot": {
+    "sequence": 16,
+    "model_id": "tech4humans/yolov8s-signature-detector",
+    "model_key": "m16-yolov8s-signature-detector",
+    "task_type": "object-detection",
+    "model": {
+      "local_path": "/data2/gaoyonghan/gpu/model/tech4humans/yolov8s-signature-detector",
+      "weight_file": "yolov8s.onnx",
+      "weight_size_bytes": 44615140,
+      "weight_sha256": null,
+      "hf_revision": null,
+      "native_weight_relation": "official/model-card local checkpoint"
+    },
+    "official_sources": {
+      "model_card": "https://huggingface.co/tech4humans/yolov8s-signature-detector",
+      "repository": null,
+      "fixed_revision": null,
+      "paper": null,
+      "runtime_entrypoint": "ultralytics_detection"
+    },
+    "dataset": {
+      "id": "signature_test",
+      "name": "Signature Detection",
+      "relation": "original_exact",
+      "version": "signature_test: full/test；419图",
+      "split": "test",
+      "expected_images": 419,
+      "expected_categories": null,
+      "annotation_sha256": null,
+      "annotation_hash_note": "computed from the resolved/converted annotation and written to status.json at runtime",
+      "spreadsheet_status": "是",
+      "spreadsheet_reason": "9"
+    },
+    "protocol": {
+      "runner": "ultralytics_detection",
+      "label_mapping": "model label names matched to dataset category names",
+      "input_size": 640,
+      "resize_crop_pad_normalize": "local AutoImageProcessor configuration",
+      "dtype": "float32 by default; override is recorded",
+      "batch_size": 1,
+      "score_threshold": 0.001,
+      "nms_iou": 0.7,
+      "max_detections": 300,
+      "box_format": "model-native output restored to original pixels, exported as COCO xywh",
+      "evaluator": "dataset COCO/YOLO metric after parquet decoding; adapter pending",
+      "metric": "bbox AP@[0.50:0.95] unless official task-specific evaluator is stated",
+      "official_reference": {
+        "metric": "AP",
+        "value_percent": 67.35,
+        "note": "model card test mAP@0.5:0.95"
+      },
+      "comparison_tolerance_percent": 1.5
+    },
+    "fidelity": "official_protocol_adapter",
+    "case_type": "special",
+    "special_tags": [],
+    "known_differences": [
+      "按模型仓库 inference.py 选择顶层 yolov8s.onnx；test 为 419 图。COCO API 的 AP50:95 与模型卡 0.6735 对照。"
+    ],
+    "official_audit_note": "P1｜作者明确使用 Signature Detection；该官方数据虽需HF授权，但现已授权并下载，test 419张，可直接按原任务评测，不启用替代集。依据：https://huggingface.co/datasets/tech4humans/signature-detection",
+    "execution_state": "ready",
+    "next_action": "先运行10张冒烟；通过后以同一协议指纹全量断点续跑。",
+    "protocol_fingerprint": "be7e7b6512becd0d3b9d57f76672a19763f84b1b89298be551683efa6cb95c18",
+    "green_dataset_confirmed": true,
+    "environment": "yolo"
+  },
+  "runtime_versions": {
+    "python": "3.11.16",
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121",
+    "transformers": null,
+    "huggingface-hub": null,
+    "ultralytics": "8.4.0",
+    "yolov5": null,
+    "pycocotools": "2.0.8",
+    "Pillow": "11.1.0",
+    "numpy": "1.26.4",
+    "scipy": "1.12.0",
+    "pyarrow": "19.0.1",
+    "onnxruntime-gpu": "1.20.2",
+    "tensorflow": null,
+    "rfdetr": null,
+    "vis4d": null,
+    "lvis": null
+  },
+  "official_source_revision": null,
+  "environment_profile": "yolo",
+  "official_source_packages": null,
+  "device": "cuda:0",
+  "dtype": "float32",
+  "batch_size": 1,
+  "max_images": 0,
+  "started_at_unix": 1788623824.1033325,
+  "completed_images": 419,
+  "total_images": 419,
+  "class_mapping": {
+    "0": 1
+  },
+  "dataset_snapshot": {
+    "images": 419,
+    "annotations": 467,
+    "categories": 1,
+    "annotation_sha256": "1ccd68695e3f5ae8b0c38dd7b49d4855bda4b8c1246539dbe77c63113e51b241"
+  },
+  "metrics": {
+    "metrics": {
+      "AP": 0.6286668676350806,
+      "AP50": 0.9313654298257061,
+      "AP75": 0.7274438361778092,
+      "AP_small": 0.6326732673267327,
+      "AP_medium": 0.6255254105069945,
+      "AP_large": 0.6702103180731508,
+      "AR1": 0.5884368308351178,
+      "AR10": 0.6978586723768736,
+      "AR100": 0.6997858672376873,
+      "AR_small": 0.6333333333333333,
+      "AR_medium": 0.6937965260545905,
+      "AR_large": 0.7426229508196721
+    },
+    "metrics_percent": {
+      "AP": 62.86668676350806,
+      "AP50": 93.13654298257062,
+      "AP75": 72.74438361778091,
+      "AP_small": 63.26732673267327,
+      "AP_medium": 62.55254105069945,
+      "AP_large": 67.02103180731508,
+      "AR1": 58.84368308351178,
+      "AR10": 69.78586723768736,
+      "AR100": 69.97858672376873,
+      "AR_small": 63.33333333333333,
+      "AR_medium": 69.37965260545906,
+      "AR_large": 74.26229508196721
+    },
+    "official_reference": {
+      "metric": "AP",
+      "value_percent": 67.35,
+      "note": "model card test mAP@0.5:0.95"
+    },
+    "reference_check": {
+      "classification": "does_not_match_reference",
+      "metric": "AP",
+      "actual_percent": 62.86668676350806,
+      "reference_percent": 67.35,
+      "difference_percent_points": -4.483313236491931,
+      "tolerance_percent_points": 1.5
+    }
+  },
+  "elapsed_seconds": 11.134965896606445
+}

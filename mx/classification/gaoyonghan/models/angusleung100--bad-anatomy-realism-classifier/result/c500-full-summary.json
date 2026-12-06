@@ -1,0 +1,23 @@
+{
+  "model_id": "angusleung100/bad-anatomy-realism-classifier",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "anatomy-classifier · 本地全部 200 张，4 类 · 无独立 test",
+      "metric": "ACC",
+      "value": 0.195,
+      "evaluated_samples": 200,
+      "split": null,
+      "source_sha256": "89606e5ba8403509ba3369f9b9125745c663d8173b6b14579e6d305e14685ad9",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K114"
+      }
+    }
+  ]
+}

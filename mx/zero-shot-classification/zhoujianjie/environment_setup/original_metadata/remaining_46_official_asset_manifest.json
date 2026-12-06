@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-09-03T00:00:00+08:00",
+  "scope": "official evaluation assets for models outside strict_31_model_ledger",
+  "rules": {
+    "test_or_validation_only": true,
+    "training_assets_downloaded": false,
+    "gpu_requires_checkpoint_dataset_protocol_metric_match": true
+  },
+  "new_test_assets": [
+    {
+      "dataset": "Urban1K",
+      "split": "evaluation-only 1,000-pair release",
+      "source_revision": "BeichenZhang/Urban1k@953fcf1d1a3bde031d9424a91a0154e594b5a586",
+      "archive": "datasets/evaluation/llm2clip_official/Urban1k.zip",
+      "bytes": 80586923,
+      "sha256": "08e42b3fada77abf7f890a087ed6e9f9fbba1dc143f9f09801ed83187ae617b8",
+      "extracted_images": 1000,
+      "extracted_captions": 1000
+    },
+    {
+      "dataset": "Flickr30K",
+      "split": "official LLM2CLIP test annotation",
+      "path": "datasets/evaluation/llm2clip_official/test_only/flickr30k_test.json",
+      "rows": 1000,
+      "sha256": "5d2a8e7365ff2220cf885e3fb656dd33b72b3a8f8c761067deebb0b22718806d"
+    },
+    {
+      "dataset": "MSCOCO",
+      "split": "Karpathy test annotation",
+      "path": "datasets/evaluation/llm2clip_official/test_only/coco_karpathy_test.json",
+      "rows": 5000,
+      "sha256": "5b202a235ee2a4e13f82b984ef9293b8e2d34f9b1f92147bf8340580f20faf15"
+    }
+  ],
+  "new_official_code": [
+    {"repo": "LAION-AI/CLIP_benchmark", "commit": "ee14a9a8a9bcde09d51f4a4b1dff5a75182a3596", "path": "evaluation_audit/reference_code/CLIP_benchmark"},
+    {"repo": "mlfoundations/open_clip", "commit": "4a4e060bb2a5afbb9c59b882f09edb78f65a3b38", "path": "evaluation_audit/reference_code/open_clip"},
+    {"repo": "apple/ml-mobileclip", "commit": "aecfb5453d022e9deff12f81a150ea8f35194baa", "path": "evaluation_audit/reference_code/ml-mobileclip"},
+    {"repo": "facebookresearch/MetaCLIP", "commit": "f47f7841f6a91cc5676729a3d125519393d87d1e", "path": "evaluation_audit/reference_code/MetaCLIP"},
+    {"repo": "google-deepmind/tips", "commit": "bf10a73765b048edfbfcdf1f7e6ca8292542baae", "path": "evaluation_audit/reference_code/tips"},
+    {"repo": "microsoft/LLM2CLIP", "commit": "cba3b45ba3d9bdaaf8ad640156dedbdbcb60353a", "path": "evaluation_audit/reference_code/LLM2CLIP"},
+    {"repo": "UCSC-VLAA/Recap-DataComp-1B", "commit": "27387b2d08c368673cd2e62da20e39550e893354", "path": "evaluation_audit/reference_code/Recap-DataComp-1B"}
+  ],
+  "excluded": [
+    {
+      "asset": "DOCCI images",
+      "reason": "official 7.1 GB archive mixes 9,647 train images with 5,000 test images; no official test-only package"
+    },
+    {
+      "asset": "ShareGPT4V source JSON/images",
+      "reason": "upstream LLM2CLIP script derives validation_1k from the first 1,000 rows of a training-derived 1.24M record file; not a separately published fixed test archive"
+    }
+  ]
+}

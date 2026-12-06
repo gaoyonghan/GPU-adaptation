@@ -1,0 +1,36 @@
+{
+  "model_id": "vinvino02/glpn-nyu",
+  "task": "depth-estimation",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "NYUv2",
+      "metric": "abs_rel",
+      "value": 0.10703155888630832,
+      "evaluated_samples": 654,
+      "split": null,
+      "source_sha256": "31db116c18b91e83cfddbd51d6a0715cfc24d57519b49b39f4575b412f65e319",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "Q27"
+      }
+    },
+    {
+      "dataset": "NYUv2",
+      "metric": "delta1",
+      "value": 0.8985913996272668,
+      "evaluated_samples": 654,
+      "split": null,
+      "source_sha256": "31db116c18b91e83cfddbd51d6a0715cfc24d57519b49b39f4575b412f65e319",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "Q28"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "usyd-community/vitpose-base-simple",
+  "task": "keypoint-detection",
+  "contributor": "zhangqiao",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "COCO val2017",
+      "metric": "AP",
+      "value": 0.7634098346361414,
+      "evaluated_samples": 5000,
+      "split": null,
+      "source_sha256": "1344171336dbb9a5c1dc22f38030aec13bd7153dd63590506d239324c249f411",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "keypoint",
+        "cell": "K2"
+      }
+    }
+  ]
+}

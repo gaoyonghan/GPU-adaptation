@@ -1,0 +1,23 @@
+{
+  "model_id": "Sumsub/Sumsub-ffs-synthetic-1.0_sd_5",
+  "task": "classification",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Kaggle SD Faces",
+      "metric": "ACC",
+      "value": 0.4641167192429022,
+      "evaluated_samples": 2536,
+      "split": null,
+      "source_sha256": "fe64a5bb71ca72ad2b9d5ff7f683ddaed7c5a0ed26e0097e3781c11905dbf9b4",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K208"
+      }
+    }
+  ]
+}

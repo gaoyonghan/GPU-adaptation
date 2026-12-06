@@ -1,0 +1,88 @@
+{
+  "model_id": "depth-anything/Depth-Anything-V2-Small-hf",
+  "task": "depth-estimation",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "KITTI",
+      "metric": "abs_rel",
+      "value": 0.08733325060641223,
+      "evaluated_samples": 652,
+      "split": null,
+      "source_sha256": "51aeeb46eb678152f79e2d51d11630d32c9c04de74db3ebdfc4f99cf2a38d207",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "I7"
+      }
+    },
+    {
+      "dataset": "NYUv2",
+      "metric": "abs_rel",
+      "value": 0.05105390433839902,
+      "evaluated_samples": 654,
+      "split": null,
+      "source_sha256": "2039ee69e38e30cf2d6f334db2efdc5ce36b8d0229730fa0a861724c8c0f70df",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "Q7"
+      }
+    },
+    {
+      "dataset": "DIODE",
+      "metric": "abs_rel",
+      "value": 0.2305290441328764,
+      "evaluated_samples": 771,
+      "split": null,
+      "source_sha256": "d438f7b2aee1c69914f1586b18c0a8a13078f5738d953404b4d52f4d5631d36b",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "Y7"
+      }
+    },
+    {
+      "dataset": "KITTI",
+      "metric": "delta1",
+      "value": 0.9288313579418469,
+      "evaluated_samples": 652,
+      "split": null,
+      "source_sha256": "51aeeb46eb678152f79e2d51d11630d32c9c04de74db3ebdfc4f99cf2a38d207",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "I8"
+      }
+    },
+    {
+      "dataset": "NYUv2",
+      "metric": "delta1",
+      "value": 0.9730549125803635,
+      "evaluated_samples": 654,
+      "split": null,
+      "source_sha256": "2039ee69e38e30cf2d6f334db2efdc5ce36b8d0229730fa0a861724c8c0f70df",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "Q8"
+      }
+    },
+    {
+      "dataset": "DIODE",
+      "metric": "delta1",
+      "value": 0.7539986600238459,
+      "evaluated_samples": 771,
+      "split": null,
+      "source_sha256": "d438f7b2aee1c69914f1586b18c0a8a13078f5738d953404b4d52f4d5631d36b",
+      "source_filename": "summary.json",
+      "workbook": {
+        "sheet": "depth estimation",
+        "cell": "Y8"
+      }
+    }
+  ]
+}

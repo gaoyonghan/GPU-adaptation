@@ -1,0 +1,60 @@
+{
+  "purpose": "default_hf_checkpoint_to_named_author_checkpoint_mapping",
+  "generated_at": "2026-09-05T23:16:50+08:00",
+  "model_id": "zer0int/CLIP-GmP-ViT-L-14",
+  "model_revision": "0b0bcd1f834709cca4b197dceacd9a04858077de",
+  "default_weight": "models/zer0int/CLIP-GmP-ViT-L-14/model.safetensors",
+  "default_sha256": "0b820c4ef9a06ed7a5872b064405a69e26ebba5f524c92263b9bec1692a71bd7",
+  "mapped_named_checkpoint": "ViT-L-14-TEXT-detail-improved-hiT-GmP-HF",
+  "comparison_rule": "compare every common tensor after casting the HF float32 tensor back to the named source tensor precision",
+  "candidates": [
+    {
+      "path": "models/zer0int/CLIP-GmP-ViT-L-14/ViT-L-14-BEST-smooth-GmP-HF-format.safetensors",
+      "sha256": "46a201afae2516c95b6d0cc798aca637161f07b8d0d7dc7776fb6f691f5476f1",
+      "common_tensors": 586,
+      "exact_after_source_precision_cast": 0,
+      "shape_mismatches": [],
+      "value_mismatch_count": 586,
+      "value_mismatch_examples": [
+        "text_model.embeddings.position_embedding.weight",
+        "text_model.embeddings.token_embedding.weight",
+        "text_model.encoder.layers.0.layer_norm1.bias",
+        "text_model.encoder.layers.0.layer_norm1.weight",
+        "text_model.encoder.layers.0.layer_norm2.bias",
+        "text_model.encoder.layers.0.layer_norm2.weight",
+        "text_model.encoder.layers.0.mlp.fc1.bias",
+        "text_model.encoder.layers.0.mlp.fc1.weight",
+        "text_model.encoder.layers.0.mlp.fc2.bias",
+        "text_model.encoder.layers.0.mlp.fc2.weight"
+      ],
+      "default_only_keys": [
+        "logit_scale",
+        "text_projection.weight",
+        "vision_model.embeddings.class_embedding",
+        "visual_projection.weight"
+      ],
+      "source_only_keys": [
+        "text_projection"
+      ]
+    },
+    {
+      "path": "models/zer0int/CLIP-GmP-ViT-L-14/ViT-L-14-TEXT-detail-improved-hiT-GmP-HF.safetensors",
+      "sha256": "39e79c916feca4ddf546d9fe923e664714b59ea61074f7228037d17c302f3d17",
+      "common_tensors": 586,
+      "exact_after_source_precision_cast": 586,
+      "shape_mismatches": [],
+      "value_mismatch_count": 0,
+      "value_mismatch_examples": [],
+      "default_only_keys": [
+        "logit_scale",
+        "text_projection.weight",
+        "vision_model.embeddings.class_embedding",
+        "visual_projection.weight"
+      ],
+      "source_only_keys": [
+        "text_projection"
+      ]
+    }
+  ],
+  "status": "passed"
+}

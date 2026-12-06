@@ -1,0 +1,23 @@
+{
+  "model_id": "wesleyacheng/dog-breeds-multiclass-image-classification-with-vit",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Stanford Dogs test · 8,580 张",
+      "metric": "ACC",
+      "value": 0.9291375291375291,
+      "evaluated_samples": 8580,
+      "split": null,
+      "source_sha256": "29a73729cd0e06a020d38f212fe84017d0dea17db21043bc92711e2fa71275c0",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K89"
+      }
+    }
+  ]
+}

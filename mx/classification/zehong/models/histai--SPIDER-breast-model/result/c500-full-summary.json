@@ -1,0 +1,23 @@
+{
+  "model_id": "histai/SPIDER-breast-model",
+  "task": "classification",
+  "contributor": "zehong",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "SPIDER-breast",
+      "metric": "ACC",
+      "value": 0.9197274389230513,
+      "evaluated_samples": 12034,
+      "split": null,
+      "source_sha256": "ad4766909b41cfcb4330f74ae2a240341c69fa287017bd3e11873103605ca1d1",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K185"
+      }
+    }
+  ]
+}

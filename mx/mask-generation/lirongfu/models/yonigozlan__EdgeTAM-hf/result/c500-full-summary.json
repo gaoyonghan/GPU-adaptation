@@ -1,0 +1,23 @@
+{
+  "model_id": "yonigozlan/EdgeTAM-hf",
+  "task": "mask-generation",
+  "contributor": "lirongfu",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-mask",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "DAVIS-2017",
+      "metric": "mIoU",
+      "value": 0.8343145268566856,
+      "evaluated_samples": 3862,
+      "split": null,
+      "source_sha256": "862eec174bc5267040d0042273e51af92f9cfe1cb6126ebbbf8eb13b63ef4818",
+      "source_filename": "record.json",
+      "workbook": {
+        "sheet": "mask-generation",
+        "cell": "I16"
+      }
+    }
+  ]
+}

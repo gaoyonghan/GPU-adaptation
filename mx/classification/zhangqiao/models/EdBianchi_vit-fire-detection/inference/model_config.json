@@ -1,0 +1,13 @@
+{
+  "model_id": "EdBianchi/vit-fire-detection",
+  "required_weights": [
+    "pytorch_model.bin",
+    "config.json",
+    "preprocessor_config.json"
+  ],
+  "dataset_name": "SmokeFire",
+  "dataset_required": [
+    "test-00000-of-00001-42d26e110d541931.parquet"
+  ],
+  "task": "classification"
+}

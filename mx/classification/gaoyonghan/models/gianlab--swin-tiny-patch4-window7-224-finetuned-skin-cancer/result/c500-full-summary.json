@@ -1,0 +1,26 @@
+{
+  "model_id": "gianlab/swin-tiny-patch4-window7-224-finetuned-skin-cancer",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "HAM10000 · train 分层抽取 20%，seed=42 · 2,003 张，非官方 test",
+      "metric": "ACC",
+      "value": 0.7219171243135297,
+      "evaluated_samples": 2003,
+      "split": null,
+      "source_sha256": "ce317fa7a9521a928757e2d44441976655c158a15a09ff373f50fb095998eee9",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K106"
+      },
+      "scope_note": "原报告或统计表标记为筛选子集或诊断",
+      "scope_relation": "reported_c500_evaluation",
+      "a100_alignment": "unverified"
+    }
+  ]
+}

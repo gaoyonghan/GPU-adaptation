@@ -1,0 +1,26 @@
+{
+  "model_id": "ibombonato/vit-age-classifier",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "FairFace",
+      "metric": "ACC",
+      "value": 0.3558274919805156,
+      "evaluated_samples": 8417,
+      "split": null,
+      "source_sha256": "3b2704cd5932bf218862cd6ed4af7fce7920a858197596ac8be970a1517101a8",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K51"
+      },
+      "scope_note": "原报告标明子集、代理样本或诊断用途",
+      "scope_relation": "reported_c500_evaluation",
+      "a100_alignment": "unverified"
+    }
+  ]
+}

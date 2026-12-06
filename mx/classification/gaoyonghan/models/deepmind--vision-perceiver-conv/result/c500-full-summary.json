@@ -1,0 +1,23 @@
+{
+  "model_id": "deepmind/vision-perceiver-conv",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "ImageNet-1K",
+      "metric": "ACC",
+      "value": 0.49958,
+      "evaluated_samples": 50000,
+      "split": null,
+      "source_sha256": "0ef4b3bda48038c3576f732a97058d61c4486dec7ad4e4f6ed0fde4d9b67760c",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K49"
+      }
+    }
+  ]
+}

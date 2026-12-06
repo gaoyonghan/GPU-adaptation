@@ -1,0 +1,23 @@
+{
+  "model_id": "skyau/dog-breed-classifier-vit",
+  "task": "classification",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Stanford Dogs test · 8,580 张",
+      "metric": "ACC",
+      "value": 0.908974358974359,
+      "evaluated_samples": 8580,
+      "split": null,
+      "source_sha256": "beb087ac4dac9003667dc9d706c923e9582f27d999712505651501b6f889ac12",
+      "source_filename": "evaluation_summary.json",
+      "workbook": {
+        "sheet": "image classification",
+        "cell": "K83"
+      }
+    }
+  ]
+}

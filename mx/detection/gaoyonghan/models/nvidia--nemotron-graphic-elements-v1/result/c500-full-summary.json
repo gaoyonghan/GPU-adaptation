@@ -1,0 +1,23 @@
+{
+  "model_id": "nvidia/nemotron-graphic-elements-v1",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "PMC ChartInfo",
+      "metric": "AP",
+      "value": 0.7067733043833948,
+      "evaluated_samples": 560,
+      "split": null,
+      "source_sha256": "c43ff4149555e26d01b3b0a28e69fa27fda5792d3bc91504415f87d2731a638d",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K61"
+      }
+    }
+  ]
+}

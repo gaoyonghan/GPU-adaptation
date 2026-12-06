@@ -1,0 +1,25 @@
+{
+  "model_id": "sayeed99/segformer-b3-fashion",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261203-e07-openclip-tf",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Fashion · validation_seed42_15pct",
+      "metric": "mIoU",
+      "value": 0.6873858746878057,
+      "evaluated_samples": 6779,
+      "split": [
+        "validation_seed42_15pct"
+      ],
+      "source_sha256": "0311982376be578a094db1ebbf7bd9359b4bdb2d9c18da2ed722331485915e25",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I84"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "model_id": "TommyNgx/YOLOv10-Fire-and-Smoke-Detection",
+  "task": "detection",
+  "contributor": "gaoyonghan",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261129-e26-detection",
+  "python_environment": "e26",
+  "measurements": [
+    {
+      "dataset": "D-Fire（替代评测）",
+      "metric": "AP50",
+      "value": 0.48416330350324305,
+      "evaluated_samples": 703,
+      "split": null,
+      "source_sha256": "87af2527e077d6adb3c6eae506c7d971df907aa6bdf7e9302ec0384e816d9a87",
+      "source_filename": "metrics.json",
+      "workbook": {
+        "sheet": "object detection",
+        "cell": "K59"
+      }
+    }
+  ]
+}

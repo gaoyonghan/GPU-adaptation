@@ -1,0 +1,58 @@
+{
+  "model_id": "huyvux3005/manga109-segmentation-bubble",
+  "task": "segmentation",
+  "contributor": "qiuchuangxin",
+  "platform": "MetaX C500",
+  "image": "mx-model-envs:20261204-e07-class-mask-zeroshot-Y9RpwQhE",
+  "python_environment": "e07",
+  "measurements": [
+    {
+      "dataset": "Manga109-segmentation v2.0.0 test",
+      "metric": "Mask mAP@[0.5:0.95]",
+      "value": 0.9654133485566266,
+      "evaluated_samples": 969,
+      "split": [
+        "test"
+      ],
+      "source_sha256": "90ef30e1963f6f13e3b185967a45d091f3f623a244ebd365808f668838a30161",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I220"
+      },
+      "metric_group": "native_instance_metrics"
+    },
+    {
+      "dataset": "Manga109-segmentation v2.0.0 test",
+      "metric": "Mask AP50",
+      "value": 0.9880299513792428,
+      "evaluated_samples": 969,
+      "split": [
+        "test"
+      ],
+      "source_sha256": "90ef30e1963f6f13e3b185967a45d091f3f623a244ebd365808f668838a30161",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I221"
+      },
+      "metric_group": "native_instance_metrics"
+    },
+    {
+      "dataset": "Manga109-segmentation v2.0.0 test",
+      "metric": "Mask AP75",
+      "value": 0.986731506574372,
+      "evaluated_samples": 969,
+      "split": [
+        "test"
+      ],
+      "source_sha256": "90ef30e1963f6f13e3b185967a45d091f3f623a244ebd365808f668838a30161",
+      "source_filename": "results.json",
+      "workbook": {
+        "sheet": "segmentation",
+        "cell": "I222"
+      },
+      "metric_group": "native_instance_metrics"
+    }
+  ]
+}

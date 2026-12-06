@@ -1,0 +1,28 @@
+{
+  "purpose": "strict_official_metric_preflight",
+  "model_id": "zer0int/CLIP-GmP-ViT-L-14",
+  "model_revision": "0b0bcd1f834709cca4b197dceacd9a04858077de",
+  "checkpoint_mapping": {
+    "status": "passed",
+    "mapped_checkpoint": "ViT-L-14-TEXT-detail-improved-hiT-GmP-HF",
+    "evidence": "evaluation_audit/zer0int_gmp_checkpoint_mapping_evidence.json"
+  },
+  "candidate_dataset": {
+    "name": "ObjectNet MVT data_release_2023",
+    "publisher_url": "https://objectnet.dev/mvt/",
+    "official_old_evaluator": "evaluation_audit/reference_evidence/additional_routes/zer0int_ft_D_eval_imagenet_objectnet.py",
+    "official_current_evaluator": "evaluation_audit/reference_evidence/additional_routes/zer0int_current_eval_benchmark_zs_mvt_objectnet.py"
+  },
+  "published_reference": {
+    "model_card_text": "ImageNet/ObjectNet accuracy ~0.91 for both SMOOTH and TEXT models",
+    "historical_repository_text": "0.845 -> 0.914 without entropy penalty",
+    "status": "not_exactly_bound_to_a_deterministic_protocol"
+  },
+  "protocol_audit": {
+    "old_evaluator": "shuffle=True with no published seed; encodes only the labels present in each batch and scores position-wise in-batch retrieval, so accuracy changes with batch composition/order",
+    "current_evaluator": "uses one global unique-label vocabulary and shuffle=False, materially changing the metric; it lists the HF model ID but publishes no same-revision reference score",
+    "same_protocol_reference_available": false
+  },
+  "preflight_status": "hard_stop_before_gpu",
+  "exact_missing_item": "a same-revision reference value produced by a frozen deterministic evaluator, or the original batch order/random seed that generated the historical approximately 0.91/0.914 result"
+}
