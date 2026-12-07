@@ -53,27 +53,22 @@ sudo mx-smi --show-process -i "$GPU"
 
 ### 4. 启动临时容器
 
-命令会根据上一步的卡号找到设备。容器内用 GPU 0，项目挂载到 `/project`。本次预测和评测报告写入宿主机模型目录下的 `result/mx-full_<UTC 时间戳>/`。
+把上一步选好的 GPU 和项目目录交给 Docker。项目在容器内挂载到 `/project`，本次结果写入宿主机模型目录下带时间戳的 `result/` 子目录。
 
 ```bash
 GPU_PCI=$(sudo mx-smi -L | awk -v gpu="GPU#$GPU" '$1 == gpu {print $3}')
 GPU_CARD=$(readlink -e "/dev/dri/by-path/pci-$GPU_PCI-card")
 GPU_RENDER=$(readlink -e "/dev/dri/by-path/pci-$GPU_PCI-render")
 RESULT="$PROJECT/$MODEL/result/$(date -u +mx-full_%Y%m%dT%H%M%S_%NZ)"
-CONTAINER=
-GPU_STATUS=$(sudo mx-smi --show-process -i "$GPU")
-[[ "$GPU" =~ ^[0-9]+$ && "$GPU_STATUS" == *"no process found"* ]] &&
-test -c "$GPU_CARD" && test -c "$GPU_RENDER" &&
-sudo test -f "$PROJECT/$MODEL/inference.py" &&
 sudo mkdir -p "$PROJECT/$MODEL/result" &&
-sudo mkdir -m 0755 "$RESULT" &&
 CONTAINER=$(sudo docker run -d --rm --pull never --network none --shm-size 16g \
   --device /dev/mxcd --device "$GPU_CARD" --device "$GPU_RENDER" \
   -e CUDA_VISIBLE_DEVICES=0 -e MACA_VISIBLE_DEVICES=0 \
   -e PYTHONDONTWRITEBYTECODE=1 -e HF_HUB_OFFLINE=1 -e TRANSFORMERS_OFFLINE=1 -e HF_DATASETS_OFFLINE=1 \
   -e MODEL="$MODEL" -v "$PROJECT:/project:ro" \
   -v "$RESULT:$RESULT" -v "$RESULT:/out" \
-  -w "/project/$MODEL" --entrypoint /bin/sleep "$IMAGE" infinity)
+  -w "/project/$MODEL" --entrypoint /bin/sleep "$IMAGE" infinity) &&
+printf '容器: %s\n结果目录: %s\n' "$CONTAINER" "$RESULT"
 ```
 
 如果命令没有启动容器，先确认选中的卡仍空闲。若设备路径未找到，向管理员确认该主机的设备映射。
