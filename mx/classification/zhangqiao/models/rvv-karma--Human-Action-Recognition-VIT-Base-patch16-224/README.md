@@ -79,7 +79,9 @@ printf '容器: %s\n结果目录: %s\n' "$CONTAINER" "$RESULT"
 在容器内按下方记录的 C500 数据集和样本范围跑推理。
 
 ```bash
-sudo docker exec "$CONTAINER" /opt/model-envs/e07/bin/python -B inference.py --phase full --runtime native --device cuda:0 --output-root "/project/$MODEL/result/run"
+sudo docker exec "$CONTAINER" /opt/model-envs/e07/bin/python -B inference/run_pipeline.py \
+  --model-dir "/project/$MODEL/weights" --dataset "/project/dataset/Human_Action_Recognition" \
+  --device cuda:0 --limit 0 --output "/project/$MODEL/result/run"
 ```
 
 ### 6. 运行统一评测

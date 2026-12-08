@@ -77,7 +77,9 @@ printf '容器: %s\n结果目录: %s\n' "$CONTAINER" "$RESULT"
 使用镜像里的 `e07` Python，按下方所列的评测范围运行推理。
 
 ```bash
-sudo docker exec "$CONTAINER" /opt/model-envs/e07/bin/python -B inference.py --runtime native --device cuda:0 --phase full --batch-size 32 --dataset /project/dataset/coco2017 --output-root "/project/$MODEL/result/run"
+sudo docker exec "$CONTAINER" /opt/model-envs/e07/bin/python -B inference/run_pipeline.py \
+  --model-dir "/project/$MODEL/weights" --dataset "/project/dataset/coco2017" \
+  --device cuda:0 --limit 0 --batch-size 32 --output "/project/$MODEL/result/run"
 ```
 
 ### 6. 运行统一评测
