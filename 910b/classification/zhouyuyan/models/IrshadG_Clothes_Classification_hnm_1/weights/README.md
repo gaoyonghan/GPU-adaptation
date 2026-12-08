@@ -1,0 +1,3 @@
+Pinned native checkpoint IrshadG/Clothes_Classification_hnm_1
+Revision 6ad63a07d21d606e836e88ba41ec63474a47199c
+model.safetensors SHA256 df5437fbb744e81924d7573bb3a1300cdc2789d4a671f4dacb9d53885a095438

@@ -1,0 +1,176 @@
+{
+  "sequence": 149,
+  "source_contributor": "caichengrui",
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "syntheticbot/clip-face-attribute-classifier",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights/syntheticbot/clip-face-attribute-classifier",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_044",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke_010",
+    "inference_output": "result/run_smoke_010/inference_output.json",
+    "evaluation_summary": "result/run_smoke_010/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke_010/smoke/m149/status.json"
+    ],
+    "devices": [
+      "npu:3"
+    ],
+    "scoring_branches": 3,
+    "branches": [
+      {
+        "bundle": "result/run_smoke_010/smoke/m149/age/standardized_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 0.8,
+        "top5_accuracy": null,
+        "top5_status": "unavailable_native_output_missing_top5",
+        "balanced_accuracy": 0.6875,
+        "macro_f1": 0.6642857142857144,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "FairFace",
+          "split": "validation"
+        }
+      },
+      {
+        "bundle": "result/run_smoke_010/smoke/m149/gender/standardized_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 1.0,
+        "top5_accuracy": null,
+        "top5_status": "not_applicable_fewer_than_five_classes",
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "FairFace",
+          "split": "validation"
+        }
+      },
+      {
+        "bundle": "result/run_smoke_010/smoke/m149/race/standardized_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 0.5,
+        "top5_accuracy": null,
+        "top5_status": "unavailable_native_output_missing_top5",
+        "balanced_accuracy": 0.5,
+        "macro_f1": 0.49333333333333335,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "FairFace",
+          "split": "validation"
+        }
+      }
+    ],
+    "samples": 10,
+    "classification_export": "result/run_smoke_010/classification_export_smoke.json",
+    "run_command": "result/run_smoke_010/run_command.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_044",
+    "inference_output": "result/run_910b_044/inference_output.json",
+    "evaluation_summary": "result/run_910b_044/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_044/full/m149/status.json"
+    ],
+    "devices": [
+      "npu:1"
+    ],
+    "scoring_branches": 3,
+    "branches": [
+      {
+        "bundle": "result/run_910b_044/full/m149/age/standardized_classification",
+        "images": 10954,
+        "scored_images": 10954,
+        "top1_accuracy": 0.5916560160671901,
+        "top5_accuracy": null,
+        "top5_status": "unavailable_native_output_missing_top5",
+        "balanced_accuracy": 0.47453973040174485,
+        "macro_f1": 0.5057497534778171,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "FairFace",
+          "split": "validation"
+        }
+      },
+      {
+        "bundle": "result/run_910b_044/full/m149/gender/standardized_classification",
+        "images": 10954,
+        "scored_images": 10954,
+        "top1_accuracy": 0.9637575314953442,
+        "top5_accuracy": null,
+        "top5_status": "not_applicable_fewer_than_five_classes",
+        "balanced_accuracy": 0.963452876791941,
+        "macro_f1": 0.9636234653441105,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "FairFace",
+          "split": "validation"
+        }
+      },
+      {
+        "bundle": "result/run_910b_044/full/m149/race/standardized_classification",
+        "images": 10954,
+        "scored_images": 10954,
+        "top1_accuracy": 0.7322439291582984,
+        "top5_accuracy": null,
+        "top5_status": "unavailable_native_output_missing_top5",
+        "balanced_accuracy": 0.7233265927383699,
+        "macro_f1": 0.7262961493659205,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "FairFace",
+          "split": "validation"
+        }
+      }
+    ],
+    "samples": 10954,
+    "classification_export": "result/run_910b_044/classification_export_full.json"
+  },
+  "native_sha256": "62a25566e05538b1baabb27d0473ed2f2eb9856aae6e17b574e58cdcd8d92ec4",
+  "resource_paths": [
+    "project/timing_runtime"
+  ],
+  "path_templates": 1,
+  "source_history": {
+    "a100_validation": {
+      "model": "m149",
+      "directory": "syntheticbot--clip-face-attribute-classifier",
+      "preflight": "passed",
+      "weights": 4,
+      "native_sha256": "ab403ee0738e856a2cb50501fe574549f5d7d5d12838b46a9f18c257ef7857c7",
+      "used_local_dataset_cache": true,
+      "gpu_forward": "passed",
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "predictions": 1,
+      "seconds": 26.6,
+      "data_source": "default shared dataset",
+      "source_relative_log": "result/ccr_alignment_20261120_cache_retry/m149-gpu.log"
+    },
+    "original_native_sha256": "9521b28b77cef50f44a5c90b07b7a0d2f682724e849fba27a68639957eb723b5",
+    "native_changes": [
+      "Use the configured local Hugging Face datasets cache for Parquet loading."
+    ]
+  },
+  "provenance": "provenance"
+}

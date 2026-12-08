@@ -1,0 +1,53 @@
+{
+  "model": 161,
+  "repo": "therealcyberlord/stanford-car-vit-patch16",
+  "revision": "4a2c3dac90a7d0a169612b4928c8dc63a6a6f3c8",
+  "files": [
+    {
+      "name": ".gitattributes",
+      "size": 1398,
+      "sha256": "22d9b4fa44b87a30982c12f3a5681a8ce4a668b2c4fc323b60617a6dadf01e6c",
+      "verified": true
+    },
+    {
+      "name": "README.md",
+      "size": 1173,
+      "sha256": "a4c8bed8150cd282d94143503649b07d04f5775cbafb1581087553ba7ff65d7a",
+      "verified": true
+    },
+    {
+      "name": "config.json",
+      "size": 16825,
+      "sha256": "9cb3d5b887f56b2a13397541017a6ac626bc3a2c2df4198a3896f2b813ce0332",
+      "verified": true
+    },
+    {
+      "name": "model.safetensors",
+      "size": 343820728,
+      "sha256": "4fe93809154b7923bdfc5e33014f0594a0cd0296915e53836e71651623f1b0d5",
+      "verified": true
+    },
+    {
+      "name": "preprocessor_config.json",
+      "size": 176,
+      "sha256": "ffadad99c9e21372392ddcaa01ce2f805726e1e4ed7ddd10d92fa05586ec23dc",
+      "verified": true
+    }
+  ],
+  "scope": "published PyTorch inference files; no numerical conversion; not a full multi-framework repository snapshot (.bin duplicate / checkpoints / optimizer states / runs excluded)",
+  "source": "/mnt/afs/laishen/gpu_infer/models/therealcyberlord__stanford-car-vit-patch16",
+  "load": {
+    "offline": true,
+    "how": "engine 直接以本目录为模型目录加载（config.json + 权重文件同层）",
+    "override": "WEIGHTS_ROOT 指向别的目录时按 <WEIGHTS_ROOT>/<dirname> 解析"
+  },
+  "model_load_tested": true,
+  "completed_at": "2026-11-19T13:16:15.014924+00:00",
+  "load_test": {
+    "phase": "full",
+    "images": 8041,
+    "weights_dir": "weights/",
+    "predictions_sha256": "364a4380a588395c97286fb8f6a6acc58a1086b917699451dd0a607712e8b6c1",
+    "verified_at": "2026-11-19T13:26:47.431903+00:00"
+  }
+}

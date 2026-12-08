@@ -1,0 +1,88 @@
+{
+  "sequence": 161,
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "therealcyberlord/stanford-car-vit-patch16",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_044",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke_010",
+    "inference_output": "result/run_smoke_010/inference_output.json",
+    "evaluation_summary": "result/run_smoke_010/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke_010/status.json"
+    ],
+    "devices": [
+      "npu:1"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke_010/standardized_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 0.7,
+        "top5_accuracy": 1.0,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.7,
+        "macro_f1": 0.6666666666666666,
+        "qualification": "public_replacement",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "stanford_cars",
+          "split": "dataset/stanford_cars · tanganke/stanford_cars test (8041 images)",
+          "relation": "public_replacement"
+        }
+      }
+    ],
+    "samples": 10,
+    "classification_export": "result/run_smoke_010/classification_export_smoke.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_044",
+    "inference_output": "result/run_910b_044/inference_output.json",
+    "evaluation_summary": "result/run_910b_044/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_044/status.json"
+    ],
+    "devices": [
+      "npu:2"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_044/standardized_classification",
+        "images": 8041,
+        "scored_images": 8041,
+        "top1_accuracy": 0.8588484019400572,
+        "top5_accuracy": 0.974132570575799,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.8576673286522497,
+        "macro_f1": 0.8579120509012886,
+        "qualification": "public_replacement",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "stanford_cars",
+          "split": "dataset/stanford_cars · tanganke/stanford_cars test (8041 images)",
+          "relation": "public_replacement"
+        }
+      }
+    ],
+    "samples": 8041,
+    "classification_export": "result/run_910b_044/classification_export_full.json"
+  },
+  "native_sha256": "36c07222f7e32a6cab188f97870ab7a57975c3ea760be7564a7729a3720850ca",
+  "provenance": "provenance"
+}

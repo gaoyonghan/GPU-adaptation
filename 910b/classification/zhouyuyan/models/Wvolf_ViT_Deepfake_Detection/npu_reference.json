@@ -1,0 +1,29 @@
+{
+  "model": "Wvolf/ViT_Deepfake_Detection",
+  "folder": "Wvolf_ViT_Deepfake_Detection",
+  "dataset": "RealFakeFaces_test",
+  "execution_backend": "torch-npu",
+  "state": "completed",
+  "npu_run": "run_910b_001",
+  "images": 20000,
+  "scored_images": 20000,
+  "batch_size": 8,
+  "workers": 4,
+  "warmup": 2,
+  "npu_backend": {
+    "backend": "npu",
+    "device": "npu:2",
+    "device_name": "Ascend910B2C",
+    "dtype": "float32",
+    "torch": "2.7.1+cpu",
+    "torch_npu": "2.7.1.post2"
+  },
+  "weight_sha256": {
+    "config.json": "3c944b0d7e81e320f2ee5da07fd6e5eb4cf8967aea8b2bba59e58fbbe9f6d0dc",
+    "preprocessor_config.json": "a34861a24e781942424ad790b82bc99348404a2e64ea882de88c40905851698d",
+    "pytorch_model.bin": "7a653ae69f0c39545941da9b7d6ea309aa81c7d69946cdf06f4ea10b6a24eb0d"
+  },
+  "samples_sha256": "f3b84d40742d0cd9efc242c99a796d5395ee53d5c3f069ce110a44a2622d5d4a",
+  "top1_accuracy": 0.55455,
+  "forward_ms_per_image": 1.0251942109316587
+}

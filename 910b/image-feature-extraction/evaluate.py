@@ -166,12 +166,39 @@ def load_feature(run, row):
     return array
 
 
+def effective_preprocessing(record):
+    """Canonicalize known metadata differences while retaining transform settings."""
+    effective = record.copy()
+    config = effective.get("config")
+    decode = effective.get("decode")
+    processor_class = effective.get("class")
+    # Historical Transformers releases used a PIL suffix for these slow processors.
+    for family in ("BitImageProcessor", "ViTImageProcessor"):
+        if (isinstance(config, dict) and config.get("image_processor_type") == family
+                and processor_class in (family, family + "Pil")):
+            effective["class"] = family
+            break
+    if (effective.get("class") == "ViTImageProcessor" and isinstance(config, dict)
+            and config.get("image_processor_type") == "ViTImageProcessor"
+            and decode == "Pillow open, first frame, convert RGB; no EXIF transpose"
+            and "do_convert_rgb" in config and config["do_convert_rgb"] is None):
+        # These inputs have already been converted to RGB by the image loader.
+        effective["config"] = {key: value for key, value in config.items() if key != "do_convert_rgb"}
+    if effective.get("source") == "official CONCH transform" and isinstance(effective.get("transform"), str):
+        effective["transform"] = re.sub(
+            r"<function _convert_to_rgb at 0x[0-9a-fA-F]+>",
+            "<function _convert_to_rgb>",
+            effective["transform"],
+        )
+    return effective
+
+
 def compare_results(
     baseline, candidate, output_dir,
     min_cosine=None, vector_axis=None, strict_inputs=False,
     allow_numerical_differences=False, strict_implementation=False,
 ):
-    """默认比较同一原图经过两端完整系统的输出；strict_inputs额外要求预处理配置一致，文件和张量哈希差异只记录。"""
+    """默认比较同一原图经过两端完整系统的输出；strict_inputs额外要求有效预处理配置一致，文件和张量哈希差异只记录。"""
     if min_cosine is not None and not -1 <= min_cosine <= 1:
         raise ValueError("min_cosine must be in [-1,1]")
     output_dir = Path(output_dir)
@@ -233,11 +260,20 @@ def compare_results(
             input_matches[sid] = not mismatches
             for key in mismatches:
                 input_differences[key] += 1
-        config_equal = a["preprocessing"] == b["preprocessing"]
+        baseline_preprocessing = effective_preprocessing(a["preprocessing"])
+        candidate_preprocessing = effective_preprocessing(b["preprocessing"])
+        config_equal = baseline_preprocessing == candidate_preprocessing
         files_equal = ({k: v for k, v in a["identity"]["checkpoint_files"].items() if k in processor_files} ==
                        {k: v for k, v in b["identity"]["checkpoint_files"].items() if k in processor_files})
         report["input_comparison"] = {
-            "preprocessing_matches": config_equal, "processor_files_match": files_equal,
+            "preprocessing_matches": config_equal,
+            "recorded_preprocessing_matches": a["preprocessing"] == b["preprocessing"],
+            "different_effective_preprocessing_fields": [
+                key for key in sorted(baseline_preprocessing.keys() | candidate_preprocessing.keys())
+                if key not in baseline_preprocessing or key not in candidate_preprocessing
+                or baseline_preprocessing[key] != candidate_preprocessing[key]
+            ],
+            "processor_files_match": files_equal,
             "matched_tensor_images": sum(input_matches.values()),
             "different_tensor_images": sum(not value for value in input_matches.values()),
             "difference_counts": input_differences,
@@ -245,7 +281,7 @@ def compare_results(
             "interpretation": "Output differences may include preprocessing numerical differences",
         }
         if strict_inputs and not config_equal:
-            raise ValueError("Strict input comparison requires identical preprocessing configuration")
+            raise ValueError("Strict input comparison requires identical effective preprocessing configuration")
         metric_rows = []
         vector_stats = {key: {"valid_count": 0, "sum": 0.0, "min": None, "max": None} for key in CORE_METRICS}
         vector_count = vector_invalid = 0
@@ -331,7 +367,7 @@ def main():
     parser.add_argument("--output-root", "--output-dir", dest="output_dir", type=Path, required=True, help="尚不存在的新目录")
     parser.add_argument("--vector-axis", type=int, help="可选逐向量：[N,D]用-1，[C,H,W]用0")
     parser.add_argument("--min-cosine", type=float, help="可选阈值；未设置则只报告实测值")
-    parser.add_argument("--strict-inputs", action="store_true", help="可选：要求两端记录的预处理配置一致；processor文件及输入张量哈希差异仅记录")
+    parser.add_argument("--strict-inputs", action="store_true", help="可选：要求两端有效预处理配置一致；processor文件及输入张量哈希差异仅记录")
     parser.add_argument(
         "--allow-numerical-differences",
         action="store_true",

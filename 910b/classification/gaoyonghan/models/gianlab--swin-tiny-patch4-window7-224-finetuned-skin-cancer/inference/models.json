@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "sources": {},
+  "models": [
+    {
+      "sequence": 135,
+      "model_id": "gianlab/swin-tiny-patch4-window7-224-finetuned-skin-cancer",
+      "runner_family": "native_script",
+      "adapter": "native_labels",
+      "state": "recording_enabled",
+      "dataset": {
+        "id": "HAM10000",
+        "split": null,
+        "note": "HAM10000\ntrain 分层抽取 20%，seed=42\n2,003 张，非官方 test"
+      },
+      "qualification": "native_registered_scope",
+      "limitations": [
+        "Capture-ready is a code integration state, not a claim that inference has passed.",
+        "Unobserved native Top-5 is unavailable; aggregate scores are not predictions."
+      ],
+      "num_classes": 7,
+      "expected_images": 2003,
+      "native_script": {
+        "script": "inference/native/run_model.py",
+        "script_sha256": "2639853ac6bafa0170389f0772d8349f21c98438987376d49718d0af699b586f",
+        "loop_lineno": 290,
+        "labels": "batch_labels",
+        "prediction": "batch_predictions",
+        "ranking": "batch_top5",
+        "classes": "logits.shape[-1]",
+        "loader_kind": "torch",
+        "label_position": 1,
+        "framework": "torch",
+        "original_script_sha256": "0cab53db3989385e1908099f54037caed490796a48d317316239e668d2f9ec1a",
+        "original_loop_lineno": 275,
+        "source_original_path": "code/swin-tiny-patch4-window7-224-finetuned-skin-cancer-ham10000-test.py"
+      },
+      "output_relative_path": "result/run_001/full/m135",
+      "supports_max_samples": true,
+      "runtime_defaults": {
+        "batch_size": 64,
+        "workers": 0,
+        "warmup": 3
+      },
+      "capabilities": {
+        "gpu_only": true,
+        "worker_processes": true,
+        "limited_samples": true,
+        "device": [
+          "npu:N"
+        ]
+      },
+      "required_inputs": {
+        "weights": [
+          "config.json",
+          "preprocessor_config.json",
+          "pytorch_model.bin"
+        ],
+        "dataset_paths": [
+          "HAM10000"
+        ]
+      }
+    }
+  ]
+}

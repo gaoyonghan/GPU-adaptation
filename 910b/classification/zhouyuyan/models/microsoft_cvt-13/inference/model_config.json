@@ -1,0 +1,113 @@
+{
+  "model_id": "microsoft/cvt-13",
+  "revision": "84e365a5f6a5ca987486abb25f3d8e5265cdc44d",
+  "task": "classification",
+  "dataset_name": "ImageNet2012",
+  "dataset_required": [
+    "val",
+    "meta/class_to_idx.json",
+    "meta/LOC_synset_mapping.txt"
+  ],
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json",
+    "pytorch_model.bin",
+    "source.json"
+  ],
+  "download_files": [
+    "config.json",
+    "preprocessor_config.json",
+    "pytorch_model.bin"
+  ],
+  "defaults": {
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2
+  },
+  "computation": {
+    "architecture": "CvtForImageClassification",
+    "dtype": "float32",
+    "torch_seed": 0,
+    "class_count": 1000,
+    "processor": "AutoImageProcessor.from_pretrained(weights, use_fast=False)",
+    "preprocessing": "Pinned ConvNextImageProcessor; RGB, bicubic shorter=256, center crop=224, rescale=1/255, ImageNet mean/std",
+    "image_order": "validation filename then synset",
+    "shuffle": false,
+    "drop_last": false,
+    "pin_memory": false,
+    "input_size": [
+      3,
+      224,
+      224
+    ],
+    "attention": "native CvT convolution projections and einsum attention"
+  },
+  "timing": {
+    "scope": "synchronized model forward only",
+    "warmup": "repeat first batch twice before timing by default",
+    "reported_image_ms": "forward_seconds / images * 1000",
+    "reported_batch_ms": "forward_seconds / timed_batches * 1000"
+  },
+  "expected_images": 50000,
+  "weight_artifacts": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "d4199177f1f437ea2d7e9ec39a76471c09c6eac3",
+      "size": 70332
+    },
+    "preprocessor_config.json": {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "9a46cca81138ce49069d63f688ae5750882df07e",
+      "size": 266
+    },
+    "pytorch_model.bin": {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "aedab8725bcabfe2405c2381b2a6ee3a6430b6ad",
+      "size": 80260523,
+      "lfs": {
+        "sha256": "77c0a16fa66a3c762159966806b8b22e13c4f0e6c879544e83621e6053f5a8e2",
+        "size": 80260523,
+        "pointerSize": 133
+      }
+    }
+  },
+  "mirror_urls": {
+    "pytorch_model.bin": "https://modelscope.cn/models/microsoft/cvt-13/resolve/master/pytorch_model.bin"
+  },
+  "native_model_config": {
+    "architectures": [
+      "CvtForImageClassification"
+    ],
+    "depth": [
+      1,
+      2,
+      10
+    ],
+    "embed_dim": [
+      64,
+      192,
+      384
+    ],
+    "num_heads": [
+      1,
+      3,
+      6
+    ]
+  },
+  "target_hardware": "Ascend 910B",
+  "runtime": "torch-npu",
+  "benchmark_policy": {
+    "single_device": true,
+    "dtype": "float32",
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2,
+    "seed": 0,
+    "pin_memory": false,
+    "shuffle": false,
+    "drop_last": false,
+    "matmul_tf32": false,
+    "convolution_tf32": true,
+    "timing": "synchronized forward only"
+  }
+}

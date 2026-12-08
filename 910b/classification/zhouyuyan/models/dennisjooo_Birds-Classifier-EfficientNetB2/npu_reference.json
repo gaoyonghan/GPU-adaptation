@@ -1,0 +1,28 @@
+{
+  "model": "dennisjooo/Birds-Classifier-EfficientNetB2",
+  "folder": "dennisjooo_Birds-Classifier-EfficientNetB2",
+  "dataset": "Birds525",
+  "execution_backend": "torch-npu",
+  "state": "completed",
+  "npu_run": "run_910b_001",
+  "images": 2625,
+  "scored_images": 2625,
+  "batch_size": 8,
+  "workers": 4,
+  "warmup": 2,
+  "npu_backend": {
+    "backend": "npu",
+    "device": "npu:2",
+    "dtype": "float32",
+    "torch": "2.7.1+cpu",
+    "torch_npu": "2.7.1.post2"
+  },
+  "weight_sha256": {
+    "config.json": "41d4115ac70d97ad824b35b49aff71cf03f308d4db8868b35a54471f5e48ec58",
+    "model.safetensors": "22638ea5e4d128de83610863180aec15cab1e141090bd6170520cfee76c2cf17",
+    "preprocessor_config.json": "e5c1c31bc1aa9353d711de56a264baca5e0ebfedb599475c5c012680aaf7a0fe"
+  },
+  "samples_sha256": null,
+  "top1_accuracy": 0.9870476190476191,
+  "forward_ms_per_image": 1.5747014298325492
+}

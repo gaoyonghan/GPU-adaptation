@@ -1,0 +1,95 @@
+{
+  "model_id": "microsoft/swin-base-patch4-window7-224-in22k",
+  "revision": "68dc76680a5bf3bdf670669f3025dc9be2e30781",
+  "task": "classification",
+  "dataset_name": "ImageNet2012",
+  "dataset_required": [
+    "val",
+    "meta/class_to_idx.json",
+    "meta/LOC_synset_mapping.txt"
+  ],
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json",
+    "model.safetensors",
+    "source.json"
+  ],
+  "download_files": [
+    "config.json",
+    "preprocessor_config.json",
+    "model.safetensors"
+  ],
+  "defaults": {
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2
+  },
+  "computation": {
+    "architecture": "SwinForImageClassification",
+    "dtype": "float32",
+    "torch_seed": 0,
+    "class_count": 21841,
+    "processor": "ViTImageProcessor.from_pretrained(weights)",
+    "preprocessing": "Native RGB bicubic resize to 224x224, rescale 1/255, ImageNet mean/std",
+    "image_order": "validation filename then synset",
+    "shuffle": false,
+    "drop_last": false,
+    "pin_memory": false,
+    "input_size": [
+      3,
+      224,
+      224
+    ]
+  },
+  "timing": {
+    "scope": "synchronized model forward only",
+    "warmup": "repeat first batch twice before timing by default",
+    "reported_image_ms": "forward_seconds / images * 1000",
+    "reported_batch_ms": "forward_seconds / timed_batches * 1000"
+  },
+  "expected_images": 50000,
+  "weight_artifacts": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "28e7fce8e31f2fa90ced107e9c81f8fd8cb62312",
+      "size": 1666520
+    },
+    "model.safetensors": {
+      "rfilename": "model.safetensors",
+      "blobId": "321d067d830f7ee7c66f17155b555ea47ad4d49f",
+      "size": 437039150,
+      "lfs": {
+        "sha256": "15a3bd6ffd00ccb907de277fc93681d4646fbcd902e795f4385b97611f306828",
+        "size": 437039150,
+        "pointerSize": 134
+      }
+    },
+    "preprocessor_config.json": {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "34c8f616806761bfc501024d35eaa7cfdb20b79b",
+      "size": 255
+    }
+  },
+  "bundle_names": [
+    "global-21841",
+    "restricted-999"
+  ],
+  "mapping": {
+    "source_url": "https://github.com/microsoft/Swin-Transformer/blob/main/data/map22kto1k.txt",
+    "sha256": "4fff66d6f337db6dd0b41d1b6c863e617f9400d37892df630eecfcfa50131aab",
+    "excluded_imagenet_ids": [
+      850
+    ],
+    "excluded_synsets": [
+      "n04399382"
+    ],
+    "mapped_classes": 999,
+    "reason": "Official map entry 850 points to native class 5564 (chemise), not teddy bear. Do not merge homonyms.",
+    "native_label_space_sha256": "fb85f016a17a439dbb71574eeebed1cabc0e6bd34f120793af9235bed7ab35e2",
+    "label_metadata_fix": "Source config keys omit 9205 and 15027 but retain original numbers. Interpret sorted remaining keys as contiguous logit positions; verified every label against canonical WordNet order.",
+    "native_synsets_source": "https://github.com/huggingface/pytorch-image-models/blob/main/timm/data/_info/imagenet22k_synsets.txt",
+    "native_synsets_sha256": "0ae24538751973797b29d8dec412b2bdc61bc4ec3ecd081eba0735804236bbd2",
+    "native_lemmas_source": "https://github.com/huggingface/pytorch-image-models/blob/main/timm/data/_info/imagenet_synset_to_lemma.txt",
+    "native_lemmas_sha256": "1b8babda187421a4bde0c9c5a197c36f6bdda962f7ca11ffb2813806cbb2178f"
+  }
+}

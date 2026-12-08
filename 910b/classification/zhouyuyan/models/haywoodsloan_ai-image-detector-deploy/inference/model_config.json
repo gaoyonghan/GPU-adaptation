@@ -1,0 +1,85 @@
+{
+  "model_id": "haywoodsloan/ai-image-detector-deploy",
+  "revision": "4ae1822603cb1ec980c217cfde1ef1b8e0477a16",
+  "task": "classification",
+  "dataset_name": "AIGCDetectionBenchmark_ADM_test",
+  "dataset_required": [
+    "images",
+    "meta/source.json",
+    "meta/samples.json"
+  ],
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json",
+    "model.safetensors",
+    "source.json"
+  ],
+  "weight_artifacts": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "bf015e415b7e21ddc1d2a20911e6a7781c59f8a9",
+      "size": 1162
+    },
+    "preprocessor_config.json": {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "63e1521e07e8bd4359beafd4512c509a6b1ab89d",
+      "size": 363
+    },
+    "model.safetensors": {
+      "rfilename": "model.safetensors",
+      "blobId": "c01dfd0eec64e47c3d848533dab7ee26ee028b76",
+      "size": 780886280,
+      "lfs": {
+        "sha256": "3a4439d47a41dc62ef1b4ca5067f2954da0652e8c3ced36705820adc6c1abe31",
+        "size": 780886280,
+        "pointerSize": 134
+      }
+    }
+  },
+  "weight_file": "model.safetensors",
+  "defaults": {
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2
+  },
+  "dataset_source": {
+    "kind": "aoss",
+    "endpoint": "https://aoss.cn-cq-02.cloudaidcapi-oss.com",
+    "bucket": "shenligong",
+    "prefix": "model inference for GPU adaptation/dataset/AIGCDetectionBenchmark/test/ADM/",
+    "split": "test",
+    "expected_images": 12000,
+    "inventory_sha256": "5e725fcb92fc51d0c67decfa053d51be8d4b7903727b5c6dc7f6831449ea0602",
+    "folder_labels": {
+      "0_real": "real",
+      "1_fake": "fake"
+    }
+  },
+  "dataset_label_to_model_label": {
+    "real": "real",
+    "fake": "artificial"
+  },
+  "native_labels": {
+    "0": "artificial",
+    "1": "real"
+  },
+  "input_size": [
+    3,
+    256,
+    256
+  ],
+  "dataset_usage": "task-matched external evaluation",
+  "computation": {
+    "dtype": "float32",
+    "architecture": "Swinv2ForImageClassification",
+    "attention": "eager",
+    "shuffle": false,
+    "drop_last": false,
+    "pin_memory": false,
+    "seed": 0
+  },
+  "timing": {
+    "scope": "synchronized forward only",
+    "reported_image_ms": "forward_seconds / images * 1000"
+  }
+}

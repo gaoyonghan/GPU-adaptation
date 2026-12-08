@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "sources": {},
+  "models": [
+    {
+      "sequence": 116,
+      "model_id": "dima806/faces_age_detection",
+      "runner_family": "native_script",
+      "adapter": "native_labels",
+      "state": "recording_enabled",
+      "dataset": {
+        "id": "FairFace",
+        "split": "validation",
+        "note": "FairFace validation\n10,954 张\n年龄映射 0-29 / 30-59 / 60+"
+      },
+      "qualification": "native_registered_scope",
+      "limitations": [
+        "Capture-ready is a code integration state, not a claim that inference has passed.",
+        "Unobserved native Top-5 is unavailable; aggregate scores are not predictions."
+      ],
+      "num_classes": 3,
+      "expected_images": 10954,
+      "native_script": {
+        "script": "inference/native/run_model.py",
+        "script_sha256": "92a87809a446834285d5645519402d9f0566ad305e870356be3bdf51a0bab5aa",
+        "loop_lineno": 251,
+        "labels": "batch_labels",
+        "prediction": "batch_predictions",
+        "ranking": null,
+        "classes": "logits.shape[-1]",
+        "loader_kind": "torch",
+        "label_position": 1,
+        "framework": "torch",
+        "original_script_sha256": "1bab06a71d8ea3a191c36bf1242ccc64597303fa4066bb196b264bc2dce0e292",
+        "original_loop_lineno": 234,
+        "source_original_path": "code/faces-age-detection-fairface-test.py"
+      },
+      "output_relative_path": "result/run_001/full/m116",
+      "supports_max_samples": true,
+      "runtime_defaults": {
+        "batch_size": 64,
+        "workers": 0,
+        "warmup": 3
+      },
+      "capabilities": {
+        "gpu_only": true,
+        "worker_processes": true,
+        "limited_samples": true,
+        "device": [
+          "npu:N"
+        ]
+      },
+      "required_inputs": {
+        "weights": [
+          "config.json",
+          "preprocessor_config.json",
+          "model.safetensors"
+        ],
+        "dataset_paths": [
+          "FairFace"
+        ]
+      }
+    }
+  ]
+}

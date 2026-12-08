@@ -1,0 +1,16 @@
+{
+  "sequence": 12,
+  "state": "npu_full_evaluation_passed",
+  "native_entries": [
+    "run_m12_native.py"
+  ],
+  "resource_paths": [
+    "project/backends/remaining_detection_eval",
+    "project/evaluation/detection",
+    "project/timing_runtime"
+  ],
+  "path_templates": 180,
+  "new_project_full_inference_executed": true,
+  "npu_smoke_result": "result/run_smoke/inference_output.json",
+  "npu_full_result": "result/run_910b_001/evaluation_summary.json"
+}

@@ -1,0 +1,29 @@
+{
+  "model": "haywoodsloan/ai-image-detector-deploy",
+  "folder": "haywoodsloan_ai-image-detector-deploy",
+  "dataset": "AIGCDetectionBenchmark_ADM_test",
+  "execution_backend": "torch-npu",
+  "state": "completed",
+  "npu_run": "run_910b_001",
+  "images": 12000,
+  "scored_images": 12000,
+  "batch_size": 8,
+  "workers": 4,
+  "warmup": 2,
+  "npu_backend": {
+    "backend": "npu",
+    "device": "npu:0",
+    "device_name": "Ascend910B2C",
+    "dtype": "float32",
+    "torch": "2.7.1+cpu",
+    "torch_npu": "2.7.1.post2"
+  },
+  "weight_sha256": {
+    "config.json": "c589bc2ce35f5cda9e978939a3d6e77a0c1f5d83bcd69cf6006e74e8b84b971f",
+    "preprocessor_config.json": "e6454a33e41423972799327db81ca10509ac30daf664123591a1dbd8ddf9e470",
+    "model.safetensors": "3a4439d47a41dc62ef1b4ca5067f2954da0652e8c3ced36705820adc6c1abe31"
+  },
+  "samples_sha256": "5df731273cf16cec738a391e01eaac4ad44cb93912949248c0a1b8773f20caee",
+  "top1_accuracy": 0.5538333333333333,
+  "forward_ms_per_image": 5.026297512153785
+}

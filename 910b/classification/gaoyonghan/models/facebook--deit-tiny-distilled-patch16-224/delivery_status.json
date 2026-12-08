@@ -1,0 +1,109 @@
+{
+  "sequence": 102,
+  "source_contributor": "caichengrui",
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "facebook/deit-tiny-distilled-patch16-224",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights/facebook/deit-tiny-distilled-patch16-224",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke",
+    "inference_output": "result/run_smoke/inference_output.json",
+    "evaluation_summary": "result/run_smoke/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke/smoke/m102/status.json"
+    ],
+    "devices": [
+      "npu:1"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke/smoke/m102/standardized_classification",
+        "images": 12,
+        "scored_images": 12,
+        "top1_accuracy": 0.6666666666666666,
+        "top5_accuracy": 1.0,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.6666666666666666,
+        "macro_f1": 0.6666666666666666,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "ImageNet-1K val",
+          "split": null
+        }
+      }
+    ],
+    "samples": 12,
+    "classification_export": "result/run_smoke/classification_export_smoke.json",
+    "run_command": "result/run_smoke/run_command.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001/full/m102/status.json"
+    ],
+    "devices": [
+      "npu:1"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/full/m102/standardized_classification",
+        "images": 50000,
+        "scored_images": 50000,
+        "top1_accuracy": 0.7452,
+        "top5_accuracy": 0.91896,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.7452000000000001,
+        "macro_f1": 0.7408514835291028,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "ImageNet-1K val",
+          "split": null
+        }
+      }
+    ],
+    "samples": 50000,
+    "classification_export": "result/run_910b_001/classification_export_full.json",
+    "run_command": "result/run_910b_001/run_command.json"
+  },
+  "native_sha256": "9b63309faecc7e6db78dbb6b5f882fea59146b8926dfb4bebe7fa0a5067b5b8a",
+  "resource_paths": [
+    "project/timing_runtime"
+  ],
+  "path_templates": 1,
+  "source_history": {
+    "a100_validation": {
+      "model": "m102",
+      "directory": "facebook--deit-tiny-distilled-patch16-224",
+      "preflight": "passed",
+      "weights": 3,
+      "native_sha256": "16bb9a14635dc652b1b1fc2eb70ee7e7961d8db8e9c6d57ba24873b969584090",
+      "used_local_dataset_cache": false,
+      "gpu_forward": "passed",
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "predictions": 1,
+      "seconds": 22.0,
+      "data_source": "default shared dataset",
+      "source_relative_log": "result/ccr_alignment_20261120/m102-gpu.log"
+    }
+  },
+  "provenance": "provenance"
+}

@@ -1,0 +1,112 @@
+{
+  "sequence": 124,
+  "source_contributor": "caichengrui",
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "prithivMLmods/AI-vs-Deepfake-vs-Real",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights/prithivMLmods/AI-vs-Deepfake-vs-Real",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_006",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke_004",
+    "inference_output": "result/run_smoke_004/inference_output.json",
+    "evaluation_summary": "result/run_smoke_004/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke_004/smoke/m124/status.json"
+    ],
+    "devices": [
+      "npu:1"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke_004/smoke/m124/standardized_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 1.0,
+        "top5_accuracy": null,
+        "top5_status": "not_applicable_fewer_than_five_classes",
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "AI-vs-Deepfake-vs-Real",
+          "split": "full_local_dataset"
+        }
+      }
+    ],
+    "samples": 10,
+    "classification_export": "result/run_smoke_004/classification_export_smoke.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_006",
+    "inference_output": "result/run_910b_006/inference_output.json",
+    "evaluation_summary": "result/run_910b_006/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_006/full/_history/m124-1796558367385382580/status.json",
+      "result/run_910b_006/full/m124/status.json"
+    ],
+    "devices": [
+      "npu:1"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_006/full/m124/standardized_classification",
+        "images": 9999,
+        "scored_images": 9999,
+        "top1_accuracy": 0.9760976097609761,
+        "top5_accuracy": null,
+        "top5_status": "not_applicable_fewer_than_five_classes",
+        "balanced_accuracy": 0.9760976097609761,
+        "macro_f1": 0.976081188957565,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "AI-vs-Deepfake-vs-Real",
+          "split": "full_local_dataset"
+        }
+      }
+    ],
+    "samples": 9999,
+    "classification_export": "result/run_910b_006/classification_export_full.json"
+  },
+  "native_sha256": "0de3dd1549e093283b0977456eee1422a04bf0561fd22e16780bb511c58f08d9",
+  "resource_paths": [
+    "project/timing_runtime"
+  ],
+  "path_templates": 1,
+  "source_history": {
+    "a100_validation": {
+      "model": "m124",
+      "directory": "prithivMLmods--AI-vs-Deepfake-vs-Real",
+      "preflight": "passed",
+      "weights": 4,
+      "native_sha256": "54b76ca77733833fcf793720050735270a4e016eb29dc94d854eb297cf708e05",
+      "used_local_dataset_cache": true,
+      "gpu_forward": "passed",
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "predictions": 1,
+      "seconds": 37.8,
+      "data_source": "default shared dataset",
+      "source_relative_log": "result/ccr_alignment_20261120_cache_retry/m124-gpu.log"
+    },
+    "original_native_sha256": "ad9b0f4fce8f7ce4e09f91d1586aed9f30bd98d6c5f66d4d4c00cc8097b78314",
+    "native_changes": [
+      "Use the configured local Hugging Face datasets cache for Parquet loading."
+    ]
+  },
+  "provenance": "provenance"
+}

@@ -1,0 +1,109 @@
+{
+  "sequence": 120,
+  "source_contributor": "caichengrui",
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "StephanAkkerman/chart-recognizer",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights/StephanAkkerman/chart-recognizer",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke_002",
+    "inference_output": "result/run_smoke_002/inference_output.json",
+    "evaluation_summary": "result/run_smoke_002/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke_002/smoke/m120/status.json"
+    ],
+    "devices": [
+      "npu:3"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke_002/smoke/m120/standardized_classification",
+        "images": 12,
+        "scored_images": 12,
+        "top1_accuracy": 0.5,
+        "top5_accuracy": null,
+        "top5_status": "not_applicable_fewer_than_five_classes",
+        "balanced_accuracy": 0.5,
+        "macro_f1": 0.6666666666666666,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "HVPD Chart Identification Subset (CIS)",
+          "split": null
+        }
+      }
+    ],
+    "samples": 12,
+    "classification_export": "result/run_smoke_002/classification_export_smoke.json",
+    "run_command": "result/run_smoke_002/run_command.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001/full/m120/status.json"
+    ],
+    "devices": [
+      "npu:3"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/full/m120/standardized_classification",
+        "images": 58501,
+        "scored_images": 58501,
+        "top1_accuracy": 0.7957812686962616,
+        "top5_accuracy": null,
+        "top5_status": "not_applicable_fewer_than_five_classes",
+        "balanced_accuracy": 0.7362697675486949,
+        "macro_f1": 0.7523535776888227,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "HVPD Chart Identification Subset (CIS)",
+          "split": null
+        }
+      }
+    ],
+    "samples": 58501,
+    "classification_export": "result/run_910b_001/classification_export_full.json",
+    "run_command": "result/run_910b_001/run_command.json"
+  },
+  "native_sha256": "e2c8de19f38713bdb8fde7f6629b52555a0c5806cb4e4ed2d7d9f4dafeef122a",
+  "resource_paths": [
+    "project/timing_runtime"
+  ],
+  "path_templates": 1,
+  "source_history": {
+    "a100_validation": {
+      "model": "m120",
+      "directory": "StephanAkkerman--chart-recognizer",
+      "preflight": "passed",
+      "weights": 3,
+      "native_sha256": "bc70ec6aeb8f81e78dba8e95c1963abca2cf83c2a3d843d4368291660c98e10c",
+      "used_local_dataset_cache": false,
+      "gpu_forward": "passed",
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "predictions": 1,
+      "seconds": 8.9,
+      "data_source": "default shared dataset",
+      "source_relative_log": "result/ccr_alignment_20261120/m120-gpu.log"
+    }
+  },
+  "provenance": "provenance"
+}

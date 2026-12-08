@@ -1,0 +1,113 @@
+{
+  "sequence": 136,
+  "source_contributor": "caichengrui",
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "farleyknight-org-username/vit-base-mnist",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights/farleyknight-org-username/vit-base-mnist",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke",
+    "inference_output": "result/run_smoke/inference_output.json",
+    "evaluation_summary": "result/run_smoke/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke/smoke/m136/status.json"
+    ],
+    "devices": [
+      "npu:0"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke/smoke/m136/standardized_classification",
+        "images": 12,
+        "scored_images": 12,
+        "top1_accuracy": 1.0,
+        "top5_accuracy": 1.0,
+        "top5_status": "computed",
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "MNIST",
+          "split": "test"
+        }
+      }
+    ],
+    "samples": 12,
+    "classification_export": "result/run_smoke/classification_export_smoke.json",
+    "run_command": "result/run_smoke/run_command.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001/full/m136/status.json"
+    ],
+    "devices": [
+      "npu:0"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/full/m136/standardized_classification",
+        "images": 10000,
+        "scored_images": 10000,
+        "top1_accuracy": 0.9921,
+        "top5_accuracy": 1.0,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.9919382796304349,
+        "macro_f1": 0.9919617981743603,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "MNIST",
+          "split": "test"
+        }
+      }
+    ],
+    "samples": 10000,
+    "classification_export": "result/run_910b_001/classification_export_full.json",
+    "run_command": "result/run_910b_001/run_command.json"
+  },
+  "native_sha256": "1bb38414ee3742569b34353adc2bb7d772a64df513a5c7077db4f3f24a372fb9",
+  "resource_paths": [
+    "project/timing_runtime"
+  ],
+  "path_templates": 1,
+  "source_history": {
+    "a100_validation": {
+      "model": "m136",
+      "directory": "farleyknight-org-username--vit-base-mnist",
+      "preflight": "passed",
+      "weights": 4,
+      "native_sha256": "b041357030ae904de370c57036b3d3649f47c09fa777a50edbb47a8560002b18",
+      "used_local_dataset_cache": true,
+      "gpu_forward": "passed",
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "predictions": 1,
+      "seconds": 16.5,
+      "data_source": "default shared dataset",
+      "source_relative_log": "result/ccr_alignment_20261120_cache_retry/m136-gpu.log"
+    },
+    "original_native_sha256": "faf0afe947e74ce27ce761eefd9950f9dc35627905d3939927b349b1162f6f37",
+    "native_changes": [
+      "Use the configured local Hugging Face datasets cache for Parquet loading."
+    ]
+  },
+  "provenance": "provenance"
+}

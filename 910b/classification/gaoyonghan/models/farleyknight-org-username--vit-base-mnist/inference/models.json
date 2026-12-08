@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "sources": {},
+  "models": [
+    {
+      "sequence": 136,
+      "model_id": "farleyknight-org-username/vit-base-mnist",
+      "runner_family": "native_script",
+      "adapter": "native_labels",
+      "state": "recording_enabled",
+      "dataset": {
+        "id": "MNIST",
+        "split": "test",
+        "note": "MNIST test\n10,000 张"
+      },
+      "qualification": "native_registered_scope",
+      "limitations": [
+        "Capture-ready is a code integration state, not a claim that inference has passed.",
+        "Unobserved native Top-5 is unavailable; aggregate scores are not predictions."
+      ],
+      "num_classes": 10,
+      "expected_images": 10000,
+      "native_script": {
+        "script": "inference/native/run_model.py",
+        "script_sha256": "1bb38414ee3742569b34353adc2bb7d772a64df513a5c7077db4f3f24a372fb9",
+        "loop_lineno": 139,
+        "labels": "labels",
+        "prediction": "top5[:, 0]",
+        "ranking": "top5",
+        "classes": "logits.shape[-1]",
+        "loader_kind": "torch",
+        "label_position": 1,
+        "framework": "torch",
+        "original_script_sha256": "faf0afe947e74ce27ce761eefd9950f9dc35627905d3939927b349b1162f6f37",
+        "original_loop_lineno": 120,
+        "source_original_path": "code/vit-base-mnist-test.py"
+      },
+      "output_relative_path": "result/run_001/full/m136",
+      "supports_max_samples": true,
+      "runtime_defaults": {
+        "batch_size": 128,
+        "workers": 4,
+        "warmup": 10
+      },
+      "capabilities": {
+        "gpu_only": true,
+        "worker_processes": true,
+        "limited_samples": true,
+        "device": [
+          "npu:N"
+        ]
+      },
+      "required_inputs": {
+        "weights": [
+          "config.json",
+          "preprocessor_config.json",
+          "pytorch_model.bin"
+        ],
+        "dataset_paths": [
+          "mnist"
+        ]
+      }
+    }
+  ]
+}

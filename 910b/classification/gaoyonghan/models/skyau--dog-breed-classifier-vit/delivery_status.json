@@ -1,0 +1,112 @@
+{
+  "sequence": 107,
+  "source_contributor": "caichengrui",
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "skyau/dog-breed-classifier-vit",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights/skyau/dog-breed-classifier-vit",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_044",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke_010",
+    "inference_output": "result/run_smoke_010/inference_output.json",
+    "evaluation_summary": "result/run_smoke_010/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke_010/smoke/m107/status.json"
+    ],
+    "devices": [
+      "npu:2"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke_010/smoke/m107/standardized_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 1.0,
+        "top5_accuracy": 1.0,
+        "top5_status": "computed",
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "Stanford Dogs",
+          "split": "test"
+        }
+      }
+    ],
+    "samples": 10,
+    "classification_export": "result/run_smoke_010/classification_export_smoke.json",
+    "run_command": "result/run_smoke_010/run_command.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_044",
+    "inference_output": "result/run_910b_044/inference_output.json",
+    "evaluation_summary": "result/run_910b_044/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_044/full/m107/status.json"
+    ],
+    "devices": [
+      "npu:2"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_044/full/m107/standardized_classification",
+        "images": 8580,
+        "scored_images": 8580,
+        "top1_accuracy": 0.9085081585081585,
+        "top5_accuracy": 0.992074592074592,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.9035587829428915,
+        "macro_f1": 0.901721717519001,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "Stanford Dogs",
+          "split": "test"
+        }
+      }
+    ],
+    "samples": 8580,
+    "classification_export": "result/run_910b_044/classification_export_full.json"
+  },
+  "native_sha256": "3d91785282e3cef8c079ebd8c6667dae36190ea70f242222a08ff7612b4596cc",
+  "resource_paths": [
+    "project/timing_runtime"
+  ],
+  "path_templates": 1,
+  "source_history": {
+    "a100_validation": {
+      "model": "m107",
+      "directory": "skyau--dog-breed-classifier-vit",
+      "preflight": "passed",
+      "weights": 3,
+      "native_sha256": "f484db0fe8a7b64a83290e38195ad07737d7aa3bc678d229f5365681d8c1cd5b",
+      "used_local_dataset_cache": true,
+      "gpu_forward": "passed",
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "predictions": 1,
+      "seconds": 21.7,
+      "data_source": "default shared dataset",
+      "source_relative_log": "result/ccr_alignment_20261120_cache_retry/m107-gpu.log"
+    },
+    "original_native_sha256": "3a09183fdc45991123f5dff295df0a1cd89f49cc8c55846ec028e9209bc7f3a3",
+    "native_changes": [
+      "Use the configured local Hugging Face datasets cache for Parquet loading."
+    ]
+  },
+  "provenance": "provenance"
+}

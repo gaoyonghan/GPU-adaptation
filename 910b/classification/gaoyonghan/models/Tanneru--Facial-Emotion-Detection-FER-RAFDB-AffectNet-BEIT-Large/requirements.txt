@@ -1,0 +1,11 @@
+# Ascend 910B / CANN 8.5.0 / Python 3.11.16
+# Validated venv: /data/lijianxu/env/gaoyonghan/classification/npu-e07
+# Includes scikit-learn for the shared classification evaluate.py.
+numpy==1.26.4
+pillow==11.1.0
+scikit-learn==1.5.2
+timm==1.0.15
+torch==2.7.1+cpu
+torch-npu==2.7.1.post2
+torchvision==0.22.1+cpu
+transformers==4.50.0

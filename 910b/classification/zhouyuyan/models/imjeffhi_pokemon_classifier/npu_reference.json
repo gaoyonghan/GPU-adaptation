@@ -1,0 +1,29 @@
+{
+  "model": "imjeffhi/pokemon_classifier",
+  "folder": "imjeffhi_pokemon_classifier",
+  "dataset": "Pokemon_test_imjeffhi_matched",
+  "execution_backend": "torch-npu",
+  "state": "completed",
+  "npu_run": "run_910b_001",
+  "images": 732,
+  "scored_images": 732,
+  "batch_size": 8,
+  "workers": 4,
+  "warmup": 2,
+  "npu_backend": {
+    "backend": "npu",
+    "device": "npu:0",
+    "device_name": "Ascend910B2C",
+    "dtype": "float32",
+    "torch": "2.7.1+cpu",
+    "torch_npu": "2.7.1.post2"
+  },
+  "weight_sha256": {
+    "config.json": "bc751fbd3651a9b85377c9ba0a6ca48601e62e65289eb6760d6677b9caffb8d7",
+    "preprocessor_config.json": "e362a7d398be17bfee021572bfa39f8f4ba6dbbaa1ef2e9bf617448161e6bbde",
+    "pytorch_model.bin": "b4d24d254943d9daeca9b9aa0dedb2b72a5fc696148088c5fea882fec1081718"
+  },
+  "samples_sha256": "77a7717f13ab5235be4cd54f0933692e3365af719fdb488a9e9d017d41538d87",
+  "top1_accuracy": 0.9562841530054644,
+  "forward_ms_per_image": 1.0368007342102097
+}

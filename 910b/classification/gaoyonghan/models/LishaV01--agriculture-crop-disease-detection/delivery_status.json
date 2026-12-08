@@ -1,0 +1,94 @@
+{
+  "sequence": 185,
+  "omitted_external_links": [],
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "LishaV01/agriculture-crop-disease-detection",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke",
+    "inference_output": "result/run_smoke/inference_output.json",
+    "evaluation_summary": "result/run_smoke/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke/m185/smoke/m185/status.json"
+    ],
+    "devices": [
+      "npu:0"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke/m185/smoke/m185/standardized_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 0.2,
+        "top5_accuracy": 0.9,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.2222222222222222,
+        "macro_f1": 0.2222222222222222,
+        "qualification": "public_replacement",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "classification171_185",
+          "split": "exact-name supported crop/disease classes only",
+          "relation": "public_replacement"
+        }
+      }
+    ],
+    "samples": 10,
+    "classification_export": "result/run_smoke/classification_export_smoke.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001/m185/full/m185/status.json"
+    ],
+    "devices": [
+      "npu:0"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/m185/full/m185/standardized_classification",
+        "images": 9708,
+        "scored_images": 9708,
+        "top1_accuracy": 0.1823238566131026,
+        "top5_accuracy": 0.830758137618459,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.18589635182314113,
+        "macro_f1": 0.2849301633472041,
+        "qualification": "public_replacement",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "classification171_185",
+          "split": "exact-name supported crop/disease classes only",
+          "relation": "public_replacement"
+        }
+      }
+    ],
+    "samples": 9708,
+    "classification_export": "result/run_910b_001/classification_export_full.json"
+  },
+  "native_sha256": "e2082bbe3825955bf5721e0df7ff875d63ef002524af3e366f5ed230968ea1a8",
+  "resource_paths": [
+    "project/evaluation/classification",
+    "project/timing_runtime"
+  ],
+  "path_templates": 10,
+  "provenance": "provenance"
+}

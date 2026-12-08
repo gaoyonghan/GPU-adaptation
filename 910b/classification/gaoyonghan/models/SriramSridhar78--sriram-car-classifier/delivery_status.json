@@ -1,0 +1,113 @@
+{
+  "sequence": 153,
+  "source_contributor": "caichengrui",
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "SriramSridhar78/sriram-car-classifier",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights/SriramSridhar78/sriram-car-classifier",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke_002",
+    "inference_output": "result/run_smoke_002/inference_output.json",
+    "evaluation_summary": "result/run_smoke_002/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke_002/smoke/m153/status.json"
+    ],
+    "devices": [
+      "npu:2"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke_002/smoke/m153/standardized_classification",
+        "images": 12,
+        "scored_images": 12,
+        "top1_accuracy": 1.0,
+        "top5_accuracy": 1.0,
+        "top5_status": "computed",
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "Stanford Cars",
+          "split": "test"
+        }
+      }
+    ],
+    "samples": 12,
+    "classification_export": "result/run_smoke_002/classification_export_smoke.json",
+    "run_command": "result/run_smoke_002/run_command.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001/full/m153/status.json"
+    ],
+    "devices": [
+      "npu:2"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/full/m153/standardized_classification",
+        "images": 8041,
+        "scored_images": 8041,
+        "top1_accuracy": 0.7542594204700908,
+        "top5_accuracy": 0.9381917671931351,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.7510203949042564,
+        "macro_f1": 0.7511166629812902,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "Stanford Cars",
+          "split": "test"
+        }
+      }
+    ],
+    "samples": 8041,
+    "classification_export": "result/run_910b_001/classification_export_full.json",
+    "run_command": "result/run_910b_001/run_command.json"
+  },
+  "native_sha256": "f6e782b214319e99584f34c57e3943e426cdc0007396606f4389427821b282d7",
+  "resource_paths": [
+    "project/timing_runtime"
+  ],
+  "path_templates": 1,
+  "source_history": {
+    "a100_validation": {
+      "model": "m153",
+      "directory": "SriramSridhar78--sriram-car-classifier",
+      "preflight": "passed",
+      "weights": 4,
+      "native_sha256": "c9719eaefb5a5d4c1c1b6f0087de3352e1e0b2bffb607a595b48eb57010a9262",
+      "used_local_dataset_cache": true,
+      "gpu_forward": "passed",
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "predictions": 1,
+      "seconds": 26.1,
+      "data_source": "default shared dataset",
+      "source_relative_log": "result/ccr_alignment_20261120_cache_retry/m153-gpu.log"
+    },
+    "original_native_sha256": "4013f3e408906d95f90b6a38581cc834715ba316852365b11d7f85f3b2624d95",
+    "native_changes": [
+      "Use the configured local Hugging Face datasets cache for Parquet loading."
+    ]
+  },
+  "provenance": "provenance"
+}

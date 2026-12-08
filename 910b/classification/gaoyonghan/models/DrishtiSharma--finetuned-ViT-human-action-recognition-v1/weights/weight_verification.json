@@ -1,0 +1,71 @@
+{
+  "model": 162,
+  "repo": "DrishtiSharma/finetuned-ViT-human-action-recognition-v1",
+  "revision": null,
+  "files": [
+    {
+      "name": ".gitattributes",
+      "size": 1338,
+      "sha256": "22326399e23f99fe38a6a0a00ce044e2206427e7be55fed138e36e7fd980c473",
+      "verified": true
+    },
+    {
+      "name": "README.md",
+      "size": 3348,
+      "sha256": "d7955302361021dfed5fdec460ee057923bec5a77e8ff60c34a784d4baca3f67",
+      "verified": true
+    },
+    {
+      "name": "all_results.json",
+      "size": 392,
+      "sha256": "ccd1b1505867aaf0d49ea9754d74878253053d5a0450f82976b83c481849ee17",
+      "verified": true
+    },
+    {
+      "name": "config.json",
+      "size": 1305,
+      "sha256": "12cd233918bbb15e0524acdd926a3dee43bd37541c7168d2d9aa71d2ddecfda2",
+      "verified": true
+    },
+    {
+      "name": "eval_results.json",
+      "size": 205,
+      "sha256": "e9fe78a5538f1f031fd5e607cb0cd2395407f48dbc865a7e0d3f82aab58d3786",
+      "verified": true
+    },
+    {
+      "name": "model.safetensors",
+      "size": 343263964,
+      "sha256": "56f9bc7150cd9f469bef600d001316b8afabec30fe88e9eae7aa9c32f51a0a53",
+      "verified": true
+    },
+    {
+      "name": "preprocessor_config.json",
+      "size": 228,
+      "sha256": "af4eb4d79cf61b47010fc0bc9352ee967579c417423b4917188d809b7e048948",
+      "verified": true
+    },
+    {
+      "name": "train_results.json",
+      "size": 207,
+      "sha256": "9a9db09ae4fe6c8202d21514f54ec8b3325fd27a453793f99651d4a69b09fb3c",
+      "verified": true
+    }
+  ],
+  "scope": "published PyTorch inference files; no numerical conversion; not a full multi-framework repository snapshot (.bin duplicate / checkpoints / optimizer states / runs excluded)",
+  "source": "/mnt/afs/laishen/gpu_infer/models/DrishtiSharma__finetuned-ViT-human-action-recognition-v1",
+  "load": {
+    "offline": true,
+    "how": "engine 直接以本目录为模型目录加载（config.json + 权重文件同层）",
+    "override": "WEIGHTS_ROOT 指向别的目录时按 <WEIGHTS_ROOT>/<dirname> 解析"
+  },
+  "model_load_tested": true,
+  "completed_at": "2026-11-19T13:16:00.681083+00:00",
+  "load_test": {
+    "phase": "full",
+    "images": 5400,
+    "weights_dir": "weights/",
+    "predictions_sha256": "e166edae27faee03875b9176d2e955935a5b3677cd534f2c3872688d8a8369e5",
+    "verified_at": "2026-11-19T13:26:47.431903+00:00"
+  }
+}

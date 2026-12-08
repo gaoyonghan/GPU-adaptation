@@ -1,0 +1,18 @@
+{
+  "source_sha256": {
+    "tf_model.h5": "3fde90c77fa8c725b0813ae6b7b91a5a590c4653fdfc4d1d54efc6a5d326bc2d",
+    "config.json": "23bb4ae92fffa58e490e9f5e71fb5937c9a70ac9966d17c262dffdf5b624914c",
+    "preprocessor_config.json": "a34861a24e781942424ad790b82bc99348404a2e64ea882de88c40905851698d"
+  },
+  "converted_sha256": "19e5a479aa903d03f14fdfc65d050df92c435295b6cb36e45b7c7c7791a9ea98",
+  "checked_sample_ids": [
+    "anger/image0000006.jpg",
+    "anger/image0000511.jpg",
+    "anger/image0001283.jpg"
+  ],
+  "max_abs_logit_diff": 3.337860107421875e-06,
+  "atol": 0.0002,
+  "rtol": 0.0002,
+  "tensorflow_version": "2.16.2",
+  "torch_version": "2.6.0+cpu"
+}

@@ -1,0 +1,6 @@
+extend = "../ruff.toml"
+
+[lint.per-file-ignores]
+"**/models/*/inference.py" = ["E402"]
+"lirongfu/tests/check_interfaces.py" = ["E402"]
+"lirongfu/tests/test_regressions.py" = ["E402"]

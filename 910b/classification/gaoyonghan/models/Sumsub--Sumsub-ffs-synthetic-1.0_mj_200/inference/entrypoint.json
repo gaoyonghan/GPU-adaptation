@@ -1,0 +1,25 @@
+{
+  "model_id": "Sumsub/Sumsub-ffs-synthetic-1.0_mj_200",
+  "dataset": "COCO2017/val2017.zip",
+  "required_weights": [
+    "config.json",
+    "midjourney200M.pt",
+    "pipeline.py",
+    "midjourney200M.py"
+  ],
+  "sources": [
+    "sum_adapted.ipynb"
+  ],
+  "native": "inference/native.py",
+  "phases": [
+    "preflight",
+    "smoke",
+    "full"
+  ],
+  "reference_samples": 5000,
+  "device": "Ascend 910B / npu:x",
+  "evaluation_scope": "COCO val2017 only; by human",
+  "source_notebook": "sumsub.ipynb",
+  "source_notebook_sha256": "9baed5a3593a22ef5a75cecc49ca6c93a4ba333002a99b51dc214072d4443ccc",
+  "platform": "ascend_npu"
+}

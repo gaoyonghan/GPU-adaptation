@@ -1,0 +1,44 @@
+{
+  "best_global_step": 287,
+  "best_metric": 0.8569742441177368,
+  "best_model_checkpoint": "siglip2-finetune-full/checkpoint-287",
+  "epoch": 1.0,
+  "eval_steps": 500,
+  "global_step": 287,
+  "is_hyper_param_search": false,
+  "is_local_process_zero": true,
+  "is_world_process_zero": true,
+  "log_history": [
+    {
+      "epoch": 1.0,
+      "eval_accuracy": 0.646481178396072,
+      "eval_loss": 0.8569742441177368,
+      "eval_model_preparation_time": 0.0022,
+      "eval_runtime": 120.9539,
+      "eval_samples_per_second": 75.773,
+      "eval_steps_per_second": 9.475,
+      "step": 287
+    }
+  ],
+  "logging_steps": 500,
+  "max_steps": 1722,
+  "num_input_tokens_seen": 0,
+  "num_train_epochs": 6,
+  "save_steps": 500,
+  "stateful_callbacks": {
+    "TrainerControl": {
+      "args": {
+        "should_epoch_stop": false,
+        "should_evaluate": false,
+        "should_log": false,
+        "should_save": true,
+        "should_training_stop": false
+      },
+      "attributes": {}
+    }
+  },
+  "total_flos": 7.676573117475226e+17,
+  "train_batch_size": 32,
+  "trial_name": null,
+  "trial_params": null
+}

@@ -1,0 +1,102 @@
+{
+  "model_id": "apple/AIM-7B",
+  "revision": "f7816c0bbeef13d45d65b58a55d089cc013ceb73",
+  "task": "classification",
+  "dataset_name": "ImageNet2012",
+  "dataset_required": [
+    "val",
+    "meta/class_to_idx.json",
+    "meta/LOC_synset_mapping.txt"
+  ],
+  "required_weights": [
+    "config.json",
+    "pytorch_model.bin",
+    "source.json"
+  ],
+  "weight_artifacts": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "5abff5f0b9a6197df8cc9a4bfeb1944bb0b031e1",
+      "size": 131
+    },
+    "pytorch_model.bin": {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "f692a93d6f95ca49c77f78ffe40197dce7f2c0c3",
+      "size": 25932378746,
+      "lfs": {
+        "sha256": "a3946cd678da3addae3549afe539f0f281babc8773341dcdfee4451524032017",
+        "size": 25932378746,
+        "pointerSize": 136
+      }
+    }
+  },
+  "weight_mirror": "https://www.modelscope.cn/models/apple/AIM-7B/resolve/master/pytorch_model.bin",
+  "official_code_commit": "a018ae3208ef3289cae9aa024947e0bb3b71d3ff",
+  "defaults": {
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2
+  },
+  "computation": {
+    "architecture": "AIMForImageClassification",
+    "dtype": "float32",
+    "torch_seed": 0,
+    "class_count": 1000,
+    "probe_layers": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "max_block_id": -1,
+    "attention": "official torch scaled_dot_product_attention",
+    "processor": "official aim.v1.torch.data.val_transforms(img_size=224)",
+    "shuffle": false,
+    "drop_last": false,
+    "pin_memory": false,
+    "head_linear_bias": true,
+    "checkpoint_loading": "restore bias from pinned checkpoint, strict=True, assign=True"
+  },
+  "timing": {
+    "scope": "synchronized native forward only",
+    "warmup": "first batch repeated twice before timing",
+    "reported_image_ms": "forward_seconds / images * 1000",
+    "reported_batch_ms": "forward_seconds / timed_batches * 1000"
+  },
+  "native_model_config": {
+    "img_size": 224,
+    "patch_size": 14,
+    "embed_dim": 4096,
+    "num_blocks": 32,
+    "num_heads": 32,
+    "probe_layers": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ]
+  },
+  "target_hardware": "Ascend 910B",
+  "runtime": "torch-npu",
+  "benchmark_policy": {
+    "single_device": true,
+    "dtype": "float32",
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2,
+    "seed": 0,
+    "pin_memory": false,
+    "shuffle": false,
+    "drop_last": false,
+    "matmul_tf32": false,
+    "convolution_tf32": true,
+    "timing": "synchronized forward only"
+  },
+  "mirror_urls": {
+    "pytorch_model.bin": "https://www.modelscope.cn/models/apple/AIM-7B/resolve/master/pytorch_model.bin"
+  }
+}

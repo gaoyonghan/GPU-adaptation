@@ -1,0 +1,109 @@
+{
+  "sequence": 152,
+  "source_contributor": "caichengrui",
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "LH-Tech-AI/GyroScope",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights/LH-Tech-AI/GyroScope",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke",
+    "inference_output": "result/run_smoke/inference_output.json",
+    "evaluation_summary": "result/run_smoke/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke/smoke/m152/status.json"
+    ],
+    "devices": [
+      "npu:2"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke/smoke/m152/standardized_classification",
+        "images": 12,
+        "scored_images": 12,
+        "top1_accuracy": 1.0,
+        "top5_accuracy": null,
+        "top5_status": "not_applicable_fewer_than_five_classes",
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "ImageNet-1K val × 4 rotations",
+          "split": null
+        }
+      }
+    ],
+    "samples": 12,
+    "classification_export": "result/run_smoke/classification_export_smoke.json",
+    "run_command": "result/run_smoke/run_command.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001/full/m152/status.json"
+    ],
+    "devices": [
+      "npu:2"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/full/m152/standardized_classification",
+        "images": 200000,
+        "scored_images": 200000,
+        "top1_accuracy": 0.80014,
+        "top5_accuracy": null,
+        "top5_status": "not_applicable_fewer_than_five_classes",
+        "balanced_accuracy": 0.80014,
+        "macro_f1": 0.8001387057007574,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "ImageNet-1K val × 4 rotations",
+          "split": null
+        }
+      }
+    ],
+    "samples": 200000,
+    "classification_export": "result/run_910b_001/classification_export_full.json",
+    "run_command": "result/run_910b_001/run_command.json"
+  },
+  "native_sha256": "5f1ceece5b7134fa970c12f2bafbb3f3686f119de1e3a558287f54419931493d",
+  "resource_paths": [
+    "project/timing_runtime"
+  ],
+  "path_templates": 1,
+  "source_history": {
+    "a100_validation": {
+      "model": "m152",
+      "directory": "LH-Tech-AI--GyroScope",
+      "preflight": "passed",
+      "weights": 3,
+      "native_sha256": "ab5ab37f423731d774847d62ed11a381690afa7cecf4f3bf06d7cd1046ffda68",
+      "used_local_dataset_cache": false,
+      "gpu_forward": "passed",
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "predictions": 1,
+      "seconds": 10.6,
+      "data_source": "default shared dataset",
+      "source_relative_log": "result/ccr_alignment_20261120/m152-gpu.log"
+    }
+  },
+  "provenance": "provenance"
+}

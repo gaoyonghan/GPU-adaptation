@@ -1,0 +1,21 @@
+# Ascend 910B, CANN 8.5.0 and Python 3.11.17
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.7.1+cpu
+torchvision==0.22.1+cpu
+torch-npu==2.7.1.post2
+numpy==1.26.4
+Pillow==11.1.0
+pycocotools==2.0.8
+opencv-python==4.11.0.86
+PyYAML==6.0.4
+ultralytics==8.0.43
+ultralyticsplus==0.0.28
+seaborn==0.13.2
+matplotlib==3.11.2
+scipy==1.12.0
+pandas==3.0.6
+tqdm==4.70.1
+requests==2.34.2
+psutil==7.2.2
+tensorboard==2.21.0
+ultralytics-thop==2.2.5

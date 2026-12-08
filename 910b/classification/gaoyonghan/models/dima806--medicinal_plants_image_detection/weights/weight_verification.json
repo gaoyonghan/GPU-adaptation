@@ -1,0 +1,53 @@
+{
+  "model": 170,
+  "repo": "dima806/medicinal_plants_image_detection",
+  "revision": null,
+  "files": [
+    {
+      "name": ".gitattributes",
+      "size": 1519,
+      "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+      "verified": true
+    },
+    {
+      "name": "README.md",
+      "size": 3561,
+      "sha256": "c22b02c1d813ab39324fc1c77c6b3f432ac8f3eca403aaeaa6d3a92b722733c5",
+      "verified": true
+    },
+    {
+      "name": "config.json",
+      "size": 2758,
+      "sha256": "79a976f078270606e417ecbad562c27405d5e792ef5e604f8764732a6743035a",
+      "verified": true
+    },
+    {
+      "name": "model.safetensors",
+      "size": 343377784,
+      "sha256": "6fa03592d444d53825f3ee3f83b9b09bea63180e7f0073f77658f41e149726eb",
+      "verified": true
+    },
+    {
+      "name": "preprocessor_config.json",
+      "size": 578,
+      "sha256": "ff4f6287fdbe3e1e291b826aa8b7d8e7d7789a1b8a3cc62c817391b5d9e6aa4a",
+      "verified": true
+    }
+  ],
+  "scope": "published PyTorch inference files; no numerical conversion; not a full multi-framework repository snapshot (.bin duplicate / checkpoints / optimizer states / runs excluded)",
+  "source": "/mnt/afs/laishen/gpu_infer/models/dima806__medicinal_plants_image_detection",
+  "load": {
+    "offline": true,
+    "how": "engine 直接以本目录为模型目录加载（config.json + 权重文件同层）",
+    "override": "WEIGHTS_ROOT 指向别的目录时按 <WEIGHTS_ROOT>/<dirname> 解析"
+  },
+  "model_load_tested": true,
+  "completed_at": "2026-11-19T13:16:06.397229+00:00",
+  "load_test": {
+    "phase": "full",
+    "images": 3680,
+    "weights_dir": "weights/",
+    "predictions_sha256": "226338b256808417fa5af482ea67147c04936cce4c5c6f3bf5d1142be729d4ea",
+    "verified_at": "2026-11-19T13:26:47.431903+00:00"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "sequence": 90,
+  "omitted_external_links": [],
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "touchtech/fashion-images-gender-age-vit-large-patch16-224-in21k-v2",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/eval_m90_proxy.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke",
+    "inference_output": "result/run_smoke/inference_output.json",
+    "evaluation_summary": "result/run_smoke/evaluation_summary.json",
+    "native_status": [],
+    "devices": [
+      "npu:0"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke/m090/standardized_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 0.4,
+        "top5_accuracy": null,
+        "top5_status": "unavailable_native_output_missing_top5",
+        "balanced_accuracy": 0.4,
+        "macro_f1": 0.3333333333333333,
+        "qualification": "selected_proxy_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "fashion_age_proxy",
+          "split": null,
+          "relation": null
+        }
+      }
+    ],
+    "samples": 10,
+    "classification_export": "result/run_smoke/classification_export_smoke.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [],
+    "devices": [
+      "npu:0"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/m090/standardized_classification",
+        "images": 50,
+        "scored_images": 50,
+        "top1_accuracy": 0.38,
+        "top5_accuracy": null,
+        "top5_status": "unavailable_native_output_missing_top5",
+        "balanced_accuracy": 0.38,
+        "macro_f1": 0.34661685783436813,
+        "qualification": "selected_proxy_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "fashion_age_proxy",
+          "split": null,
+          "relation": null
+        }
+      }
+    ],
+    "samples": 50,
+    "classification_export": "result/run_910b_001/classification_export_full.json"
+  },
+  "native_sha256": "a8be7dfb3414250e0205cc21930f6b44d287f3b4bb365fe48993d4d518c51730",
+  "resource_paths": [
+    "project/backends/classification8_eval",
+    "project/datasets",
+    "project/evaluation/classification",
+    "project/protocol_alignment",
+    "project/timing_runtime"
+  ],
+  "path_templates": 101,
+  "provenance": "provenance"
+}

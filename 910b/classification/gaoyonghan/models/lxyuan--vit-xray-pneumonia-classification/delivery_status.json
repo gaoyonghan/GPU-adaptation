@@ -1,0 +1,78 @@
+{
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "lxyuan/vit-xray-pneumonia-classification",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke",
+    "inference_output": "result/run_smoke/inference_output.json",
+    "evaluation_summary": "result/run_smoke/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke/status.json"
+    ],
+    "devices": [],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke/score_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 0.9,
+        "top5_accuracy": null,
+        "top5_status": "not_applicable_fewer_than_five_classes",
+        "balanced_accuracy": 0.9,
+        "macro_f1": 0.898989898989899,
+        "qualification": "smoke_test_subset",
+        "accepted_for_report": null,
+        "dataset": {
+          "name": "keremberke/chest-xray-classification",
+          "split": "test"
+        }
+      }
+    ],
+    "samples": 10
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001/status.json"
+    ],
+    "devices": [],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/score_classification",
+        "images": 582,
+        "scored_images": 582,
+        "top1_accuracy": 0.9673539518900344,
+        "top5_accuracy": null,
+        "top5_status": "not_applicable_fewer_than_five_classes",
+        "balanced_accuracy": 0.9700559183847697,
+        "macro_f1": 0.9613738852813475,
+        "qualification": "full_local_split",
+        "accepted_for_report": null,
+        "dataset": {
+          "name": "keremberke/chest-xray-classification",
+          "split": "test"
+        }
+      }
+    ],
+    "samples": 582
+  },
+  "native_sha256": "f94f9dab00ff739d002ec1733a34783a58a8293a55ad9df43191de296bb35da4"
+}

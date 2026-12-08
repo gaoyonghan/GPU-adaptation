@@ -1,0 +1,29 @@
+{
+  "model": "Jayanth2002/dinov2-base-finetuned-SkinDisease",
+  "folder": "Jayanth2002_dinov2-base-finetuned-SkinDisease",
+  "dataset": "SkinCancer_test_dinov2_matched",
+  "execution_backend": "torch-npu",
+  "state": "completed",
+  "npu_run": "run_910b_001",
+  "images": 1101,
+  "scored_images": 1101,
+  "batch_size": 8,
+  "workers": 4,
+  "warmup": 2,
+  "npu_backend": {
+    "backend": "npu",
+    "device": "npu:0",
+    "device_name": "Ascend910B2C",
+    "dtype": "float32",
+    "torch": "2.7.1+cpu",
+    "torch_npu": "2.7.1.post2"
+  },
+  "weight_sha256": {
+    "config.json": "fcd0213c0750af409105a4e12ef311392be818fd8449b549343f6218c9f9e183",
+    "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828",
+    "pytorch_model.bin": "9107f296e77604842ee0edf9d42a2c7b403f0465ac3b02e4d32564abab9f692d"
+  },
+  "samples_sha256": "a58b6a404efee98c8e2e8faa087df9129432b0a9fd10b138fda39608c33dfa05",
+  "top1_accuracy": 0.17529518619436876,
+  "forward_ms_per_image": 1.4848951504081083
+}

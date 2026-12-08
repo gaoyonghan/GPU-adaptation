@@ -1,0 +1,138 @@
+{
+  "model_id": "nateraw/vit-base-patch16-224-cifar10",
+  "revision": "b55eeb4221d3a568f627078ed6f27b967810be3d",
+  "task": "classification",
+  "dataset_name": "CIFAR10_test",
+  "dataset_display_name": "CIFAR10_test",
+  "dataset_required": [
+    "images",
+    "meta/source.json",
+    "meta/samples.json"
+  ],
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json",
+    "pytorch_model.bin",
+    "source.json"
+  ],
+  "weight_artifacts": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "c015d3ac7fc6a4968b6a539b85c553554d5c192a",
+      "size": 918
+    },
+    "preprocessor_config.json": {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "70fbc148eb26a06bac351d46fddc0a23037b4ce4",
+      "size": 160
+    },
+    "pytorch_model.bin": {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "e01bce1966989501dc3b3f949b6871a9e90c834e",
+      "size": 343306743,
+      "lfs": {
+        "sha256": "5888ea39698a0fe8bb8ddeb8b41aa0d62e26585bcfc119948be1999d1fc49698",
+        "size": 343306743,
+        "pointerSize": 134
+      }
+    }
+  },
+  "weight_file": "pytorch_model.bin",
+  "defaults": {
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2
+  },
+  "dataset_source": {
+    "kind": "parquet",
+    "repo_id": "uoft-cs/cifar10",
+    "revision": "0b2714987fa478483af9968de7c934580d0bb9a2",
+    "split": "test",
+    "expected_images": 10000,
+    "artifacts": [
+      {
+        "rfilename": "plain_text/test-00000-of-00001.parquet",
+        "blobId": "e12a1bf7067c6cdc00be0a20f4a0d431e982ce92",
+        "size": 23940850,
+        "lfs": {
+          "sha256": "841389e6f2d64f28bf17310e430aebac20ec3ba611a3c5e231dc93c645ce84de",
+          "size": 23940850,
+          "pointerSize": 133
+        }
+      }
+    ],
+    "label_column": "label",
+    "label_mode": "enum",
+    "value_to_label": {
+      "0": "airplane",
+      "1": "automobile",
+      "2": "bird",
+      "3": "cat",
+      "4": "deer",
+      "5": "dog",
+      "6": "frog",
+      "7": "horse",
+      "8": "ship",
+      "9": "truck"
+    },
+    "image_column": "img"
+  },
+  "dataset_label_to_model_label": {
+    "airplane": "airplane",
+    "automobile": "automobile",
+    "bird": "bird",
+    "cat": "cat",
+    "deer": "deer",
+    "dog": "dog",
+    "frog": "frog",
+    "horse": "horse",
+    "ship": "ship",
+    "truck": "truck"
+  },
+  "native_labels": {
+    "0": "LABEL_0",
+    "1": "LABEL_1",
+    "2": "LABEL_2",
+    "3": "LABEL_3",
+    "4": "LABEL_4",
+    "5": "LABEL_5",
+    "6": "LABEL_6",
+    "7": "LABEL_7",
+    "8": "LABEL_8",
+    "9": "LABEL_9"
+  },
+  "evaluation_labels": {
+    "0": "airplane",
+    "1": "automobile",
+    "2": "bird",
+    "3": "cat",
+    "4": "deer",
+    "5": "dog",
+    "6": "frog",
+    "7": "horse",
+    "8": "ship",
+    "9": "truck"
+  },
+  "output_mode": "softmax",
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "computation": {
+    "architecture": [
+      "ViTForImageClassification"
+    ],
+    "dtype": "float32",
+    "seed": 0,
+    "attention": "eager",
+    "shuffle": false,
+    "drop_last": false,
+    "pin_memory": false
+  },
+  "timing": {
+    "scope": "synchronized native forward only",
+    "reported_image_ms": "forward_seconds / images * 1000"
+  },
+  "require_all_mapped_labels": false
+}

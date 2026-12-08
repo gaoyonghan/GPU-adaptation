@@ -1,0 +1,641 @@
+{
+  "source_root": "/root/Image_Classification/apple_mobileclip_s0_timm",
+  "copied_files": [
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/pytorch_model.bin",
+      "destination": "weights/pytorch_model.bin",
+      "sha256": "c6c3fd4237d0077d0a0c7ff71043c667d638e5f80c77b6a55a6099578c26ea1e"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/config.json",
+      "destination": "weights/config.json",
+      "sha256": "cc489b195c266716ff753a76501968859160ce24424033dcb46fe8bcc23e0061"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/mobileclip_s0.pt",
+      "destination": "weights/mobileclip_s0.pt",
+      "sha256": "809b408eff74f8058843e86a1f92967097d42ba782450e85b8f4867b7f0ca0b7"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/.gitignore",
+      "destination": "inference/ml-mobileclip-main/.gitignore",
+      "sha256": "4c2c81a7761a822473b93e2024a2d9033a2a0b88b0b2aa4e0d2a337972957ce8"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ACKNOWLEDGEMENTS",
+      "destination": "inference/ml-mobileclip-main/ACKNOWLEDGEMENTS",
+      "sha256": "1fdf63aae2e325e2efde1aed1d3cc9addb063ea60a31f40d2a564bd7c29ac283"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/LICENSE",
+      "destination": "inference/ml-mobileclip-main/LICENSE",
+      "sha256": "e7b09f708a137b12d14656d05dce036353b426f53eebd215106738a00a0a9357"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/LICENSE_DATA",
+      "destination": "inference/ml-mobileclip-main/LICENSE_DATA",
+      "sha256": "f7f28b8c7a1af76b9874ca6d040e8b1eb6768fd1043106c9d315090ea96754e7"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/LICENSE_MODELS",
+      "destination": "inference/ml-mobileclip-main/LICENSE_MODELS",
+      "sha256": "30c59d255d2b4075ba11b81ce5aa0109c28d28138d66d52f7f5d8cbba814df8b"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/README.md",
+      "destination": "inference/ml-mobileclip-main/README.md",
+      "sha256": "ee6649a0fa45635dcd6a7b543dec5cc3ac64e017186e70199348f0f4a8cef62e"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/docs/fig_accuracy_latency.png",
+      "destination": "inference/ml-mobileclip-main/docs/fig_accuracy_latency.png",
+      "sha256": "3518a573b474cb0dee8b08ac87925251cf446eb3744a2beb1c807c5ecb5ef840"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/docs/fig_accuracy_latency_v2.png",
+      "destination": "inference/ml-mobileclip-main/docs/fig_accuracy_latency_v2.png",
+      "sha256": "0bb333db2b23ec19718199d100ea1ea41ed08abc37f2722d51ee2f6b708d3c5a"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/eval/zeroshot_imagenet.py",
+      "destination": "inference/ml-mobileclip-main/eval/zeroshot_imagenet.py",
+      "sha256": "77b02c931eb7a98d3d3b7a53772f228289bbaa3a84dfa3559e652c704fb13093"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/get_pretrained_models.sh",
+      "destination": "inference/ml-mobileclip-main/get_pretrained_models.sh",
+      "sha256": "df67d8b9cd4121c1239eb7691f5a32b117c8ffe195b22891700ed6252e398c7f"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/hf_dataset_example.py",
+      "destination": "inference/ml-mobileclip-main/hf_dataset_example.py",
+      "sha256": "d43123a009d7e3f5f6894e36e99a065cec6001b5b30ca8500d36513069af06a8"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/ACKNOWLEDGEMENTS",
+      "destination": "inference/ml-mobileclip-main/ios_app/ACKNOWLEDGEMENTS",
+      "sha256": "cafc2cc9fdc046a16db9788c79dd6810eb0b63895a1b122d43e72029a2a7a2c4"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Assets.xcassets/AccentColor.colorset/Contents.json",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Assets.xcassets/AccentColor.colorset/Contents.json",
+      "sha256": "9af65086fa30b49252fae1a1225731691de794f7775af74d71befeb507d12b7c"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Assets.xcassets/AddClassName.colorset/Contents.json",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Assets.xcassets/AddClassName.colorset/Contents.json",
+      "sha256": "6f28a54437586e91bc76a365d888aabc59f98eba7a5e27df2471a873cbc58a04"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Assets.xcassets/AppIcon.appiconset/Contents.json",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Assets.xcassets/AppIcon.appiconset/Contents.json",
+      "sha256": "554c06afb2bf81e3af423161e55281ea25575759a2d2d8c63229d4981d89bd0b"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Assets.xcassets/Contents.json",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Assets.xcassets/Contents.json",
+      "sha256": "0fd49ba3c3585c709678e0046a821c3c60685ec7063720d30d3a3448be3a208b"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Assets.xcassets/Preset.colorset/Contents.json",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Assets.xcassets/Preset.colorset/Contents.json",
+      "sha256": "c4c443fbee2135831ba7a42ef3e2aa232cdb2e557d821230dad24798886649c8"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Assets.xcassets/PresetDisabled.colorset/Contents.json",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Assets.xcassets/PresetDisabled.colorset/Contents.json",
+      "sha256": "f97116d68ee92ddd0326c920a269e8691f3e613eaa243fa24210e05427a7b402"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Assets.xcassets/PromptEditor.colorset/Contents.json",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Assets.xcassets/PromptEditor.colorset/Contents.json",
+      "sha256": "2b6892ec764c7ac82718169605660ae2a8810292a06ade7df40fd641dda08e24"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Assets.xcassets/PromptEditorBackground.colorset/Contents.json",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Assets.xcassets/PromptEditorBackground.colorset/Contents.json",
+      "sha256": "494b2643961a2296d1b3ff02c9bb0ef0f7b3af0a3f36722aea13d01b0c7dd60a"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/AsyncFactory.swift",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/AsyncFactory.swift",
+      "sha256": "b1c54d56fc4d1c6820bd208c85f9b55d831f8c3ad1a1cd5bda4c9d124cbfeaaa"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/CameraController.swift",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/CameraController.swift",
+      "sha256": "c5c0824e2bcca428b2be0d8298c9fd75164c8ea010f4e27ef27c7816237459ff"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Configuration/Build.xcconfig",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Configuration/Build.xcconfig",
+      "sha256": "3613eb3bf8b382f4b3ac3ff2389249966e414a5ddff90e1fcaa3a0102964ebb2"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/ContentView.swift",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/ContentView.swift",
+      "sha256": "5d78f40d625636001d9ca925f40ceab989905d158366d31e5b30fa724eea5cdc"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/DisplayPrediction.swift",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/DisplayPrediction.swift",
+      "sha256": "a8f0d435174f00b8c09c960e030e1df5f70eae24fd2488dcd61e619095753e02"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Extensions.swift",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Extensions.swift",
+      "sha256": "975d2c5601a5949dd458c17d3b8e5de2f6b6eab46b3c188026f2e09b3c736752"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/MobileCLIPExploreApp.swift",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/MobileCLIPExploreApp.swift",
+      "sha256": "6df254b4e855743f8395693b3ddb1e397b9b62ad5e716eaf1e0aa36f75f53b74"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Models/README.md",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Models/README.md",
+      "sha256": "b6f167863d24e15a95766b02ae27abf9061d4b7eabb4ff445d96438b26566685"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Models.swift",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Models.swift",
+      "sha256": "29376348edfe8c1dd8600c83b300fb6da08589f819f5b5d6fccd97298d2a4bbf"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Preview Content/Preview Assets.xcassets/Contents.json",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Preview Content/Preview Assets.xcassets/Contents.json",
+      "sha256": "0fd49ba3c3585c709678e0046a821c3c60685ec7063720d30d3a3448be3a208b"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Prompt.swift",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Prompt.swift",
+      "sha256": "d2f01cedefdc51751ae44eb5fee5e6a2b5fef66d0dc7d4373151bb6b05ef9f96"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Resources/clip-merges.txt",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Resources/clip-merges.txt",
+      "sha256": "7e0847f6fced8bd28a736dcaeab20e64ac19010771700197ba479a0a8e517d4f"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Resources/clip-vocab.json",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Resources/clip-vocab.json",
+      "sha256": "7aeb221a2a93047170070379743b49204c13d6993d9947323cd94b75c1f657ba"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Tokenizer/CLIPTokenizer.swift",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Tokenizer/CLIPTokenizer.swift",
+      "sha256": "4c578d4bb64490f98289d5351133c5cd506b6a437537dafe8e30f354a038180e"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Tokenizer/GPT2ByteEncoder.swift",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Tokenizer/GPT2ByteEncoder.swift",
+      "sha256": "b622e498733e84aa45055cd4b3ee476cf60e288a3cf32bce3527b6112a06bfbc"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Tokenizer/Utils.swift",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Tokenizer/Utils.swift",
+      "sha256": "34aa1b3a300d4e0583af90f6e8d17a7815dabb795e1d36ae10d1e6905c8a4e41"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Views/Helpers/PredictionsTable.swift",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Views/Helpers/PredictionsTable.swift",
+      "sha256": "ef1ca237bea8b55005e2c9ac03da4ab18bf1ab274f8e138b9ed352411eec8119"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Views/Helpers/PromptPreview.swift",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Views/Helpers/PromptPreview.swift",
+      "sha256": "353fdc5ddefa2254f919fb1792b7808fe1eb7958ddf9d59a43ce8e43bb640564"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Views/Helpers/VideoFrameView.swift",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Views/Helpers/VideoFrameView.swift",
+      "sha256": "6a43dfcc38e12ed1787ce2ac3e488b77e5e1b5995c117b6aae45df8b38c07263"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Views/InferenceView.swift",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Views/InferenceView.swift",
+      "sha256": "a319c68cbec462115f26361bd3139e193d9e1322c3c0183fc5dd342a8edfeebe"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Views/InfoView.swift",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Views/InfoView.swift",
+      "sha256": "36b44d1ead59cefa051e92e85b45b63c303b90138eefa4c026e3a009ff77062b"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/Views/PromptEditor.swift",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/Views/PromptEditor.swift",
+      "sha256": "2b8048b897cd165e02de3a050366362778915265108d74e8881f7a899e8fee39"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore/ZSImageClassification.swift",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore/ZSImageClassification.swift",
+      "sha256": "acb46653ad7124d3a42d55d459e89fbec16ff78a60383d6f5adae97ec309d33b"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore.xcodeproj/project.pbxproj",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore.xcodeproj/project.pbxproj",
+      "sha256": "41ad7108431fc0a419b3c49a325cd3b959f8fe0ea642fd048969c2c729c45806"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+      "sha256": "7f3b00b5c3fdb45242d7b87e1e5c4e25d1fa8129a16c94295ecc4e8ea2235c5f"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist",
+      "sha256": "dfa0f9bb85b95ccba9c6811adadf8cb407fb5d52088e89db83ebc308ec448542"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore.xcodeproj/project.xcworkspace/xcuserdata/pavankumaranasosaluvasu.xcuserdatad/UserInterfaceState.xcuserstate",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore.xcodeproj/project.xcworkspace/xcuserdata/pavankumaranasosaluvasu.xcuserdatad/UserInterfaceState.xcuserstate",
+      "sha256": "d028f4106e1344c420abb068c324616f390b83cb43b1e27a32ba0666623235a4"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/MobileCLIPExplore.xcodeproj/xcuserdata/pavankumaranasosaluvasu.xcuserdatad/xcschemes/xcschememanagement.plist",
+      "destination": "inference/ml-mobileclip-main/ios_app/MobileCLIPExplore.xcodeproj/xcuserdata/pavankumaranasosaluvasu.xcuserdatad/xcschemes/xcschememanagement.plist",
+      "sha256": "a944b31162d2b9051dab1798c7e23facfc1d4076649276db294f120ccf0635db"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/README.md",
+      "destination": "inference/ml-mobileclip-main/ios_app/README.md",
+      "sha256": "7599ced31293e7dccaa9a2ad9c257109a222a5dcf7de4fb56266efc20245b78e"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/docs/app_screenshots/examples.png",
+      "destination": "inference/ml-mobileclip-main/ios_app/docs/app_screenshots/examples.png",
+      "sha256": "bc3f092f41f31e1437699ce1648557cfb113b63f22eb77b36c44815ed137623d"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/ios_app/docs/app_screenshots/model_directory_guide.png",
+      "destination": "inference/ml-mobileclip-main/ios_app/docs/app_screenshots/model_directory_guide.png",
+      "sha256": "11334273565dd43ed8ba9597a52abd3a2f59ca5029108959c32b5fa60881c2ee"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip/__init__.py",
+      "destination": "inference/ml-mobileclip-main/mobileclip/__init__.py",
+      "sha256": "1e36a5dd9bb1dd291cba40116ced611fc3598b44a3536e4c9859e3a0e3cc2e39"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip/clip.py",
+      "destination": "inference/ml-mobileclip-main/mobileclip/clip.py",
+      "sha256": "2bd44c3cc9dad132b8b1977aa94d5517e593d5a6a27eed58c42bb9b0879c96dc"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip/configs/mobileclip_b.json",
+      "destination": "inference/ml-mobileclip-main/mobileclip/configs/mobileclip_b.json",
+      "sha256": "f947896526ada336578ab674c712af390f76a867f093792e17e1749961fb5369"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip/configs/mobileclip_s0.json",
+      "destination": "inference/ml-mobileclip-main/mobileclip/configs/mobileclip_s0.json",
+      "sha256": "b34a4607bb2bac1f096c05fe2f77b205a9c80a5c528690c9bbfcb6a3b7864d94"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip/configs/mobileclip_s1.json",
+      "destination": "inference/ml-mobileclip-main/mobileclip/configs/mobileclip_s1.json",
+      "sha256": "1291530ef81e8ed26186bdae8f0652369f67decfb3bba41f248f15aea254cf51"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip/configs/mobileclip_s2.json",
+      "destination": "inference/ml-mobileclip-main/mobileclip/configs/mobileclip_s2.json",
+      "sha256": "ed62da26bb2620104694b04b778d564de481af31fde9fe4ddf33b8f89bc764bd"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip/image_encoder.py",
+      "destination": "inference/ml-mobileclip-main/mobileclip/image_encoder.py",
+      "sha256": "cfeda11edf7c65a01618b027e3030c0787c2430e8d062d9c7964a4ebdd36e08e"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip/logger.py",
+      "destination": "inference/ml-mobileclip-main/mobileclip/logger.py",
+      "sha256": "ef203982457e08ec2a69572a14082925481e55406f988c3f8431be51072adb7a"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip/models/__init__.py",
+      "destination": "inference/ml-mobileclip-main/mobileclip/models/__init__.py",
+      "sha256": "f85ac947afed7d7f950f6fd21e406d84c96e09b035ea237e44e522720f9870e0"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip/models/mci.py",
+      "destination": "inference/ml-mobileclip-main/mobileclip/models/mci.py",
+      "sha256": "a1c39c1a6ed8053d160983dad6615565ecc11520bf47bccd3ebfc43e433a2536"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip/models/vit.py",
+      "destination": "inference/ml-mobileclip-main/mobileclip/models/vit.py",
+      "sha256": "b47979dd492af97a37fdcde4c2def7ba2280ae02d3e73861e1fdfeba9092bc48"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip/modules/__init__.py",
+      "destination": "inference/ml-mobileclip-main/mobileclip/modules/__init__.py",
+      "sha256": "c4805da2d1d44882d44f0f549b835f2ee9c312d36e415291719955870262877f"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip/modules/common/__init__.py",
+      "destination": "inference/ml-mobileclip-main/mobileclip/modules/common/__init__.py",
+      "sha256": "c4805da2d1d44882d44f0f549b835f2ee9c312d36e415291719955870262877f"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip/modules/common/mobileone.py",
+      "destination": "inference/ml-mobileclip-main/mobileclip/modules/common/mobileone.py",
+      "sha256": "450517f3b7b3ffacb11c1a03a28f601bdb7e2be2b963ae4ebb2dda59fbcbb107"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip/modules/common/transformer.py",
+      "destination": "inference/ml-mobileclip-main/mobileclip/modules/common/transformer.py",
+      "sha256": "d387c39fc7b4a73a8a78d94007fa455ab383c07e7e226708b85c44990b0e8e4a"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip/modules/image/__init__.py",
+      "destination": "inference/ml-mobileclip-main/mobileclip/modules/image/__init__.py",
+      "sha256": "c4805da2d1d44882d44f0f549b835f2ee9c312d36e415291719955870262877f"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip/modules/image/image_projection.py",
+      "destination": "inference/ml-mobileclip-main/mobileclip/modules/image/image_projection.py",
+      "sha256": "978d1821606e9d1fc9627f91c541f46f9ce45753a706d6b318f87b1dca264260"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip/modules/image/replknet.py",
+      "destination": "inference/ml-mobileclip-main/mobileclip/modules/image/replknet.py",
+      "sha256": "91b7194d3dca01da6fec8a5f453ecc08b12b8def229b6e813a5f00e17fb873b9"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip/modules/text/__init__.py",
+      "destination": "inference/ml-mobileclip-main/mobileclip/modules/text/__init__.py",
+      "sha256": "c4805da2d1d44882d44f0f549b835f2ee9c312d36e415291719955870262877f"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip/modules/text/repmixer.py",
+      "destination": "inference/ml-mobileclip-main/mobileclip/modules/text/repmixer.py",
+      "sha256": "a32584d33bfc193cdfd3fe407f83feaeea8694aaa1d25ede13d2a98f072faf67"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip/modules/text/tokenizer.py",
+      "destination": "inference/ml-mobileclip-main/mobileclip/modules/text/tokenizer.py",
+      "sha256": "839ebd28e34f177dc9fb6056820854cb75dc8f4bc313e834d16d58a4e6621b09"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip/text_encoder.py",
+      "destination": "inference/ml-mobileclip-main/mobileclip/text_encoder.py",
+      "sha256": "6b5a6576b5217991c85f03b7f743fc8ff1c90e87ec4ca1b64aecb957ac5c1d6d"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip2/mobileclip2.py",
+      "destination": "inference/ml-mobileclip-main/mobileclip2/mobileclip2.py",
+      "sha256": "24a359adddc1494cc7838b0355333c73157d00ca6f24f3fd5e61dc66abc9b16d"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip2/model_configs/MobileCLIP-L-14.json",
+      "destination": "inference/ml-mobileclip-main/mobileclip2/model_configs/MobileCLIP-L-14.json",
+      "sha256": "8d33c02c322cbb7ff6df7987e352af8d86a8370eb165415e2ee866c1ac3e04ac"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip2/model_configs/MobileCLIP-S3.json",
+      "destination": "inference/ml-mobileclip-main/mobileclip2/model_configs/MobileCLIP-S3.json",
+      "sha256": "bc86f9ba28e69cad06587a89fa08833d7bc4a9d190b792ec066b0f5ba39fe46e"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip2/model_configs/MobileCLIP-S4.json",
+      "destination": "inference/ml-mobileclip-main/mobileclip2/model_configs/MobileCLIP-S4.json",
+      "sha256": "c0458d912879fef4532295f8fc86359f222d4fe0437f27631e24aab98cfecc94"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip2/model_configs/MobileCLIP2-B.json",
+      "destination": "inference/ml-mobileclip-main/mobileclip2/model_configs/MobileCLIP2-B.json",
+      "sha256": "00e8e240741464c9776c3179b257f0c260bcd1ca7abf2aa788fae5db0a9e3d8c"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip2/model_configs/MobileCLIP2-L-14.json",
+      "destination": "inference/ml-mobileclip-main/mobileclip2/model_configs/MobileCLIP2-L-14.json",
+      "sha256": "8d33c02c322cbb7ff6df7987e352af8d86a8370eb165415e2ee866c1ac3e04ac"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip2/model_configs/MobileCLIP2-S0.json",
+      "destination": "inference/ml-mobileclip-main/mobileclip2/model_configs/MobileCLIP2-S0.json",
+      "sha256": "a44413ef9ba8793313fb444686b1ca07d165f6273bd1758ffa801c47950847a5"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip2/model_configs/MobileCLIP2-S2.json",
+      "destination": "inference/ml-mobileclip-main/mobileclip2/model_configs/MobileCLIP2-S2.json",
+      "sha256": "4bd3130ec0b2669de4c5c01165f2933e1da4b84de7bc33f7011d2ae63a2582af"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip2/model_configs/MobileCLIP2-S3.json",
+      "destination": "inference/ml-mobileclip-main/mobileclip2/model_configs/MobileCLIP2-S3.json",
+      "sha256": "c2c75f4ef04b68e04b8374a26b402dd847c3c08a85c0348d4073bbd5a7fe17d9"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip2/model_configs/MobileCLIP2-S4.json",
+      "destination": "inference/ml-mobileclip-main/mobileclip2/model_configs/MobileCLIP2-S4.json",
+      "sha256": "1f704dcd863d4802bfdae627a79809bd44b85ab6e16e25d1b24147ea498cc0c2"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/mobileclip2/open_clip_inference_only.patch",
+      "destination": "inference/ml-mobileclip-main/mobileclip2/open_clip_inference_only.patch",
+      "sha256": "699edc920405014ecd3b445bdd4a2ce431ecbb8b1c0ed49a82ac238ed661f100"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/requirements.txt",
+      "destination": "inference/ml-mobileclip-main/requirements.txt",
+      "sha256": "509aa2e00f8a4fb265e9f20c6be7e664b475b9457e1797f3c81942789571e012"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/results/mobileclip2_b.jsonl",
+      "destination": "inference/ml-mobileclip-main/results/mobileclip2_b.jsonl",
+      "sha256": "c54e7b4a32e04ff483d0d7b46ae243ed8686fb7a48a2cb56d97cccc0aaa3d729"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/results/mobileclip2_l14.jsonl",
+      "destination": "inference/ml-mobileclip-main/results/mobileclip2_l14.jsonl",
+      "sha256": "8c69bc56890d5fb86b938ef776d7f89077682ce5db13531a1f9da9a6fb7fb77a"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/results/mobileclip2_s0.jsonl",
+      "destination": "inference/ml-mobileclip-main/results/mobileclip2_s0.jsonl",
+      "sha256": "3e25da4d1cbd83c11a376d3187234cdcaeac27792a927be43e796fdb912fa614"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/results/mobileclip2_s2.jsonl",
+      "destination": "inference/ml-mobileclip-main/results/mobileclip2_s2.jsonl",
+      "sha256": "41bafa10f205b2845e3a453fa57529ff6d74971f4b81cfc9e0c38decadccf505"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/results/mobileclip2_s3.jsonl",
+      "destination": "inference/ml-mobileclip-main/results/mobileclip2_s3.jsonl",
+      "sha256": "94a7f5a5a622dd04cefcf35b5f216c9649dbe65eabbced9a2e898d101592ed7d"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/results/mobileclip2_s4.jsonl",
+      "destination": "inference/ml-mobileclip-main/results/mobileclip2_s4.jsonl",
+      "sha256": "38c4df6f2f1c512525afc15aefff251e27e5260ae3df91ca59d7ebd9cfeee665"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/results/mobileclip_b.jsonl",
+      "destination": "inference/ml-mobileclip-main/results/mobileclip_b.jsonl",
+      "sha256": "54cce45c39f16fc025e296e504e416520c369b182e697b386ceb84543fdaa3cb"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/results/mobileclip_b_lt.jsonl",
+      "destination": "inference/ml-mobileclip-main/results/mobileclip_b_lt.jsonl",
+      "sha256": "ff3bfa992e7b208d67859b1ec1c531b8526dbfee5ad0b490f26234ec324a48fc"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/results/mobileclip_l14.jsonl",
+      "destination": "inference/ml-mobileclip-main/results/mobileclip_l14.jsonl",
+      "sha256": "95cc0fa503df0b5e6e9407e27af96f25cc9ee7d3f8468b97419639319beb1693"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/results/mobileclip_s0.jsonl",
+      "destination": "inference/ml-mobileclip-main/results/mobileclip_s0.jsonl",
+      "sha256": "65bc421bae5176b06f426e05afd5bfc6b3181244004aa71b642de97dd84abbb3"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/results/mobileclip_s1.jsonl",
+      "destination": "inference/ml-mobileclip-main/results/mobileclip_s1.jsonl",
+      "sha256": "d1908cd7c37f605476224531e4dc965681928c1edfe9e024364a7b1c0bd45770"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/results/mobileclip_s2.jsonl",
+      "destination": "inference/ml-mobileclip-main/results/mobileclip_s2.jsonl",
+      "sha256": "94a09d424dadf1c6a9c603efafa913884455f2a99af8ff182d040872ba242a69"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/results/mobileclip_s3.jsonl",
+      "destination": "inference/ml-mobileclip-main/results/mobileclip_s3.jsonl",
+      "sha256": "2a8ec7186a86fcb8fe8b80d29318ef404af6936168e8204ff33add9a7ddca1e0"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/results/mobileclip_s4.jsonl",
+      "destination": "inference/ml-mobileclip-main/results/mobileclip_s4.jsonl",
+      "sha256": "c9d74c3fc213ac54ce99e6f80810cded286b79a5f42518ddf357797cf2368764"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/setup.py",
+      "destination": "inference/ml-mobileclip-main/setup.py",
+      "sha256": "0b788ecaf1327a7ceaefff377db50ddb554bd1d0a12e25f804abc057a9c51410"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/training/README.md",
+      "destination": "inference/ml-mobileclip-main/training/README.md",
+      "sha256": "2eb0902fdb6c7efc01c81e6ac76e67065f0c39bdbdfbfd6ac1ceb012782468bf"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/training/__init__.py",
+      "destination": "inference/ml-mobileclip-main/training/__init__.py",
+      "sha256": "1f4ef005dce15579a127e676fb7bf0e34b301ae1f06c62e1128a89050029f624"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/training/configs/datacompdr12m.json",
+      "destination": "inference/ml-mobileclip-main/training/configs/datacompdr12m.json",
+      "sha256": "db752a6cf3afed7778716eed009177117efb91c0569cbbceca57f51e97c7d33c"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/training/configs/datacompdr1b.json",
+      "destination": "inference/ml-mobileclip-main/training/configs/datacompdr1b.json",
+      "sha256": "297e42fbf8f0c33d30cdeae38c2768f77bb2853c28f7db746dd78d73c997fc6f"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/training/configs/run_datacomp12m.sh",
+      "destination": "inference/ml-mobileclip-main/training/configs/run_datacomp12m.sh",
+      "sha256": "c5678360d72982ccde42b6f55be74b04bcc1c598383723c360dada1e8251f6b0"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/training/configs/run_datacompdr12m.sh",
+      "destination": "inference/ml-mobileclip-main/training/configs/run_datacompdr12m.sh",
+      "sha256": "528bd923185f9a93ae7e13b8775e67db6f27504a4c1dc754c6b797a59b55d41c"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/training/configs/run_datacompdr1b.sh",
+      "destination": "inference/ml-mobileclip-main/training/configs/run_datacompdr1b.sh",
+      "sha256": "dd8a8159154da0c96b9186ac448c0ad3fb8e4a0055cfc29fa227f3ac5e314330"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/training/configs/run_dfndr12m.sh",
+      "destination": "inference/ml-mobileclip-main/training/configs/run_dfndr12m.sh",
+      "sha256": "b7deb3f4da812ef4ea96e2361c9a029661c7c1d13f25770f699f1035d791cbae"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/training/configs/run_dfndr2b.sh",
+      "destination": "inference/ml-mobileclip-main/training/configs/run_dfndr2b.sh",
+      "sha256": "f47b73ab96e396e8049ad7060bcf99cde5fd3ee007ef10f6ba3d46ade9cc15f8"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/training/dr/__init__.py",
+      "destination": "inference/ml-mobileclip-main/training/dr/__init__.py",
+      "sha256": "dbed4bee66a185533d365839efe6144fd3e113743563a4e0fc92a6b3975ce3a4"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/training/dr/transforms.py",
+      "destination": "inference/ml-mobileclip-main/training/dr/transforms.py",
+      "sha256": "cb88ec74f9bb24241c78a58c2e06a9d973cff4ad914f7347f74b091f10d803d4"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/training/dr/transforms_base.py",
+      "destination": "inference/ml-mobileclip-main/training/dr/transforms_base.py",
+      "sha256": "62b2398b9e01023108bd9a3bd922f698ece2ab9f1d568fe5b705209e14de3af5"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/training/open_clip_v1.patch",
+      "destination": "inference/ml-mobileclip-main/training/open_clip_v1.patch",
+      "sha256": "1cbb18dc920eb4eb28eea51b04f3ce50ccdab61c857ec63883fe5a5d4efd937b"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/ml-mobileclip-main/training/open_clip_v2.patch",
+      "destination": "inference/ml-mobileclip-main/training/open_clip_v2.patch",
+      "sha256": "0fbb71999402329e136fb87c080ddc4de585b8475f2d4cd96a05f31e5e539df2"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/runs/mlu590-full/classification/predictions.json",
+      "destination": "result/predictions.json",
+      "sha256": "ff87d88cc6b1e9c545ca623a3a1237004def26680d6c500c3db573e4298ae121"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/runs/mlu590-full/classification/protocol.json",
+      "destination": "result/protocol.json",
+      "sha256": "73fe7d1b9cb19341cfc030833995e7e6ecc259340f6f0300e131c249bf325278"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/runs/mlu590-full/classification/metrics.json",
+      "destination": "result/metrics.json",
+      "sha256": "dafe341f60b3cbb491f6de01c136ace9bfad09bbc024075a3e7ec4dd1826dba2"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/runs/mlu590-full/classification/annotations.json",
+      "destination": "result/annotations.json",
+      "sha256": "171af34303334bbeab10981be04fd434fdbf0f0b5448eedfaef73a772e1ffb67"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/runs/mlu590-full/forward_timing.json",
+      "destination": "result/forward_timing.json",
+      "sha256": "18835cdae044e30eff8d8fccce2d1e9f39665b8c7e64a70416a188b42ded4127"
+    },
+    {
+      "source": "/root/Image_Classification/apple_mobileclip_s0_timm/runs/mlu590-full/text_classifier.pt",
+      "destination": "result/text_classifier.pt",
+      "sha256": "b1fc888155bb5778acdf4c157544df8635b7996a64bac31bdf02eab4135f3577"
+    }
+  ],
+  "historical_full_results_copied": true,
+  "full_inference_rerun": false,
+  "inference_entry_sha256": "505cb7406a979e5f04847297ee6a0a8548e186281e4da00151adfb493119609c",
+  "worker_sha256": "11f6374b22d464392797887e0119db17d8e571c3a2e433a3ba883177cba5feb8",
+  "fresh_mlu_validation": {
+    "images": 33,
+    "device": "mlu:0",
+    "successful": true,
+    "image_encoder_pairing_cosine": 1.0,
+    "text_classifier_regenerated": true,
+    "class_count": 1000,
+    "prompt_template_count": 80,
+    "top1": 0.6060606060606061,
+    "top5": 0.9393939393939394,
+    "different_top1_samples_vs_history": 0,
+    "different_top5_rankings_vs_history": 0,
+    "production_full_results_preserved": true,
+    "full_inference_rerun": false,
+    "note": "Actual MLU inference through the new entrypoint in isolated clone, including full text-classifier construction; temporary files removed"
+  },
+  "historical_full_metrics_exactly_equal": true
+}

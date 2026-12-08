@@ -1,0 +1,3 @@
+Pinned native checkpoint prithivMLmods/Food-101-93M
+Revision addcbf20006b2ec0eb1bdff313ef732cd8634f11
+model.safetensors SHA256 d7fae1d0598461e45f85f8f3b2f69cdfc51fec5536eb8f676c097dfb80520766

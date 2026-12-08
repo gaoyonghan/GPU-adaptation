@@ -1,0 +1,88 @@
+{
+  "sequence": 164,
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "timm/swin_base_patch4_window7_224.ms_in22k_ft_in1k",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_044",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke_010",
+    "inference_output": "result/run_smoke_010/inference_output.json",
+    "evaluation_summary": "result/run_smoke_010/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke_010/status.json"
+    ],
+    "devices": [
+      "npu:2"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke_010/standardized_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 1.0,
+        "top5_accuracy": 1.0,
+        "top5_status": "computed",
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "qualification": "public_replacement",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "imagenet1k_val",
+          "split": "dataset/imagenet1k_val · ImageFolder(1000 classes × 50), 官方 ILSVRC2012 val 同批图",
+          "relation": "public_replacement"
+        }
+      }
+    ],
+    "samples": 10,
+    "classification_export": "result/run_smoke_010/classification_export_smoke.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_044",
+    "inference_output": "result/run_910b_044/inference_output.json",
+    "evaluation_summary": "result/run_910b_044/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_044/status.json"
+    ],
+    "devices": [
+      "npu:0"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_044/standardized_classification",
+        "images": 50000,
+        "scored_images": 50000,
+        "top1_accuracy": 0.85234,
+        "top5_accuracy": 0.97556,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.8523399999999999,
+        "macro_f1": 0.8507180645422584,
+        "qualification": "public_replacement",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "imagenet1k_val",
+          "split": "dataset/imagenet1k_val · ImageFolder(1000 classes × 50), 官方 ILSVRC2012 val 同批图",
+          "relation": "public_replacement"
+        }
+      }
+    ],
+    "samples": 50000,
+    "classification_export": "result/run_910b_044/classification_export_full.json"
+  },
+  "native_sha256": "36c07222f7e32a6cab188f97870ab7a57975c3ea760be7564a7729a3720850ca",
+  "provenance": "provenance"
+}

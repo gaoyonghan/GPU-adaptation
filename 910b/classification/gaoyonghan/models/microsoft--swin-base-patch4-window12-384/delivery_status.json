@@ -1,0 +1,109 @@
+{
+  "sequence": 130,
+  "source_contributor": "caichengrui",
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "microsoft/swin-base-patch4-window12-384",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights/microsoft/swin-base-patch4-window12-384",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke",
+    "inference_output": "result/run_smoke/inference_output.json",
+    "evaluation_summary": "result/run_smoke/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke/smoke/m130/status.json"
+    ],
+    "devices": [
+      "npu:2"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke/smoke/m130/standardized_classification",
+        "images": 12,
+        "scored_images": 12,
+        "top1_accuracy": 0.8333333333333334,
+        "top5_accuracy": 1.0,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.8333333333333334,
+        "macro_f1": 0.8333333333333334,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "ImageNet-1K val",
+          "split": null
+        }
+      }
+    ],
+    "samples": 12,
+    "classification_export": "result/run_smoke/classification_export_smoke.json",
+    "run_command": "result/run_smoke/run_command.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001/full/m130/status.json"
+    ],
+    "devices": [
+      "npu:2"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/full/m130/standardized_classification",
+        "images": 50000,
+        "scored_images": 50000,
+        "top1_accuracy": 0.86444,
+        "top5_accuracy": 0.98056,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.8644400000000001,
+        "macro_f1": 0.8628848087411407,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "ImageNet-1K val",
+          "split": null
+        }
+      }
+    ],
+    "samples": 50000,
+    "classification_export": "result/run_910b_001/classification_export_full.json",
+    "run_command": "result/run_910b_001/run_command.json"
+  },
+  "native_sha256": "982bb2320b7003ba3407fbcf0d33a635b399438b1927684e34df8ec9c954c1ff",
+  "resource_paths": [
+    "project/timing_runtime"
+  ],
+  "path_templates": 1,
+  "source_history": {
+    "a100_validation": {
+      "model": "m130",
+      "directory": "microsoft--swin-base-patch4-window12-384",
+      "preflight": "passed",
+      "weights": 4,
+      "native_sha256": "1a8ed7b5ba08a8097b5bc5bc605c61c27f8e62334af4aa1233f77696f798a2e4",
+      "used_local_dataset_cache": false,
+      "gpu_forward": "passed",
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "predictions": 1,
+      "seconds": 14.2,
+      "data_source": "default shared dataset",
+      "source_relative_log": "result/ccr_alignment_20261120/m130-gpu.log"
+    }
+  },
+  "provenance": "provenance"
+}

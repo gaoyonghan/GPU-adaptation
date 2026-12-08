@@ -1,0 +1,106 @@
+{
+  "model_id": "timm/resnet18.a1_in1k",
+  "revision": "491b427b45c94c7fb0e78b5474cc919aff584bbf",
+  "task": "classification",
+  "dataset_name": "ImageNet2012",
+  "dataset_required": [
+    "val",
+    "meta/class_to_idx.json",
+    "meta/LOC_synset_mapping.txt"
+  ],
+  "required_weights": [
+    "config.json",
+    "model.safetensors",
+    "source.json"
+  ],
+  "weight_artifacts": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "416530229513d02f9c74c6a11b8e3ea9d0bdaef0",
+      "size": 755
+    },
+    "model.safetensors": {
+      "rfilename": "model.safetensors",
+      "blobId": "b1b0ff644cf011d42951d27e64e0e955ac343748",
+      "size": 46807446,
+      "lfs": {
+        "sha256": "80c49dee3da4822c009c5a7fe591e9223c5a2cfcf95a4067ca4dfb5a7b89c612",
+        "size": 46807446,
+        "pointerSize": 133
+      }
+    }
+  },
+  "weight_mirror": "https://modelscope.cn/models/timm/resnet18.a1_in1k/resolve/master/model.safetensors",
+  "defaults": {
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2
+  },
+  "timm_version": "1.0.27",
+  "native_model_config": {
+    "architecture": "resnet18",
+    "num_classes": 1000,
+    "num_features": 512,
+    "pretrained_cfg": {
+      "tag": "a1_in1k",
+      "custom_load": false,
+      "input_size": [
+        3,
+        224,
+        224
+      ],
+      "test_input_size": [
+        3,
+        288,
+        288
+      ],
+      "fixed_input_size": false,
+      "interpolation": "bicubic",
+      "crop_pct": 0.95,
+      "test_crop_pct": 1.0,
+      "crop_mode": "center",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "num_classes": 1000,
+      "pool_size": [
+        7,
+        7
+      ],
+      "first_conv": "conv1",
+      "classifier": "fc",
+      "origin_url": "https://github.com/huggingface/pytorch-image-models",
+      "paper_ids": "arXiv:2110.00476"
+    }
+  },
+  "computation": {
+    "architecture": "resnet18",
+    "dtype": "float32",
+    "torch_seed": 0,
+    "class_count": 1000,
+    "loader": "timm.create_model(local-dir:weights, pretrained=True)",
+    "processor": "timm resolve_model_data_config(use_test_size=True) + create_transform(is_training=False)",
+    "input_size": [
+      3,
+      288,
+      288
+    ],
+    "shuffle": false,
+    "drop_last": false,
+    "pin_memory": false,
+    "preprocessing_selection": "native test_input_size=288 and test_crop_pct=1.0"
+  },
+  "timing": {
+    "scope": "synchronized native forward only",
+    "warmup": "first batch repeated twice",
+    "reported_image_ms": "forward_seconds / images * 1000",
+    "reported_batch_ms": "forward_seconds / timed_batches * 1000"
+  }
+}

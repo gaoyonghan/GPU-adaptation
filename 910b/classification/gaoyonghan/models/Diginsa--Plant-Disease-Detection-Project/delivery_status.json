@@ -1,0 +1,95 @@
+{
+  "sequence": 71,
+  "omitted_external_links": [],
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "Diginsa/Plant-Disease-Detection-Project",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke",
+    "inference_output": "result/run_smoke/inference_output.json",
+    "evaluation_summary": "result/run_smoke/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke/m071/m71-Plant-Disease-Detection-Project/status.json"
+    ],
+    "devices": [
+      "npu:0"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke/m071/m71-Plant-Disease-Detection-Project/standardized_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 1.0,
+        "top5_accuracy": 1.0,
+        "top5_status": "computed",
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "qualification": "public_replacement",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "plantvillage",
+          "split": null,
+          "relation": "public_replacement"
+        }
+      }
+    ],
+    "samples": 10,
+    "classification_export": "result/run_smoke/classification_export_smoke.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001/m071/m71-Plant-Disease-Detection-Project/status.json"
+    ],
+    "devices": [
+      "npu:0"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/m071/m71-Plant-Disease-Detection-Project/standardized_classification",
+        "images": 10709,
+        "scored_images": 10709,
+        "top1_accuracy": 0.9773088056774676,
+        "top5_accuracy": 0.9997198617984873,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.9661764828878038,
+        "macro_f1": 0.9686129469265241,
+        "qualification": "public_replacement",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "plantvillage",
+          "split": null,
+          "relation": "public_replacement"
+        }
+      }
+    ],
+    "samples": 10709,
+    "classification_export": "result/run_910b_001/classification_export_full.json"
+  },
+  "native_sha256": "9e0d612aec47114b85760ad50695bf3c5a0d22eb616028f7e34445322f79c8b4",
+  "resource_paths": [
+    "project/backends/classification8_eval",
+    "project/evaluation/classification",
+    "project/timing_runtime"
+  ],
+  "path_templates": 95,
+  "provenance": "provenance"
+}

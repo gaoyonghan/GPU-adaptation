@@ -1,0 +1,85 @@
+{
+  "sequence": 306,
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "timm/vgg19.tv_in1k",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_045",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke_010",
+    "inference_output": "result/run_smoke_010/inference_output.json",
+    "evaluation_summary": "result/run_smoke_010/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke_010/status.json"
+    ],
+    "devices": [
+      "npu:0"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke_010/standardized_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 0.6,
+        "top5_accuracy": 1.0,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.6,
+        "macro_f1": 0.6,
+        "qualification": "official_validation_set",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "imagenet-1k",
+          "split": "validation",
+          "scope": "smoke"
+        }
+      }
+    ],
+    "samples": 10
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_045",
+    "inference_output": "result/run_910b_045/inference_output.json",
+    "evaluation_summary": "result/run_910b_045/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_045/status.json"
+    ],
+    "devices": [
+      "npu:0"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_045/standardized_classification",
+        "images": 50000,
+        "scored_images": 50000,
+        "top1_accuracy": 0.72392,
+        "top5_accuracy": 0.90876,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.7239200000000001,
+        "macro_f1": 0.7197764810072332,
+        "qualification": "official_validation_set",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "imagenet-1k",
+          "split": "validation",
+          "scope": "full"
+        }
+      }
+    ],
+    "samples": 50000
+  },
+  "native_sha256": "fffb1318f30c2d651de2ef833ed85a377ed9c7f472f85a1387561b83f80a126b"
+}

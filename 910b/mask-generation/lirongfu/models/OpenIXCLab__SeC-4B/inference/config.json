@@ -1,0 +1,20 @@
+{
+  "backend": "sec",
+  "dataset": "SeCVOS",
+  "count": 182,
+  "repo": "SeC",
+  "weights": [
+    "model-00001-of-00004.safetensors",
+    "model-00002-of-00004.safetensors",
+    "model-00003-of-00004.safetensors",
+    "model-00004-of-00004.safetensors"
+  ],
+  "key": "OpenIXCLab__SeC-4B",
+  "cpu_threads": 4,
+  "data_revision": "imported-benchmark-v1",
+  "data_identity_files": [
+    "video_id.txt",
+    "meta_expressions.json"
+  ],
+  "device": "npu:0"
+}

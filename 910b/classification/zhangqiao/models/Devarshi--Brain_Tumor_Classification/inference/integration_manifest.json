@@ -1,0 +1,53 @@
+{
+  "state": "validated",
+  "model": "Devarshi/Brain_Tumor_Classification",
+  "dataset": "/root/Datasets/Brain-Tumor-Classification",
+  "split": "Testing",
+  "expected_images": 394,
+  "company_evaluator_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5",
+  "uploaded_files_sha256": {
+    "config.json": "a340b1197c361bee4a96b5c136d135352a7333a56413fb0e918df7023d5a5edc",
+    "preprocessor_config.json": "63ae741f85ba4dfcb1917ef808968baaad3a395dd8067e970c872d0e6ac05f3b",
+    "pytorch_model.bin": "aa057f5f4594c8baa83623ad82e194d4139d97e45f0254a73cca2fdfc1b05218"
+  },
+  "cuda": "prepared_not_hardware_validated",
+  "full_inference_executed": true,
+  "images": 394,
+  "device": "mlu:1",
+  "company_evaluator_passed": true,
+  "metrics": {
+    "accuracy": 0.7233502538071066,
+    "top1_accuracy": 0.7233502538071066,
+    "top5_accuracy": null,
+    "balanced_accuracy": 0.7283228414750154,
+    "macro_precision_over_evaluated_target_classes": 0.7630085465443521,
+    "macro_recall_over_evaluated_target_classes": 0.7283228414750154,
+    "macro_f1_over_evaluated_target_classes": 0.7004954855400114,
+    "weighted_f1": 0.6987206661432146
+  },
+  "timing": {
+    "definition": "synchronized model forward total / actual timed images * 1000; excludes preprocessing, copies and scoring; includes first forward; no excluded warmup",
+    "phase": "full",
+    "device": "MLU590-M9D",
+    "dtype": "torch.float32",
+    "batch_size": 32,
+    "forward_seconds": 0.2816932313144207,
+    "timed_images": 394,
+    "mean_forward_ms_per_image": 0.7149574398843165
+  },
+  "conversion": {
+    "source": "pytorch_model.bin",
+    "output": "model.safetensors",
+    "tensor_count": 233,
+    "all_tensors_exactly_equal": true,
+    "reason": "portable Transformers loading without legacy pickle checkpoint dependency"
+  },
+  "model_files_sha256": {
+    "conversion.json": "a21db184f43ba40a787612885eac5519cdaf0354676b02052d87fb53e2dc7008",
+    "config.json": "a340b1197c361bee4a96b5c136d135352a7333a56413fb0e918df7023d5a5edc",
+    "preprocessor_config.json": "63ae741f85ba4dfcb1917ef808968baaad3a395dd8067e970c872d0e6ac05f3b",
+    "model.safetensors": "93f23c6417eb99703422e23955f3610cd653177f40c9ddce7ea190d2b59255b3",
+    "pytorch_model.bin": "aa057f5f4594c8baa83623ad82e194d4139d97e45f0254a73cca2fdfc1b05218"
+  },
+  "cuda_validation": "command_dispatch_and_configuration_only_not_hardware_tested"
+}

@@ -1,0 +1,113 @@
+{
+  "sequence": 113,
+  "source_contributor": "caichengrui",
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "Xenova/quickdraw-mobilevit-small",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights/Xenova/quickdraw-mobilevit-small",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke",
+    "inference_output": "result/run_smoke/inference_output.json",
+    "evaluation_summary": "result/run_smoke/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke/smoke/m113/status.json"
+    ],
+    "devices": [
+      "npu:0"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke/smoke/m113/standardized_classification",
+        "images": 12,
+        "scored_images": 12,
+        "top1_accuracy": 0.75,
+        "top5_accuracy": 0.9166666666666666,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.75,
+        "macro_f1": 0.75,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "quickdraw-small",
+          "split": "test"
+        }
+      }
+    ],
+    "samples": 12,
+    "classification_export": "result/run_smoke/classification_export_smoke.json",
+    "run_command": "result/run_smoke/run_command.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001/full/m113/status.json"
+    ],
+    "devices": [
+      "npu:0"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/full/m113/standardized_classification",
+        "images": 250000,
+        "scored_images": 250000,
+        "top1_accuracy": 0.74684,
+        "top5_accuracy": 0.920988,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.7456920272529507,
+        "macro_f1": 0.7459260011771124,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "quickdraw-small",
+          "split": "test"
+        }
+      }
+    ],
+    "samples": 250000,
+    "classification_export": "result/run_910b_001/classification_export_full.json",
+    "run_command": "result/run_910b_001/run_command.json"
+  },
+  "native_sha256": "bdb29598e6abeed2a666595e36d92872438e2790982969b2d5f0cd79ee753796",
+  "resource_paths": [
+    "project/timing_runtime"
+  ],
+  "path_templates": 1,
+  "source_history": {
+    "a100_validation": {
+      "model": "m113",
+      "directory": "Xenova--quickdraw-mobilevit-small",
+      "preflight": "passed",
+      "weights": 4,
+      "native_sha256": "af9c0cd4a8fd970719b991db66be476e2b8c5c3b028592e5041d7c9318b7f36a",
+      "used_local_dataset_cache": true,
+      "gpu_forward": "passed",
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "predictions": 1,
+      "seconds": 11.4,
+      "data_source": "default shared dataset",
+      "source_relative_log": "result/ccr_alignment_20261120_cache_retry/m113-gpu.log"
+    },
+    "original_native_sha256": "0a6db43c2fcf78696d17144010a205172caa76e0f8e13195a7361b0d1ec0079e",
+    "native_changes": [
+      "Use the configured local Hugging Face datasets cache for Parquet loading."
+    ]
+  },
+  "provenance": "provenance"
+}

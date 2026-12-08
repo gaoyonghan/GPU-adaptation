@@ -1,0 +1,25 @@
+{
+  "model_id": "dima806/face_emotions_image_detection",
+  "dataset": "face_emotions_image_detection/extracted",
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json",
+    "model.safetensors"
+  ],
+  "sources": [
+    "dima_eva.ipynb",
+    "face_emotions_eva.py"
+  ],
+  "native": "inference/native.py",
+  "phases": [
+    "preflight",
+    "smoke",
+    "full"
+  ],
+  "reference_samples": 15453,
+  "device": "Ascend 910B / npu:x",
+  "evaluation_scope": "full local OAHEGA v2; no resampling or training",
+  "source_notebook": "face.ipynb",
+  "source_notebook_sha256": "243d77ceafff3e5d77fa0c4a8ff92122ba3dd08ab7a9c504fe766ce447f6bfe1",
+  "platform": "ascend_npu"
+}

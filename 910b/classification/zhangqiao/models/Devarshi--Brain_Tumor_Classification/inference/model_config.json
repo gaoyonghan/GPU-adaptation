@@ -1,0 +1,16 @@
+{
+  "model_id": "Devarshi/Brain_Tumor_Classification",
+  "required_weights": [
+    "model.safetensors",
+    "config.json",
+    "preprocessor_config.json"
+  ],
+  "dataset_name": "Brain-Tumor-Classification",
+  "dataset_required": [
+    "Testing/glioma_tumor",
+    "Testing/meningioma_tumor",
+    "Testing/no_tumor",
+    "Testing/pituitary_tumor"
+  ],
+  "task": "classification"
+}

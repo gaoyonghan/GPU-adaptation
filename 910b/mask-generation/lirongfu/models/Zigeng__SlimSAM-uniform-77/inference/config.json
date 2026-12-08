@@ -1,0 +1,16 @@
+{
+  "backend": "sam_hf",
+  "dataset": "SA-1B-val",
+  "count": 1133700,
+  "batch_size": 64,
+  "weights": [
+    "model.safetensors"
+  ],
+  "key": "Zigeng__SlimSAM-uniform-77",
+  "cpu_threads": 4,
+  "data_revision": "imported-benchmark-v1",
+  "data_identity_files": [
+    "sa_*.json"
+  ],
+  "device": "npu:0"
+}

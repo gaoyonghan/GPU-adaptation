@@ -1,0 +1,34 @@
+{
+  "sequence": 41,
+  "model_id": "qihoo360/360LayoutAnalysis",
+  "task": "detection",
+  "commands": [
+    {
+      "arguments": [
+        "__PYTHON__",
+        "__MODEL_ROOT__/inference/native/run_m41_omni_four.py",
+        "--device",
+        "npu:0"
+      ],
+      "environment": {
+        "PYTHONNOUSERSITE": "1",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "HF_HUB_OFFLINE": "1",
+        "TRANSFORMERS_OFFLINE": "1",
+        "YOLO_AUTOINSTALL": "false",
+        "CODEX_TIMING_OUTPUT_DIR": "__OUTPUT_ROOT__/m041/timing",
+        "CODEX_TIMING_DEVICE": "npu:0",
+        "CODEX_TIMING_FRAMEWORK": "torch",
+        "PYTHONPATH": "__MODEL_ROOT__/inference/native:__MODEL_ROOT__/resources/runtime/project/timing_runtime:__MODEL_ROOT__/resources/runtime/project/backends"
+      }
+    }
+  ],
+  "single_model_sample": false,
+  "smoke_commands": [],
+  "state": "runnable",
+  "accepts_max_images": false,
+  "accepts_smoke_flag": true,
+  "scoring_protocol": "coco",
+  "npu_device": "npu:0",
+  "cuda_removed": true
+}

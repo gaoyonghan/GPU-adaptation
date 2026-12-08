@@ -1,0 +1,3 @@
+Pinned native checkpoint Jayanth2002/dinov2-base-finetuned-SkinDisease
+Revision 96253b3322eb2ef178270bb22bf7bfb71354e312
+pytorch_model.bin SHA256 9107f296e77604842ee0edf9d42a2c7b403f0465ac3b02e4d32564abab9f692d

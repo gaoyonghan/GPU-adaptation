@@ -1,0 +1,113 @@
+{
+  "sequence": 142,
+  "source_contributor": "caichengrui",
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "RickyIG/emotion_face_image_classification_v3",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights/RickyIG/emotion_face_image_classification_v3",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke_002",
+    "inference_output": "result/run_smoke_002/inference_output.json",
+    "evaluation_summary": "result/run_smoke_002/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke_002/smoke/m142/status.json"
+    ],
+    "devices": [
+      "npu:1"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke_002/smoke/m142/standardized_classification",
+        "images": 12,
+        "scored_images": 12,
+        "top1_accuracy": 0.5,
+        "top5_accuracy": null,
+        "top5_status": "unavailable_native_output_missing_top5",
+        "balanced_accuracy": 0.55,
+        "macro_f1": 0.4333333333333333,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "FER+",
+          "split": null
+        }
+      }
+    ],
+    "samples": 12,
+    "classification_export": "result/run_smoke_002/classification_export_smoke.json",
+    "run_command": "result/run_smoke_002/run_command.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001/full/m142/status.json"
+    ],
+    "devices": [
+      "npu:1"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/full/m142/standardized_classification",
+        "images": 3153,
+        "scored_images": 3153,
+        "top1_accuracy": 0.3301617507136061,
+        "top5_accuracy": null,
+        "top5_status": "unavailable_native_output_missing_top5",
+        "balanced_accuracy": 0.4023726799234838,
+        "macro_f1": 0.26784811324412616,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "FER+",
+          "split": null
+        }
+      }
+    ],
+    "samples": 3153,
+    "classification_export": "result/run_910b_001/classification_export_full.json",
+    "run_command": "result/run_910b_001/run_command.json"
+  },
+  "native_sha256": "a00a2e3679e73eb18b3907625b8a60706c12b6896660178cd55f46bf0ffe4c14",
+  "resource_paths": [
+    "project/timing_runtime"
+  ],
+  "path_templates": 1,
+  "source_history": {
+    "a100_validation": {
+      "model": "m142",
+      "directory": "RickyIG--emotion_face_image_classification_v3",
+      "preflight": "passed",
+      "weights": 3,
+      "native_sha256": "068ad0b4e001eb4eecfa8e6cbf92b36342275af8215871fe56804d0615bd4ab6",
+      "used_local_dataset_cache": true,
+      "gpu_forward": "passed",
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "predictions": 1,
+      "seconds": 14.5,
+      "data_source": "default shared dataset",
+      "source_relative_log": "result/ccr_alignment_20261120_cache_retry/m142-gpu.log"
+    },
+    "original_native_sha256": "0a2d34b19d52ec9aea188289a2fe6e3b85dd5149baa0952202d2229744cfcee7",
+    "native_changes": [
+      "Use the configured local Hugging Face datasets cache for Parquet loading."
+    ]
+  },
+  "provenance": "provenance"
+}

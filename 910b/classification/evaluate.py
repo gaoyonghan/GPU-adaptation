@@ -11,9 +11,11 @@ import hashlib
 import inspect
 import json
 import math
+import subprocess
+import sys
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent  # Relative inputs stay task-relative.
+HERE = Path(__file__).resolve().parent.parent  # Relative inputs stay task-relative.
 
 SCHEMA = "model-eval/score-classification/v1"
 
@@ -155,6 +157,26 @@ def evaluate(bundle):
 def resolve_input(path):
     return (path if path.is_absolute() else HERE / path).resolve()
 
+def score_wangxu_multilabel(run, manifest):
+    """Dispatch the three Wangxu protocols to their original CPU scorers."""
+    model = run.parent.parent
+    wangxu_models = Path(__file__).resolve().parent / "wangxu" / "models"
+    supported = {"Camais03_camie-tagger", "Camais03_camie-tagger-v2", "fancyfeast_joytag"}
+    require(model.parent == wangxu_models and run.parent == model / "result"
+            and model.name in supported, "Unsupported multilabel run location")
+    require(manifest.get("state") == "completed", "Inference output is incomplete")
+    command = [sys.executable, "-B", str(model / "inference.py"), "--score-only", str(run)]
+    subprocess.run(command, cwd=model, check=True, stdout=subprocess.DEVNULL)
+    metrics_path = (run / "metrics.json" if model.name == "fancyfeast_joytag"
+                    else run / "standardized_multilabel" / "metrics.json")
+    metrics = read(metrics_path)
+    require(metrics.get("state", metrics.get("status")) == "completed",
+            "Multilabel scoring did not complete")
+    write(run / "evaluation_summary.json",
+          {"state": "completed", "task": "multilabel_classification", "results": [metrics]})
+    print(json.dumps({"state": "completed", "task": "multilabel_classification", "scored_bundles": 1}))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     source = parser.add_mutually_exclusive_group(required=True)
@@ -168,6 +190,9 @@ def main():
     else:
         root = resolve_input(args.run_dir)
         manifest = json.loads((root / 'inference_output.json').read_text())
+        if manifest.get('task') == 'multilabel_classification':
+            score_wangxu_multilabel(root, manifest)
+            return
         if manifest.get('state') != 'completed' or manifest.get('task') != task:
             raise SystemExit('Inference output is incomplete or belongs to another task')
         bundles = [(root / p).resolve() for p in manifest['bundles']]

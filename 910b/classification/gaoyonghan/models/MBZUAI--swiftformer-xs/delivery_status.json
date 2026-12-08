@@ -1,0 +1,109 @@
+{
+  "sequence": 140,
+  "source_contributor": "caichengrui",
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "MBZUAI/swiftformer-xs",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights/MBZUAI/swiftformer-xs",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke_002",
+    "inference_output": "result/run_smoke_002/inference_output.json",
+    "evaluation_summary": "result/run_smoke_002/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke_002/smoke/m140/status.json"
+    ],
+    "devices": [
+      "npu:3"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke_002/smoke/m140/standardized_classification",
+        "images": 12,
+        "scored_images": 12,
+        "top1_accuracy": 0.5,
+        "top5_accuracy": 0.8333333333333334,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.5,
+        "macro_f1": 0.5,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "ImageNet-1K val",
+          "split": null
+        }
+      }
+    ],
+    "samples": 12,
+    "classification_export": "result/run_smoke_002/classification_export_smoke.json",
+    "run_command": "result/run_smoke_002/run_command.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001/full/m140/status.json"
+    ],
+    "devices": [
+      "npu:3"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/full/m140/standardized_classification",
+        "images": 50000,
+        "scored_images": 50000,
+        "top1_accuracy": 0.73794,
+        "top5_accuracy": 0.9139,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.73794,
+        "macro_f1": 0.7349859995349509,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "ImageNet-1K val",
+          "split": null
+        }
+      }
+    ],
+    "samples": 50000,
+    "classification_export": "result/run_910b_001/classification_export_full.json",
+    "run_command": "result/run_910b_001/run_command.json"
+  },
+  "native_sha256": "c64e1febd479723ab5ea21d868bbdbc985a51fbd1f7d5ff9c3ee510e9b4b7230",
+  "resource_paths": [
+    "project/timing_runtime"
+  ],
+  "path_templates": 1,
+  "source_history": {
+    "a100_validation": {
+      "model": "m140",
+      "directory": "MBZUAI--swiftformer-xs",
+      "preflight": "passed",
+      "weights": 4,
+      "native_sha256": "c3025f869a1c08ba796259bc2cb24bc468f55cae1db3c2512a7cbba7f14d03d6",
+      "used_local_dataset_cache": false,
+      "gpu_forward": "passed",
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "predictions": 1,
+      "seconds": 11.6,
+      "data_source": "default shared dataset",
+      "source_relative_log": "result/ccr_alignment_20261120/m140-gpu.log"
+    }
+  },
+  "provenance": "provenance"
+}

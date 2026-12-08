@@ -1,0 +1,17 @@
+{
+  "sequence": 39,
+  "state": "npu_full_evaluation_passed",
+  "native_entries": [
+    "run_m39_omni.py",
+    "score_m39_omni_official.py"
+  ],
+  "resource_paths": [
+    "project/evaluation/detection",
+    "project/protocol_alignment/m038_baseline",
+    "project/timing_runtime"
+  ],
+  "omitted_external_links": [],
+  "path_templates": 91,
+  "new_project_full_inference_executed": true,
+  "npu_full_result": "result/run_910b_001/evaluation_summary.json"
+}

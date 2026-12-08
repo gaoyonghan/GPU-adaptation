@@ -1,0 +1,29 @@
+{
+  "model": "cledoux42/Ethnicity_Test_v003",
+  "folder": "cledoux42_Ethnicity_Test_v003",
+  "dataset": "Ethnicity_v003_valid",
+  "execution_backend": "torch-npu",
+  "state": "completed",
+  "npu_run": "run_910b_001",
+  "images": 1135,
+  "scored_images": 1135,
+  "batch_size": 8,
+  "workers": 4,
+  "warmup": 2,
+  "npu_backend": {
+    "backend": "npu",
+    "device": "npu:1",
+    "device_name": "Ascend910B2C",
+    "dtype": "float32",
+    "torch": "2.7.1+cpu",
+    "torch_npu": "2.7.1.post2"
+  },
+  "weight_sha256": {
+    "config.json": "733baa428915918a48c606aca580674e7f6f3221d1d9292ddfad1894b6ce392a",
+    "preprocessor_config.json": "482487ee5a54f49ff5884e7cffc5af08bfde23083c80d60106122b0d4502c1e6",
+    "pytorch_model.bin": "c27d3ecd5e7b385e2752f8a069842ac18212a7bde0f20622e526d18d610dd791"
+  },
+  "samples_sha256": "c122c7f87c52f5f7e11cc257c3305ad7e6a9a84d677b0f172237c4957e3de413",
+  "top1_accuracy": 0.7550660792951542,
+  "forward_ms_per_image": 3.5040421173436003
+}

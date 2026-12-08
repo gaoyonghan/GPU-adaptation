@@ -1,0 +1,3 @@
+Pinned native checkpoint aaraki/vit-base-patch16-224-in21k-finetuned-cifar10
+Revision 63acc43bab8617ad96b6a9cc35760802ba495fa1
+pytorch_model.bin SHA256 5e738962ed1175c80087a29447e899372301113b4995a6fbe1127ad2a53d7ac4

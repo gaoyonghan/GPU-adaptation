@@ -1,0 +1,14 @@
+{
+  "model_id": "nickmuchi/vit-finetuned-chest-xray-pneumonia",
+  "required_weights": [
+    "model.safetensors",
+    "config.json",
+    "preprocessor_config.json"
+  ],
+  "dataset_name": "chest-xray-pneumonia/chest_xray",
+  "dataset_required": [
+    "test/NORMAL",
+    "test/PNEUMONIA"
+  ],
+  "task": "classification"
+}

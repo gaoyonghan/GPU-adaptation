@@ -1,0 +1,29 @@
+{
+  "model": "dima806/man_woman_face_image_detection",
+  "folder": "dima806_man_woman_face_image_detection",
+  "dataset": "FairFace025_validation",
+  "execution_backend": "torch-npu",
+  "state": "completed",
+  "npu_run": "run_910b_001",
+  "images": 10954,
+  "scored_images": 10954,
+  "batch_size": 8,
+  "workers": 4,
+  "warmup": 2,
+  "npu_backend": {
+    "backend": "npu",
+    "device": "npu:0",
+    "device_name": "Ascend910B2C",
+    "dtype": "float32",
+    "torch": "2.7.1+cpu",
+    "torch_npu": "2.7.1.post2"
+  },
+  "weight_sha256": {
+    "config.json": "9a13696dc4997aa5028ab3f52a2fac8c49a1d7b4109dea4e9bb1c1ece683c9ff",
+    "preprocessor_config.json": "a34861a24e781942424ad790b82bc99348404a2e64ea882de88c40905851698d",
+    "model.safetensors": "90a5f09dfa56d4b30ecd35e061c7dea80d5ac10f60fd639de2654825a5b9aee8"
+  },
+  "samples_sha256": "9158838a72c3e66977971aa1d20b2c1f0a2a7307110b7beba9f441bcda68f821",
+  "top1_accuracy": 0.8586817600876392,
+  "forward_ms_per_image": 1.030910886675854
+}

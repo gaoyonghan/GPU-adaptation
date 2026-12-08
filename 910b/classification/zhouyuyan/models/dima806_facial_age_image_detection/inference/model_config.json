@@ -1,0 +1,282 @@
+{
+  "model_id": "dima806/facial_age_image_detection",
+  "revision": "ad35933da48272de7295530766f3d6c56702eba8",
+  "task": "classification",
+  "dataset_name": "UTKFace_Revised_valid_age23",
+  "dataset_display_name": "UTKFace_Revised_valid_age23",
+  "dataset_required": [
+    "images",
+    "meta/source.json",
+    "meta/samples.json"
+  ],
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json",
+    "model.safetensors",
+    "source.json"
+  ],
+  "weight_artifacts": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "d39363863ff870a6eb8502325f38cb84eecd3eb5",
+      "size": 1430
+    },
+    "preprocessor_config.json": {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "273d24924a8bd10227b532d603484f165dcb0b5d",
+      "size": 325
+    },
+    "model.safetensors": {
+      "rfilename": "model.safetensors",
+      "blobId": "7c66a98aa7356d040271621fe17ff60b122ae72f",
+      "size": 343288572,
+      "lfs": {
+        "sha256": "4ce822b91f33fbf51b75c71d447d6fa3eace831fb056c511b719e79bd117f097",
+        "size": 343288572,
+        "pointerSize": 134
+      }
+    }
+  },
+  "weight_file": "model.safetensors",
+  "defaults": {
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2
+  },
+  "dataset_source": {
+    "kind": "parquet",
+    "repo_id": "deedax/UTK-Face-Revised",
+    "revision": "91a76d0b7626172b7fc5ca3c8ca2bbf2233fbefa",
+    "split": "valid",
+    "expected_images": 846,
+    "artifacts": [
+      {
+        "rfilename": "data/valid-00000-of-00001-a4eb16e4d8934531.parquet",
+        "blobId": "031c3cff168d2cce4b79e3647ce549b783e779da",
+        "size": 39246908,
+        "lfs": {
+          "sha256": "77f9f46e1b7125713f3e3c110b77e1e8a3561d89e0694b471f857e6e82ccba0c",
+          "size": 39246908,
+          "pointerSize": 133
+        }
+      }
+    ],
+    "label_column": "age",
+    "label_mode": "exact_age",
+    "value_to_label": {},
+    "age_bins": [
+      [
+        1,
+        1,
+        "01"
+      ],
+      [
+        2,
+        2,
+        "02"
+      ],
+      [
+        3,
+        3,
+        "03"
+      ],
+      [
+        4,
+        4,
+        "04"
+      ],
+      [
+        5,
+        5,
+        "05"
+      ],
+      [
+        6,
+        7,
+        "06-07"
+      ],
+      [
+        8,
+        9,
+        "08-09"
+      ],
+      [
+        10,
+        12,
+        "10-12"
+      ],
+      [
+        13,
+        15,
+        "13-15"
+      ],
+      [
+        16,
+        20,
+        "16-20"
+      ],
+      [
+        21,
+        25,
+        "21-25"
+      ],
+      [
+        26,
+        30,
+        "26-30"
+      ],
+      [
+        31,
+        35,
+        "31-35"
+      ],
+      [
+        36,
+        40,
+        "36-40"
+      ],
+      [
+        41,
+        45,
+        "41-45"
+      ],
+      [
+        46,
+        50,
+        "46-50"
+      ],
+      [
+        51,
+        55,
+        "51-55"
+      ],
+      [
+        56,
+        60,
+        "56-60"
+      ],
+      [
+        61,
+        65,
+        "61-65"
+      ],
+      [
+        66,
+        70,
+        "66-70"
+      ],
+      [
+        71,
+        80,
+        "71-80"
+      ],
+      [
+        81,
+        90,
+        "81-90"
+      ],
+      [
+        91,
+        120,
+        "90+"
+      ]
+    ]
+  },
+  "dataset_label_to_model_label": {
+    "01": "01",
+    "02": "02",
+    "03": "03",
+    "04": "04",
+    "05": "05",
+    "06-07": "06-07",
+    "08-09": "08-09",
+    "10-12": "10-12",
+    "13-15": "13-15",
+    "16-20": "16-20",
+    "21-25": "21-25",
+    "26-30": "26-30",
+    "31-35": "31-35",
+    "36-40": "36-40",
+    "41-45": "41-45",
+    "46-50": "46-50",
+    "51-55": "51-55",
+    "56-60": "56-60",
+    "61-65": "61-65",
+    "66-70": "66-70",
+    "71-80": "71-80",
+    "81-90": "81-90",
+    "90+": "90+"
+  },
+  "native_labels": {
+    "0": "01",
+    "1": "02",
+    "2": "03",
+    "3": "04",
+    "4": "05",
+    "5": "06-07",
+    "6": "08-09",
+    "7": "10-12",
+    "8": "13-15",
+    "9": "16-20",
+    "10": "21-25",
+    "11": "26-30",
+    "12": "31-35",
+    "13": "36-40",
+    "14": "41-45",
+    "15": "46-50",
+    "16": "51-55",
+    "17": "56-60",
+    "18": "61-65",
+    "19": "66-70",
+    "20": "71-80",
+    "21": "81-90",
+    "22": "90+"
+  },
+  "evaluation_labels": {
+    "0": "01",
+    "1": "02",
+    "2": "03",
+    "3": "04",
+    "4": "05",
+    "5": "06-07",
+    "6": "08-09",
+    "7": "10-12",
+    "8": "13-15",
+    "9": "16-20",
+    "10": "21-25",
+    "11": "26-30",
+    "12": "31-35",
+    "13": "36-40",
+    "14": "41-45",
+    "15": "46-50",
+    "16": "51-55",
+    "17": "56-60",
+    "18": "61-65",
+    "19": "66-70",
+    "20": "71-80",
+    "21": "81-90",
+    "22": "90+"
+  },
+  "output_mode": "softmax",
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "computation": {
+    "architecture": [
+      "ViTForImageClassification"
+    ],
+    "dtype": "float32",
+    "seed": 0,
+    "attention": "eager",
+    "shuffle": false,
+    "drop_last": false,
+    "pin_memory": false
+  },
+  "timing": {
+    "scope": "synchronized native forward only",
+    "reported_image_ms": "forward_seconds / images * 1000"
+  },
+  "require_all_mapped_labels": false
+}

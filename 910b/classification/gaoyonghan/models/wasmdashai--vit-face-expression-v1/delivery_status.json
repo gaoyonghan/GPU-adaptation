@@ -1,0 +1,95 @@
+{
+  "sequence": 75,
+  "omitted_external_links": [],
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "wasmdashai/vit-face-expression-v1",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_m75_fer2013.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke",
+    "inference_output": "result/run_smoke/inference_output.json",
+    "evaluation_summary": "result/run_smoke/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke/m075/smoke/run_20261205_170922_997179/status.json"
+    ],
+    "devices": [
+      "npu:0"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke/m075/smoke/run_20261205_170922_997179/standardized_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 0.7,
+        "top5_accuracy": null,
+        "top5_status": "unavailable_native_output_missing_top5",
+        "balanced_accuracy": 0.5833333333333334,
+        "macro_f1": 0.5317460317460317,
+        "qualification": "public_replacement_author_test_unverified",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "fer2013",
+          "split": "PrivateTest",
+          "relation": "public_replacement_author_test_unverified"
+        }
+      }
+    ],
+    "samples": 10,
+    "classification_export": "result/run_smoke/classification_export_smoke.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001/m075/full/run_20261205_171018_233859/status.json"
+    ],
+    "devices": [
+      "npu:0"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/m075/full/run_20261205_171018_233859/standardized_classification",
+        "images": 3589,
+        "scored_images": 3589,
+        "top1_accuracy": 0.7180273056561717,
+        "top5_accuracy": null,
+        "top5_status": "unavailable_native_output_missing_top5",
+        "balanced_accuracy": 0.7106259525903512,
+        "macro_f1": 0.7111001857834227,
+        "qualification": "public_replacement_author_test_unverified",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "fer2013",
+          "split": "PrivateTest",
+          "relation": "public_replacement_author_test_unverified"
+        }
+      }
+    ],
+    "samples": 3589,
+    "classification_export": "result/run_910b_001/classification_export_full.json"
+  },
+  "native_sha256": "2e77e1c2a542d83cf312849f997aef02f1a783751c8f8d069825bca51e2a3608",
+  "resource_paths": [
+    "project/backends/classification8_eval",
+    "project/evaluation/classification",
+    "project/timing_runtime"
+  ],
+  "path_templates": 96,
+  "provenance": "provenance"
+}

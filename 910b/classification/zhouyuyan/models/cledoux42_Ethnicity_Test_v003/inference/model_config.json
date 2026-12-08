@@ -1,0 +1,116 @@
+{
+  "model_id": "cledoux42/Ethnicity_Test_v003",
+  "revision": "7a1681f5dd19ce902b35d65a3b54ac94017c0a79",
+  "task": "classification",
+  "dataset_name": "Ethnicity_v003_valid",
+  "dataset_display_name": "Ethnicity_v003_valid/matched-evaluation",
+  "dataset_required": [
+    "images",
+    "meta/source.json",
+    "meta/samples.json"
+  ],
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json",
+    "pytorch_model.bin",
+    "source.json"
+  ],
+  "weight_artifacts": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "212923871963a238495fa5157ef68b21373434f4",
+      "size": 879
+    },
+    "preprocessor_config.json": {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "2c609d7bd7730379f90c880b58989eb440a6a204",
+      "size": 325
+    },
+    "pytorch_model.bin": {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "b705d0b0d03c978e9365f0153abc09a38aea2a85",
+      "size": 344445293,
+      "lfs": {
+        "sha256": "c27d3ecd5e7b385e2752f8a069842ac18212a7bde0f20622e526d18d610dd791",
+        "size": 344445293,
+        "pointerSize": 134
+      }
+    }
+  },
+  "weight_file": "pytorch_model.bin",
+  "defaults": {
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2
+  },
+  "dataset_source": {
+    "kind": "arrow",
+    "repo_id": "cledoux42/autotrain-data-ethnicity-test_v003",
+    "revision": "2f368e12e80d1b879daddc8a03a12d12af429b96",
+    "split": "valid",
+    "expected_images": 1135,
+    "artifacts": [
+      {
+        "rfilename": "processed/valid/data-00000-of-00001.arrow",
+        "blobId": "1c3c30da10e95d7b13b13281fbc7f61b500ba442",
+        "size": 305598352,
+        "lfs": {
+          "sha256": "5b5517a5650a736bab7bd9b4d723a76eece6a7e7330a1b813a0ab39c75e735f4",
+          "size": 305598352,
+          "pointerSize": 134
+        }
+      }
+    ],
+    "label_mode": "enum",
+    "label_column": "target",
+    "value_to_label": {
+      "0": "african",
+      "1": "asian",
+      "2": "caucasian",
+      "3": "hispanic",
+      "4": "indian"
+    }
+  },
+  "dataset_label_to_model_label": {
+    "african": "african",
+    "asian": "asian",
+    "caucasian": "caucasian",
+    "hispanic": "hispanic",
+    "indian": "indian"
+  },
+  "native_labels": {
+    "0": "african",
+    "1": "asian",
+    "2": "caucasian",
+    "3": "hispanic",
+    "4": "indian"
+  },
+  "evaluation_labels": {
+    "0": "african",
+    "1": "asian",
+    "2": "caucasian",
+    "3": "hispanic",
+    "4": "indian"
+  },
+  "output_mode": "softmax",
+  "input_size": [
+    3,
+    384,
+    384
+  ],
+  "computation": {
+    "architecture": [
+      "ViTForImageClassification"
+    ],
+    "dtype": "float32",
+    "seed": 0,
+    "attention": "eager",
+    "shuffle": false,
+    "drop_last": false,
+    "pin_memory": false
+  },
+  "timing": {
+    "scope": "synchronized native forward only",
+    "reported_image_ms": "forward_seconds / images * 1000"
+  }
+}

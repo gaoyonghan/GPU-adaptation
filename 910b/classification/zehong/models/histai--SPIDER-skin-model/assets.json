@@ -1,0 +1,138 @@
+{
+  "schema": "model-assets/v1",
+  "model": "SPIDER-skin-model",
+  "platform": "910B",
+  "sources": [
+    {
+      "repo_id": "histai/SPIDER-skin-model",
+      "evidence": "existing model assets, implementation and supplied upstream inventory"
+    }
+  ],
+  "revision": "b594d4290a0aa10f86784abf4baedae6fee72902",
+  "revision_status": "recorded_in_source",
+  "assets": [
+    {
+      "argument": "--weights",
+      "path": "weights",
+      "present": true,
+      "required": true,
+      "role": "model_or_cache"
+    },
+    {
+      "argument": "--hf-cache",
+      "path": "weights/.runtime_cache",
+      "present": true,
+      "required": true,
+      "role": "model_or_cache",
+      "condition": "离线推理需保留 histai/hibou-L 的完整缓存目录，包含 refs、snapshots 及快照链接指向的 blobs。"
+    },
+    {
+      "argument": "--dataset-root",
+      "dataset_name": "spider-skin",
+      "path": "../../../../dataset/SPIDER-skin/SPIDER-skin",
+      "present": true,
+      "role": "dataset",
+      "required": true,
+      "required_entries": [
+        "images/",
+        "metadata.json"
+      ],
+      "resolved_path_on_server": "/data/lijianxu/dataset/SPIDER-skin/SPIDER-skin"
+    }
+  ],
+  "weights_contents": [
+    {
+      "path": "weights/config.json",
+      "kind": "file",
+      "bytes": 2118
+    },
+    {
+      "path": "weights/configuration_spider.py",
+      "kind": "file",
+      "bytes": 2724
+    },
+    {
+      "path": "weights/model.safetensors",
+      "kind": "file",
+      "bytes": 1215648928
+    },
+    {
+      "path": "weights/modeling_spider.py",
+      "kind": "file",
+      "bytes": 6742
+    },
+    {
+      "path": "weights/preprocessor_config.json",
+      "kind": "file",
+      "bytes": 458
+    }
+  ],
+  "environment_manifest": "requirements.txt",
+  "data_kind": "native_dataset",
+  "prepared_data": [],
+  "nested_load_calls": [
+    {
+      "file": "inference/data.py",
+      "line": 112,
+      "call": "return ViTImageProcessor.from_pretrained(model_id, trust_remote_code=True)"
+    },
+    {
+      "file": "inference/model.py",
+      "line": 46,
+      "call": "model = AutoModel.from_pretrained(str(ARGS.weights), trust_remote_code=True, local_files_only=True).to(device)"
+    },
+    {
+      "file": "inference/runner.py",
+      "line": 14,
+      "call": "return ViTImageProcessor.from_pretrained(ARGS.weights,trust_remote_code=True,local_files_only=True)"
+    },
+    {
+      "file": "weights/modeling_spider.py",
+      "line": 44,
+      "call": "self.feature_extractor = AutoModel.from_pretrained("
+    }
+  ],
+  "remaining_external_references": [],
+  "validation": {
+    "paths": "checked_at_current_root",
+    "relocation_test": "deferred",
+    "full_evaluation": "not_run_this_round",
+    "entry_help": "passed",
+    "current_root_inference": "not_run_this_round",
+    "dataset_manifest_matches_metadata": true
+  },
+  "notes": [
+    "资产清单不在启动时增加审查；可通过对应参数覆盖默认路径。",
+    "模型目录中的测试清单随代码迁移，数据目录中的 images/ 与 metadata.json 随数据迁移。"
+  ],
+  "install_manifest": "requirements.txt",
+  "extra_weights_note": "权重迁移时保留完整 weights/，包含隐藏目录 .runtime_cache。若缓存存在软链接，同时复制链接目标。",
+  "origin_note": "本项目weights可整体作为发布资产。上游commit未确认的条目保留未知；后续应固定本项目发布版本，不能宣称已能重新下载完全相同的官方历史权重。",
+  "evaluation_dataset": {
+    "repo_id": "histai/SPIDER-skin",
+    "scope": "使用 HistAI 发布的 test 标签进行全量评测",
+    "split": "test",
+    "sample_count": 28690,
+    "split_source": "metadata.json 中 split == \"test\" 的记录",
+    "manifest": "data_splits/spider-skin/test.json.gz",
+    "manifest_uncompressed_sha256": "ef476f55f4c4986aec98b5af6dac17d1eb5f739537989097f239dfa07e01333d",
+    "read_order": [
+      "data_splits/spider-skin/test.json.gz",
+      "data_splits/spider-skin/test.json",
+      "../../../../dataset/SPIDER-skin/SPIDER-skin/metadata.json"
+    ],
+    "images": "../../../../dataset/SPIDER-skin/SPIDER-skin/images"
+  },
+  "backbone": {
+    "repo_id": "histai/hibou-L",
+    "revision": "31a3b9fee16554c8552cb643d311733bce8faf7c",
+    "cache_path": "weights/.runtime_cache/models--histai--hibou-L",
+    "snapshot_files": [
+      "config.json",
+      "configuration_dinov2.py",
+      "model.safetensors",
+      "modeling_dinov2.py",
+      "preprocessor_config.json"
+    ]
+  }
+}

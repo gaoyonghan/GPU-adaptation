@@ -1,0 +1,86 @@
+{
+  "schema": "model-assets/v1",
+  "model": "PE-Spatial-G14-448",
+  "platform": "910B",
+  "sources": [
+    {
+      "repo_id": "facebook/PE-Spatial-G14-448",
+      "evidence": "existing model assets, implementation and supplied upstream inventory"
+    }
+  ],
+  "revision": "12594718a2702146ec5f73a6aef4e3cc26c28710",
+  "revision_status": "recorded_in_source",
+  "assets": [
+    {
+      "argument": "--weights",
+      "path": "weights",
+      "present": true,
+      "required": true,
+      "role": "model_or_cache"
+    },
+    {
+      "argument": "--bundle",
+      "path": "../../../../dataset/NYUv2_bundle_1000",
+      "present": true,
+      "required": true,
+      "role": "dataset"
+    }
+  ],
+  "weights_contents": [
+    {
+      "path": "weights/PE-Spatial-G14-448.pt",
+      "kind": "file",
+      "bytes": 7407781406
+    }
+  ],
+  "environment_manifest": "requirements.txt",
+  "data_kind": "prepared_bundle",
+  "prepared_data": [
+    {
+      "path": "../../../../dataset/NYUv2_bundle_1000",
+      "samples": 1000,
+      "manifest": "input_manifest.jsonl",
+      "manifest_sha256": "6e280d6ff20cc1c1c2ce2f759dca92418256de72bc2c9c051b99b09147bb7d89",
+      "format_fields": [
+        "sample_id",
+        "relative_path",
+        "image_sha256",
+        "source_relative_path"
+      ],
+      "bundled_description": [],
+      "sampling_recipe": "见随包dataset_manifest及上述说明；未记录的采样细节不得推定为官方标准"
+    }
+  ],
+  "nested_load_calls": [
+    {
+      "file": "inference/perception_models/core/audio_visual_encoder/transforms.py",
+      "line": 180,
+      "call": "tokenizer=AutoTokenizer.from_pretrained(checkpoint_dir),"
+    },
+    {
+      "file": "inference/perception_models/core/audio_visual_encoder/transforms.py",
+      "line": 248,
+      "call": "tokenizer=AutoTokenizer.from_pretrained(checkpoint_dir),"
+    },
+    {
+      "file": "inference/perception_models/core/vision_encoder/config.py",
+      "line": 24,
+      "call": "return hf_hub_download(repo_id=repo, filename=file)"
+    }
+  ],
+  "remaining_external_references": [],
+  "validation": {
+    "paths": "checked_at_current_root",
+    "relocation_test": "deferred",
+    "full_evaluation": "not_run_this_round",
+    "entry_help": "passed",
+    "current_root_inference": "not_run_this_round"
+  },
+  "notes": [
+    "资产清单不在启动时增加审查；可通过对应参数覆盖默认路径。",
+    "模型源码、vendor、标签映射和数据划分文件随整个模型目录发布。",
+    "缓存若含嵌套骨干权重则属于必需资产；不能按普通可删缓存处理。"
+  ],
+  "install_manifest": "requirements.txt",
+  "origin_note": "本项目weights可整体作为发布资产。上游commit未确认的条目保留未知；后续应固定本项目发布版本，不能宣称已能重新下载完全相同的官方历史权重。"
+}

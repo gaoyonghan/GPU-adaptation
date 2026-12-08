@@ -1,0 +1,47 @@
+{
+  "model": 164,
+  "repo": "timm/swin_base_patch4_window7_224.ms_in22k_ft_in1k",
+  "revision": null,
+  "files": [
+    {
+      "name": ".gitattributes",
+      "size": 1477,
+      "sha256": "db7c0371f46f0840b8f25794c1e3321c9b5820a8cb6ba9694a46fc64b8fae5a6",
+      "verified": true
+    },
+    {
+      "name": "README.md",
+      "size": 4540,
+      "sha256": "834d4bc09d5789133d32523fad3d128e674c3587af3f96e3f53c30827a52dd11",
+      "verified": true
+    },
+    {
+      "name": "config.json",
+      "size": 647,
+      "sha256": "c8c8a5b31d1c12e9d96fe44a8f661bac4a2b35de35efed14c3b12348936e6deb",
+      "verified": true
+    },
+    {
+      "name": "model.safetensors",
+      "size": 352685652,
+      "sha256": "b31bb84ebeb619fc19a4cb9ca824baae8a5564a694823231f45240fcc15cb7aa",
+      "verified": true
+    }
+  ],
+  "scope": "published PyTorch inference files; no numerical conversion; not a full multi-framework repository snapshot (.bin duplicate / checkpoints / optimizer states / runs excluded)",
+  "source": "/mnt/afs/laishen/gpu_infer/models/timm__swin_base_patch4_window7_224.ms_in22k_ft_in1k",
+  "load": {
+    "offline": true,
+    "how": "engine 直接以本目录为模型目录加载（config.json + 权重文件同层）",
+    "override": "WEIGHTS_ROOT 指向别的目录时按 <WEIGHTS_ROOT>/<dirname> 解析"
+  },
+  "model_load_tested": true,
+  "completed_at": "2026-11-19T13:16:17.929455+00:00",
+  "load_test": {
+    "phase": "full",
+    "images": 50000,
+    "weights_dir": "weights/",
+    "predictions_sha256": "98f1a60b65bbd40ae44ae2c75b72a99276adc4c8a30c95186e94978454798956",
+    "verified_at": "2026-11-19T13:26:47.431903+00:00"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "model": "tonyassi/fashion-clothing-decade",
+  "folder": "tonyassi_fashion-clothing-decade",
+  "dataset": "Vogue1990s2000s_external",
+  "execution_backend": "torch-npu",
+  "state": "completed",
+  "npu_run": "run_910b_001",
+  "images": 29176,
+  "scored_images": 29176,
+  "batch_size": 4,
+  "workers": 4,
+  "warmup": 2,
+  "npu_backend": {
+    "backend": "npu",
+    "device": "npu:3",
+    "device_name": "Ascend910B2C",
+    "dtype": "float32",
+    "torch": "2.7.1+cpu",
+    "torch_npu": "2.7.1.post2"
+  },
+  "weight_sha256": {
+    "config.json": "fda4947b8f6770ace3eb13706ffc72b388b5ec7f8d7c606484f5fb85201bf0b1",
+    "preprocessor_config.json": "a34861a24e781942424ad790b82bc99348404a2e64ea882de88c40905851698d",
+    "model.safetensors": "1399de7fc4796431513e3ab3a32f97453f91d0dc2152e3b9a39d8e4722492b61"
+  },
+  "samples_sha256": "4af1e7e7fc46d390bf54b6e74d26d54f4dac904c6f54b2625c1b4db10b351db5",
+  "top1_accuracy": 0.02981902933918289,
+  "forward_ms_per_image": 1.3791840461682614
+}

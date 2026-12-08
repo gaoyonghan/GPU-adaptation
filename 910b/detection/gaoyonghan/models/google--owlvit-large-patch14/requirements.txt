@@ -1,0 +1,18 @@
+# Ascend 910B, CANN 8.5.0 and Python 3.11.17.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.7.1+cpu
+torchvision==0.22.1+cpu
+torch-npu==2.7.1.post2
+transformers==4.50.0
+tokenizers==0.21.4
+ftfy==6.1.1
+regex==2026.12.2
+numpy==1.26.4
+Pillow==11.1.0
+pycocotools==2.0.8
+
+# Install in the separate CPU preprocessing overlay.
+tensorflow-cpu==2.15.1
+tensorflow-datasets==4.9.4
+tensorflow-metadata==1.15.0
+protobuf==4.25.9

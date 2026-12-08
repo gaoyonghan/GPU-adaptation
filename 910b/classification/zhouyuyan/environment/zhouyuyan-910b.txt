@@ -1,0 +1,149 @@
+# 实机环境依赖快照：zhouyuyan 910B 分类共享环境
+# CANN 8.5.0 · Python 3.11.16 · torch 2.7.1+cpu · torch-npu 2.7.1.post2 · torchvision 0.22.1+cpu
+# 加载 CANN 后在共享 venv 中执行 pip freeze 得到。
+absl-py==2.5.0
+accelerate==1.2.1
+aiohappyeyeballs==2.7.1
+aiohttp==3.14.3
+aiosignal==1.4.0
+annotated-doc==0.0.7
+annotated-types==0.8.0
+anyio==4.16.0
+asc_op_compile_base @ file:///root/selfgz657419752/lib/asc_op_compile_base-0.1.0-py3-none-any.whl#sha256=3587f8aa2b8c948659652b5ce651e133a93ae8db62ff204bcb39a8a5abc9ce0d
+asc_opc_tool @ file:///root/selfgz657419752/lib/asc_opc_tool-0.1.0-py3-none-any.whl#sha256=181dd61022e78b91d1e9c5911ab74b954fb1873a5fd6d33c73b3ae655365d315
+asttokens==3.0.2
+attrs==26.1.0
+auto_tune @ file:///root/selfgz2361517740/share/info/tbe-tik/python/auto_tune-0.1.0-py3-none-any.whl#sha256=9d80b66b2182c44abba05dcf039f05afb4f1789d03f97145b949c3b7ed627e1c
+beartype==0.23.1
+blis==1.3.4
+catalogue==2.0.10
+certifi==2026.7.22
+charset-normalizer==3.5.1
+click==8.5.1
+cloudpathlib==0.26.0
+cloudpickle==3.1.2
+confection==1.3.4
+contourpy==1.3.3
+cycler==0.12.1
+cymem==2.0.16
+dataflow @ file:///root/selfgz158029896/ge-compiler/lib64/dataflow-0.0.1-py3-none-any.whl#sha256=a5a2a20a99838348b44f2ceafe8f527669c484f3e1b8488c376921d165b0f455
+datasets==5.0.1
+decorator==5.3.1
+dill==0.3.8
+einops==0.8.1
+es_math @ file:///root/selfgz4172222906/ops_math/es_packages/whl/es_math-1.0.0-py3-none-any.whl#sha256=c6f183e5e577e135600a7ce25dedaaf97a1b051174ec2fc0ae069cfe0992ad74
+executing==2.3.0
+fastai==2.8.2
+fastcore==1.8.18
+fastdownload==0.0.8
+fastprogress==1.0.5
+fasttransform==0.0.2
+filelock==4.0.1
+fonttools==4.68.0
+frozenlist==1.8.0
+fsspec==2024.9.0
+ftfy==6.3.1
+ge-py @ file:///root/selfgz158029896/ge-compiler/lib64/ge_py-0.0.1-py3-none-any.whl#sha256=c91ab36731a988aa3a8f9c3cb548db7c4882aba2a30033ecb72cbd5c5bc5653b
+grpcio==1.85.3
+h11==0.16.0
+hccl @ file:///root/selfgz4126532344/hcomm/lib64/hccl-0.1.0-py3-none-any.whl#sha256=117658c35868535ff073e86d575a51ca07be533e0b435f64211d5c60828244f3
+httpcore==1.0.9
+httpx==0.28.1
+huggingface-hub==0.27.1
+idna==3.20
+ipython==9.18.1
+ipython_pygments_lexers==1.1.1
+jedi==0.20.1
+Jinja2==3.1.6
+joblib==1.6.0
+kiwisolver==1.5.1
+llm_datadist @ file:///root/selfgz3419022247/hixl/lib/llm_datadist-0.0.1-py3-none-any.whl#sha256=dccbb8d9a3c336d93a7603603e73beccfd70940c6ee9747d212313ce83f44b7f
+llm_datadist_v1 @ file:///root/selfgz158029896/ge-compiler/lib64/llm_datadist_v1-0.0.1-py3-none-any.whl#sha256=0d9476344144c1b31f42fb82b214e5645177a154ffd2ebf0e9bfe95e79a09fe3
+Markdown==3.11.3
+markdown-it-py==4.3.0
+MarkupSafe==3.0.3
+matplotlib==3.11.2
+matplotlib-inline==0.2.2
+mdurl==0.1.2
+ml_dtypes==0.6.0
+mpmath==1.3.0
+msobjdump @ file:///usr/local/Ascend/cann/tools/msobjdump-0.1.0-py3-none-any.whl#sha256=923e0f2a81ba1b3e136f82ae7ef63317068dd9318485440356beeb7ce8e5a1ff
+mspti @ file:///usr/local/Ascend/cann-8.5.0/tools/mspti/python/mspti-0.0.1-py3-none-any.whl#sha256=441ffd1dc6745d7a249ad8d536a7df6d9fcc06efbbd8f4030ae29c942a9cafe4
+multidict==6.9.0
+multiprocess==0.70.16
+murmurhash==1.0.16
+networkx==3.6.1
+numpy==2.1.3
+op_compile_tool @ file:///root/selfgz2361517740/share/info/tbe-tik/python/op_compile_tool-0.1.0-py3-none-any.whl#sha256=171dd4b52e160fd02a7e068f512ac02600e3e583f5921913a571ab24ed75b103
+op_gen @ file:///usr/local/Ascend/cann/tools/op_gen-0.1-py3-none-any.whl#sha256=8d54975238e9dfc87b1b1ee60f3fa1b2b8b666a548816a0f93c9666090d471ff
+op_test_frame @ file:///usr/local/Ascend/cann/tools/op_test_frame-0.1-py3-none-any.whl#sha256=8127a2362ef8dfcb561524123c6a4400f834d6680783e976537cf3b5bd8920e3
+opc_tool @ file:///root/selfgz2361517740/share/info/tbe-tik/python/opc_tool-0.1.0-py3-none-any.whl#sha256=370173aa329c06c2f6b6b76324a160ac742069ac4a4602762fbd248fe756773d
+open_clip_torch==3.3.0
+opencv-python==4.11.0.86
+packaging @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_packaging_1785888127/work
+pandas==3.0.6
+parso==0.8.7
+pexpect==4.9.0
+pillow==11.0.0
+plum-dispatch==2.10.1
+preshed==3.0.15
+prompt_toolkit==3.0.53
+propcache==0.5.4
+protobuf==7.36.2
+psutil==7.2.2
+ptyprocess==0.7.0
+pure_eval==0.2.4
+pyarrow==26.0.1
+pydantic==2.14.3
+pydantic_core==2.50.4
+Pygments==2.21.0
+pyparsing==3.3.3
+python-dateutil==2.9.0.post0
+PyYAML==6.0.2
+regex==2026.9.10
+requests==2.34.2
+rich==15.0.0
+safetensors==0.4.5
+schedule_search @ file:///root/selfgz2361517740/share/info/tbe-tik/python/schedule_search-0.1.0-py3-none-any.whl#sha256=a6d657cc64ce2f4db12b85f67d8fec4862e54bc1d02e1b0fb04166e073503a50
+scikit-learn==1.6.0
+scipy==1.17.1
+seaborn==0.13.2
+sentry-sdk==2.75.0
+shellingham==1.5.4
+show_kernel_debug_data @ file:///usr/local/Ascend/cann/tools/show_kernel_debug_data-0.1.0-py3-none-any.whl#sha256=ac1e6276553d7aad3488273fadc688dd8daddf9d8cbcd354ccb0c8c5a07ae664
+six==1.17.0
+smart_open==9.0.5
+spacy==3.8.18
+spacy-legacy==3.0.12
+spacy-loggers==1.0.5
+srsly==2.5.6
+stack-data==0.6.3
+superkernel @ file:///root/selfgz2108330547/graph_autofusion/lib/superkernel-0.1.0-py3-none-any.whl#sha256=0b7ff3d70c3f3a9c763a0d11df4cc691986c7dad436b0c2840f8d030d366ea36
+sympy==1.14.0
+te @ file:///root/selfgz2361517740/share/info/tbe-tik/python/te-0.4.0-py3-none-any.whl#sha256=c85f906f7e0659d82c87c9e9349e73b6f025319c6ae3b8cd31e9163a2bd61459
+tensorboard==2.21.0
+tensorboard-data-server==0.7.2
+thinc==8.3.14
+thop==0.1.1.post2209072238
+threadpoolctl==3.7.0
+timm==1.0.27
+tokenizers==0.21.4
+torch==2.7.1+cpu
+torch_npu==2.7.1.post2
+torchvision==0.22.1+cpu
+tornado==6.5.10
+tqdm==4.67.1
+traitlets==5.16.1
+transformers==4.47.0
+typer==0.29.2
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+ultralytics==8.0.35
+urllib3==2.8.0
+wasabi==1.1.3
+wcwidth==0.8.4
+weasel==1.0.1
+Werkzeug==3.1.9
+wrapt==2.5.2
+xxhash==4.0.1
+yarl==1.25.1

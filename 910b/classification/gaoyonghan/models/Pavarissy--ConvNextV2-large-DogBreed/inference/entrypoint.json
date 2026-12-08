@@ -1,0 +1,23 @@
+{
+  "model_id": "Pavarissy/ConvNextV2-large-DogBreed",
+  "dataset": "dogImages/dogImages/test",
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json"
+  ],
+  "sources": [
+    "pavarissy_dogbreed_eva.ipynb"
+  ],
+  "native": "inference/native.py",
+  "phases": [
+    "preflight",
+    "smoke",
+    "full"
+  ],
+  "reference_samples": 836,
+  "device": "Ascend 910B / npu:x",
+  "evaluation_scope": "Udacity dogImages/test",
+  "source_notebook": "dog.ipynb",
+  "source_notebook_sha256": "e72f26c82889a08b9da3bc010542c17b5c6f75362c4082e645d2aed92a7317fa",
+  "platform": "ascend_npu"
+}

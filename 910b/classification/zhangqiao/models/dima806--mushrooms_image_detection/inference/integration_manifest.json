@@ -1,0 +1,92 @@
+{
+  "state": "validated",
+  "source": "/root/Image_Classification/dim806_mushrooms_image_detection",
+  "destination": "/root/Image_Classification1/zhangqiao/models/dim806_mushrooms_image_detection",
+  "dataset": "/root/Datasets/Mushroom-Species",
+  "dataset_scope": "uploaded_dataset_full_no_explicit_test_split",
+  "limitations": [
+    "Training/test overlap not verified.",
+    "A100 execution not hardware validated."
+  ],
+  "company_evaluator_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5",
+  "weights_sha256": {
+    "model.safetensors": "2f555c6b4b8c1e7bfe5a6641ceb011bba582f38f38b9118718e30876fe535b20",
+    "config.json": "dd9972f9db62782cffcf3d0f94e70fa880bdf857557adb21975bf8e10a1fa26b",
+    "preprocessor_config.json": "ff4f6287fdbe3e1e291b826aa8b7d8e7d7789a1b8a3cc62c817391b5d9e6aa4a"
+  },
+  "preflight": {
+    "original_sample_count": 77382,
+    "missing_files": 0,
+    "file_size_changes": 0,
+    "category_mapping_matches": true,
+    "weights_identical": true,
+    "smoke": {
+      "images": 100,
+      "top1_mismatches": 0,
+      "top5_order_mismatches": 0,
+      "max_logit_abs_difference": 1.430511474609375e-06
+    },
+    "cuda_validation": "command_dispatch_only_not_hardware_tested"
+  },
+  "validation": {
+    "images": 77382,
+    "device": "mlu:1",
+    "batch_size": 32,
+    "full_inference_executed": true,
+    "company_evaluator_passed": true,
+    "metrics": {
+      "accuracy": 0.9306686309477656,
+      "top1_accuracy": 0.9306686309477656,
+      "top5_accuracy": 0.9931508619575612,
+      "balanced_accuracy": 0.8989056472850967,
+      "macro_precision_over_evaluated_target_classes": 0.8943759323594626,
+      "macro_recall_over_evaluated_target_classes": 0.8989056472850967,
+      "macro_f1_over_evaluated_target_classes": 0.8924111945169192,
+      "weighted_f1": 0.9300712518114531
+    },
+    "forward_timing": {
+      "definition": "synchronized forward total / actual timed images * 1000; excludes preprocessing, transfers and scoring; includes first forward",
+      "phase": "full",
+      "device": "MLU590-M9D",
+      "dtype": "torch.float32",
+      "batch_size": 32,
+      "forward_seconds": 79.10299477726221,
+      "timed_images": 77382,
+      "mean_forward_ms_per_image": 1.0222402467920473
+    },
+    "comparison": {
+      "matched": true,
+      "previous": "/root/Image_Classification/dim806_mushrooms_image_detection/runs/mlu590-full/classification",
+      "current": "/root/Image_Classification1/zhangqiao/models/dim806_mushrooms_image_detection/result/run_001",
+      "images": 77382,
+      "sample_ids_equal": true,
+      "annotations_equal": true,
+      "top1_mismatches": 0,
+      "top5_order_mismatches": 0,
+      "metrics_equal": true,
+      "scores_exactly_equal": true,
+      "max_logit_abs_difference": 0.0,
+      "timing_comparison": "Performance recorded separately; not part of accuracy match.",
+      "previous_forward_timing": {
+        "phase": "full",
+        "device": "MLU590-M9D",
+        "dtype": "torch.float32",
+        "batch_size": 32,
+        "forward_seconds": 79.0868134405464,
+        "timed_images": 77382,
+        "mean_forward_ms_per_image": 1.022031136963976
+      },
+      "current_forward_timing": {
+        "definition": "synchronized forward total / actual timed images * 1000; excludes preprocessing, transfers and scoring; includes first forward",
+        "phase": "full",
+        "device": "MLU590-M9D",
+        "dtype": "torch.float32",
+        "batch_size": 32,
+        "forward_seconds": 79.10299477726221,
+        "timed_images": 77382,
+        "mean_forward_ms_per_image": 1.0222402467920473
+      }
+    },
+    "cuda": "prepared_not_hardware_validated"
+  }
+}

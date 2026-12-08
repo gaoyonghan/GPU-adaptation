@@ -1,0 +1,61 @@
+model_directory,environment_file,python_version,gpu,runtime_notes
+../models/jameslahm--yolov10n,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; 10-image smoke passed; bundled THU-MIG YOLOv10 8.1.34 (453c6e38)
+../models/jameslahm--yolov10x,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; 10-image smoke passed; bundled THU-MIG YOLOv10 8.1.34 (453c6e38)
+../models/kadirnar--Yolov10,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; 10-image smoke passed; bundled THU-MIG YOLOv10 8.1.34 (453c6e38)
+../models/Anzhc--Anzhcs_YOLOs,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1 + torch-npu 2.7.1.post2
+../models/Aryn--deformable-detr-DocLayNet,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1 + torch-npu 2.7.1.post2
+../models/cmarkea--detr-layout-detection,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1 + torch-npu 2.7.1.post2
+../models/facebook--detr-resnet-101,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1 + torch-npu 2.7.1.post2
+../models/facebook--detr-resnet-101-dc5,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1 + torch-npu 2.7.1.post2
+../models/facebook--detr-resnet-50,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1 + torch-npu 2.7.1.post2
+../models/foduucom--stockmarket-future-prediction,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1 + torch-npu 2.7.1.post2 (fixed sample smoke passed)
+../models/foduucom--stockmarket-pattern-detection-yolov8,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1 + torch-npu 2.7.1.post2 (fixed sample smoke passed)
+../models/foduucom--table-detection-and-extraction,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1 + torch-npu 2.7.1.post2 (fixed sample smoke passed)
+../models/google--owlv2-base-patch16,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1 + torch-npu 2.7.1.post2 (fixed sample smoke passed)
+../models/google--owlv2-base-patch16-ensemble,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1 + torch-npu 2.7.1.post2 (fixed sample smoke passed)
+../models/google--owlv2-large-patch14-ensemble,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1 + torch-npu 2.7.1.post2 (fixed sample smoke passed)
+../models/google--owlvit-base-patch32,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1 + torch-npu 2.7.1.post2 (fixed sample smoke passed)
+../models/hustvl--yolos-base,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; 10-image smoke passed
+../models/hustvl--yolos-small,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; 10-image smoke passed
+../models/hustvl--yolos-tiny,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; 10-image smoke passed
+../models/IDEA-Research--grounding-dino-base,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; 10-image smoke passed
+../models/IDEA-Research--grounding-dino-tiny,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; 10-image smoke passed
+../models/iitolstykh--YOLO-Face-Person-Detector,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 / torch 2.7.1+cpu / torch-npu 2.7.1.post2，十图通过
+../models/jozhang97--deta-swin-large,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; 1-image smoke passed on npu:0; Transformers DETA disable_custom_kernels pure PyTorch path; torchvision::nms CPU fallback
+../models/keremberke--yolov5m-license-plate,npu-detection-yolov507014.txt,3.11.17,Ascend 910B,CANN 8.5.0 / torch 2.7.1+cpu / torch-npu 2.7.1.post2，固定十图通过
+../models/keremberke--yolov5n-license-plate,npu-detection-yolov507014.txt,3.11.17,Ascend 910B,CANN 8.5.0 / torch 2.7.1+cpu / torch-npu 2.7.1.post2，固定十图通过
+../models/keremberke--yolov8m-protective-equipment-detection,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 / torch 2.7.1+cpu / torch-npu 2.7.1.post2，十图通过
+../models/keremberke--yolov8s-table-extraction,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 / torch 2.7.1+cpu / torch-npu 2.7.1.post2，十图通过
+../models/kittendev--YOLOv8m-smoke-detection,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 / torch 2.7.1+cpu / torch-npu 2.7.1.post2，十图通过
+../models/microsoft--table-transformer-detection,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 / torch 2.7.1+cpu / torch-npu 2.7.1.post2，十图通过
+../models/morsetechlab--yolov11-license-plate-detection,npu-detection-ultralytics83123.txt,3.11.17,Ascend 910B,CANN 8.5.0 / torch 2.7.1+cpu / torch-npu 2.7.1.post2，固定十图通过
+../models/nickmuchi--yolos-small-finetuned-license-plate-detection,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 / torch 2.7.1+cpu / torch-npu 2.7.1.post2，十图通过
+../models/nvidia--nemotron-graphic-elements-v1,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 / torch 2.7.1+cpu / torch-npu 2.7.1.post2，十图通过
+../models/nvidia--nemotron-page-elements-v3,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 / torch 2.7.1+cpu / torch-npu 2.7.1.post2，DocLayNet 与 InfoDet 各十图通过
+../models/nvidia--nemotron-table-structure-v1,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 / torch 2.7.1+cpu / torch-npu 2.7.1.post2，固定十图通过
+../models/omlab--omdet-turbo-swin-tiny-hf,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; smoke inference and CPU COCO evaluation passed
+../models/PaddlePaddle--PP-DocLayoutV3_safetensors,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; smoke inference and CPU COCO evaluation passed
+../models/PekingU--rtdetr_r101vd_coco_o365,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; smoke inference and CPU COCO evaluation passed
+../models/PekingU--rtdetr_r50vd,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; smoke inference and CPU COCO evaluation passed
+../models/PekingU--rtdetr_v2_r50vd,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; smoke inference and CPU COCO evaluation passed
+../models/qihoo360--360LayoutAnalysis,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; smoke inference and CPU COCO evaluation passed
+../models/SenseTime--deformable-detr,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; smoke inference and CPU COCO evaluation passed
+../models/TahaDouaji--detr-doc-table-detection,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; smoke inference and CPU COCO evaluation passed
+../models/tech4humans--yolov8s-signature-detector,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; 10-image smoke scored; official PyTorch checkpoint
+../models/TommyNgx--YOLOv10-Fire-and-Smoke-Detection,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; smoke inference and CPU COCO evaluation passed
+../models/Ultralytics--YOLO11,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B2C,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; 10-image smoke passed with the common COCO bbox evaluator
+../models/Ultralytics--YOLO26,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B2C,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; 10-image smoke passed with the common COCO bbox evaluator
+../models/Ultralytics--YOLOv8,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B2C,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; 10-image smoke passed with the common COCO bbox evaluator
+../models/ultralyticsplus--yolov8s,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B2C,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; 10-image smoke passed with the common COCO bbox evaluator
+../models/unity--inference-engine-yolo,../models/unity--inference-engine-yolo/requirements.txt,3.11.17,Ascend 910B2C,npu-detection-cann850-py311-torch271; CANN 8.5.0 AscendCL OM inference; torch 2.7.1+cpu for preprocessing and NMS; 10-image smoke passed
+../models/valentinafevu--yolos-fashionpedia,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B2C,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; Fashionpedia val 10-image smoke passed with the common COCO bbox evaluator
+../models/yainage90--fashion-object-detection,npu-detection-fashion-py311.txt,3.11.17,Ascend 910B2C,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2; 16-image smoke passed; shared base plus npu-fashion-detection-py311 overlay
+../models/foduucom--plant-leaf-detection-and-classification,npu-detection-ultralytics8043.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2 (10-image PlantDoc smoke passed)
+../models/foduucom--product-detection-in-shelf-yolov8,npu-detection-ultralytics8043.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1 + torch-npu 2.7.1.post2 (fixed sample smoke passed)
+../models/foduucom--thermal-image-object-detection,npu-detection-ultralytics8043.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1 + torch-npu 2.7.1.post2 (fixed sample smoke passed)
+../models/keremberke--yolov5n-construction-safety,npu-detection-yolov507006.txt,3.11.17,Ascend 910B,CANN 8.5.0 / torch 2.7.1+cpu / torch-npu 2.7.1.post2，固定十图通过
+../models/atalaydenknalbant--Yolov13,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1 + torch-npu 2.7.1.post2
+../models/allenai--WildDet3D,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1 + torch-npu 2.7.1.post2
+../models/jameslahm--yoloe,../models/jameslahm--yoloe/requirements.txt,3.11.17,Ascend 910B2C,npu-detection-cann850-py311-torch271 / CANN 8.5.0 / CPU MobileCLIP and npu:0 detection and matching / 10-image smoke passed
+../models/google--owlvit-large-patch14,npu-detection-owlvit-scenic-cpu-preprocess.txt,3.11.17,Ascend 910B,CANN 8.5.0 + torch 2.7.1+cpu + torch-npu 2.7.1.post2 (10-image Scenic-protocol smoke passed)
+../models/AdamCodd--YOLOv11n-face-detection,npu-detection-cann850-py311-torch271.txt,3.11.17,Ascend 910B,CANN 8.5.0; shared NPU detection environment

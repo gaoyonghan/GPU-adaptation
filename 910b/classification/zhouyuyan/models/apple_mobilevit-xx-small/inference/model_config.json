@@ -1,0 +1,89 @@
+{
+  "model_id": "apple/mobilevit-xx-small",
+  "revision": "6703997f9e940e312a04b8b7c26463d631c0d1f8",
+  "task": "classification",
+  "dataset_name": "ImageNet2012",
+  "dataset_required": [
+    "val",
+    "meta/class_to_idx.json",
+    "meta/LOC_synset_mapping.txt"
+  ],
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json",
+    "pytorch_model.bin",
+    "source.json"
+  ],
+  "download_files": [
+    "config.json",
+    "preprocessor_config.json",
+    "pytorch_model.bin"
+  ],
+  "defaults": {
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2
+  },
+  "computation": {
+    "architecture": "MobileViTForImageClassification",
+    "dtype": "float32",
+    "torch_seed": 0,
+    "class_count": 1000,
+    "processor": "MobileViTImageProcessor.from_pretrained(weights)",
+    "preprocessing": "Native resize shortest edge 288; center crop 256; rescale to [0,1]; RGB to BGR once in native processor",
+    "image_order": "validation filename then synset",
+    "shuffle": false,
+    "drop_last": false,
+    "pin_memory": false,
+    "input_size": [
+      3,
+      256,
+      256
+    ]
+  },
+  "timing": {
+    "scope": "synchronized model forward only",
+    "warmup": "repeat first batch twice before timing by default",
+    "reported_image_ms": "forward_seconds / images * 1000",
+    "reported_batch_ms": "forward_seconds / timed_batches * 1000"
+  },
+  "expected_images": 50000,
+  "weight_artifacts": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "8c9b66f5c047048b3b0c4b86f6dc9dc0914909a1",
+      "size": 69975
+    },
+    "preprocessor_config.json": {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "76109bffdd0f7517a7aa3453e01b0f3043702024",
+      "size": 187
+    },
+    "pytorch_model.bin": {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "29d5a31886b8513e52056ec82d6fe53c7bc38823",
+      "size": 5221707,
+      "lfs": {
+        "sha256": "9d11a44822385937be46ecfa81757e306e47143323cba5cdc09a3b48966fe22a",
+        "size": 5221707,
+        "pointerSize": 132
+      }
+    }
+  },
+  "target_hardware": "Ascend 910B",
+  "runtime": "torch-npu",
+  "benchmark_policy": {
+    "single_device": true,
+    "dtype": "float32",
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2,
+    "seed": 0,
+    "pin_memory": false,
+    "shuffle": false,
+    "drop_last": false,
+    "matmul_tf32": false,
+    "convolution_tf32": true,
+    "timing": "synchronized forward only"
+  }
+}

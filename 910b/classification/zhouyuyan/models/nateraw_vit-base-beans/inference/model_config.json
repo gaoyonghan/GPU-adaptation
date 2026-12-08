@@ -1,0 +1,79 @@
+{
+  "model_id": "nateraw/vit-base-beans",
+  "revision": "41f85ace09a4613c2c65495b3b8465c4ceee1d00",
+  "task": "classification",
+  "dataset_name": "Beans",
+  "dataset_required": [
+    "test",
+    "meta/source.json"
+  ],
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json",
+    "pytorch_model.bin",
+    "source.json"
+  ],
+  "weight_artifacts": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "422a29a0f4ef196a104c1a698bf2037758566bbd",
+      "size": 756
+    },
+    "preprocessor_config.json": {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "b7414e73cf93e2818ed2c82d3d7bfc0d85991c13",
+      "size": 228
+    },
+    "pytorch_model.bin": {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "b9e40608bd9f4e39b0977b1ed25be7ce7005b064",
+      "size": 343282929,
+      "lfs": {
+        "sha256": "fc443b145fcc3a09cf07eb28b94e9a989ec3f0e8f7255e1fa08c0953ed4bae91",
+        "size": 343282929,
+        "pointerSize": 134
+      }
+    }
+  },
+  "defaults": {
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2
+  },
+  "expected_images": 128,
+  "class_count": 3,
+  "dataset_source": {
+    "repo_id": "AI-Lab-Makerere/beans",
+    "revision": "27aa014ce09b193e1a6f58112d4a66e0eddb69c5",
+    "split": "test",
+    "archive": {
+      "rfilename": "data/test.zip",
+      "blobId": "402b25062212f7f86986c2406dcacb4dd2420bfe",
+      "size": 17708541,
+      "lfs": {
+        "sha256": "ca67b15d960d1e2fd9d23fd8498ce86818ead90755c630a43baf19ec4af09312",
+        "size": 17708541,
+        "pointerSize": 133
+      }
+    }
+  },
+  "computation": {
+    "architecture": "ViTForImageClassification",
+    "dtype": "float32",
+    "torch_seed": 0,
+    "processor": "AutoImageProcessor(use_fast=False), pinned native config",
+    "attention": "eager",
+    "input_size": [
+      3,
+      224,
+      224
+    ],
+    "shuffle": false,
+    "drop_last": false,
+    "pin_memory": false
+  },
+  "timing": {
+    "scope": "synchronized native forward only",
+    "reported_image_ms": "forward_seconds / images * 1000"
+  }
+}

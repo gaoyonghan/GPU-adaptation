@@ -1,0 +1,90 @@
+{
+  "state": "validated",
+  "dataset": "/root/Datasets/Human_Action_Recognition",
+  "fixed_binding": {
+    "source_sha256": "9df1072cd3f947e2d1bbeeb154fdc96ab58911e63f6a74b676719150bf5cac7f",
+    "artifacts_sha256": {
+      "dataset_manifest.json": "d2511e26efd93ac0daf4e43acc343f5ab94c72958b3786c84d14606433c0de4d",
+      "splits/train.json": "21c26534f80821a73eaa5c22552c9084e5ca0d8a9307904db3bf9511b2d9c2c5",
+      "splits/eval.json": "19b3b0fcf787b568526fcc3e7e953cb283607affe047c22d99efb16e52d2976c"
+    },
+    "purpose": "Fixed MLU590/A100 comparison subset; not the author's original held-out partition; training overlap unverified."
+  },
+  "weights_sha256": {
+    "config.json": "c4e0da6cd9fe4f350b56bc02d1989e3a0b6451cf208e18dc7ae8e6ba30eab9f0",
+    "preprocessor_config.json": "a34861a24e781942424ad790b82bc99348404a2e64ea882de88c40905851698d",
+    "model.safetensors": "7056e0051ac930aa8db19a1c3135cdc6a181837d660814e9c3fd8ad6123ea815"
+  },
+  "company_evaluator_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5",
+  "initial_runtime_defaults": {
+    "metrics": {
+      "accuracy": 0.9257936507936508,
+      "top1_accuracy": 0.9257936507936508,
+      "top5_accuracy": 0.9972222222222222,
+      "balanced_accuracy": 0.9257936507936506,
+      "macro_precision_over_evaluated_target_classes": 0.9256888611480019,
+      "macro_recall_over_evaluated_target_classes": 0.9257936507936506,
+      "macro_f1_over_evaluated_target_classes": 0.9255611247439204,
+      "weighted_f1": 0.9255611247439205
+    },
+    "execution": [
+      {
+        "device": "mlu:0",
+        "device_name": "MLU590-M9D",
+        "torch": "2.11.0+cpu",
+        "dtype": "torch.float32",
+        "backend": "mlu",
+        "torch_mlu": "1.33.1+torch2.11.0",
+        "cnnl_tf32": true,
+        "matmul_tf32": false
+      }
+    ],
+    "note": "Re-running final baseline with TF32 disabled for both CUDA and MLU."
+  },
+  "images": 2520,
+  "source_images": 12600,
+  "reference_train_images": 10080,
+  "full_eval_inference_executed": true,
+  "company_evaluator_passed": true,
+  "physical_device": "mlu:1",
+  "metrics": {
+    "accuracy": 0.9257936507936508,
+    "top1_accuracy": 0.9257936507936508,
+    "top5_accuracy": 0.9972222222222222,
+    "balanced_accuracy": 0.9257936507936506,
+    "macro_precision_over_evaluated_target_classes": 0.925716697086913,
+    "macro_recall_over_evaluated_target_classes": 0.9257936507936506,
+    "macro_f1_over_evaluated_target_classes": 0.9255769864180156,
+    "weighted_f1": 0.9255769864180158
+  },
+  "timing": {
+    "definition": "synchronized forward total / actual timed images * 1000; excludes preprocessing, H2D, D2H and scoring; includes first forward",
+    "phase": "full",
+    "batch_size": 32,
+    "dtype": "torch.float32",
+    "device": "MLU590-M9D",
+    "forward_seconds": 2.6035179179161787,
+    "timed_images": 2520,
+    "mean_forward_ms_per_image": 1.0331420309191186
+  },
+  "execution": {
+    "device": "mlu:0",
+    "device_name": "MLU590-M9D",
+    "torch": "2.11.0+cpu",
+    "dtype": "torch.float32",
+    "backend": "mlu",
+    "torch_mlu": "1.33.1+torch2.11.0",
+    "cnnl_tf32": false,
+    "matmul_tf32": false
+  },
+  "frozen_split_reuse_test": "all 12600 exported image hashes verified; existing split retained unchanged",
+  "cuda": "command_dispatch_and_configuration_only_not_hardware_tested",
+  "active_code_sha256": {
+    "inference.py": "c46e1716c83719986af0d3dd027850aba2bc8e129cc692f17b67ce7769c2fc55",
+    "inference/device_runtime.py": "2f1065763102d87d77bb20d1bddb0245c332852eb01e941cc64861d39fbb862c",
+    "inference/predict.py": "e982dff866ca2861bba4391373f78d4a54fe4f7cae697fe428b9af3bc8442831",
+    "inference/output_format.py": "1c7791e9cc85de8fbee2e6c1a2e8f76a8461338bb206a4f7f15da57c42b0b91d",
+    "inference/run_pipeline.py": "28567c5c32587a11a5a54c79328addea635d1824caadf98aad7a9b24b0dd3644",
+    "inference/prepare_dataset.py": "1db5e714bd3b2efcde27ae0af7788f635fcc155772f59c73c5d86595b8df16ad"
+  }
+}

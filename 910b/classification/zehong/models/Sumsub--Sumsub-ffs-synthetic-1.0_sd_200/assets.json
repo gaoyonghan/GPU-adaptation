@@ -1,0 +1,70 @@
+{
+  "schema": "model-assets/v1",
+  "model": "Sumsub-ffs-synthetic-1.0_sd_200",
+  "platform": "910B",
+  "sources": [
+    {
+      "repo_id": "Sumsub/Sumsub-ffs-synthetic-1.0_sd_200",
+      "evidence": "existing model assets, implementation and supplied upstream inventory"
+    }
+  ],
+  "revision": null,
+  "revision_status": "未在入口明确固定；发布前需核对原权重来源，不使用main冒充固定版本",
+  "assets": [
+    {
+      "argument": "--weights",
+      "path": "weights",
+      "present": true,
+      "required": true,
+      "role": "model_or_cache"
+    },
+    {
+      "argument": "--dataset",
+      "path": "../../../../dataset/coco/arrow_val",
+      "present": true,
+      "role": "dataset"
+    }
+  ],
+  "weights_contents": [
+    {
+      "path": "weights/config.json",
+      "kind": "file",
+      "bytes": 218
+    },
+    {
+      "path": "weights/diffusions200M.pt",
+      "kind": "file",
+      "bytes": 794891785
+    }
+  ],
+  "environment_manifest": "requirements.txt",
+  "data_kind": "native_dataset",
+  "prepared_data": [],
+  "nested_load_calls": [],
+  "remaining_external_references": [],
+  "validation": {
+    "paths": "checked_at_current_root",
+    "relocation_test": "deferred",
+    "full_evaluation": "not_run_this_round",
+    "entry_help": "passed",
+    "current_root_inference": "not_run_this_round"
+  },
+  "notes": [
+    "资产清单不在启动时增加审查；可通过对应参数覆盖默认路径。",
+    "模型源码、vendor、标签映射和数据划分文件随整个模型目录发布。",
+    "缓存若含嵌套骨干权重则属于必需资产；不能按普通可删缓存处理。"
+  ],
+  "install_manifest": "requirements.txt",
+  "origin_note": "本项目weights可整体作为发布资产。上游commit未确认的条目保留未知；后续应固定本项目发布版本，不能宣称已能重新下载完全相同的官方历史权重。",
+  "evaluation_dataset_scope": "COCO val detection-converted Arrow package, 4952 real images; real-image recognition rate only, not mixed real/fake accuracy. Publisher COCO 94.1% uses unspecified image list and is reference only.",
+  "evaluation": {
+    "script": "../../../evaluate.py",
+    "metric": "accuracy interpreted as real-image recognition rate",
+    "dataset": "detection-datasets/coco val, 4952 images",
+    "gt": "all by human; raw output column 0",
+    "preprocessing": "Resize((640,640)), ToTensor, ImageNet mean/std; no crop",
+    "timing": "device events around forward only; batch1, warmup3",
+    "current_run": "result/coco_official_20261201",
+    "historical_run": "result/full uses CIFAKE and must not be compared as the same dataset"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "model_id": "dima806/man_woman_face_image_detection",
+  "revision": "ecab7935ec1df4243f7832b87df94b4cd1530502",
+  "task": "classification",
+  "dataset_name": "FairFace025_validation",
+  "dataset_display_name": "FairFace025_validation",
+  "dataset_required": [
+    "images",
+    "meta/source.json",
+    "meta/samples.json"
+  ],
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json",
+    "model.safetensors",
+    "source.json"
+  ],
+  "weight_artifacts": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "0e2b3b2bc67c722074cc5dc4f40db01578ac1e14",
+      "size": 724
+    },
+    "preprocessor_config.json": {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "273d24924a8bd10227b532d603484f165dcb0b5d",
+      "size": 325
+    },
+    "model.safetensors": {
+      "rfilename": "model.safetensors",
+      "blobId": "d038b509d012ec509aac380a6955ad4553ef8322",
+      "size": 343223968,
+      "lfs": {
+        "sha256": "90a5f09dfa56d4b30ecd35e061c7dea80d5ac10f60fd639de2654825a5b9aee8",
+        "size": 343223968,
+        "pointerSize": 134
+      }
+    }
+  },
+  "weight_file": "model.safetensors",
+  "defaults": {
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2
+  },
+  "dataset_source": {
+    "kind": "parquet",
+    "repo_id": "HuggingFaceM4/FairFace",
+    "revision": "54d573cdb8b5af490ba8da9da2799628f6e5c496",
+    "split": "validation",
+    "expected_images": 10954,
+    "artifacts": [
+      {
+        "rfilename": "0.25/validation-00000-of-00001-951dbd63c8724ee1.parquet",
+        "blobId": "8dc5727a5d085704d5dc0173daabddc211f1d55a",
+        "size": 63189799,
+        "lfs": {
+          "sha256": "d0cfac2888356b3d3fa3d837bc30961d8c860934e4c5df862e8cb87812bfa137",
+          "size": 63189799,
+          "pointerSize": 133
+        }
+      }
+    ],
+    "label_mode": "enum",
+    "label_column": "gender",
+    "value_to_label": {
+      "0": "Male",
+      "1": "Female"
+    }
+  },
+  "dataset_label_to_model_label": {
+    "Male": "man",
+    "Female": "woman"
+  },
+  "native_labels": {
+    "0": "man",
+    "1": "woman"
+  },
+  "evaluation_labels": {
+    "0": "man",
+    "1": "woman"
+  },
+  "output_mode": "softmax",
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "computation": {
+    "architecture": [
+      "ViTForImageClassification"
+    ],
+    "dtype": "float32",
+    "seed": 0,
+    "attention": "eager",
+    "shuffle": false,
+    "drop_last": false,
+    "pin_memory": false
+  },
+  "timing": {
+    "scope": "synchronized native forward only",
+    "reported_image_ms": "forward_seconds / images * 1000"
+  },
+  "require_all_mapped_labels": false
+}

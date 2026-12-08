@@ -1,0 +1,78 @@
+{
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "dima806/face_emotions_image_detection",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke",
+    "inference_output": "result/run_smoke/inference_output.json",
+    "evaluation_summary": "result/run_smoke/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke/status.json"
+    ],
+    "devices": [],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke/score_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 1.0,
+        "top5_accuracy": 1.0,
+        "top5_status": "computed",
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "qualification": "independent_local_evaluation",
+        "accepted_for_report": null,
+        "dataset": {
+          "name": "Local face emotion images (OAHEGA candidate)",
+          "split": "first_n_local_images"
+        }
+      }
+    ],
+    "samples": 10
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001/status.json"
+    ],
+    "devices": [],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/score_classification",
+        "images": 15453,
+        "scored_images": 15453,
+        "top1_accuracy": 0.7572639616902866,
+        "top5_accuracy": 0.9992234517569404,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.785908534405026,
+        "macro_f1": 0.7605644453066273,
+        "qualification": "independent_local_evaluation",
+        "accepted_for_report": null,
+        "dataset": {
+          "name": "Local face emotion images (OAHEGA candidate)",
+          "split": "all_local_images"
+        }
+      }
+    ],
+    "samples": 15453
+  },
+  "native_sha256": "7337d6b04177861659c8061d95aa1cdb4a9e95e1b51c69a7ac02e6c05aaa212f"
+}

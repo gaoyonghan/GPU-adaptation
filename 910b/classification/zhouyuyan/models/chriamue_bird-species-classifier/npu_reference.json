@@ -1,0 +1,28 @@
+{
+  "model": "chriamue/bird-species-classifier",
+  "folder": "chriamue_bird-species-classifier",
+  "dataset": "Birds525",
+  "execution_backend": "torch-npu",
+  "state": "completed",
+  "npu_run": "run_910b_001",
+  "images": 2625,
+  "scored_images": 2625,
+  "batch_size": 8,
+  "workers": 4,
+  "warmup": 2,
+  "npu_backend": {
+    "backend": "npu",
+    "device": "npu:0",
+    "dtype": "float32",
+    "torch": "2.7.1+cpu",
+    "torch_npu": "2.7.1.post2"
+  },
+  "weight_sha256": {
+    "config.json": "c0e5dcd2132ca2bb1e25c2b6d5bddee5201418307fda9d7cfe063600729afeb4",
+    "model.safetensors": "2321555c8dae044f37b02055a11673543a7742910c760396e3813b4eba13e4cf",
+    "preprocessor_config.json": "e3902c9a869edcc79488457af8e5db1f95ca75df61055ca105cf1447117ee0f8"
+  },
+  "samples_sha256": null,
+  "top1_accuracy": 0.9828571428571429,
+  "forward_ms_per_image": 1.537129792429152
+}

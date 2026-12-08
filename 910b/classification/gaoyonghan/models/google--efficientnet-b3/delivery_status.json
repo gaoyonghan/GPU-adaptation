@@ -1,0 +1,92 @@
+{
+  "sequence": 88,
+  "omitted_external_links": [],
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "google/efficientnet-b3",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/pytorch_variant.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke",
+    "inference_output": "result/run_smoke/inference_output.json",
+    "evaluation_summary": "result/run_smoke/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke/m088/pytorch_fp32/variant_status.json"
+    ],
+    "devices": [],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke/m088/pytorch_fp32/standardized_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 0.6,
+        "top5_accuracy": 1.0,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.6,
+        "macro_f1": 0.6,
+        "qualification": "original_exact",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "imagenet",
+          "split": null,
+          "relation": "original_exact"
+        }
+      }
+    ],
+    "samples": 10,
+    "classification_export": "result/run_smoke/classification_export_smoke.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001/m088/pytorch_fp32/variant_status.json"
+    ],
+    "devices": [],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/m088/pytorch_fp32/standardized_classification",
+        "images": 50000,
+        "scored_images": 50000,
+        "top1_accuracy": 0.80436,
+        "top5_accuracy": 0.95348,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.80436,
+        "macro_f1": 0.8019157500614115,
+        "qualification": "original_exact",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "imagenet",
+          "split": null,
+          "relation": "original_exact"
+        }
+      }
+    ],
+    "samples": 50000,
+    "classification_export": "result/run_910b_001/classification_export_full.json"
+  },
+  "native_sha256": "22db9149f2db60eeccd8d66aa05ce6e6920813507869a8a910b6db63016dc434",
+  "resource_paths": [
+    "assets/workspace/classification8_eval/.runtime/m88_keras",
+    "project/backends/classification8_eval",
+    "project/evaluation/classification",
+    "project/timing_runtime"
+  ],
+  "path_templates": 96,
+  "provenance": "provenance"
+}

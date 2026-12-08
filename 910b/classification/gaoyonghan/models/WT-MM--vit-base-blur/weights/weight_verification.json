@@ -1,0 +1,65 @@
+{
+  "model": 168,
+  "repo": "WT-MM/vit-base-blur",
+  "revision": null,
+  "files": [
+    {
+      "name": ".gitattributes",
+      "size": 1519,
+      "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+      "verified": true
+    },
+    {
+      "name": "README.md",
+      "size": 2507,
+      "sha256": "1c21bdcc7ac5a30ecbe9ab9e62a4b05afeda9cd1a473d21e1e0e0a30f43b3973",
+      "verified": true
+    },
+    {
+      "name": "all_results.json",
+      "size": 209,
+      "sha256": "682b5c1804a59b85c7b264939cb2d094513b55eeb511c6acc5f31cd454963f60",
+      "verified": true
+    },
+    {
+      "name": "config.json",
+      "size": 729,
+      "sha256": "3534638b5abef0ac0a150ff81a5ce98d5bca57320b61c7d1630747c0a868982b",
+      "verified": true
+    },
+    {
+      "name": "model.safetensors",
+      "size": 343223968,
+      "sha256": "c186180a38799ecd8b6843604c9364389d981ef7233192bb8bd9795164e3a4d6",
+      "verified": true
+    },
+    {
+      "name": "preprocessor_config.json",
+      "size": 327,
+      "sha256": "b09d2030f83f2a59d12c717d41a9135a3f0c1ba0a2a5df694dbc40f77735daed",
+      "verified": true
+    },
+    {
+      "name": "train_results.json",
+      "size": 209,
+      "sha256": "682b5c1804a59b85c7b264939cb2d094513b55eeb511c6acc5f31cd454963f60",
+      "verified": true
+    }
+  ],
+  "scope": "published PyTorch inference files; no numerical conversion; not a full multi-framework repository snapshot (.bin duplicate / checkpoints / optimizer states / runs excluded)",
+  "source": "/mnt/afs/laishen/gpu_infer/models/WT-MM__vit-base-blur",
+  "load": {
+    "offline": true,
+    "how": "engine 直接以本目录为模型目录加载（config.json + 权重文件同层）",
+    "override": "WEIGHTS_ROOT 指向别的目录时按 <WEIGHTS_ROOT>/<dirname> 解析"
+  },
+  "model_load_tested": true,
+  "completed_at": "2026-11-19T13:16:03.548910+00:00",
+  "load_test": {
+    "phase": "full",
+    "images": 900,
+    "weights_dir": "weights/",
+    "predictions_sha256": "8516b792ff2a26105342bca77abc8cbddc436edfeefcea7edcfad211b0ebf01e",
+    "verified_at": "2026-11-19T13:26:47.431903+00:00"
+  }
+}

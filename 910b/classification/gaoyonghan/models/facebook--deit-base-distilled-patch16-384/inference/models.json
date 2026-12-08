@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "sources": {},
+  "models": [
+    {
+      "sequence": 129,
+      "model_id": "facebook/deit-base-distilled-patch16-384",
+      "runner_family": "native_script",
+      "adapter": "native_labels",
+      "state": "recording_enabled",
+      "dataset": {
+        "id": "ImageNet-1K val",
+        "split": null,
+        "note": "ImageNet-1K val\n50,000 张"
+      },
+      "qualification": "native_registered_scope",
+      "limitations": [
+        "Capture-ready is a code integration state, not a claim that inference has passed.",
+        "Unobserved native Top-5 is unavailable; aggregate scores are not predictions."
+      ],
+      "num_classes": 1000,
+      "expected_images": 50000,
+      "native_script": {
+        "script": "inference/native/run_model.py",
+        "script_sha256": "99ed7090157bbdfa71aa4da15e2c515c6b5402a72c71752043c4d9dc091357be",
+        "loop_lineno": 145,
+        "labels": "labels",
+        "prediction": "top5_indices[:, 0]",
+        "ranking": "top5_indices",
+        "classes": "logits.shape[-1]",
+        "loader_kind": "torch",
+        "label_position": 1,
+        "framework": "torch",
+        "original_script_sha256": "d43e9e54b11f796a9c9e6acdecfca628d35e817e2594d18cbf524a471792ac6c",
+        "original_loop_lineno": 246,
+        "source_original_path": "code/deit-base-distilled-patch16-384.py"
+      },
+      "output_relative_path": "result/run_001/full/m129",
+      "supports_max_samples": true,
+      "runtime_defaults": {
+        "batch_size": 64,
+        "workers": 8,
+        "warmup": 10
+      },
+      "capabilities": {
+        "gpu_only": true,
+        "worker_processes": true,
+        "limited_samples": true,
+        "device": [
+          "npu:N"
+        ]
+      },
+      "required_inputs": {
+        "weights": [
+          "config.json",
+          "preprocessor_config.json",
+          "model.safetensors"
+        ],
+        "dataset_paths": [
+          "ImageNet-1K"
+        ]
+      }
+    }
+  ]
+}

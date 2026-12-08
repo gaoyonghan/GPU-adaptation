@@ -1,0 +1,20 @@
+{
+  "sequence": 48,
+  "state": "npu_full_evaluation_passed",
+  "native_entries": [
+    "run_m48_native.py"
+  ],
+  "resource_paths": [
+    "project/evaluation/detection",
+    "project/timing_runtime"
+  ],
+  "omitted_external_links": [],
+  "path_templates": 90,
+  "new_project_full_inference_executed": true,
+  "npu_device": "npu:0",
+  "npu_environment": "npu-detection-cann850-py311-torch271",
+  "npu_smoke_run": "result/run_smoke",
+  "npu_smoke_images": 10,
+  "npu_full_validation": false,
+  "npu_full_result": "result/run_910b_001/evaluation_summary.json"
+}

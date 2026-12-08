@@ -1,0 +1,105 @@
+{
+  "model_id": "Hrishikesh332/autotrain-meme-classification-42897109437",
+  "revision": "3e3fb371a45dcf694dab213673bdc0e1aa6224bf",
+  "task": "classification",
+  "dataset_name": "Meme_author_valid",
+  "dataset_display_name": "Meme_author_valid",
+  "dataset_required": [
+    "images",
+    "meta/source.json",
+    "meta/samples.json"
+  ],
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json",
+    "pytorch_model.bin",
+    "source.json"
+  ],
+  "weight_artifacts": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "926d20bfaf5f6a1ae93d441afb4fd8527d09288f",
+      "size": 931
+    },
+    "preprocessor_config.json": {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "ea283efc4fca8139e0c309be7343e8ce56cc653c",
+      "size": 388
+    },
+    "pytorch_model.bin": {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "ad3b419cea1bc7a3bc438e3f88e4219f44ec1844",
+      "size": 347599761,
+      "lfs": {
+        "sha256": "6c1448eb2d8b429f2badb065ff1c1da1212ede1c8b8ccae196332d9edd6c816e",
+        "size": 347599761,
+        "pointerSize": 134
+      }
+    }
+  },
+  "weight_file": "pytorch_model.bin",
+  "defaults": {
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2
+  },
+  "dataset_source": {
+    "kind": "arrow",
+    "repo_id": "Hrishikesh332/autotrain-data-meme-classification",
+    "revision": "5a0574ea122038ed5991a4178fe5e039dda6c07b",
+    "split": "valid",
+    "expected_images": 67,
+    "artifacts": [
+      {
+        "rfilename": "processed/valid/data-00000-of-00001.arrow",
+        "blobId": "8d6f536b19775af8a96859e89dbaf25025a2a4ac",
+        "size": 51575152,
+        "lfs": {
+          "sha256": "240cbd1cb58a7bab01cfca1f29f115652e33663a0d79e901c071220f8960be6f",
+          "size": 51575152,
+          "pointerSize": 133
+        }
+      }
+    ],
+    "label_column": "target",
+    "label_mode": "enum",
+    "value_to_label": {
+      "0": "meme",
+      "1": "not_meme"
+    }
+  },
+  "dataset_label_to_model_label": {
+    "meme": "meme",
+    "not_meme": "not_meme"
+  },
+  "native_labels": {
+    "0": "meme",
+    "1": "not_meme"
+  },
+  "evaluation_labels": {
+    "0": "meme",
+    "1": "not_meme"
+  },
+  "output_mode": "softmax",
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "computation": {
+    "architecture": [
+      "SwinForImageClassification"
+    ],
+    "dtype": "float32",
+    "seed": 0,
+    "attention": "eager",
+    "shuffle": false,
+    "drop_last": false,
+    "pin_memory": false
+  },
+  "timing": {
+    "scope": "synchronized native forward only",
+    "reported_image_ms": "forward_seconds / images * 1000"
+  },
+  "require_all_mapped_labels": false
+}

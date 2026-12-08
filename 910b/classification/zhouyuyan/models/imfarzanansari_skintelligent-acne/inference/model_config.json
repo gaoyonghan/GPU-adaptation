@@ -1,0 +1,139 @@
+{
+  "model_id": "imfarzanansari/skintelligent-acne",
+  "revision": "f6ac6218b590f518d0a831472c7528b12bd53ae2",
+  "task": "classification",
+  "dataset_name": "ACNE04_fold0_test_matched",
+  "dataset_display_name": "ACNE04_fold0_test_matched/matched-evaluation",
+  "dataset_required": [
+    "images",
+    "meta/source.json",
+    "meta/samples.json"
+  ],
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json",
+    "model.safetensors",
+    "source.json"
+  ],
+  "weight_artifacts": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "4b138177f006718432ee8fb87e504a84e5d93bb5",
+      "size": 851
+    },
+    "preprocessor_config.json": {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "273d24924a8bd10227b532d603484f165dcb0b5d",
+      "size": 325
+    },
+    "model.safetensors": {
+      "rfilename": "model.safetensors",
+      "blobId": "c03cb5f2ae6dd4f1214df40b4bf706e59cfdba82",
+      "size": 343233204,
+      "lfs": {
+        "sha256": "973ff1be5f2142c7daa6de784f39bf5838fdbaa73e816c107a1b8dafdc35571a",
+        "size": 343233204,
+        "pointerSize": 134
+      }
+    }
+  },
+  "weight_file": "model.safetensors",
+  "defaults": {
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2
+  },
+  "dataset_source": {
+    "kind": "parquet",
+    "repo_id": "Layered-Labs/ACNE04",
+    "revision": "e375d8dac98b8562c5ab462d5f00ac011e8a47db",
+    "split": "test",
+    "expected_images": 1457,
+    "artifacts": [
+      {
+        "rfilename": "data/train-00000-of-00003.parquet",
+        "blobId": "8771f3ec97c9deb64abca1efe8b57571dcb765c0",
+        "size": 414586050,
+        "lfs": {
+          "sha256": "ff3f9e736ef4b61169312491eabfac0acbeb10c5ffbba696e13428a19f29fd36",
+          "size": 414586050,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "data/train-00001-of-00003.parquet",
+        "blobId": "fdecf185d059521759ab0eaedf69e1c879c1393b",
+        "size": 409507051,
+        "lfs": {
+          "sha256": "b64b0ae7c1e46281d0e6baca9ed87a5dd84b7b9d4b76b29ee6c66c4992f762e2",
+          "size": 409507051,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "data/train-00002-of-00003.parquet",
+        "blobId": "6285737661feec638474896609d5175d62b7ce1f",
+        "size": 305224580,
+        "lfs": {
+          "sha256": "3881e45464804176cd6894329c5e6a17f42565c19fa568de02635d95af291e8d",
+          "size": 305224580,
+          "pointerSize": 134
+        }
+      }
+    ],
+    "label_mode": "enum",
+    "label_column": "severity",
+    "value_to_label": {
+      "mild": "mild",
+      "moderate": "moderate",
+      "severe": "severe",
+      "very_severe": "very_severe"
+    },
+    "select_row_values": {
+      "split": [
+        "test"
+      ]
+    },
+    "selection_note": "Source exposes all rows as train; original canonical fold-0 test is explicitly selected by the preserved split column."
+  },
+  "dataset_label_to_model_label": {
+    "mild": "level 1",
+    "moderate": "level 2",
+    "severe": "level 3"
+  },
+  "native_labels": {
+    "0": "level -1",
+    "1": "level 0",
+    "2": "level 1",
+    "3": "level 2",
+    "4": "level 3"
+  },
+  "evaluation_labels": {
+    "0": "level -1",
+    "1": "level 0",
+    "2": "level 1",
+    "3": "level 2",
+    "4": "level 3"
+  },
+  "output_mode": "softmax",
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "computation": {
+    "architecture": [
+      "ViTForImageClassification"
+    ],
+    "dtype": "float32",
+    "seed": 0,
+    "attention": "eager",
+    "shuffle": false,
+    "drop_last": false,
+    "pin_memory": false
+  },
+  "timing": {
+    "scope": "synchronized native forward only",
+    "reported_image_ms": "forward_seconds / images * 1000"
+  }
+}

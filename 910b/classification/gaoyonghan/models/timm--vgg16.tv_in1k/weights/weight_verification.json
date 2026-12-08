@@ -1,0 +1,47 @@
+{
+  "model": 165,
+  "repo": "timm/vgg16.tv_in1k",
+  "revision": null,
+  "files": [
+    {
+      "name": ".gitattributes",
+      "size": 1477,
+      "sha256": "db7c0371f46f0840b8f25794c1e3321c9b5820a8cb6ba9694a46fc64b8fae5a6",
+      "verified": true
+    },
+    {
+      "name": "README.md",
+      "size": 3649,
+      "sha256": "187484ca838f7e66b978f82d5128241fb5f92f3f0a0ce6acbf2bca3ebc9988aa",
+      "verified": true
+    },
+    {
+      "name": "config.json",
+      "size": 567,
+      "sha256": "2f504c53940e0fdec8898e2b846add0f540283d10c96ba8cd05024f672a1f9c5",
+      "verified": true
+    },
+    {
+      "name": "model.safetensors",
+      "size": 553432986,
+      "sha256": "a107a24f8151f7d3c99d378ba53c9a1a09f49c17fe8a80f0b08ec24dca46fd4c",
+      "verified": true
+    }
+  ],
+  "scope": "published PyTorch inference files; no numerical conversion; not a full multi-framework repository snapshot (.bin duplicate / checkpoints / optimizer states / runs excluded)",
+  "source": "/mnt/afs/laishen/gpu_infer/models/timm__vgg16.tv_in1k",
+  "load": {
+    "offline": true,
+    "how": "engine 直接以本目录为模型目录加载（config.json + 权重文件同层）",
+    "override": "WEIGHTS_ROOT 指向别的目录时按 <WEIGHTS_ROOT>/<dirname> 解析"
+  },
+  "model_load_tested": true,
+  "completed_at": "2026-11-19T13:16:22.398077+00:00",
+  "load_test": {
+    "phase": "full",
+    "images": 50000,
+    "weights_dir": "weights/",
+    "predictions_sha256": "024961a5e3b032ede5e68923ea33e854521ff168d26132172c10cf7d28b47e49",
+    "verified_at": "2026-11-19T13:26:47.431903+00:00"
+  }
+}

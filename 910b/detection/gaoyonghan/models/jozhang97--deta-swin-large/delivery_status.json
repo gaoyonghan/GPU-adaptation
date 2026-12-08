@@ -1,0 +1,30 @@
+{
+  "sequence": 57,
+  "state": "npu_full_evaluation_passed",
+  "native_entries": [
+    "run_model.py"
+  ],
+  "resource_paths": [
+    "project/evaluation/detection",
+    "project/timing_runtime"
+  ],
+  "omitted_external_links": [],
+  "path_templates": 28,
+  "new_project_full_inference_executed": true,
+  "npu_device": "npu:0",
+  "smoke_result": "result/run_smoke",
+  "full_validation_executed": true,
+  "full_result": "result/run_910b_001",
+  "evaluation_script": "/data/lijianxu/detection/evaluate.py",
+  "metrics": {
+    "AP": 0.6255812472278215,
+    "AP50": 0.7997085986342565,
+    "AP75": 0.6906878390862281
+  },
+  "npu_full_result": "result/run_910b_002/evaluation_summary.json"
+  ,"timing_fix": "torch_npu.npu.synchronize before and after each top-level model call"
+  ,"timing_fix_result": "result/run_910b_003"
+  ,"timing_synchronization": "selected_npu_device"
+  ,"timed_model_calls": 5000
+  ,"timed_model_seconds": 1009.4278983548284
+}

@@ -1,0 +1,96 @@
+{
+  "sequence": 189,
+  "omitted_external_links": [],
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "gatecitypreservation/architectural_styles",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke",
+    "inference_output": "result/run_smoke/inference_output.json",
+    "evaluation_summary": "result/run_smoke/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke/m189/smoke/m189/status.json"
+    ],
+    "devices": [
+      "npu:3"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke/m189/smoke/m189/standardized_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 0.8,
+        "top5_accuracy": 1.0,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.4444444444444444,
+        "macro_f1": 0.4444444444444444,
+        "qualification": "conditional_filtered_proxy",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "classification171_189",
+          "split": "three previously selected candidate styles, one archive tree",
+          "relation": "public_replacement"
+        }
+      }
+    ],
+    "samples": 10,
+    "classification_export": "result/run_smoke/classification_export_smoke.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001/m189/full/m189/status.json"
+    ],
+    "devices": [
+      "npu:3"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/m189/full/m189/standardized_classification",
+        "images": 1175,
+        "scored_images": 1175,
+        "top1_accuracy": 0.76,
+        "top5_accuracy": 1.0,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.7269154456654456,
+        "macro_f1": 0.769186590018679,
+        "qualification": "conditional_filtered_proxy",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "classification171_189",
+          "split": "three previously selected candidate styles, one archive tree",
+          "relation": "public_replacement"
+        }
+      }
+    ],
+    "samples": 1175,
+    "classification_export": "result/run_910b_001/classification_export_full.json"
+  },
+  "native_sha256": "22c992636164501405aa521ebb121f7d7ccef07c6ea0c9177f99eb43eae811b7",
+  "resource_paths": [
+    "project/backends/classification171_200_eval/indices/189.jsonl",
+    "project/evaluation/classification",
+    "project/protocol_alignment",
+    "project/timing_runtime"
+  ],
+  "path_templates": 11,
+  "provenance": "provenance"
+}

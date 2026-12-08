@@ -1,0 +1,21 @@
+# Ascend 910B, CANN 8.5.0, Python 3.11.17
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.7.1+cpu
+torchvision==0.22.1+cpu
+torch-npu==2.7.1.post2
+numpy==1.26.4
+Pillow==11.1.0
+pycocotools==2.0.8
+opencv-python==4.11.0.86
+PyYAML==6.0.4
+scipy==1.12.0
+matplotlib==3.11.2
+pandas==3.0.6
+tqdm==4.70.1
+requests==2.34.2
+psutil==7.2.2
+py-cpuinfo==9.0.0
+huggingface-hub==0.29.3
+safetensors==0.8.0
+ultralytics-thop==2.2.5
+# YOLOv10 uses the model-bundled THU-MIG source, revision 453c6e38a51e9d1d5a2aa5fb7f1014a711913397.

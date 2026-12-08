@@ -1,0 +1,29 @@
+{
+  "model": "NTQAI/pedestrian_gender_recognition",
+  "folder": "NTQAI_pedestrian_gender_recognition",
+  "dataset": "PA100K_test",
+  "execution_backend": "torch-npu",
+  "state": "completed",
+  "npu_run": "run_910b_001",
+  "images": 10000,
+  "scored_images": 10000,
+  "batch_size": 8,
+  "workers": 4,
+  "warmup": 2,
+  "npu_backend": {
+    "backend": "npu",
+    "device": "npu:3",
+    "device_name": "Ascend910B2C",
+    "dtype": "float32",
+    "torch": "2.7.1+cpu",
+    "torch_npu": "2.7.1.post2"
+  },
+  "weight_sha256": {
+    "config.json": "64a9ee237e936855402ebcbd03269b075dd2fa6918499e99f24fd3cc1a5f1150",
+    "preprocessor_config.json": "e04b5163749dcc966092f2dd359d88ed499f1ed5d3d8b1095d9b9d7f54b1c8be",
+    "model.safetensors": "245e3c6e149684e459d87b2bd290ef88c6b699316ee6f366f5f75a20947e9c4a"
+  },
+  "samples_sha256": "a4e574d25a3dc1ba1bc1c8abf0264eb31f5d2943ea79072b19d4abd72d8810b5",
+  "top1_accuracy": 0.8282,
+  "forward_ms_per_image": 1.8130517341196537
+}

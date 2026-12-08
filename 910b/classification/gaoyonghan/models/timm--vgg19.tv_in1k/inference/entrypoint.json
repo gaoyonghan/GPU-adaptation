@@ -1,0 +1,22 @@
+{
+  "sequence": 306,
+  "model_id": "timm/vgg19.tv_in1k",
+  "task": "classification",
+  "timm_name": "vgg19.tv_in1k",
+  "num_classes": 1000,
+  "batch_size": 64,
+  "layout": "parquet",
+  "dataset_root": "/data/lijianxu/dataset/imagenet-1k-parquet",
+  "dataset": {
+    "id": "imagenet-1k",
+    "split": "validation",
+    "scope": "full"
+  },
+  "qualification": "official_validation_set",
+  "limitations": [
+    "Single center crop; no TTA."
+  ],
+  "weights": "weights/model.safetensors",
+  "environment": "e07",
+  "platform": "ascend_npu"
+}

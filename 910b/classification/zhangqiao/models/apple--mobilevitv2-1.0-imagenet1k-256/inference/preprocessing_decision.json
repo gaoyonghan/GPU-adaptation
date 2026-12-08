@@ -1,0 +1,23 @@
+{
+  "decision": "explicit do_flip_channel_order=False in model inference; keep uploaded config intact",
+  "input_reader": "https://github.com/apple/ml-cvnets/blob/main/data/datasets/dataset_base.py",
+  "tensor_transform": "https://github.com/apple/ml-cvnets/blob/main/data/transforms/image_pil.py",
+  "checkpoint_conversion": "https://github.com/huggingface/transformers/blob/v4.30.0/src/transformers/models/mobilevitv2/convert_mlcvnets_to_pytorch.py",
+  "source_files_sha256": {
+    "apple_dataset_base.py": "c57323f3c5b00f0e8a20241691222df7d343675e703615118674355857c97d8b",
+    "apple_image_pil.py": "7f5b52639800fd5688bbed6499b6686a1aff708514098d777519dcbdef62e408",
+    "official_conversion_v4_30.py": "6582f805e4f62e8d3cc17c671efb56babd76f094fbc5d5cbbfa178334373690f"
+  },
+  "diagnostic": {
+    "uploaded_bgr": {
+      "top1_correct": 41,
+      "samples": 64
+    },
+    "apple_rgb": {
+      "top1_correct": 49,
+      "samples": 64
+    },
+    "batch32_cpu_musa_max_abs_logit_difference": 1.2874603271484375e-05
+  },
+  "original_full_output": "inference/deployment_attempts/uploaded_bgr/full"
+}

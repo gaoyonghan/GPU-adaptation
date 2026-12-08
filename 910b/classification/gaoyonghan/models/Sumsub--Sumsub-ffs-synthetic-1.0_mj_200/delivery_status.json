@@ -1,0 +1,72 @@
+{
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "Sumsub/Sumsub-ffs-synthetic-1.0_mj_200",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke_002",
+    "inference_output": "result/run_smoke_002/inference_output.json",
+    "evaluation_summary": "result/run_smoke_002/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke_002/status.json"
+    ],
+    "devices": [],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke_002/score_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 0.8,
+        "top5_accuracy": null,
+        "top5_status": "not_applicable_fewer_than_five_classes",
+        "balanced_accuracy": 0.8,
+        "macro_f1": 0.8888888888888888,
+        "qualification": "COCO val2017 real-image-only independent evaluation",
+        "accepted_for_report": null,
+        "dataset": {}
+      }
+    ],
+    "samples": 10
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001/status.json"
+    ],
+    "devices": [],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/score_classification",
+        "images": 5000,
+        "scored_images": 5000,
+        "top1_accuracy": 0.9396,
+        "top5_accuracy": null,
+        "top5_status": "not_applicable_fewer_than_five_classes",
+        "balanced_accuracy": 0.9396,
+        "macro_f1": 0.9688595586718911,
+        "qualification": "COCO val2017 real-image-only independent evaluation",
+        "accepted_for_report": null,
+        "dataset": {}
+      }
+    ],
+    "samples": 5000
+  },
+  "native_sha256": "fa148928bbadc53bf6c10d44a6407a1b233257210bee71f32fdde12e82c3721e"
+}

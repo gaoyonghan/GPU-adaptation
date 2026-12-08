@@ -1,0 +1,88 @@
+{
+  "sequence": 170,
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "dima806/medicinal_plants_image_detection",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke",
+    "inference_output": "result/run_smoke/inference_output.json",
+    "evaluation_summary": "result/run_smoke/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke/status.json"
+    ],
+    "devices": [
+      "npu:3"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke/standardized_classification",
+        "images": 12,
+        "scored_images": 12,
+        "top1_accuracy": 0.9166666666666666,
+        "top5_accuracy": 1.0,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.9166666666666666,
+        "macro_f1": 0.9166666666666666,
+        "qualification": "selected_proxy_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "indian_medicinal",
+          "split": "dataset/indian_170 · med.zip 中 46 个可对应类目录, 每簇 ≤80 张 (3680 images)",
+          "relation": "same_domain_sample"
+        }
+      }
+    ],
+    "samples": 12,
+    "classification_export": "result/run_smoke/classification_export_smoke.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001/status.json"
+    ],
+    "devices": [
+      "npu:3"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/standardized_classification",
+        "images": 3680,
+        "scored_images": 3680,
+        "top1_accuracy": 0.8616847826086956,
+        "top5_accuracy": 0.89375,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.8616847826086957,
+        "macro_f1": 0.8616326348061102,
+        "qualification": "selected_proxy_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "indian_medicinal",
+          "split": "dataset/indian_170 · med.zip 中 46 个可对应类目录, 每簇 ≤80 张 (3680 images)",
+          "relation": "same_domain_sample"
+        }
+      }
+    ],
+    "samples": 3680,
+    "classification_export": "result/run_910b_001/classification_export_full.json"
+  },
+  "native_sha256": "9b7797604cee4c14bd79973086d8cba306333569133055b048896037f26afc98",
+  "provenance": "provenance"
+}

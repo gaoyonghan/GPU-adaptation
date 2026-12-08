@@ -1,0 +1,82 @@
+{
+  "model_id": "dennisjooo/Birds-Classifier-EfficientNetB2",
+  "revision": "4748f6dd9363f45dd2b3ddeb3d5714f54932f7e9",
+  "task": "classification",
+  "dataset_name": "Birds525",
+  "dataset_required": [
+    "test",
+    "meta/source.json"
+  ],
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json",
+    "model.safetensors",
+    "source.json"
+  ],
+  "weight_artifacts": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "f56392182a677ee187c8ef7d39cae2ada822b7bb",
+      "size": 31208
+    },
+    "model.safetensors": {
+      "rfilename": "model.safetensors",
+      "blobId": "3c6c118f927d8465c1e52b0708b00ea3fa56e48e",
+      "size": 34099540,
+      "lfs": {
+        "sha256": "22638ea5e4d128de83610863180aec15cab1e141090bd6170520cfee76c2cf17",
+        "size": 34099540,
+        "pointerSize": 133
+      }
+    },
+    "preprocessor_config.json": {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "7dcaafb4624a8a71d78625f1c8a175e0fe515e64",
+      "size": 495
+    }
+  },
+  "defaults": {
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2
+  },
+  "expected_images": 2625,
+  "class_count": 525,
+  "dataset_source": {
+    "repo_id": "chriamue/bird-species-dataset",
+    "revision": "c0144eee206ba31f965df45948898c9afba85933",
+    "split": "test",
+    "archive": {
+      "rfilename": "data/test.tar.gz",
+      "blobId": "cb22f4e77b8758bf568c90e43612f8f98fd1a42a",
+      "size": 59634724,
+      "lfs": {
+        "sha256": "b8cbb5f6582b5c6686cbf34a1982801b2a8cf6bfe976069725149dd495565576",
+        "size": 59634724,
+        "pointerSize": 133
+      }
+    }
+  },
+  "computation": {
+    "architecture": "EfficientNetForImageClassification",
+    "dtype": "float32",
+    "torch_seed": 0,
+    "class_count": 525,
+    "processor": "native EfficientNetImageProcessor from pinned weights",
+    "input_size": [
+      3,
+      260,
+      260
+    ],
+    "label_mapping": "model id2label matched to dataset folder names after casefold/whitespace collapse",
+    "shuffle": false,
+    "drop_last": false,
+    "pin_memory": false
+  },
+  "timing": {
+    "scope": "synchronized native forward only",
+    "warmup": "first batch repeated twice",
+    "reported_image_ms": "forward_seconds / images * 1000",
+    "reported_batch_ms": "forward_seconds / timed_batches * 1000"
+  }
+}

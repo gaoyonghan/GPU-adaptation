@@ -1,0 +1,51 @@
+{
+  "sequence": 145,
+  "model_id": "ozair23/mobilenet_v2_1.0_224-finetuned-plantdisease",
+  "task": "classification",
+  "single_model_sample": true,
+  "commands": [
+    {
+      "arguments": [
+        "__PYTHON__",
+        "-B",
+        "__MODEL_ROOT__/inference/native/run_model.py",
+        "--phase",
+        "__PHASE__",
+        "--output-root",
+        "__OUTPUT_ROOT__"
+      ],
+      "environment": {}
+    }
+  ],
+  "state": "full_test_passed_910b",
+  "accepts_max_images": true,
+  "accepts_smoke_flag": true,
+  "smoke_commands": [],
+  "capabilities": {
+    "gpu_only": false,
+    "worker_processes": true,
+    "limited_samples": false,
+    "device": [
+      "npu:N"
+    ],
+    "npu_only": true
+  },
+  "runtime_defaults": {
+    "batch_size": 128,
+    "workers": 0,
+    "warmup": 3
+  },
+  "validation_state": "full_inference_and_unified_evaluation_passed_910b",
+  "accepts_preflight": true,
+  "latest_full_test": {
+    "run_dir": "result/run_910b_007",
+    "state": "completed",
+    "samples": 10709,
+    "scoring_branches": 1,
+    "devices": [
+      "npu:0"
+    ],
+    "hardware": "Ascend 910B"
+  },
+  "platform": "ascend_npu"
+}

@@ -1,0 +1,97 @@
+{
+  "model_id": "andupets/real-estate-image-classification",
+  "revision": "ae8cbb24f5c7f864d1d9615b2bc4b6945601218e",
+  "task": "classification",
+  "dataset_name": "IndoorScene_test_andupets_matched",
+  "dataset_required": [
+    "images",
+    "meta/source.json",
+    "meta/samples.json"
+  ],
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json",
+    "pytorch_model.bin",
+    "source.json"
+  ],
+  "weight_artifacts": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "edaa41ca915dfe46ae4a47ea8884c05113abee1a",
+      "size": 1001
+    },
+    "preprocessor_config.json": {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "b7414e73cf93e2818ed2c82d3d7bfc0d85991c13",
+      "size": 228
+    },
+    "pytorch_model.bin": {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "641fe82b1a193b33414f67d08751c40b8396d531",
+      "size": 343279537,
+      "lfs": {
+        "sha256": "c4174761f4c477e8e4d6b4713d5c97b665275fc9d0d75b5f8855edea3856cbc4",
+        "size": 343279537,
+        "pointerSize": 134
+      }
+    }
+  },
+  "weight_file": "pytorch_model.bin",
+  "defaults": {
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2
+  },
+  "dataset_source": {
+    "kind": "zip",
+    "repo_id": "keremberke/indoor-scene-classification",
+    "revision": "030dcb9ec61c436299b1df10d90ae1cbe1d1b401",
+    "split": "test",
+    "expected_images": 1558,
+    "artifacts": [
+      {
+        "rfilename": "data/test.zip",
+        "blobId": "39caa09ffeda1199ebf3d231ad764e769b152632",
+        "size": 46531641,
+        "lfs": {
+          "sha256": "c22b2043a539cec8cfdc73f229bc4bcacc1d896fd2b55a7d15ca620809791c0b",
+          "size": 46531641,
+          "pointerSize": 133
+        }
+      }
+    ]
+  },
+  "dataset_label_to_model_label": {
+    "dining_room": "dining room",
+    "kitchen": "kitchen",
+    "livingroom": "living room"
+  },
+  "native_labels": {
+    "0": "bathroom",
+    "1": "bedroom",
+    "2": "dining room",
+    "3": "house facade",
+    "4": "kitchen",
+    "5": "living room",
+    "6": "sao paulo apartment facade"
+  },
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "dataset_usage": "task-matched external evaluation",
+  "computation": {
+    "dtype": "float32",
+    "architecture": "ViTForImageClassification",
+    "attention": "eager",
+    "shuffle": false,
+    "drop_last": false,
+    "pin_memory": false,
+    "seed": 0
+  },
+  "timing": {
+    "scope": "synchronized forward only",
+    "reported_image_ms": "forward_seconds / images * 1000"
+  }
+}

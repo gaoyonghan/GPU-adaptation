@@ -1,0 +1,23 @@
+{
+  "model_id": "lxyuan/vit-xray-pneumonia-classification",
+  "dataset": "chest-xray-classification/data",
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json"
+  ],
+  "sources": [
+    "xray_eva.ipynb"
+  ],
+  "native": "inference/native.py",
+  "phases": [
+    "preflight",
+    "smoke",
+    "full"
+  ],
+  "reference_samples": 582,
+  "device": "Ascend 910B / npu:x",
+  "evaluation_scope": "full/test; HF pipeline with softmax",
+  "source_notebook": "ViT-xray-classification.ipynb",
+  "source_notebook_sha256": "8c7ca8be7175be64a1511b7500c6ffaea6c7f432d3e307de110cf2b24e903682",
+  "platform": "ascend_npu"
+}

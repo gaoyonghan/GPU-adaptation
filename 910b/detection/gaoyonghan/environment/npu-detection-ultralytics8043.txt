@@ -1,0 +1,6 @@
+# Shared Ascend base with two legacy wheels installed in a separate overlay.
+ultralytics==8.0.43
+ultralyticsplus==0.0.28
+-r ../models/foduucom--product-detection-in-shelf-yolov8/requirements.txt
+-r ../models/foduucom--thermal-image-object-detection/requirements.txt
+-r ../models/foduucom--plant-leaf-detection-and-classification/requirements.txt

@@ -1,0 +1,131 @@
+{
+  "source_root": "/root/Image_Classification/timm_vit_base_patch16_224.augreg_in21k",
+  "copied_files": [
+    {
+      "source": "/root/Image_Classification/timm_vit_base_patch16_224.augreg_in21k/config.json",
+      "destination": "weights/config.json",
+      "sha256": "f6eff643617dc67341d73aad02452852d959cde3e33c18e5674e1f584df763e5"
+    },
+    {
+      "source": "/root/Image_Classification/timm_vit_base_patch16_224.augreg_in21k/model.safetensors",
+      "destination": "weights/model.safetensors",
+      "sha256": "2d31bb5597c720912f8ea5e4f1de73909a6911798d78ae5d1b9d63a955fed049"
+    },
+    {
+      "source": "/root/Image_Classification/timm_vit_base_patch16_224.augreg_in21k/runs/mlu590-full/class_mapping.json",
+      "destination": "result/run_001/class_mapping.json",
+      "sha256": "ddecfcc280bb9a4aa89e4d00726120329b7c8501dc3a66cc3d280f75a2bd12c3"
+    },
+    {
+      "source": "/root/Image_Classification/timm_vit_base_patch16_224.augreg_in21k/runs/mlu590-full/forward_timing.json",
+      "destination": "result/run_001/forward_timing.json",
+      "sha256": "c63cf37303f546cade28ab00e951e99aadca4c1a009e4a6df16f95bd72004f49"
+    },
+    {
+      "source": "/root/Image_Classification/timm_vit_base_patch16_224.augreg_in21k/runs/mlu590-full/global-21843/annotations.json",
+      "destination": "result/run_001/global-21843/annotations.json",
+      "sha256": "b94af331fc7cb809aa2e3751667acb15d91d0d4f0e1dfe34fcd018e239859bf2"
+    },
+    {
+      "source": "/root/Image_Classification/timm_vit_base_patch16_224.augreg_in21k/runs/mlu590-full/global-21843/metrics.json",
+      "destination": "result/run_001/global-21843/metrics.json",
+      "sha256": "ca96e33e39c18570b10915a21c8e803c8e87cf2d385797cf5d559d2c5e1b057d"
+    },
+    {
+      "source": "/root/Image_Classification/timm_vit_base_patch16_224.augreg_in21k/runs/mlu590-full/global-21843/predictions.json",
+      "destination": "result/run_001/global-21843/predictions.json",
+      "sha256": "bf6357309e6775047d2cf8d16239a3dc29b3e14e0329a883a39b9be26d6db6af"
+    },
+    {
+      "source": "/root/Image_Classification/timm_vit_base_patch16_224.augreg_in21k/runs/mlu590-full/global-21843/protocol.json",
+      "destination": "result/run_001/global-21843/protocol.json",
+      "sha256": "ffb6078f78e92583ed5d623913c172395badc18b6f19d9d449a0dcf4b9b7a0ed"
+    },
+    {
+      "source": "/root/Image_Classification/timm_vit_base_patch16_224.augreg_in21k/runs/mlu590-full/restricted-999/annotations.json",
+      "destination": "result/run_001/restricted-999/annotations.json",
+      "sha256": "b98e2761426f86e2cf7cd80dd90fea85ad2ef9a16fe26d0f65d3e1a19c5b4f1e"
+    },
+    {
+      "source": "/root/Image_Classification/timm_vit_base_patch16_224.augreg_in21k/runs/mlu590-full/restricted-999/metrics.json",
+      "destination": "result/run_001/restricted-999/metrics.json",
+      "sha256": "dccfd311816b3ae156e3502494325c44a0884ddaaf0636a54e573e79aa5eaf58"
+    },
+    {
+      "source": "/root/Image_Classification/timm_vit_base_patch16_224.augreg_in21k/runs/mlu590-full/restricted-999/predictions.json",
+      "destination": "result/run_001/restricted-999/predictions.json",
+      "sha256": "866025f3ac017704dc36fa2b7237a4fd70544c3c25b553b20dd35e162a37077f"
+    },
+    {
+      "source": "/root/Image_Classification/timm_vit_base_patch16_224.augreg_in21k/runs/mlu590-full/restricted-999/protocol.json",
+      "destination": "result/run_001/restricted-999/protocol.json",
+      "sha256": "98253770be1fe5519ab3427ef3a2e07d6125dee3f8df6a9d325623d2d7bdc3aa"
+    }
+  ],
+  "full_inference_rerun": false,
+  "cuda_a100_hardware_tested": false,
+  "company_evaluator_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5",
+  "source_worker_sha256": "b60b9a9d014cc1dd3117847a8fd2575a7613083134ffdb8e7b1af09f212ae5fc",
+  "entrypoint_sha256": "fea31c61c4b69117e0bec88f5ee20b791099bb15dbabdea0648f3cb5288177bf",
+  "worker_sha256": "36ce3f67cb736f293c3a53cc25333d254c2ae2f53b0aab1af5d949782286289b",
+  "actual_mlu_validation": {
+    "actual_mlu_inferred_images": 1000,
+    "scored_images_per_bundle": 999,
+    "excluded_images": 1,
+    "excluded_synset": "n04399382",
+    "company_evaluator_cli_passed": true,
+    "evaluation_views": {
+      "global-21843": {
+        "different_top1": 0,
+        "different_top5_rankings": 0,
+        "smoke_metrics": {
+          "accuracy": 0.5535535535535535,
+          "top1_accuracy": 0.5535535535535535,
+          "top5_accuracy": 0.8168168168168168,
+          "balanced_accuracy": 0.5535535535535535,
+          "macro_precision_over_evaluated_target_classes": 0.5336169502836169,
+          "macro_recall_over_evaluated_target_classes": 0.5535535535535535,
+          "macro_f1_over_evaluated_target_classes": 0.5399399399399399,
+          "weighted_f1": 0.5399399399399399
+        },
+        "full_metrics": {
+          "accuracy": 0.5519119119119119,
+          "top1_accuracy": 0.5519119119119119,
+          "top5_accuracy": 0.8219219219219219,
+          "balanced_accuracy": 0.5519119119119119,
+          "macro_precision_over_evaluated_target_classes": 0.8917768080528482,
+          "macro_recall_over_evaluated_target_classes": 0.5519119119119119,
+          "macro_f1_over_evaluated_target_classes": 0.6479263444489651,
+          "weighted_f1": 0.6479263444489651
+        }
+      },
+      "restricted-999": {
+        "different_top1": 0,
+        "different_top5_rankings": 0,
+        "smoke_metrics": {
+          "accuracy": 0.8108108108108109,
+          "top1_accuracy": 0.8108108108108109,
+          "top5_accuracy": 0.960960960960961,
+          "balanced_accuracy": 0.8108108108108109,
+          "macro_precision_over_evaluated_target_classes": 0.741991991991992,
+          "macro_recall_over_evaluated_target_classes": 0.8108108108108109,
+          "macro_f1_over_evaluated_target_classes": 0.763963963963964,
+          "weighted_f1": 0.763963963963964
+        },
+        "full_metrics": {
+          "accuracy": 0.819019019019019,
+          "top1_accuracy": 0.819019019019019,
+          "top5_accuracy": 0.9608608608608609,
+          "balanced_accuracy": 0.8190190190190191,
+          "macro_precision_over_evaluated_target_classes": 0.8254417914717534,
+          "macro_recall_over_evaluated_target_classes": 0.8190190190190191,
+          "macro_f1_over_evaluated_target_classes": 0.8164798355256262,
+          "weighted_f1": 0.8164798355256261
+        }
+      }
+    },
+    "cuda_a100_hardware_tested": false
+  },
+  "historical_full_both_views_metrics_unchanged": true,
+  "cuda_command_checked": true
+}

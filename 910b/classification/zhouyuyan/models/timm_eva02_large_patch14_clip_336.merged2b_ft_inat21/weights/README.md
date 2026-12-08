@@ -1,0 +1,2 @@
+Original pinned timm/eva02_large_patch14_clip_336.merged2b_ft_inat21
+model.safetensors SHA256 94eda60d0f0fdb5b8d497bd897c1927a3d5fb80a783c77726414926d330656be

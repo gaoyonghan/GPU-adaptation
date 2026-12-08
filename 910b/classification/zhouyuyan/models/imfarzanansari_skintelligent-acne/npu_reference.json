@@ -1,0 +1,29 @@
+{
+  "model": "imfarzanansari/skintelligent-acne",
+  "folder": "imfarzanansari_skintelligent-acne",
+  "dataset": "ACNE04_fold0_test_matched",
+  "execution_backend": "torch-npu",
+  "state": "completed",
+  "npu_run": "run_910b_001",
+  "images": 266,
+  "scored_images": 266,
+  "batch_size": 8,
+  "workers": 4,
+  "warmup": 2,
+  "npu_backend": {
+    "backend": "npu",
+    "device": "npu:1",
+    "device_name": "Ascend910B2C",
+    "dtype": "float32",
+    "torch": "2.7.1+cpu",
+    "torch_npu": "2.7.1.post2"
+  },
+  "weight_sha256": {
+    "config.json": "ca946f82cda48161db76480fa823f77a85cbb51ae1626c05194dc162c67710f2",
+    "preprocessor_config.json": "a34861a24e781942424ad790b82bc99348404a2e64ea882de88c40905851698d",
+    "model.safetensors": "973ff1be5f2142c7daa6de784f39bf5838fdbaa73e816c107a1b8dafdc35571a"
+  },
+  "samples_sha256": "83b7c42652c07f1c1ecbaebbae097be8252af794f2faee76f3b7d4b5c9b955a6",
+  "top1_accuracy": 0.11278195488721804,
+  "forward_ms_per_image": 1.051788967578931
+}

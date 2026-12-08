@@ -1,0 +1,68 @@
+{
+  "source_root": "/root/Image_Classification/nickmuchi_vit-finetuned-chest-xray-pneumonia",
+  "copied_files": [
+    {
+      "source": "/root/Image_Classification/nickmuchi_vit-finetuned-chest-xray-pneumonia/model.safetensors",
+      "destination": "weights/model.safetensors",
+      "sha256": "b6c3fa1eabe4b2952c276b244199c4ad3cf845466b299aa870758eea80024de5"
+    },
+    {
+      "source": "/root/Image_Classification/nickmuchi_vit-finetuned-chest-xray-pneumonia/config.json",
+      "destination": "weights/config.json",
+      "sha256": "1424d3f0def8132736efb1074a522d407eabff69fec1a95f400019ee4a10f1b7"
+    },
+    {
+      "source": "/root/Image_Classification/nickmuchi_vit-finetuned-chest-xray-pneumonia/preprocessor_config.json",
+      "destination": "weights/preprocessor_config.json",
+      "sha256": "af4eb4d79cf61b47010fc0bc9352ee967579c417423b4917188d809b7e048948"
+    },
+    {
+      "source": "/root/Image_Classification/nickmuchi_vit-finetuned-chest-xray-pneumonia/runs/mlu590-full/annotations.json",
+      "destination": "result/run_001/annotations.json",
+      "sha256": "8edabd80b0121a3e77679fa659a3566ee62dcf03acb7fafb5a5232b8b03185fe"
+    },
+    {
+      "source": "/root/Image_Classification/nickmuchi_vit-finetuned-chest-xray-pneumonia/runs/mlu590-full/forward_timing.json",
+      "destination": "result/run_001/forward_timing.json",
+      "sha256": "f0f71e6aba77a5eae6c06533ab84b86a6a5094d3dddd0ee658ad249c4de0b77a"
+    },
+    {
+      "source": "/root/Image_Classification/nickmuchi_vit-finetuned-chest-xray-pneumonia/runs/mlu590-full/metrics.json",
+      "destination": "result/run_001/metrics.json",
+      "sha256": "70868e5a29dfccf9e2072545618fcc85209294c0594a43a664eb95b204101e1b"
+    },
+    {
+      "source": "/root/Image_Classification/nickmuchi_vit-finetuned-chest-xray-pneumonia/runs/mlu590-full/predictions.json",
+      "destination": "result/run_001/predictions.json",
+      "sha256": "c429ffec95fc88b21ecbfbdfbeb4afc51725a003d5a324d11a117af82610525b"
+    },
+    {
+      "source": "/root/Image_Classification/nickmuchi_vit-finetuned-chest-xray-pneumonia/runs/mlu590-full/protocol.json",
+      "destination": "result/run_001/protocol.json",
+      "sha256": "3240c835292943994021642af6f0bc62835027559052b68d504809b2a82da912"
+    }
+  ],
+  "historical_results_copied": true,
+  "company_evaluator_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5",
+  "worker_sha256": "2ca42193d1638d2f9f07e9af2fe1a99fc254064b40226c23d36b891df12fca7d",
+  "entrypoint_sha256": "c46e1716c83719986af0d3dd027850aba2bc8e129cc692f17b67ce7769c2fc55",
+  "cuda_a100_hardware_tested": false,
+  "fresh_full_mlu_validation": {
+    "successful": true,
+    "images": 624,
+    "batch_size": 32,
+    "actual_input_size": [
+      3,
+      224,
+      224
+    ],
+    "company_evaluator_cli_passed": true,
+    "top1": 0.9535256410256411,
+    "top5_status": "not_applicable_fewer_than_five_classes",
+    "top1_predictions_identical_to_history": true,
+    "prediction_file_byte_identical_to_history": true
+  },
+  "full_inference_rerun": true,
+  "cuda_command_checked": true,
+  "original_source_files_unchanged": true
+}

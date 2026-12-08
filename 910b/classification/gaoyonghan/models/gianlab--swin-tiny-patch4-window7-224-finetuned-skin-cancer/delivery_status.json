@@ -1,0 +1,113 @@
+{
+  "sequence": 135,
+  "source_contributor": "caichengrui",
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "gianlab/swin-tiny-patch4-window7-224-finetuned-skin-cancer",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights/gianlab/swin-tiny-patch4-window7-224-finetuned-skin-cancer",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001_002",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke_002",
+    "inference_output": "result/run_smoke_002/inference_output.json",
+    "evaluation_summary": "result/run_smoke_002/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke_002/smoke/m135/status.json"
+    ],
+    "devices": [
+      "npu:3"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke_002/smoke/m135/standardized_classification",
+        "images": 12,
+        "scored_images": 12,
+        "top1_accuracy": 0.8333333333333334,
+        "top5_accuracy": 1.0,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.5833333333333334,
+        "macro_f1": 0.5773809523809524,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "HAM10000",
+          "split": null
+        }
+      }
+    ],
+    "samples": 12,
+    "classification_export": "result/run_smoke_002/classification_export_smoke.json",
+    "run_command": "result/run_smoke_002/run_command.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001_002",
+    "inference_output": "result/run_910b_001_002/inference_output.json",
+    "evaluation_summary": "result/run_910b_001_002/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001_002/full/m135/status.json"
+    ],
+    "devices": [
+      "npu:3"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001_002/full/m135/standardized_classification",
+        "images": 2003,
+        "scored_images": 2003,
+        "top1_accuracy": 0.7219171243135297,
+        "top5_accuracy": 0.981028457314029,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.26139403446205345,
+        "macro_f1": 0.24583086289103837,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "HAM10000",
+          "split": null
+        }
+      }
+    ],
+    "samples": 2003,
+    "classification_export": "result/run_910b_001_002/classification_export_full.json",
+    "run_command": "result/run_910b_001_002/run_command.json"
+  },
+  "native_sha256": "2639853ac6bafa0170389f0772d8349f21c98438987376d49718d0af699b586f",
+  "resource_paths": [
+    "project/timing_runtime"
+  ],
+  "path_templates": 1,
+  "source_history": {
+    "a100_validation": {
+      "model": "m135",
+      "directory": "gianlab--swin-tiny-patch4-window7-224-finetuned-skin-cancer",
+      "preflight": "passed",
+      "weights": 4,
+      "native_sha256": "e8fe13dc7676222d1018793b15713e29067a452586d9a7cfaf65b4d325dc1b7e",
+      "used_local_dataset_cache": true,
+      "gpu_forward": "passed",
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "predictions": 1,
+      "seconds": 43.4,
+      "data_source": "default shared dataset",
+      "source_relative_log": "result/ccr_alignment_20261120_cache_retry/m135-gpu.log"
+    },
+    "original_native_sha256": "0cab53db3989385e1908099f54037caed490796a48d317316239e668d2f9ec1a",
+    "native_changes": [
+      "Use the configured local Hugging Face datasets cache for Parquet loading."
+    ]
+  },
+  "provenance": "provenance"
+}

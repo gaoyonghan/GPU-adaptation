@@ -1,0 +1,16 @@
+{
+  "backend": "finegrain",
+  "dataset": "finegrain-product-masks-lite",
+  "count": 120,
+  "repo": "refiners",
+  "weights": [
+    "model.safetensors"
+  ],
+  "key": "finegrain__finegrain-box-segmenter",
+  "cpu_threads": 4,
+  "data_revision": "imported-benchmark-v1",
+  "data_identity_files": [
+    "data/test-*.parquet"
+  ],
+  "device": "npu:0"
+}

@@ -1,71 +1,17 @@
-[中文](README.md) | [English](README.en.md)
+# 910B 图像特征提取验收
 
-# image-feature-extraction
+从模型索引选择模型，填写实例中的挂载路径并激活现有共享环境。推理、评分和指标登记按模型页面操作。 [模型索引](zehong/README.md) · [共享环境](zehong/environment/README.md) · [快速开始示例](zehong/models/facebook--dinov2-small/README.md)
 
-## 目录与入口
+## 评测输入
 
-```text
-910b/
-  dataset/
-  image-feature-extraction/
-    evaluate.py
-    README.md
-    zehong/
-      environment/
-      models/<model>/
-        inference.py
-        inference/
-        weights/
-        result/
-        requirements.txt
-        README.md
-```
+输入包保留 `input_manifest.jsonl` 与清单引用的全部文件。两端应使用同一份清单和输入文件。ImageNet 1K 特征输入包从 ImageNet-1K 验证集中每类选取一张，共 1,000 张，覆盖全部类别并控制特征保存和传输成本。复现既有指标时使用该输入包的原有清单。其他数据包的样本范围见对应模型的资产清单。
 
-每个模型通过 inference.py 启动，任务目录 evaluate.py 执行公共评分。依赖映射见 zehong/environment/。数据集共用 910b/dataset，权重放入模型 weights。
+## 比较两端结果
 
-## 使用方法与评分范围
+将 A100 和 910B 对同批输入生成的完整运行目录复制或挂载到评分机。目录中保留 summary.json、evaluation_config.json、input_manifest.jsonl、feature_index.jsonl 和 features/。模型页的评分示例以 A100 为基准，以 910B 为候选。只拿到一份特征结果时，按模型页做自比快速检查。
 
-下面命令从本任务目录运行，先激活模型对应的环境并准备资产。推理前执行 source /usr/local/Ascend/ascend-toolkit/set_env.sh 加载 CANN。
+默认检查权重、样本标识、原始文件内容及特征定义。`--strict-inputs` 进一步核对有效预处理配置。评分器规范化已核实的元数据差异，例如 CONCH 变换字符串中的函数地址，并保留原始记录是否相同的判定。processor 文件和输入张量的哈希差异供诊断。相对 L2 的分母使用 A100 基准特征的范数。
 
-推理入口按模型原生预处理生成特征。evaluate.py 比较相同样本在基准端与候选端的特征，报告余弦相似度、绝对误差和相对 L2 等指标。比较需要相同 checkpoint、输入内容和特征语义。该评分表示跨设备输出一致性。
+## 验收
 
-```bash
-python zehong/models/GenView-vit-small/inference.py --output-root result/run_001
-python evaluate.py /path/to/a100/run /path/to/candidate/run --output-root /path/to/comparison_001
-```
-
-### 两个输入结果目录
-
-第一个路径 /path/to/a100/run 是 A100 生成的基准结果目录（baseline），第二个路径 /path/to/candidate/run 是待比较设备生成的结果目录（candidate），例如 910B 的结果。两者都指向某一次推理的 run 目录，例如模型下的 result/run_001。
-
-每个 run 目录需整体保留以下评分文件与相对目录结构。
-
-```text
-run_001/
-├── evaluation_config.json    # 权重标识、预处理、输入输出定义
-├── summary.json              # 提取状态、样本数及性能信息
-├── input_manifest.jsonl      # 样本标识与原始图片校验值
-├── feature_index.jsonl       # 每个样本的特征文件路径和校验值
-├── features/                # 索引指向的特征张量文件
-└── model_environment.json    # 可选的运行环境信息
-```
-
-应传入包含上述文件的 run 根目录；features/ 是其中的子目录。两端须使用相同模型权重、同一组原始样本和相同特征定义，并使用评分器支持的相同结果格式。
-
-评分脚本需要在运行它的机器上同时读取这两个目录。先将另一端的完整 run 目录复制或挂载到本机，再组织路径。例如在 910B 上将 A100 结果保存到 /workspace/feature_compare/a100_run，将本端结果保存到 /workspace/feature_compare/910b_run，可执行下面的命令。
-
-```bash
-python evaluate.py /workspace/feature_compare/a100_run /workspace/feature_compare/910b_run   --output-root /workspace/feature_compare/comparison_001
-```
-
-前后顺序决定比较方向，相对 L2 的分母取第一个目录的基准特征范数。--output-root 是新建的比较报告目录，其中保存 comparison_summary.json 和 image_similarity.csv。该目录需尚未存在。评分读取已保存特征，运行时无需连接另一端执行推理。
-
-结果格式、输入清单和特征布局保留各模型已有输出契约。--strict-inputs 可选，仅要求记录的预处理配置一致。原图内容与样本集合始终检查；processor 文件和输入张量的哈希差异只记录，不阻止评分。输出差异可能包含预处理数值差异。阈值和可选参数见 python evaluate.py --help。各模型的输入要求、特征定义和输出范围见模型 README 与 assets.json。
-
-报告状态 measured 表示已计算指标。验收阈值可通过 --min-cosine 指定。
-
-## 路径与结果
-
-默认路径依据脚本位置解析，模型参数可指定权重、数据和输出。模型相对输入输出以模型目录为准。默认输出为 result/run_001，重复运行请选择新目录。评分示例使用绝对结果路径。
-
-模型 README 给出其输入和评测限制。省略 --max-samples 使用完整声明划分，指定该参数用于功能检查。判断完成状态时同时核对样本数及错误记录。代码整理和迁移不构成新环境或新硬件上的推理验证。
+在 `comparison_summary.json` 核对匹配样本数、无效样本数、余弦相似度、L2 误差和相对 L2 误差。逐样本结果见 `image_similarity.csv`。平均前向耗时取自各端推理目录的 `summary.json` 中 `performance.forward_mean_ms_per_image`。

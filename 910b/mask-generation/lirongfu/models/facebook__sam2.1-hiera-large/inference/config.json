@@ -1,0 +1,17 @@
+{
+  "backend": "video",
+  "dataset": "DAVIS-2017",
+  "repo": "sam2",
+  "config": "configs/sam2.1/sam2.1_hiera_l.yaml",
+  "checkpoint": "sam2.1_hiera_large.pt",
+  "weights": [
+    "sam2.1_hiera_large.pt"
+  ],
+  "key": "facebook__sam2.1-hiera-large",
+  "cpu_threads": 4,
+  "data_revision": "imported-benchmark-v1",
+  "data_identity_files": [
+    "DAVIS/ImageSets/2017/val.txt"
+  ],
+  "device": "npu:0"
+}

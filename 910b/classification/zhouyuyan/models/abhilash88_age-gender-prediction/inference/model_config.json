@@ -1,0 +1,112 @@
+{
+  "model_id": "abhilash88/age-gender-prediction",
+  "revision": "197eea7efe525284e55f82d51368c43d18a7f5b2",
+  "task": "classification",
+  "dataset_name": "FairFace025_validation",
+  "dataset_display_name": "FairFace025_validation/matched-evaluation",
+  "dataset_required": [
+    "images",
+    "meta/source.json",
+    "meta/samples.json"
+  ],
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json",
+    "pytorch_model.bin",
+    "source.json"
+  ],
+  "weight_artifacts": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "edfecae6d0c63b2b1e196d0ee223bbc75ad24d92",
+      "size": 67
+    },
+    "preprocessor_config.json": {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "bf98e8b60388586ef2c43bef661fcae0800452e9",
+      "size": 362
+    },
+    "pytorch_model.bin": {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "f875ccd6a2148272a51cb657649299d5095115fb",
+      "size": 347349786,
+      "lfs": {
+        "sha256": "bd6cc564dafb45e2d362114617e37ba5e02b9daf22fa536a46d2e01d7365445f",
+        "size": 347349786,
+        "pointerSize": 134
+      }
+    }
+  },
+  "weight_file": "pytorch_model.bin",
+  "defaults": {
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2
+  },
+  "dataset_source": {
+    "kind": "parquet",
+    "repo_id": "HuggingFaceM4/FairFace",
+    "revision": "54d573cdb8b5af490ba8da9da2799628f6e5c496",
+    "split": "validation",
+    "expected_images": 10954,
+    "artifacts": [
+      {
+        "rfilename": "0.25/validation-00000-of-00001-951dbd63c8724ee1.parquet",
+        "blobId": "8dc5727a5d085704d5dc0173daabddc211f1d55a",
+        "size": 63189799,
+        "lfs": {
+          "sha256": "d0cfac2888356b3d3fa3d837bc30961d8c860934e4c5df862e8cb87812bfa137",
+          "size": 63189799,
+          "pointerSize": 133
+        }
+      }
+    ],
+    "label_mode": "enum",
+    "label_column": "gender",
+    "value_to_label": {
+      "0": "Male",
+      "1": "Female"
+    }
+  },
+  "dataset_label_to_model_label": {
+    "Male": "Male",
+    "Female": "Female"
+  },
+  "native_labels": {
+    "0": "LABEL_0",
+    "1": "LABEL_1"
+  },
+  "evaluation_labels": {
+    "0": "Male",
+    "1": "Female"
+  },
+  "output_mode": "age_gender",
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "computation": {
+    "architecture": [
+      "AgeGenderViTModel"
+    ],
+    "dtype": "float32",
+    "seed": 0,
+    "attention": "eager",
+    "shuffle": false,
+    "drop_last": false,
+    "pin_memory": false
+  },
+  "timing": {
+    "scope": "synchronized native forward only",
+    "reported_image_ms": "forward_seconds / images * 1000"
+  },
+  "checkpoint_architecture_reconciliation": {
+    "reason": "Checkpoint has vit.pooler.dense parameters, no classifier.*; published forward never uses the added classifier",
+    "changes": [
+      "Restore original checkpoint pooler",
+      "Omit unused untrained compatibility classifier absent from checkpoint"
+    ],
+    "trained_age_and_gender_heads_unchanged": true
+  }
+}

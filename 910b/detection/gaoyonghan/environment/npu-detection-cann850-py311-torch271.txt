@@ -1,0 +1,92 @@
+# Shared Ascend 910B detection environment
+# CANN 8.5.0 + Python 3.11.17
+torch==2.7.1+cpu
+torchvision==0.22.1+cpu
+torch-npu==2.7.1.post2
+ultralytics==8.4.0
+numpy==1.26.4
+scipy==1.12.0
+Pillow==11.1.0
+opencv-python==4.11.0.86
+pycocotools==2.0.8
+tqdm>=4.66,<5
+Cython==3.0.12
+setuptools<81
+absl-py
+attrs
+cloudpickle
+decorator>=5.1
+ml-dtypes
+tornado
+
+# WildDet3D uses the same environment. Includes its model-specific packages.
+-r ../models/allenai--WildDet3D/requirements.txt
+
+# Additional Ascend 910B detection models.
+-r ../models/Anzhc--Anzhcs_YOLOs/requirements.txt
+-r ../models/Aryn--deformable-detr-DocLayNet/requirements.txt
+-r ../models/atalaydenknalbant--Yolov13/requirements.txt
+-r ../models/cmarkea--detr-layout-detection/requirements.txt
+-r ../models/facebook--detr-resnet-50/requirements.txt
+-r ../models/facebook--detr-resnet-101/requirements.txt
+-r ../models/facebook--detr-resnet-101-dc5/requirements.txt
+
+-r ../models/foduucom--stockmarket-future-prediction/requirements.txt
+
+-r ../models/foduucom--stockmarket-pattern-detection-yolov8/requirements.txt
+
+-r ../models/foduucom--table-detection-and-extraction/requirements.txt
+
+-r ../models/google--owlv2-base-patch16/requirements.txt
+
+-r ../models/google--owlv2-base-patch16-ensemble/requirements.txt
+
+-r ../models/google--owlv2-large-patch14-ensemble/requirements.txt
+
+-r ../models/google--owlvit-base-patch32/requirements.txt
+
+# 910B smoke-validated YOLOS, Grounding DINO and YOLOv10 models.
+-r ../models/hustvl--yolos-base/requirements.txt
+-r ../models/hustvl--yolos-small/requirements.txt
+-r ../models/hustvl--yolos-tiny/requirements.txt
+-r ../models/IDEA-Research--grounding-dino-base/requirements.txt
+-r ../models/IDEA-Research--grounding-dino-tiny/requirements.txt
+-r ../models/jameslahm--yolov10n/requirements.txt
+-r ../models/jameslahm--yolov10x/requirements.txt
+-r ../models/kadirnar--Yolov10/requirements.txt
+
+# Nemotron 910B smoke validation.
+-r ../models/nvidia--nemotron-page-elements-v3/requirements.txt
+-r ../models/nvidia--nemotron-table-structure-v1/requirements.txt
+# NPU adaptation batch uses CANN 8.5.0, Python 3.11, torch 2.7.1 and torch_npu 2.7.1.post2.
+-r ../models/Ultralytics--YOLO11/requirements.txt
+-r ../models/Ultralytics--YOLO26/requirements.txt
+-r ../models/Ultralytics--YOLOv8/requirements.txt
+-r ../models/ultralyticsplus--yolov8s/requirements.txt
+-r ../models/valentinafevu--yolos-fashionpedia/requirements.txt
+-r ../models/Xenova--detr-resnet-50/requirements.txt
+
+# 910B smoke after restoring evaluation datasets.
+-r ../models/iitolstykh--YOLO-Face-Person-Detector/requirements.txt
+-r ../models/keremberke--yolov8m-protective-equipment-detection/requirements.txt
+-r ../models/keremberke--yolov8s-table-extraction/requirements.txt
+-r ../models/kittendev--YOLOv8m-smoke-detection/requirements.txt
+-r ../models/microsoft--table-transformer-detection/requirements.txt
+-r ../models/nickmuchi--yolos-small-finetuned-license-plate-detection/requirements.txt
+-r ../models/nvidia--nemotron-graphic-elements-v1/requirements.txt
+
+# Signature detection on Ascend 910B.
+-r ../models/tech4humans--yolov8s-signature-detector/requirements.txt
+
+# Ascend 910B detection models validated in the smoke retest.
+-r ../models/PekingU--rtdetr_r50vd/requirements.txt
+-r ../models/PekingU--rtdetr_r101vd_coco_o365/requirements.txt
+-r ../models/PekingU--rtdetr_v2_r50vd/requirements.txt
+-r ../models/SenseTime--deformable-detr/requirements.txt
+-r ../models/PaddlePaddle--PP-DocLayoutV3_safetensors/requirements.txt
+-r ../models/qihoo360--360LayoutAnalysis/requirements.txt
+-r ../models/TommyNgx--YOLOv10-Fire-and-Smoke-Detection/requirements.txt
+-r ../models/omlab--omdet-turbo-swin-tiny-hf/requirements.txt
+-r ../models/TahaDouaji--detr-doc-table-detection/requirements.txt
+-r ../models/unity--inference-engine-yolo/requirements.txt
+-r ../models/jameslahm--yoloe/requirements.txt

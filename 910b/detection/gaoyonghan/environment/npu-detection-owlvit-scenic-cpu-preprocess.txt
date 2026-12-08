@@ -1,0 +1,62 @@
+# Base environment: npu-detection-cann850-py311-torch271 (CANN 8.5.0, Python 3.11.17).
+# Tested base and overlay requirements are in the model manifest.
+-r ../models/google--owlvit-large-patch14/requirements.txt
+
+# Resolved packages in the isolated CPU overlay npu-owlvit-scenic-cpu-preprocess.
+absl-py==2.5.1
+array_record==0.9.0
+astunparse==1.6.3
+attrs==26.1.0
+certifi==2026.11.20
+cffi==2.1.1
+charset-normalizer==3.5.3
+click==8.5.1
+cryptography==51.0.1
+dm-tree==0.1.10
+einops==0.8.2
+etils==1.15.0
+flatbuffers==25.12.19
+fsspec==2026.9.0
+gast==0.7.0
+google-auth==2.63.3
+google-auth-oauthlib==1.5.0
+google-pasta==0.2.0
+googleapis-common-protos==1.75.0
+grpcio==1.86.0
+h5py==3.16.0
+idna==3.21
+keras==2.15.0
+libclang==18.1.1
+Markdown==3.11.4
+MarkupSafe==3.0.4
+ml-dtypes==0.3.2
+numpy==1.26.4
+oauthlib==4.0.1
+opt_einsum==3.4.0
+packaging==26.4
+promise==2.3
+protobuf==4.25.9
+psutil==7.2.2
+pyasn1==0.6.5
+pyasn1_modules==0.4.2
+pycparser==3.12
+requests==2.34.2
+requests-oauthlib==2.0.0
+setuptools==84.2.1
+six==1.17.0
+tensorboard==2.15.2
+tensorboard-data-server==0.7.2
+tensorflow-cpu @ file:///data/lijianxu/env/gaoyonghan/detection/wheels/owlvit-scenic-cpu-preprocess/tensorflow_cpu-2.15.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl#sha256=54660c074d7241a503e81edfd9f5ef5af88f64051b72e2945f26318c790f2d26
+tensorflow-datasets @ file:///data/lijianxu/env/gaoyonghan/detection/wheels/owlvit-scenic-cpu-preprocess/tensorflow_datasets-4.9.4-py3-none-any.whl#sha256=cbf93bf87531605ea654d702763b9162546775c7aa3247975d502fd921c39e4d
+tensorflow-estimator==2.15.0
+tensorflow-io-gcs-filesystem==0.37.1
+tensorflow-metadata @ file:///data/lijianxu/env/gaoyonghan/detection/wheels/owlvit-scenic-cpu-preprocess/tensorflow_metadata-1.15.0-py3-none-any.whl#sha256=cb84d8e159128aeae7b3f6013ccd7969c69d2e6d1a7b255dbfa6f5344d962986
+termcolor==3.3.0
+toml==0.10.2
+tqdm==4.70.1
+typing_extensions==4.16.0
+urllib3==2.8.0
+Werkzeug==3.1.9
+wheel==0.48.0
+wrapt==1.14.2
+zipp==4.1.2

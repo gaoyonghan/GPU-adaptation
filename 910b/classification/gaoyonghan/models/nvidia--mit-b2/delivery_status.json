@@ -1,0 +1,109 @@
+{
+  "sequence": 158,
+  "source_contributor": "caichengrui",
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "nvidia/mit-b2",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights/nvidia/mit-b2",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_003",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke_011",
+    "inference_output": "result/run_smoke_011/inference_output.json",
+    "evaluation_summary": "result/run_smoke_011/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke_011/smoke/m158/status.json"
+    ],
+    "devices": [
+      "npu:1"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke_011/smoke/m158/standardized_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 0.6,
+        "top5_accuracy": 1.0,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.6,
+        "macro_f1": 0.6,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "ImageNet-1K val",
+          "split": null
+        }
+      }
+    ],
+    "samples": 10,
+    "classification_export": "result/run_smoke_011/classification_export_smoke.json",
+    "run_command": "result/run_smoke_011/run_command.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_003",
+    "inference_output": "result/run_910b_003/inference_output.json",
+    "evaluation_summary": "result/run_910b_003/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_003/full/m158/status.json"
+    ],
+    "devices": [
+      "npu:1"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_003/full/m158/standardized_classification",
+        "images": 50000,
+        "scored_images": 50000,
+        "top1_accuracy": 0.7944,
+        "top5_accuracy": 0.94654,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.7944,
+        "macro_f1": 0.7917483875118648,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "ImageNet-1K val",
+          "split": null
+        }
+      }
+    ],
+    "samples": 50000,
+    "classification_export": "result/run_910b_003/classification_export_full.json",
+    "run_command": "result/run_910b_003/run_command.json"
+  },
+  "native_sha256": "75afc76fca3a597db184a301f32448ec6c233815127d3e298215a9a6b4b8254a",
+  "resource_paths": [
+    "project/timing_runtime"
+  ],
+  "path_templates": 1,
+  "source_history": {
+    "a100_validation": {
+      "model": "m158",
+      "directory": "nvidia--mit-b2",
+      "preflight": "passed",
+      "weights": 4,
+      "native_sha256": "a49b00b239e3ce5bf02a566e5662be15a102dc7bc211251cec055b66c2ebb4d1",
+      "used_local_dataset_cache": false,
+      "gpu_forward": "passed",
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "predictions": 1,
+      "seconds": 83.7,
+      "data_source": "default shared dataset",
+      "source_relative_log": "result/ccr_alignment_20261120/m158-gpu.log"
+    }
+  },
+  "provenance": "provenance"
+}

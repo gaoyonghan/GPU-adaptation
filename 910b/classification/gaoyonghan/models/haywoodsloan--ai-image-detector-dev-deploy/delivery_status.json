@@ -1,0 +1,95 @@
+{
+  "sequence": 95,
+  "omitted_external_links": [],
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "haywoodsloan/ai-image-detector-dev-deploy",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke",
+    "inference_output": "result/run_smoke/inference_output.json",
+    "evaluation_summary": "result/run_smoke/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke/m095/m95-ai-image-detector-dev-deploy/status.json"
+    ],
+    "devices": [
+      "npu:0"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke/m095/m95-ai-image-detector-dev-deploy/standardized_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 0.7,
+        "top5_accuracy": null,
+        "top5_status": "not_applicable_fewer_than_five_classes",
+        "balanced_accuracy": 0.8333333333333333,
+        "macro_f1": 0.6000000000000001,
+        "qualification": "public_replacement",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "synthraise",
+          "split": null,
+          "relation": "public_replacement"
+        }
+      }
+    ],
+    "samples": 10,
+    "classification_export": "result/run_smoke/classification_export_smoke.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001/m095/m95-ai-image-detector-dev-deploy/status.json"
+    ],
+    "devices": [
+      "npu:0"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/m095/m95-ai-image-detector-dev-deploy/standardized_classification",
+        "images": 3000,
+        "scored_images": 3000,
+        "top1_accuracy": 0.6686666666666666,
+        "top5_accuracy": null,
+        "top5_status": "not_applicable_fewer_than_five_classes",
+        "balanced_accuracy": 0.7566666666666666,
+        "macro_f1": 0.5609413934795527,
+        "qualification": "public_replacement",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "synthraise",
+          "split": null,
+          "relation": "public_replacement"
+        }
+      }
+    ],
+    "samples": 3000,
+    "classification_export": "result/run_910b_001/classification_export_full.json"
+  },
+  "native_sha256": "b26ccec9af532cf1260bb7b675670190c83c72927319132d4f7e0706f76f9393",
+  "resource_paths": [
+    "project/backends/classification8_eval",
+    "project/evaluation/classification",
+    "project/timing_runtime"
+  ],
+  "path_templates": 95,
+  "provenance": "provenance"
+}

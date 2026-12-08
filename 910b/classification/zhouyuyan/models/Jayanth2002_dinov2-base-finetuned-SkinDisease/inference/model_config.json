@@ -1,0 +1,163 @@
+{
+  "model_id": "Jayanth2002/dinov2-base-finetuned-SkinDisease",
+  "revision": "96253b3322eb2ef178270bb22bf7bfb71354e312",
+  "task": "classification",
+  "dataset_name": "SkinCancer_test_dinov2_matched",
+  "dataset_display_name": "SkinCancer_test_dinov2_matched",
+  "dataset_required": [
+    "images",
+    "meta/source.json",
+    "meta/samples.json"
+  ],
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json",
+    "pytorch_model.bin",
+    "source.json"
+  ],
+  "weight_artifacts": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "518af2bfdea7d4bb9ff5c3a6e39f934a4465c751",
+      "size": 2926
+    },
+    "preprocessor_config.json": {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "ff5b47c2edcd1d3556d63c01a65d93b58b9efce1",
+      "size": 436
+    },
+    "pytorch_model.bin": {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "1e743cbd92ced5ae8b13cc7211bf9d4f9ef9e51c",
+      "size": 346588561,
+      "lfs": {
+        "sha256": "9107f296e77604842ee0edf9d42a2c7b403f0465ac3b02e4d32564abab9f692d",
+        "size": 346588561,
+        "pointerSize": 134
+      }
+    }
+  },
+  "weight_file": "pytorch_model.bin",
+  "defaults": {
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2
+  },
+  "dataset_source": {
+    "kind": "parquet",
+    "repo_id": "marmal88/skin_cancer",
+    "revision": "bdd59e10860746202dfdc452e0ac3a9eaa25268d",
+    "split": "test",
+    "expected_images": 1285,
+    "artifacts": [
+      {
+        "rfilename": "data/test-00000-of-00001-61e7cf54bf274ae2.parquet",
+        "blobId": "c807e36d10c82d2f8e4abc82e3a3f1ca39e44428",
+        "size": 354549259,
+        "lfs": {
+          "sha256": "611b7cbcbc494c64f9ef508f218b20aa20860cc263f307df5883ef9fdfea3e0a",
+          "size": 354549259,
+          "pointerSize": 134
+        }
+      }
+    ],
+    "label_column": "dx",
+    "label_mode": "string",
+    "value_to_label": {}
+  },
+  "dataset_label_to_model_label": {
+    "basal_cell_carcinoma": "Basal Cell Carcinoma",
+    "melanoma": "Melanoma",
+    "melanocytic_Nevi": "nevus",
+    "dermatofibroma": "dermatofibroma",
+    "vascular_lesions": "vascular lesion"
+  },
+  "native_labels": {
+    "0": "Basal Cell Carcinoma",
+    "1": "Darier_s Disease",
+    "2": "Epidermolysis Bullosa Pruriginosa",
+    "3": "Hailey-Hailey Disease",
+    "4": "Herpes Simplex",
+    "5": "Impetigo",
+    "6": "Larva Migrans",
+    "7": "Leprosy Borderline",
+    "8": "Leprosy Lepromatous",
+    "9": "Leprosy Tuberculoid",
+    "10": "Lichen Planus",
+    "11": "Lupus Erythematosus Chronicus Discoides",
+    "12": "Melanoma",
+    "13": "Molluscum Contagiosum",
+    "14": "Mycosis Fungoides",
+    "15": "Neurofibromatosis",
+    "16": "Papilomatosis Confluentes And Reticulate",
+    "17": "Pediculosis Capitis",
+    "18": "Pityriasis Rosea",
+    "19": "Porokeratosis Actinic",
+    "20": "Psoriasis",
+    "21": "Tinea Corporis",
+    "22": "Tinea Nigra",
+    "23": "Tungiasis",
+    "24": "actinic keratosis",
+    "25": "dermatofibroma",
+    "26": "nevus",
+    "27": "pigmented benign keratosis",
+    "28": "seborrheic keratosis",
+    "29": "squamous cell carcinoma",
+    "30": "vascular lesion"
+  },
+  "evaluation_labels": {
+    "0": "Basal Cell Carcinoma",
+    "1": "Darier_s Disease",
+    "2": "Epidermolysis Bullosa Pruriginosa",
+    "3": "Hailey-Hailey Disease",
+    "4": "Herpes Simplex",
+    "5": "Impetigo",
+    "6": "Larva Migrans",
+    "7": "Leprosy Borderline",
+    "8": "Leprosy Lepromatous",
+    "9": "Leprosy Tuberculoid",
+    "10": "Lichen Planus",
+    "11": "Lupus Erythematosus Chronicus Discoides",
+    "12": "Melanoma",
+    "13": "Molluscum Contagiosum",
+    "14": "Mycosis Fungoides",
+    "15": "Neurofibromatosis",
+    "16": "Papilomatosis Confluentes And Reticulate",
+    "17": "Pediculosis Capitis",
+    "18": "Pityriasis Rosea",
+    "19": "Porokeratosis Actinic",
+    "20": "Psoriasis",
+    "21": "Tinea Corporis",
+    "22": "Tinea Nigra",
+    "23": "Tungiasis",
+    "24": "actinic keratosis",
+    "25": "dermatofibroma",
+    "26": "nevus",
+    "27": "pigmented benign keratosis",
+    "28": "seborrheic keratosis",
+    "29": "squamous cell carcinoma",
+    "30": "vascular lesion"
+  },
+  "output_mode": "softmax",
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "computation": {
+    "architecture": [
+      "Dinov2ForImageClassification"
+    ],
+    "dtype": "float32",
+    "seed": 0,
+    "attention": "eager",
+    "shuffle": false,
+    "drop_last": false,
+    "pin_memory": false
+  },
+  "timing": {
+    "scope": "synchronized native forward only",
+    "reported_image_ms": "forward_seconds / images * 1000"
+  },
+  "require_all_mapped_labels": false
+}

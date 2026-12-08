@@ -1,0 +1,14 @@
+{
+  "model_id": "microsoft/resnet-101",
+  "required_weights": [
+    "model.safetensors",
+    "config.json",
+    "preprocessor_config.json"
+  ],
+  "dataset_name": "ImageNet2012",
+  "dataset_required": [
+    "val",
+    "meta"
+  ],
+  "task": "classification"
+}

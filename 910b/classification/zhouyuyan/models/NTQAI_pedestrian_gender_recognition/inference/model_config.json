@@ -1,0 +1,93 @@
+{
+  "model_id": "NTQAI/pedestrian_gender_recognition",
+  "revision": "5bbae752fe1c7793c43f727b94198f385e53e2a6",
+  "task": "classification",
+  "dataset_name": "PA100K_test",
+  "dataset_required": [
+    "images",
+    "meta/source.json",
+    "meta/samples.json"
+  ],
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json",
+    "model.safetensors",
+    "source.json"
+  ],
+  "weight_artifacts": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "1cdeda6732b6df12f7339c034bb7ec545c78bb09",
+      "size": 1303
+    },
+    "preprocessor_config.json": {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "8a3d97537622989d0d62e5b4e7b3177cf56d5373",
+      "size": 302
+    },
+    "model.safetensors": {
+      "rfilename": "model.safetensors",
+      "blobId": "f642e7be574d5ceb97903b89e7ee29d0711ff8bf",
+      "size": 346807898,
+      "lfs": {
+        "sha256": "245e3c6e149684e459d87b2bd290ef88c6b699316ee6f366f5f75a20947e9c4a",
+        "size": 346807898,
+        "pointerSize": 134
+      }
+    }
+  },
+  "weight_file": "model.safetensors",
+  "defaults": {
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2
+  },
+  "dataset_source": {
+    "kind": "parquet",
+    "repo_id": "tuandunghcmut/PA-100K",
+    "revision": "a06cc5e8fddd6a45c03b48cb8074fc852692d24e",
+    "split": "test",
+    "expected_images": 10000,
+    "artifacts": [
+      {
+        "rfilename": "data/test-00000-of-00001.parquet",
+        "blobId": "9cc5aee11265bb8ab0a2100fd56dee89a38b909c",
+        "size": 36787908,
+        "lfs": {
+          "sha256": "8982351b439a7df41a6b6ce902b36b0a1265a53c5738a7b4f295e54bb654a033",
+          "size": 36787908,
+          "pointerSize": 133
+        }
+      }
+    ],
+    "label_mode": "female",
+    "row_split_column": "split"
+  },
+  "dataset_label_to_model_label": {
+    "Female": "Female",
+    "Male": "Male"
+  },
+  "native_labels": {
+    "0": "Female",
+    "1": "Male"
+  },
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "dataset_usage": "task-matched external evaluation",
+  "computation": {
+    "dtype": "float32",
+    "architecture": "BeitForImageClassification",
+    "attention": "eager",
+    "shuffle": false,
+    "drop_last": false,
+    "pin_memory": false,
+    "seed": 0
+  },
+  "timing": {
+    "scope": "synchronized forward only",
+    "reported_image_ms": "forward_seconds / images * 1000"
+  }
+}

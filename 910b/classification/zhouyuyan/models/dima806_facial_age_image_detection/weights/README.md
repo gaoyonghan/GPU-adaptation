@@ -1,0 +1,3 @@
+Pinned native checkpoint dima806/facial_age_image_detection
+Revision ad35933da48272de7295530766f3d6c56702eba8
+model.safetensors SHA256 4ce822b91f33fbf51b75c71d447d6fa3eace831fb056c511b719e79bd117f097

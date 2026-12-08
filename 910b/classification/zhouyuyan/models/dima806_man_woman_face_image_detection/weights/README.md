@@ -1,0 +1,3 @@
+Pinned native checkpoint dima806/man_woman_face_image_detection
+Revision ecab7935ec1df4243f7832b87df94b4cd1530502
+model.safetensors SHA256 90a5f09dfa56d4b30ecd35e061c7dea80d5ac10f60fd639de2654825a5b9aee8

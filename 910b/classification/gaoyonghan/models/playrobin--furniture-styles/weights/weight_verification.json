@@ -1,0 +1,53 @@
+{
+  "model": 167,
+  "repo": "playrobin/furniture-styles",
+  "revision": null,
+  "files": [
+    {
+      "name": ".gitattributes",
+      "size": 1903,
+      "sha256": "74e31e528b0dc57d47e47402e7c34e800906bed2f4485d83512f37280bda6684",
+      "verified": true
+    },
+    {
+      "name": "README.md",
+      "size": 1213,
+      "sha256": "8cc982c45eb45bbcfed88003ccea53be2aa31154321ec0e97fe6cb47736831a5",
+      "verified": true
+    },
+    {
+      "name": "config.json",
+      "size": 1073,
+      "sha256": "7d5eb6aeca5cd8a85908cda126046a31e33b1ea8ec5f4349b21a69cfdccd1ef9",
+      "verified": true
+    },
+    {
+      "name": "model.safetensors",
+      "size": 343233204,
+      "sha256": "d1d3eb01458f65751d0239fb3ea7a0db7a5c63c45784b7a5bb3dbeb03c61ee5f",
+      "verified": true
+    },
+    {
+      "name": "preprocessor_config.json",
+      "size": 327,
+      "sha256": "b09d2030f83f2a59d12c717d41a9135a3f0c1ba0a2a5df694dbc40f77735daed",
+      "verified": true
+    }
+  ],
+  "scope": "published PyTorch inference files; no numerical conversion; not a full multi-framework repository snapshot (.bin duplicate / checkpoints / optimizer states / runs excluded)",
+  "source": "/mnt/afs/laishen/gpu_infer/models/playrobin__furniture-styles",
+  "load": {
+    "offline": true,
+    "how": "engine 直接以本目录为模型目录加载（config.json + 权重文件同层）",
+    "override": "WEIGHTS_ROOT 指向别的目录时按 <WEIGHTS_ROOT>/<dirname> 解析"
+  },
+  "model_load_tested": true,
+  "completed_at": "2026-11-19T13:16:12.176596+00:00",
+  "load_test": {
+    "phase": "full",
+    "images": 1047,
+    "weights_dir": "weights/",
+    "predictions_sha256": "48de525f034d03b9d0c590f05ececbf6e09010163dd7ed45339b7bbdc6ca60c5",
+    "verified_at": "2026-11-19T13:26:47.431903+00:00"
+  }
+}

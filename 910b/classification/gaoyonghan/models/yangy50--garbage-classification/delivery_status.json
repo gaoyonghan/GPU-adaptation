@@ -1,0 +1,109 @@
+{
+  "sequence": 105,
+  "source_contributor": "caichengrui",
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "yangy50/garbage-classification",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights/yangy50/garbage-classification",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_044",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke_010",
+    "inference_output": "result/run_smoke_010/inference_output.json",
+    "evaluation_summary": "result/run_smoke_010/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke_010/smoke/m105/status.json"
+    ],
+    "devices": [
+      "npu:3"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke_010/smoke/m105/standardized_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 1.0,
+        "top5_accuracy": 1.0,
+        "top5_status": "computed",
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "TrashNet",
+          "split": "official test manifest"
+        }
+      }
+    ],
+    "samples": 10,
+    "classification_export": "result/run_smoke_010/classification_export_smoke.json",
+    "run_command": "result/run_smoke_010/run_command.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_044",
+    "inference_output": "result/run_910b_044/inference_output.json",
+    "evaluation_summary": "result/run_910b_044/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_044/full/m105/status.json"
+    ],
+    "devices": [
+      "npu:3"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_044/full/m105/standardized_classification",
+        "images": 431,
+        "scored_images": 431,
+        "top1_accuracy": 0.9907192575406032,
+        "top5_accuracy": 1.0,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.9921394972207981,
+        "macro_f1": 0.9917483465933882,
+        "qualification": "native_registered_scope",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "TrashNet",
+          "split": "official test manifest"
+        }
+      }
+    ],
+    "samples": 431,
+    "classification_export": "result/run_910b_044/classification_export_full.json",
+    "run_command": "result/run_910b_044/run_command.json"
+  },
+  "native_sha256": "6037a2674717280d8d271b1d470e6c5684ab360ad68d0af1cbf44ebceb7da5fe",
+  "resource_paths": [
+    "project/timing_runtime"
+  ],
+  "path_templates": 1,
+  "source_history": {
+    "a100_validation": {
+      "model": "m105",
+      "directory": "yangy50--garbage-classification",
+      "preflight": "passed",
+      "weights": 4,
+      "native_sha256": "7f7934e950ce1712529e827e13c0f09f68f5be30de7d93ac3409503e365adff9",
+      "used_local_dataset_cache": false,
+      "gpu_forward": "passed",
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "predictions": 1,
+      "seconds": 11.2,
+      "data_source": "default shared dataset",
+      "source_relative_log": "result/ccr_alignment_20261120/m105-gpu.log"
+    }
+  },
+  "provenance": "provenance"
+}

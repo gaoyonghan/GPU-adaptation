@@ -1,0 +1,92 @@
+{
+  "sequence": 173,
+  "omitted_external_links": [],
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "Xenova/facial_emotions_image_detection",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native/pytorch_variant.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke_002",
+    "inference_output": "result/run_smoke_002/inference_output.json",
+    "evaluation_summary": "result/run_smoke_002/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke_002/m173/pytorch_fp32/variant_status.json"
+    ],
+    "devices": [],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke_002/m173/pytorch_fp32/standardized_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 0.7,
+        "top5_accuracy": 1.0,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.6785714285714286,
+        "macro_f1": 0.6309523809523808,
+        "qualification": "public_replacement",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "classification171_173",
+          "split": "validation, one archive tree only (exclude duplicate images/images tree)",
+          "relation": "public_replacement"
+        }
+      }
+    ],
+    "samples": 10,
+    "classification_export": "result/run_smoke_002/classification_export_smoke.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001/m173/pytorch_fp32/variant_status.json"
+    ],
+    "devices": [],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/m173/pytorch_fp32/standardized_classification",
+        "images": 7066,
+        "scored_images": 7066,
+        "top1_accuracy": 0.8789980186810077,
+        "top5_accuracy": 0.9985847721483159,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.890857256969548,
+        "macro_f1": 0.8837587885716758,
+        "qualification": "public_replacement",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "classification171_173",
+          "split": "validation, one archive tree only (exclude duplicate images/images tree)",
+          "relation": "public_replacement"
+        }
+      }
+    ],
+    "samples": 7066,
+    "classification_export": "result/run_910b_001/classification_export_full.json"
+  },
+  "native_sha256": "ef5d0729b3f13d59e7c72252d0c9da2cf5aac66d97cca128525581d2fe068b77",
+  "resource_paths": [
+    "assets/node-v20.20.0-linux-x64",
+    "assets/node_modules",
+    "project/evaluation/classification",
+    "project/timing_runtime"
+  ],
+  "path_templates": 10,
+  "provenance": "provenance"
+}

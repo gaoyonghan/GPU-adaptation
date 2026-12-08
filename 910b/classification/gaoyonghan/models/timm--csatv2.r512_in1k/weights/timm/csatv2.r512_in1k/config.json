@@ -1,0 +1,32 @@
+{
+  "architecture": "csatv2",
+  "num_classes": 1000,
+  "num_features": 386,
+  "global_pool": "avg",
+  "pretrained_cfg": {
+    "custom_load": false,
+    "input_size": [
+      3,
+      512,
+      512
+    ],
+    "fixed_input_size": false,
+    "interpolation": "bilinear",
+    "crop_pct": 1.0,
+    "crop_mode": "center",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "num_classes": 1000,
+    "pool_size": null,
+    "first_conv": [],
+    "classifier": "head.fc"
+  }
+}

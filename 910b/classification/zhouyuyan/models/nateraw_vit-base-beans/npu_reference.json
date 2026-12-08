@@ -1,0 +1,27 @@
+{
+  "model": "nateraw/vit-base-beans",
+  "folder": "nateraw_vit-base-beans",
+  "dataset": "Beans",
+  "execution_backend": "torch-npu",
+  "state": "completed",
+  "npu_run": "run_910b_001",
+  "images": 128,
+  "scored_images": 128,
+  "batch_size": 32,
+  "workers": 4,
+  "warmup": 2,
+  "npu_backend": {
+    "backend": "npu",
+    "device": "npu:0",
+    "dtype": "float32",
+    "torch": "2.7.1+cpu"
+  },
+  "weight_sha256": {
+    "config.json": "366d2ad9bf48e94932bb83e0d2367e6f95ed18befb1a4ef6903934b7af737237",
+    "preprocessor_config.json": "af4eb4d79cf61b47010fc0bc9352ee967579c417423b4917188d809b7e048948",
+    "pytorch_model.bin": "fc443b145fcc3a09cf07eb28b94e9a989ec3f0e8f7255e1fa08c0953ed4bae91"
+  },
+  "samples_sha256": null,
+  "top1_accuracy": 0.96875,
+  "forward_ms_per_image": 0.7931229774840176
+}

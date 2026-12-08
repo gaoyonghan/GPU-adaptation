@@ -1,0 +1,114 @@
+{
+  "model_id": "Wvolf/ViT_Deepfake_Detection",
+  "revision": "f7f34ca885b39dfa712057fa3cc34c9372003003",
+  "task": "classification",
+  "dataset_name": "RealFakeFaces_test",
+  "dataset_display_name": "RealFakeFaces_test/matched-evaluation",
+  "dataset_required": [
+    "images",
+    "meta/source.json",
+    "meta/samples.json"
+  ],
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json",
+    "pytorch_model.bin",
+    "source.json"
+  ],
+  "weight_artifacts": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "ce9c80e6cac96ba769b4018c1fa342407940a56a",
+      "size": 719
+    },
+    "preprocessor_config.json": {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "273d24924a8bd10227b532d603484f165dcb0b5d",
+      "size": 325
+    },
+    "pytorch_model.bin": {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "8a84d46b93f99732477e801f2dcdc0ee302de6cf",
+      "size": 343268717,
+      "lfs": {
+        "sha256": "7a653ae69f0c39545941da9b7d6ea309aa81c7d69946cdf06f4ea10b6a24eb0d",
+        "size": 343268717,
+        "pointerSize": 134
+      }
+    }
+  },
+  "weight_file": "pytorch_model.bin",
+  "defaults": {
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2
+  },
+  "dataset_source": {
+    "kind": "parquet",
+    "repo_id": "TheKernel01/140k-Real-and-Fake-Faces",
+    "revision": "2abaf3c034ac29accfb36a6062a54a14823ee893",
+    "split": "test",
+    "expected_images": 20000,
+    "artifacts": [
+      {
+        "rfilename": "data/test-00000-of-00002.parquet",
+        "blobId": "1cd3e27fbd2abfc2f54f095f0f88bd3b7a91b066",
+        "size": 287361642,
+        "lfs": {
+          "sha256": "0a967c715aad66a5d46cea3f498e0ffd8e2d7ba6316e774b19815556dba76537",
+          "size": 287361642,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "data/test-00001-of-00002.parquet",
+        "blobId": "6b08ff15abe6048bafd6e85007cf8526ac42ac62",
+        "size": 286681104,
+        "lfs": {
+          "sha256": "919716bbf3ad227edc5231f22521154495785ebf573fc259ff2d6188b258f8c3",
+          "size": 286681104,
+          "pointerSize": 134
+        }
+      }
+    ],
+    "label_mode": "enum",
+    "label_column": "label",
+    "value_to_label": {
+      "0": "real",
+      "1": "fake"
+    }
+  },
+  "dataset_label_to_model_label": {
+    "real": "Real",
+    "fake": "Fake"
+  },
+  "native_labels": {
+    "0": "Real",
+    "1": "Fake"
+  },
+  "evaluation_labels": {
+    "0": "Real",
+    "1": "Fake"
+  },
+  "output_mode": "softmax",
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "computation": {
+    "architecture": [
+      "ViTForImageClassification"
+    ],
+    "dtype": "float32",
+    "seed": 0,
+    "attention": "eager",
+    "shuffle": false,
+    "drop_last": false,
+    "pin_memory": false
+  },
+  "timing": {
+    "scope": "synchronized native forward only",
+    "reported_image_ms": "forward_seconds / images * 1000"
+  }
+}

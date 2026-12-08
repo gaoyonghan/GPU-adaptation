@@ -1,0 +1,86 @@
+{
+  "schema": "model-assets/v1",
+  "model": "prov-gigapath",
+  "platform": "910B",
+  "sources": [
+    {
+      "repo_id": "prov-gigapath/prov-gigapath",
+      "evidence": "existing model assets, implementation and supplied upstream inventory"
+    }
+  ],
+  "revision": "64f9e26c15019f2d4f6d9113c6822f88bb16b01b",
+  "revision_status": "recorded_in_source",
+  "assets": [
+    {
+      "argument": "--weights",
+      "path": "weights",
+      "present": true,
+      "required": true,
+      "role": "model_or_cache"
+    },
+    {
+      "argument": "--bundle",
+      "path": "../../../../dataset/nct_crc_nonorm_bundle_1000",
+      "present": true,
+      "required": true,
+      "role": "dataset"
+    }
+  ],
+  "weights_contents": [
+    {
+      "path": "weights/config.json",
+      "kind": "file",
+      "bytes": 829
+    },
+    {
+      "path": "weights/pytorch_model.bin",
+      "kind": "file",
+      "bytes": 4540023137
+    },
+    {
+      "path": "weights/slide_encoder.pth",
+      "kind": "file",
+      "bytes": 345406235
+    }
+  ],
+  "environment_manifest": "requirements.txt",
+  "data_kind": "prepared_bundle",
+  "prepared_data": [
+    {
+      "path": "../../../../dataset/nct_crc_nonorm_bundle_1000",
+      "samples": 1000,
+      "manifest": "input_manifest.jsonl",
+      "manifest_sha256": "8400ff62c5028916e8daeef4653152a640b6f943b8be351b44d303d4c207de93",
+      "format_fields": [
+        "sample_id",
+        "relative_path",
+        "image_sha256",
+        "source_relative_path"
+      ],
+      "bundled_description": [],
+      "sampling_recipe": "见随包dataset_manifest及上述说明；未记录的采样细节不得推定为官方标准"
+    }
+  ],
+  "nested_load_calls": [
+    {
+      "file": "inference/model.py",
+      "line": 75,
+      "call": "def hf_hub_download(repo_id=None,filename=None,**kwargs):"
+    }
+  ],
+  "remaining_external_references": [],
+  "validation": {
+    "paths": "checked_at_current_root",
+    "relocation_test": "deferred",
+    "full_evaluation": "not_run_this_round",
+    "entry_help": "passed",
+    "current_root_inference": "not_run_this_round"
+  },
+  "notes": [
+    "资产清单不在启动时增加审查；可通过对应参数覆盖默认路径。",
+    "模型源码、vendor、标签映射和数据划分文件随整个模型目录发布。",
+    "缓存若含嵌套骨干权重则属于必需资产；不能按普通可删缓存处理。"
+  ],
+  "install_manifest": "requirements.txt",
+  "origin_note": "本项目weights可整体作为发布资产。上游commit未确认的条目保留未知；后续应固定本项目发布版本，不能宣称已能重新下载完全相同的官方历史权重。"
+}

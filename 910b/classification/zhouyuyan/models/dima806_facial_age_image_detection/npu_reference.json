@@ -1,0 +1,29 @@
+{
+  "model": "dima806/facial_age_image_detection",
+  "folder": "dima806_facial_age_image_detection",
+  "dataset": "UTKFace_Revised_valid_age23",
+  "execution_backend": "torch-npu",
+  "state": "completed",
+  "npu_run": "run_910b_001",
+  "images": 846,
+  "scored_images": 846,
+  "batch_size": 8,
+  "workers": 4,
+  "warmup": 2,
+  "npu_backend": {
+    "backend": "npu",
+    "device": "npu:3",
+    "device_name": "Ascend910B2C",
+    "dtype": "float32",
+    "torch": "2.7.1+cpu",
+    "torch_npu": "2.7.1.post2"
+  },
+  "weight_sha256": {
+    "config.json": "289798cae95d170600f7fab1f1563a1928633b9aebf2246885cb4f9a60482ce2",
+    "preprocessor_config.json": "a34861a24e781942424ad790b82bc99348404a2e64ea882de88c40905851698d",
+    "model.safetensors": "4ce822b91f33fbf51b75c71d447d6fa3eace831fb056c511b719e79bd117f097"
+  },
+  "samples_sha256": "ba2048f9be1bca10c54f1ccea760157f1ee6c0ba5d6a72a669d1d28fd19d07dd",
+  "top1_accuracy": 0.5862884160756501,
+  "forward_ms_per_image": 1.0909855885356312
+}

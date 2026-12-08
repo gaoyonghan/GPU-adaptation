@@ -1,0 +1,20 @@
+{
+  "model_id": "CynthiaCR/emotions_classifier",
+  "dataset": "Visual_Emotional_Analysis/Dataset",
+  "required_weights": [
+    "config.json",
+    "tf_model.h5",
+    "preprocessor_config.json"
+  ],
+  "sources": [
+    "cynthia_cy_eva_mx_160.ipynb"
+  ],
+  "native": "inference/native.py",
+  "phases": [
+    "preflight",
+    "smoke",
+    "full"
+  ],
+  "reference_samples": 160,
+  "platform": "ascend_npu"
+}

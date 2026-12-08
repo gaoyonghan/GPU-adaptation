@@ -1,0 +1,27 @@
+{
+  "model": "timm/eva02_large_patch14_448.mim_m38m_ft_in1k",
+  "folder": "timm_eva02_large_patch14_448.mim_m38m_ft_in1k",
+  "dataset": "ImageNet2012",
+  "execution_backend": "torch-npu",
+  "state": "completed",
+  "npu_run": "run_910b_001",
+  "images": 50000,
+  "scored_images": 50000,
+  "batch_size": 4,
+  "workers": 4,
+  "warmup": 2,
+  "npu_backend": {
+    "backend": "npu",
+    "device": "npu:0",
+    "dtype": "float32",
+    "torch": "2.7.1+cpu",
+    "torch_npu": "2.7.1.post2"
+  },
+  "weight_sha256": {
+    "config.json": "2b4d119fb0e6dbf0f4fc82568e7287229dfa64f3c370143fc01263952b3f3a9b",
+    "model.safetensors": "b9c3383c9c36765fd2a1cca4ace182b3c7ca219b2b32d0e94953353796be4b30"
+  },
+  "samples_sha256": null,
+  "top1_accuracy": 0.89558,
+  "forward_ms_per_image": 22.804600043296816
+}

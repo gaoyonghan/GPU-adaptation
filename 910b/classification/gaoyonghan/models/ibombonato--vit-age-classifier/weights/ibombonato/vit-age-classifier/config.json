@@ -1,0 +1,46 @@
+{
+  "_name_or_path": "google/vit-base-patch16-224-in21k",
+  "architectures": [
+    "ViTForImageClassification"
+  ],
+  "attention_probs_dropout_prob": 0.0,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.0,
+  "hidden_size": 768,
+  "id2label": {
+    "0": "0-10",
+    "1": "10-20",
+    "2": "20-30",
+    "3": "30-40",
+    "4": "40-50",
+    "5": "50-60",
+    "6": "60-70",
+    "7": "70-80",
+    "8": "80-90",
+    "9": "90-100"
+  },
+  "image_size": 224,
+  "initializer_range": 0.02,
+  "intermediate_size": 3072,
+  "label2id": {
+    "0-10": "0",
+    "10-20": "1",
+    "20-30": "2",
+    "30-40": "3",
+    "40-50": "4",
+    "50-60": "5",
+    "60-70": "6",
+    "70-80": "7",
+    "80-90": "8",
+    "90-100": "9"
+  },
+  "layer_norm_eps": 1e-12,
+  "model_type": "vit",
+  "num_attention_heads": 12,
+  "num_channels": 3,
+  "num_hidden_layers": 12,
+  "patch_size": 16,
+  "qkv_bias": true,
+  "torch_dtype": "float32",
+  "transformers_version": "4.16.2"
+}

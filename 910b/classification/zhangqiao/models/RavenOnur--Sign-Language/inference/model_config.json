@@ -1,0 +1,13 @@
+{
+  "model_id": "RavenOnur/Sign-Language",
+  "required_weights": [
+    "model.safetensors",
+    "config.json",
+    "preprocessor_config.json"
+  ],
+  "dataset_name": "Sign_Language_MNIST",
+  "dataset_required": [
+    "sign_mnist_test.csv"
+  ],
+  "task": "classification"
+}

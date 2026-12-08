@@ -1,0 +1,29 @@
+{
+  "model": "andupets/real-estate-image-classification",
+  "folder": "andupets_real-estate-image-classification",
+  "dataset": "IndoorScene_test_andupets_matched",
+  "execution_backend": "torch-npu",
+  "state": "completed",
+  "npu_run": "run_910b_001",
+  "images": 237,
+  "scored_images": 237,
+  "batch_size": 8,
+  "workers": 4,
+  "warmup": 2,
+  "npu_backend": {
+    "backend": "npu",
+    "device": "npu:1",
+    "device_name": "Ascend910B2C",
+    "dtype": "float32",
+    "torch": "2.7.1+cpu",
+    "torch_npu": "2.7.1.post2"
+  },
+  "weight_sha256": {
+    "config.json": "fa54fd0fc9e95480733788db03fd99ff287f8c47dd61da6e161fdc39e1d183c5",
+    "preprocessor_config.json": "af4eb4d79cf61b47010fc0bc9352ee967579c417423b4917188d809b7e048948",
+    "pytorch_model.bin": "c4174761f4c477e8e4d6b4713d5c97b665275fc9d0d75b5f8855edea3856cbc4"
+  },
+  "samples_sha256": "057618f34d348943ac1d5f104a4c79d67f0d9571e7f565c8cfdf1a4a1eb2872d",
+  "top1_accuracy": 0.8270042194092827,
+  "forward_ms_per_image": 1.0299521345126479
+}

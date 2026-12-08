@@ -1,0 +1,88 @@
+{
+  "sequence": 195,
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "Ahmed9275/Vit-Cifar100",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/run_model.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke",
+    "inference_output": "result/run_smoke/inference_output.json",
+    "evaluation_summary": "result/run_smoke/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke/smoke/m195/status.json"
+    ],
+    "devices": [
+      "npu:0"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke/smoke/m195/standardized_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 0.7,
+        "top5_accuracy": 1.0,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.7,
+        "macro_f1": 0.6666666666666666,
+        "qualification": "original_exact",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "classification171_195",
+          "split": "CIFAR100 test, 10000",
+          "relation": "original_exact"
+        }
+      }
+    ],
+    "samples": 10,
+    "classification_export": "result/run_smoke/classification_export_smoke.json"
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001/full/m195/status.json"
+    ],
+    "devices": [
+      "npu:0"
+    ],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/full/m195/standardized_classification",
+        "images": 10000,
+        "scored_images": 10000,
+        "top1_accuracy": 0.8984,
+        "top5_accuracy": 0.9865,
+        "top5_status": "computed",
+        "balanced_accuracy": 0.8984000000000001,
+        "macro_f1": 0.8989526259214142,
+        "qualification": "original_exact",
+        "accepted_for_report": null,
+        "dataset": {
+          "id": "classification171_195",
+          "split": "CIFAR100 test, 10000",
+          "relation": "original_exact"
+        }
+      }
+    ],
+    "samples": 10000,
+    "classification_export": "result/run_910b_001/classification_export_full.json"
+  },
+  "native_sha256": "260747fbc8e49fcb33fe3c37f104caa7d113e8dd2ba34338acf05f7f4b559c26",
+  "provenance": "provenance"
+}

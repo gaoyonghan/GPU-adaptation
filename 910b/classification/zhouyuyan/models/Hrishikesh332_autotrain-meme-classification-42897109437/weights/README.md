@@ -1,0 +1,3 @@
+Pinned native checkpoint Hrishikesh332/autotrain-meme-classification-42897109437
+Revision 3e3fb371a45dcf694dab213673bdc0e1aa6224bf
+pytorch_model.bin SHA256 6c1448eb2d8b429f2badb065ff1c1da1212ede1c8b8ccae196332d9edd6c816e

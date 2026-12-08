@@ -1,0 +1,53 @@
+{
+  "model": 169,
+  "repo": "facebook/dinov2-base-imagenet1k-1-layer",
+  "revision": null,
+  "files": [
+    {
+      "name": ".gitattributes",
+      "size": 1519,
+      "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+      "verified": true
+    },
+    {
+      "name": "README.md",
+      "size": 3367,
+      "sha256": "1d07ae44ede46705969645c47e08d57705e3bd640563153c36fce64c140641a7",
+      "verified": true
+    },
+    {
+      "name": "config.json",
+      "size": 58288,
+      "sha256": "b92d576d4644f234c2a14f9b20667afc561d630adac0d498ab0c0bb03d1d8df6",
+      "verified": true
+    },
+    {
+      "name": "model.safetensors",
+      "size": 352495672,
+      "sha256": "f9451fe153eba856ec51438a6c5ef9bc2052cccae5e05923fb5147ccced5ba39",
+      "verified": true
+    },
+    {
+      "name": "preprocessor_config.json",
+      "size": 436,
+      "sha256": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828",
+      "verified": true
+    }
+  ],
+  "scope": "published PyTorch inference files; no numerical conversion; not a full multi-framework repository snapshot (.bin duplicate / checkpoints / optimizer states / runs excluded)",
+  "source": "/mnt/afs/laishen/gpu_infer/models/facebook__dinov2-base-imagenet1k-1-layer",
+  "load": {
+    "offline": true,
+    "how": "engine 直接以本目录为模型目录加载（config.json + 权重文件同层）",
+    "override": "WEIGHTS_ROOT 指向别的目录时按 <WEIGHTS_ROOT>/<dirname> 解析"
+  },
+  "model_load_tested": true,
+  "completed_at": "2026-11-19T13:16:09.328565+00:00",
+  "load_test": {
+    "phase": "full",
+    "images": 50000,
+    "weights_dir": "weights/",
+    "predictions_sha256": "4413229244a11de50cd21e30b3fb269e36fbd85487461b866d7db1660b4832d4",
+    "verified_at": "2026-11-19T13:26:47.431903+00:00"
+  }
+}

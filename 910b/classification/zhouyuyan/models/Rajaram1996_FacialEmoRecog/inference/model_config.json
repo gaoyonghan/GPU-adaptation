@@ -1,0 +1,112 @@
+{
+  "model_id": "Rajaram1996/FacialEmoRecog",
+  "revision": "ee1c67a8a4f7d02dd5fe8e0b514009513a4d5b68",
+  "task": "classification",
+  "dataset_name": "RAFDB_Kaggle_test",
+  "dataset_required": [
+    "images",
+    "meta/source.json",
+    "meta/samples.json"
+  ],
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json",
+    "pytorch_model.bin",
+    "source.json"
+  ],
+  "weight_artifacts": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "33ad6aa5c3ea882dbdb62b7813e0bffa1336f814",
+      "size": 881
+    },
+    "preprocessor_config.json": {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "b7414e73cf93e2818ed2c82d3d7bfc0d85991c13",
+      "size": 228
+    },
+    "pytorch_model.bin": {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "b56fe55549305dca17659300e9000011357f8c21",
+      "size": 343295473,
+      "lfs": {
+        "sha256": "66e39e730324ea3494d76fe134f30b2bd3190db295d8476d20ace0a82cb7474e",
+        "size": 343295473,
+        "pointerSize": 134
+      }
+    }
+  },
+  "weight_file": "pytorch_model.bin",
+  "defaults": {
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2
+  },
+  "dataset_source": {
+    "kind": "parquet",
+    "repo_id": "elipaluma/RAF-DB_Kaggle",
+    "revision": "3a1c56542c8948fe7c4341f992b31194124e9be5",
+    "split": "test",
+    "expected_images": 3068,
+    "artifacts": [
+      {
+        "rfilename": "data/test-00000-of-00001.parquet",
+        "blobId": "2bc1f6a11f20556a7f49278c3c0b3f9032082369",
+        "size": 6701070,
+        "lfs": {
+          "sha256": "474d9783da3b8aab2991655dcc3b2c1fa3511cf8170109296c277dd477baf0c7",
+          "size": 6701070,
+          "pointerSize": 132
+        }
+      }
+    ],
+    "label_mode": "rafdb",
+    "value_to_label": {
+      "1": "surprise",
+      "2": "fear",
+      "3": "disgust",
+      "4": "happy",
+      "5": "sadness",
+      "6": "anger",
+      "7": "neutral"
+    }
+  },
+  "dataset_label_to_model_label": {
+    "anger": "anger",
+    "disgust": "disgust",
+    "fear": "fear",
+    "happy": "happy",
+    "neutral": "neutral",
+    "sadness": "sadness",
+    "surprise": "surprise"
+  },
+  "native_labels": {
+    "0": "anger",
+    "1": "contempt",
+    "2": "disgust",
+    "3": "fear",
+    "4": "happy",
+    "5": "neutral",
+    "6": "sadness",
+    "7": "surprise"
+  },
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "dataset_usage": "task-matched external evaluation",
+  "computation": {
+    "dtype": "float32",
+    "architecture": "ViTForImageClassification",
+    "attention": "eager",
+    "shuffle": false,
+    "drop_last": false,
+    "pin_memory": false,
+    "seed": 0
+  },
+  "timing": {
+    "scope": "synchronized forward only",
+    "reported_image_ms": "forward_seconds / images * 1000"
+  }
+}

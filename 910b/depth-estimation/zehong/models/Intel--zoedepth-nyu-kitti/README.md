@@ -1,0 +1,73 @@
+# Intel/zoedepth-nyu-kitti
+
+[模型索引](../../README.md) · [共享环境说明](../../environment/README.md) · [任务说明](../../../README.md)
+
+## 1. 填写路径
+
+在同一个 Bash 会话中执行以下命令。项目整体换挂载时修改 PROJECT_ROOT。数据、权重、共享环境分别挂载时，修改 DATA_ROOT、WEIGHTS 或 ENV_ROOT。CONDA_SH 和 CANN_ENV 按当前容器中的实际安装位置修改。结果默认写入模型的 result/，也可把 RESULT_ROOT 改为其他可写目录。
+
+```bash
+PROJECT_ROOT="/data/lijianxu"
+DATA_ROOT="$PROJECT_ROOT/dataset"
+ENV_ROOT="$PROJECT_ROOT/env/shared"
+CONDA_SH="/root/miniconda3/etc/profile.d/conda.sh"
+CANN_ENV="/usr/local/Ascend/ascend-toolkit/set_env.sh"
+
+TASK_DIR="$PROJECT_ROOT/depth-estimation"
+MODEL_DIR="$TASK_DIR/zehong/models/Intel--zoedepth-nyu-kitti"
+ENV_DIR="$ENV_ROOT/npu-m03-depth"
+WEIGHTS="$MODEL_DIR/weights"
+DATASET_PATH="$DATA_ROOT"
+RESULT_ROOT="$MODEL_DIR/result"
+```
+
+### 权重与评测输入
+
+模型来源 https://huggingface.co/Intel/zoedepth-nyu-kitti 。weights/ 包含独立 config.json、preprocessor_config.json、model.safetensors；详细范围见 assets.json。requirements.txt为对应共享环境的安装清单。
+
+NYUv2 使用项目 dataset/NYUv2 下完整 654 张测试图及深度真值。
+
+## 2. 激活已有共享环境
+
+模型使用 npu-m03-depth。在可见 910B 的容器中直接激活共享环境。
+
+```bash
+source "$CONDA_SH" &&
+  source "$CANN_ENV" &&
+  conda activate "$ENV_DIR"
+```
+
+在独立环境中安装依赖的步骤和对应清单见[共享环境说明](../../environment/README.md#3-安装依赖)。
+
+## 3. 推理
+
+下面的命令运行完整评测范围。做单样本检查时，在推理命令末尾添加 --max-samples 1。
+
+```bash
+mkdir -p "$RESULT_ROOT" &&
+  RUN_BASE="$(mktemp -d "$RESULT_ROOT/run_XXXXXX")" &&
+  RUN_DIR="$RUN_BASE/inference" &&
+  cd "$MODEL_DIR" &&
+  python -B inference.py --weights "$WEIGHTS" --dataset-root "$DATASET_PATH" --dataset NYUv2 --attention eager \
+    --output-root "$RUN_DIR"
+```
+
+默认batch=1、workers=4、预热3次、FP32。显式设置ZoeDepth backbone attention为eager并校验实际配置，不允许SDPA；不使用torch.compile。eager约束的是模型注意力实现，不是CPU回退。双端均执行原图和水平翻转两个模型前向，融合后评价；纯前向耗时为两个设备事件时长之和，排除预处理、传输、翻转与融合。指标abs_rel、delta1等由公共evaluate.py离线计算。
+
+## 4. 评分
+
+评分沿用当前 Bash 会话中的 RUN_DIR，读取本次推理保存的预测及数据协议。
+
+```bash
+python -B "$TASK_DIR/evaluate.py" --run-dir "$RUN_DIR"
+```
+
+## 5. 验收结果
+
+在本次输出目录核对成功、跳过和失败样本数。用同一次全量运行的同一数据集登记以下指标，将 `<数据集>` 替换为实际键名，例如 `NYUv2`。
+
+| 指标 | 结果文件与 JSON 字段 |
+| --- | --- |
+| AbsRel | `summary.json` → `datasets.<数据集>.metrics.abs_rel` |
+| δ1 | `summary.json` → `datasets.<数据集>.metrics.delta1` |
+| 平均前向耗时（ms/图） | `inference_summary.json` → `datasets.<数据集>.forward_ms_per_image`。评分后同值见 `summary.json` → `datasets.<数据集>.evaluation.forward_ms_per_image`。 |

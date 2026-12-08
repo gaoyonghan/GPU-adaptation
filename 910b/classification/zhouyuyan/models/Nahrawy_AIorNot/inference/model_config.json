@@ -1,0 +1,92 @@
+{
+  "model_id": "Nahrawy/AIorNot",
+  "revision": "569e9f0798e4b20f10c3ec408e32c2316b9fa0bb",
+  "task": "classification",
+  "dataset_name": "AIGCDetectionBenchmark_ADM_test",
+  "dataset_display_name": "AIGCDetectionBenchmark_ADM_test/matched-evaluation",
+  "dataset_required": [
+    "images",
+    "meta/source.json",
+    "meta/samples.json"
+  ],
+  "required_weights": [
+    "config.json",
+    "preprocessor_config.json",
+    "pytorch_model.bin",
+    "source.json"
+  ],
+  "weight_artifacts": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "6056d3d7daebe1d5bcebe2f306fbab970b857444",
+      "size": 1071
+    },
+    "preprocessor_config.json": {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "35e415c2157023b314705d1ad77b174962c3358d",
+      "size": 390
+    },
+    "pytorch_model.bin": {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "8107feb012e052d0a0f0fc6e99c8ef23d0e13dde",
+      "size": 110391601,
+      "lfs": {
+        "sha256": "0c8b468cd5d1b1c5e2d169ef8944c91cf40b3ab32e9a09bcc8d1aaf77aeacab9",
+        "size": 110391601,
+        "pointerSize": 134
+      }
+    }
+  },
+  "weight_file": "pytorch_model.bin",
+  "defaults": {
+    "batch_size": 32,
+    "workers": 4,
+    "warmup": 2
+  },
+  "dataset_source": {
+    "kind": "aoss",
+    "endpoint": "https://aoss.cn-cq-02.cloudaidcapi-oss.com",
+    "bucket": "shenligong",
+    "prefix": "model inference for GPU adaptation/dataset/AIGCDetectionBenchmark/test/ADM/",
+    "split": "test",
+    "expected_images": 12000,
+    "inventory_sha256": "5e725fcb92fc51d0c67decfa053d51be8d4b7903727b5c6dc7f6831449ea0602",
+    "folder_labels": {
+      "0_real": "real",
+      "1_fake": "fake"
+    }
+  },
+  "dataset_label_to_model_label": {
+    "real": "real",
+    "fake": "ai"
+  },
+  "native_labels": {
+    "0": "real",
+    "1": "ai"
+  },
+  "evaluation_labels": {
+    "0": "real",
+    "1": "ai"
+  },
+  "output_mode": "softmax",
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "computation": {
+    "architecture": [
+      "SwinForImageClassification"
+    ],
+    "dtype": "float32",
+    "seed": 0,
+    "attention": "eager",
+    "shuffle": false,
+    "drop_last": false,
+    "pin_memory": false
+  },
+  "timing": {
+    "scope": "synchronized native forward only",
+    "reported_image_ms": "forward_seconds / images * 1000"
+  }
+}

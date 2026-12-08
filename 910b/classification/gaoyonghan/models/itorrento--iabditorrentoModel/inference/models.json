@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "sources": {},
+  "models": [
+    {
+      "sequence": 123,
+      "model_id": "itorrento/iabditorrentoModel",
+      "runner_family": "native_script",
+      "adapter": "native_labels",
+      "state": "recording_enabled",
+      "dataset": {
+        "id": "Cats vs Dogs",
+        "split": "deterministic_20pct_holdout_from_train",
+        "note": "Cats vs Dogs\ntrain 分层抽取 20%，seed=42\n4,682 张，非官方 test"
+      },
+      "qualification": "native_registered_scope",
+      "limitations": [
+        "Capture-ready is a code integration state, not a claim that inference has passed.",
+        "Unobserved native Top-5 is unavailable; aggregate scores are not predictions."
+      ],
+      "num_classes": 2,
+      "expected_images": 4682,
+      "native_script": {
+        "script": "inference/native/run_model.py",
+        "script_sha256": "1c9f1322ee2da3fd21b7bf13e436bf870cde923a1f3d0d04523af75a9ad7a02e",
+        "loop_lineno": 211,
+        "labels": "batch_labels",
+        "prediction": "logits.argmax(dim=1)",
+        "ranking": null,
+        "classes": "logits.shape[-1]",
+        "loader_kind": "torch",
+        "label_position": 1,
+        "framework": "torch",
+        "original_script_sha256": "40dfc45233168ac399b12e5b535dfe8d0f9a1cffe259bd33407ee276ef1a4792",
+        "original_loop_lineno": 194,
+        "source_original_path": "code/iabditorrentoModel-cats-vs-dogs-test.py"
+      },
+      "output_relative_path": "result/run_001/full/m123",
+      "supports_max_samples": true,
+      "runtime_defaults": {
+        "batch_size": 64,
+        "workers": 0,
+        "warmup": 3
+      },
+      "capabilities": {
+        "gpu_only": true,
+        "worker_processes": true,
+        "limited_samples": true,
+        "device": [
+          "npu:N"
+        ]
+      },
+      "required_inputs": {
+        "weights": [
+          "config.json",
+          "preprocessor_config.json",
+          "pytorch_model.bin"
+        ],
+        "dataset_paths": [
+          "cats_vs_dogs"
+        ]
+      }
+    }
+  ]
+}

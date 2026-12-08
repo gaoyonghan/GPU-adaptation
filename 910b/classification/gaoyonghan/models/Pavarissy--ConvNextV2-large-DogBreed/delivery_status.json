@@ -1,0 +1,78 @@
+{
+  "state": "full_test_passed_910b",
+  "platform": "ascend_npu",
+  "hardware": "Ascend 910B",
+  "model_id": "Pavarissy/ConvNextV2-large-DogBreed",
+  "environment": "/data/lijianxu/env/gaoyonghan/classification/npu-e07",
+  "native_entries": [
+    "inference/native.py"
+  ],
+  "dataset_root": "../../../../dataset",
+  "weights_root": "weights",
+  "new_project_full_inference_executed": true,
+  "full_server_run": "result/run_910b_001",
+  "evaluation_entrypoint": "/data/lijianxu/classification/evaluate.py",
+  "smoke_test": {
+    "state": "completed",
+    "phase": "smoke",
+    "run_dir": "result/run_smoke_002",
+    "inference_output": "result/run_smoke_002/inference_output.json",
+    "evaluation_summary": "result/run_smoke_002/evaluation_summary.json",
+    "native_status": [
+      "result/run_smoke_002/status.json"
+    ],
+    "devices": [],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_smoke_002/score_classification",
+        "images": 10,
+        "scored_images": 10,
+        "top1_accuracy": 0.9,
+        "top5_accuracy": null,
+        "top5_status": "unavailable_native_output_missing_top5",
+        "balanced_accuracy": 0.9375,
+        "macro_f1": 0.9666666666666667,
+        "qualification": "independent_udacity_dogimages_test",
+        "accepted_for_report": null,
+        "dataset": {
+          "name": "Udacity dogImages/test",
+          "split": "test"
+        }
+      }
+    ],
+    "samples": 10
+  },
+  "full_test": {
+    "state": "completed",
+    "phase": "full",
+    "run_dir": "result/run_910b_001",
+    "inference_output": "result/run_910b_001/inference_output.json",
+    "evaluation_summary": "result/run_910b_001/evaluation_summary.json",
+    "native_status": [
+      "result/run_910b_001/status.json"
+    ],
+    "devices": [],
+    "scoring_branches": 1,
+    "branches": [
+      {
+        "bundle": "result/run_910b_001/score_classification",
+        "images": 836,
+        "scored_images": 836,
+        "top1_accuracy": 0.9126794258373205,
+        "top5_accuracy": null,
+        "top5_status": "unavailable_native_output_missing_top5",
+        "balanced_accuracy": 0.8992003819071488,
+        "macro_f1": 0.8988206189758833,
+        "qualification": "independent_udacity_dogimages_test",
+        "accepted_for_report": null,
+        "dataset": {
+          "name": "Udacity dogImages/test",
+          "split": "test"
+        }
+      }
+    ],
+    "samples": 836
+  },
+  "native_sha256": "0b46383305c2b0483a3b6f430202bc0374e424e624889a852de0d0003c14dbfc"
+}
