@@ -35,15 +35,15 @@ model inference for GPU adaptation/
 
 ```bash
 cd '/data/model inference for GPU adaptation/segmentation/qiuchuangxin'
-/usr/bin/python3.10 environment/activate_venv.py
+python environment/activate_env.py
 ```
 
 在项目根目录运行 CLIPSeg 推理、导出和评测。
 
 ```bash
-/usr/bin/python3.10 -I -S -B run_all_inference.py --venv-root /opt/segmentation-env \
+python -I -S -B run_all_inference.py --venv-root /opt/segmentation-env \
   --model CIDAS__clipseg-rd64-refined --mode full --device cuda --skip-evaluation &&
-/usr/bin/python3.10 -I -S -B run_all_inference.py --venv-root /opt/segmentation-env \
+python -I -S -B run_all_inference.py --venv-root /opt/segmentation-env \
   --model CIDAS__clipseg-rd64-refined --mode evaluation
 ```
 
@@ -55,16 +55,16 @@ TensorFlow 模型由入口选择 `venv_tf` 推理，独立评分使用 `venv`。
 
 ```bash
 cd '/data/model inference for GPU adaptation/segmentation/qiuchuangxin'
-/usr/bin/python3.10 -I -S -B run_all_inference.py --venv-root /opt/segmentation-env --mode inference --device cuda --force
-/usr/bin/python3.10 -I -S -B run_all_inference.py --venv-root /opt/segmentation-env --mode export --force
-/usr/bin/python3.10 -I -S -B run_all_inference.py --venv-root /opt/segmentation-env --mode evaluation
+python -I -S -B run_all_inference.py --venv-root /opt/segmentation-env --mode inference --device cuda --force
+python -I -S -B run_all_inference.py --venv-root /opt/segmentation-env --mode export --force
+python -I -S -B run_all_inference.py --venv-root /opt/segmentation-env --mode evaluation
 ```
 
 也可以合并推理和导出，再用 `venv` 评分。
 
 ```bash
-/usr/bin/python3.10 -I -S -B run_all_inference.py --venv-root /opt/segmentation-env --mode full --device cuda --skip-evaluation --force
-/usr/bin/python3.10 -I -S -B run_all_inference.py --venv-root /opt/segmentation-env --mode evaluation
+python -I -S -B run_all_inference.py --venv-root /opt/segmentation-env --mode full --device cuda --skip-evaluation --force
+python -I -S -B run_all_inference.py --venv-root /opt/segmentation-env --mode evaluation
 ```
 
 批跑结果保存在原项目的 `Model/<模型名>/result/`。新缓存或评测包通过校验后会成为当前结果，被替换的文件保存在各模型的 `result/.history-*/` 下。
