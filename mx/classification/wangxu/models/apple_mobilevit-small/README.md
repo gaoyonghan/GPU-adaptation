@@ -60,6 +60,7 @@ RESULT="$PROJECT/$MODEL/result/$(date -u +mx-full_%Y%m%dT%H%M%S_%NZ)"
 sudo mkdir -p "$RESULT" &&
 CONTAINER=$(sudo docker run -d --rm --pull never --network none --shm-size 16g \
   --device /dev/mxcd --device "$GPU_CARD" --device "$GPU_RENDER" \
+  --group-add "$(stat -c '%g' /dev/mxcd)" \
   -e CUDA_VISIBLE_DEVICES=0 -e MACA_VISIBLE_DEVICES=0 \
   -v "$PROJECT:/project:ro" -v "$RESULT:/project/$MODEL/result" \
   -w "/project/$MODEL" --entrypoint /bin/sleep "$IMAGE" infinity)

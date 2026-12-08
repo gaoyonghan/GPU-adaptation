@@ -64,6 +64,7 @@ sudo mkdir -p "$RESULT" &&
 sudo chown 1003:1003 "$RESULT" &&
 CONTAINER=$(sudo docker run -d --rm --pull never --network none --shm-size 16g \
   --device /dev/mxcd --device "$GPU_CARD" --device "$GPU_RENDER" \
+  --group-add "$(stat -c '%g' /dev/mxcd)" \
   -e CUDA_VISIBLE_DEVICES=0 -e MACA_VISIBLE_DEVICES=0 \
   -e PYTHONDONTWRITEBYTECODE=1 -e HF_HUB_OFFLINE=1 -e TRANSFORMERS_OFFLINE=1 -e HF_DATASETS_OFFLINE=1 \
   -e MODEL="$MODEL" -v "$PROJECT:/project:ro" \

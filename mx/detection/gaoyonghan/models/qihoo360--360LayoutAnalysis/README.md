@@ -11,7 +11,7 @@
 ```bash
 PROJECT=$(pwd -P)
 MODEL=detection/gaoyonghan/models/qihoo360--360LayoutAnalysis
-sudo ls "$PROJECT/$MODEL/inference.py" "$PROJECT/mx-validation/detection61_20261205/framework/run_inference.py" "$PROJECT/mx-validation/detection61_20261205/framework/evaluate.py"
+sudo ls "$PROJECT/$MODEL/inference.py" "$PROJECT/runs/mx-validation/detection61_20261205/framework/run_inference.py" "$PROJECT/runs/mx-validation/detection61_20261205/framework/evaluate.py"
 ```
 
 将同版本的模型权重和配置放入本模型的 `weights/`，并按下列路径准备评测输入。路径以项目根目录为起点。
@@ -21,7 +21,7 @@ sudo ls "$PROJECT/$MODEL/inference.py" "$PROJECT/mx-validation/detection61_20261
 同时准备原批测作业配置、图片清单和评测配置引用的标注。
 
 ```bash
-sudo ls "$PROJECT/mx-validation/detection61_20261205/jobs/41-1"/{infer.json,eval.json,images.jsonl} "$PROJECT/mx-validation/detection61_20261205/jobs/41-2"/{infer.json,eval.json,images.jsonl} "$PROJECT/mx-validation/detection61_20261205/jobs/41-3"/{infer.json,eval.json,images.jsonl} "$PROJECT/mx-validation/detection61_20261205/jobs/41-4"/{infer.json,eval.json,images.jsonl}
+sudo ls "$PROJECT/runs/mx-validation/detection61_20261205/jobs/41-1"/{infer.json,eval.json,images.jsonl} "$PROJECT/runs/mx-validation/detection61_20261205/jobs/41-2"/{infer.json,eval.json,images.jsonl} "$PROJECT/runs/mx-validation/detection61_20261205/jobs/41-3"/{infer.json,eval.json,images.jsonl} "$PROJECT/runs/mx-validation/detection61_20261205/jobs/41-4"/{infer.json,eval.json,images.jsonl}
 ```
 
 
@@ -54,21 +54,27 @@ sudo mx-smi --show-process -i "$GPU"
 
 ### 4. 启动临时容器
 
-把上一步选好的 GPU 和项目目录交给 Docker。项目在容器内挂载到 `/project`，本次结果写入宿主机模型目录下带时间戳的 `result/` 子目录。
+把上一步选好的 GPU 和项目目录交给 Docker。项目在容器内挂载到 `/project`，本次结果写入宿主机模型目录下带时间戳的 `result/` 子目录。检测框架运行时使用独立的 OverlayFS 可写层保存临时工作文件。作业目录以只读方式挂载到原配置使用的容器路径。
 
 ```bash
 GPU_PCI=$(sudo mx-smi -L | awk -v gpu="GPU#$GPU" '$1 == gpu {print $3}')
 GPU_CARD=$(readlink -e "/dev/dri/by-path/pci-$GPU_PCI-card")
 GPU_RENDER=$(readlink -e "/dev/dri/by-path/pci-$GPU_PCI-render")
+JOB_CONFIGS=/project/mx-validation/detection61_20261205/jobs
 RESULT="$PROJECT/$MODEL/result/$(date -u +mx-full_%Y%m%dT%H%M%S_%NZ)"
-sudo mkdir -p "$PROJECT/$MODEL/result" &&
+sudo mkdir -p "$RESULT" &&
+SCRATCH=$(mktemp -d /tmp/mx-model.XXXXXXXX) &&
+mkdir "$SCRATCH"/{view,upper,work} &&
+sudo mount -t overlay overlay -o "lowerdir=$PROJECT,upperdir=$SCRATCH/upper,workdir=$SCRATCH/work" "$SCRATCH/view" &&
 CONTAINER=$(sudo docker run -d --rm --pull never --network none --shm-size 16g \
   --device /dev/mxcd --device "$GPU_CARD" --device "$GPU_RENDER" \
+  --group-add "$(stat -c '%g' /dev/mxcd)" \
   -e CUDA_VISIBLE_DEVICES=0 -e MACA_VISIBLE_DEVICES=0 \
   -e PYTHONDONTWRITEBYTECODE=1 -e HF_HUB_OFFLINE=1 -e TRANSFORMERS_OFFLINE=1 -e HF_DATASETS_OFFLINE=1 \
-  -e MODEL="$MODEL" -v "$PROJECT:/project:ro" \
+  -e MODEL="$MODEL" -v "$SCRATCH/view:/project" \
+  -v "$PROJECT/runs/mx-validation/detection61_20261205/jobs:$JOB_CONFIGS:ro" \
   -v "$RESULT:$RESULT" -v "$RESULT:/out" \
-  -w "/project/mx-validation/detection61_20261205/framework" --entrypoint /bin/sleep "$IMAGE" infinity) &&
+  -w "/project/runs/mx-validation/detection61_20261205/framework" --entrypoint /bin/sleep "$IMAGE" infinity) &&
 printf '容器: %s\n结果目录: %s\n' "$CONTAINER" "$RESULT"
 ```
 
@@ -76,32 +82,32 @@ printf '容器: %s\n结果目录: %s\n' "$CONTAINER" "$RESULT"
 
 ### 5. 跑全量推理
 
-使用镜像里的 `e26` Python，按下方所列的评测范围运行推理。
+使用镜像里的 `e26` Python，按原评测配置运行推理。
 
 ```bash
-sudo docker exec -i "$CONTAINER" /bin/bash -e -s <<'MX_RUN'
-mkdir -p /out/41-1
-/opt/model-envs/e26/bin/python -B run_inference.py --config /project/mx-validation/detection61_20261205/jobs/41-1/infer.json --output /out/41-1/predictions.jsonl
-mkdir -p /out/41-2
-/opt/model-envs/e26/bin/python -B run_inference.py --config /project/mx-validation/detection61_20261205/jobs/41-2/infer.json --output /out/41-2/predictions.jsonl
-mkdir -p /out/41-3
-/opt/model-envs/e26/bin/python -B run_inference.py --config /project/mx-validation/detection61_20261205/jobs/41-3/infer.json --output /out/41-3/predictions.jsonl
-mkdir -p /out/41-4
-/opt/model-envs/e26/bin/python -B run_inference.py --config /project/mx-validation/detection61_20261205/jobs/41-4/infer.json --output /out/41-4/predictions.jsonl
-MX_RUN
+sudo docker exec "$CONTAINER" /opt/model-envs/e26/bin/python -B run_inference.py \
+  --config "$JOB_CONFIGS/41-1/infer.json" --output /out/41-1/predictions.jsonl &&
+sudo docker exec "$CONTAINER" /opt/model-envs/e26/bin/python -B run_inference.py \
+  --config "$JOB_CONFIGS/41-2/infer.json" --output /out/41-2/predictions.jsonl &&
+sudo docker exec "$CONTAINER" /opt/model-envs/e26/bin/python -B run_inference.py \
+  --config "$JOB_CONFIGS/41-3/infer.json" --output /out/41-3/predictions.jsonl &&
+sudo docker exec "$CONTAINER" /opt/model-envs/e26/bin/python -B run_inference.py \
+  --config "$JOB_CONFIGS/41-4/infer.json" --output /out/41-4/predictions.jsonl
 ```
 
 ### 6. 运行统一评测
 
-用统一检测框架按原全量评测配置给刚生成的预测打分。
+用原评测配置给这次的预测打分。
 
 ```bash
-sudo docker exec -i "$CONTAINER" /bin/bash -e -s <<'MX_RUN'
-/opt/model-envs/e26/bin/python -B evaluate.py --config /project/mx-validation/detection61_20261205/jobs/41-1/eval.json --predictions /out/41-1/predictions.jsonl --output /out/41-1/metrics.json
-/opt/model-envs/e26/bin/python -B evaluate.py --config /project/mx-validation/detection61_20261205/jobs/41-2/eval.json --predictions /out/41-2/predictions.jsonl --output /out/41-2/metrics.json
-/opt/model-envs/e26/bin/python -B evaluate.py --config /project/mx-validation/detection61_20261205/jobs/41-3/eval.json --predictions /out/41-3/predictions.jsonl --output /out/41-3/metrics.json
-/opt/model-envs/e26/bin/python -B evaluate.py --config /project/mx-validation/detection61_20261205/jobs/41-4/eval.json --predictions /out/41-4/predictions.jsonl --output /out/41-4/metrics.json
-MX_RUN
+sudo docker exec "$CONTAINER" /opt/model-envs/e26/bin/python -B evaluate.py \
+  --config "$JOB_CONFIGS/41-1/eval.json" --predictions /out/41-1/predictions.jsonl --output /out/41-1/metrics.json &&
+sudo docker exec "$CONTAINER" /opt/model-envs/e26/bin/python -B evaluate.py \
+  --config "$JOB_CONFIGS/41-2/eval.json" --predictions /out/41-2/predictions.jsonl --output /out/41-2/metrics.json &&
+sudo docker exec "$CONTAINER" /opt/model-envs/e26/bin/python -B evaluate.py \
+  --config "$JOB_CONFIGS/41-3/eval.json" --predictions /out/41-3/predictions.jsonl --output /out/41-3/metrics.json &&
+sudo docker exec "$CONTAINER" /opt/model-envs/e26/bin/python -B evaluate.py \
+  --config "$JOB_CONFIGS/41-4/eval.json" --predictions /out/41-4/predictions.jsonl --output /out/41-4/metrics.json
 ```
 
 ### 7. 查看结果并关闭容器
@@ -121,7 +127,9 @@ sudo find "$RESULT" -mindepth 2 -maxdepth 2 -name metrics.json -print -exec cat 
 停止临时容器。预测和评测报告保存在宿主机的 `$RESULT/` 下。
 
 ```bash
-sudo docker stop "$CONTAINER"
+sudo docker stop "$CONTAINER" &&
+sudo umount "$SCRATCH/view" &&
+sudo rm -rf -- "$SCRATCH"
 ```
 
 ## 模型与输入

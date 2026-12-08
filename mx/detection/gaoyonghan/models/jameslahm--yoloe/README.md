@@ -21,8 +21,8 @@ sudo ls "$PROJECT/$MODEL/inference.py"
 本模型使用批测框架。还需准备下面的框架与作业文件，以及评测配置引用的标注。
 
 ```bash
-sudo ls "$PROJECT/mx-validation/detection61_20261205/framework/run_inference.py" "$PROJECT/mx-validation/detection61_20261205/framework/evaluate.py" \
-  "$PROJECT/mx-validation/detection61_20261205/jobs/23"/{infer.json,eval.json,images.jsonl}
+sudo ls "$PROJECT/runs/mx-validation/detection61_20261205/framework/run_inference.py" "$PROJECT/runs/mx-validation/detection61_20261205/framework/evaluate.py" \
+  "$PROJECT/runs/mx-validation/detection61_20261205/jobs/23"/{infer.json,eval.json,images.jsonl}
 ```
 
 ### 2. 准备镜像
@@ -54,21 +54,27 @@ sudo mx-smi --show-process -i "$GPU"
 
 ### 4. 启动临时容器
 
-把上一步选好的 GPU 和项目目录交给 Docker。项目在容器内挂载到 `/project`，本次结果写入宿主机模型目录下带时间戳的 `result/` 子目录。
+把上一步选好的 GPU 和项目目录交给 Docker。项目在容器内挂载到 `/project`，本次结果写入宿主机模型目录下带时间戳的 `result/` 子目录。检测框架运行时使用独立的 OverlayFS 可写层保存临时工作文件。作业目录以只读方式挂载到原配置使用的容器路径。
 
 ```bash
 GPU_PCI=$(sudo mx-smi -L | awk -v gpu="GPU#$GPU" '$1 == gpu {print $3}')
 GPU_CARD=$(readlink -e "/dev/dri/by-path/pci-$GPU_PCI-card")
 GPU_RENDER=$(readlink -e "/dev/dri/by-path/pci-$GPU_PCI-render")
+JOB_CONFIGS=/project/mx-validation/detection61_20261205/jobs
 RESULT="$PROJECT/$MODEL/result/$(date -u +mx-full_%Y%m%dT%H%M%S_%NZ)"
-sudo mkdir -p "$PROJECT/$MODEL/result" &&
+sudo mkdir -p "$RESULT" &&
+SCRATCH=$(mktemp -d /tmp/mx-model.XXXXXXXX) &&
+mkdir "$SCRATCH"/{view,upper,work} &&
+sudo mount -t overlay overlay -o "lowerdir=$PROJECT,upperdir=$SCRATCH/upper,workdir=$SCRATCH/work" "$SCRATCH/view" &&
 CONTAINER=$(sudo docker run -d --rm --pull never --network none --shm-size 16g \
   --device /dev/mxcd --device "$GPU_CARD" --device "$GPU_RENDER" \
+  --group-add "$(stat -c '%g' /dev/mxcd)" \
   -e CUDA_VISIBLE_DEVICES=0 -e MACA_VISIBLE_DEVICES=0 \
   -e PYTHONDONTWRITEBYTECODE=1 -e HF_HUB_OFFLINE=1 -e TRANSFORMERS_OFFLINE=1 -e HF_DATASETS_OFFLINE=1 \
-  -e MODEL="$MODEL" -v "$PROJECT:/project:ro" \
+  -e MODEL="$MODEL" -v "$SCRATCH/view:/project" \
+  -v "$PROJECT/runs/mx-validation/detection61_20261205/jobs:$JOB_CONFIGS:ro" \
   -v "$RESULT:$RESULT" -v "$RESULT:/out" \
-  -w "/project/mx-validation/detection61_20261205/framework" --entrypoint /bin/sleep "$IMAGE" infinity) &&
+  -w "/project/runs/mx-validation/detection61_20261205/framework" --entrypoint /bin/sleep "$IMAGE" infinity) &&
 printf '容器: %s\n结果目录: %s\n' "$CONTAINER" "$RESULT"
 ```
 
@@ -76,22 +82,23 @@ printf '容器: %s\n结果目录: %s\n' "$CONTAINER" "$RESULT"
 
 ### 5. 跑全量推理
 
-使用镜像里的 `e29` Python，按下方所列的评测范围运行推理。
+使用镜像里的 `e29` Python，按原评测配置运行推理。
 
 ```bash
-sudo docker exec -i "$CONTAINER" /bin/bash -e -s <<'MX_RUN'
-mkdir -p /out/23
-sed s@/project/mx-validation/detection61_20261205/jobs/23/native_category_mapping.json@/out/23/native_category_mapping.json@ /project/mx-validation/detection61_20261205/jobs/23/eval.json > /out/23/eval.json
-/opt/model-envs/e29/bin/python -B run_inference.py --config /project/mx-validation/detection61_20261205/jobs/23/infer.json --output /out/23/predictions.jsonl
-MX_RUN
+sudo docker exec "$CONTAINER" /opt/model-envs/e29/bin/python -B run_inference.py \
+  --config "$JOB_CONFIGS/23/infer.json" --output /out/23/predictions.jsonl
 ```
 
 ### 6. 运行统一评测
 
-用统一检测框架按原全量评测配置给刚生成的预测打分。
+用原评测配置给这次的预测打分。评测会生成类别映射，先准备一份配置，把映射文件保存到本次结果目录。
 
 ```bash
-sudo docker exec "$CONTAINER" /opt/model-envs/e29/bin/python -B evaluate.py --config /out/23/eval.json --predictions /out/23/predictions.jsonl --output /out/23/metrics.json
+sudo docker exec -i "$CONTAINER" /bin/bash -e -s "$JOB_CONFIGS/23/eval.json" <<'MX_RUN'
+sed 's@"[^"]*/native_category_mapping.json"@"/out/23/native_category_mapping.json"@' "$1" > /out/23/eval.json
+/opt/model-envs/e29/bin/python -B evaluate.py \
+  --config /out/23/eval.json --predictions /out/23/predictions.jsonl --output /out/23/metrics.json
+MX_RUN
 ```
 
 ### 7. 查看结果并关闭容器
@@ -111,7 +118,9 @@ sudo cat "$RESULT/23/metrics.json"
 停止临时容器。预测和评测报告保存在宿主机的 `$RESULT/` 下。
 
 ```bash
-sudo docker stop "$CONTAINER"
+sudo docker stop "$CONTAINER" &&
+sudo umount "$SCRATCH/view" &&
+sudo rm -rf -- "$SCRATCH"
 ```
 
 ## 模型与输入

@@ -18,7 +18,7 @@ sudo ls "$PROJECT/$MODEL/inference.py"
 
 - 评测输入位于 `dataset/imagenet-1k/data`。
 
-这个模型还需要原评测协议目录，其中包含 `run.py` 和配套配置。输入它在本机的绝对路径，例如 `/data/benchmark-assets/imagenet`。
+这个模型还需要原评测协议目录，其中包含 `run.py` 和配套配置。输入它在本机的绝对路径，例如 `/mnt/afs/caichengrui/zeroshot_classification_full_20261205/imagenet`。
 
 ```bash
 read -r -p "请输入评测协议目录的绝对路径 " PROTOCOL_DIR
@@ -56,7 +56,7 @@ sudo mx-smi --show-process -i "$GPU"
 
 ### 4. 启动临时容器
 
-把上一步选好的 GPU 和项目目录交给 Docker。项目在容器内挂载到 `/project`，本次结果写入宿主机模型目录下带时间戳的 `result/` 子目录。
+把上一步选好的 GPU 和项目目录交给 Docker。项目在容器内挂载到 `/project`，本次结果写入宿主机模型目录下带时间戳的 `result/` 子目录。该模型运行时需要写入项目中的临时文件，使用独立的 OverlayFS 可写层。
 
 ```bash
 GPU_PCI=$(sudo mx-smi -L | awk -v gpu="GPU#$GPU" '$1 == gpu {print $3}')
@@ -64,13 +64,17 @@ GPU_CARD=$(readlink -e "/dev/dri/by-path/pci-$GPU_PCI-card")
 GPU_RENDER=$(readlink -e "/dev/dri/by-path/pci-$GPU_PCI-render")
 RESULT="$PROJECT/$MODEL/result/$(date -u +mx-full_%Y%m%dT%H%M%S_%NZ)"
 sudo test -f "$PROTOCOL_DIR/run.py" &&
-sudo mkdir -p "$PROJECT/$MODEL/result" &&
+sudo mkdir -p "$RESULT" &&
 sudo cp -r "$PROJECT/$MODEL/result/"{history,results.json} "$RESULT/" &&
+SCRATCH=$(mktemp -d /tmp/mx-model.XXXXXXXX) &&
+mkdir "$SCRATCH"/{view,upper,work} &&
+sudo mount -t overlay overlay -o "lowerdir=$PROJECT,upperdir=$SCRATCH/upper,workdir=$SCRATCH/work" "$SCRATCH/view" &&
 CONTAINER=$(sudo docker run -d --rm --pull never --network none --shm-size 16g \
   --device /dev/mxcd --device "$GPU_CARD" --device "$GPU_RENDER" \
+  --group-add "$(stat -c '%g' /dev/mxcd)" \
   -e CUDA_VISIBLE_DEVICES=0 -e MACA_VISIBLE_DEVICES=0 \
   -e PYTHONDONTWRITEBYTECODE=1 -e HF_HUB_OFFLINE=1 -e TRANSFORMERS_OFFLINE=1 -e HF_DATASETS_OFFLINE=1 \
-  -e MODEL="$MODEL" -v "$PROJECT:/project:ro" \
+  -e MODEL="$MODEL" -v "$SCRATCH/view:/project" \
   -v "$RESULT:$RESULT" -v "$RESULT:/out" \
   -v "$RESULT:/project/$MODEL/result" \
   -e ZERO_SHOT_ASSET_ROOT=/project/zero-shot-classification/zhoujianjie \
@@ -114,7 +118,9 @@ sudo cat "$RESULT/results.json"
 停止临时容器。预测和评测报告保存在宿主机的 `$RESULT/` 下。
 
 ```bash
-sudo docker stop "$CONTAINER"
+sudo docker stop "$CONTAINER" &&
+sudo umount "$SCRATCH/view" &&
+sudo rm -rf -- "$SCRATCH"
 ```
 
 ## 模型与输入

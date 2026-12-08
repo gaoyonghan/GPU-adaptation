@@ -11,7 +11,7 @@
 ```bash
 PROJECT=$(pwd -P)
 MODEL=classification/zhangqiao/models/timm--vit_base_patch16_224.augreg_in21k
-sudo ls "$PROJECT/$MODEL/inference.py" "$PROJECT/classification/evaluate.py"
+sudo ls "$PROJECT/$MODEL/inference/run_pipeline.py" "$PROJECT/classification/evaluate.py"
 ```
 
 将同版本的模型权重和配置放入本模型的 `weights/`，并按下列路径准备评测输入。路径以项目根目录为起点。
@@ -47,22 +47,20 @@ sudo mx-smi --show-process -i "$GPU"
 
 ### 4. 启动临时容器
 
-把上一步选好的 GPU 和项目目录交给 Docker。项目在容器内挂载到 `/project`，本次结果写入宿主机模型目录下带时间戳的 `result/` 子目录。
+把上一步选好的 GPU 和项目目录交给 Docker。项目以只读方式挂载到 `/project`。容器内模型的 `result/` 单独挂载到宿主机带时间戳的结果目录。
 
 ```bash
 GPU_PCI=$(sudo mx-smi -L | awk -v gpu="GPU#$GPU" '$1 == gpu {print $3}')
 GPU_CARD=$(readlink -e "/dev/dri/by-path/pci-$GPU_PCI-card")
 GPU_RENDER=$(readlink -e "/dev/dri/by-path/pci-$GPU_PCI-render")
 RESULT="$PROJECT/$MODEL/result/$(date -u +mx-full_%Y%m%dT%H%M%S_%NZ)"
-sudo mkdir -p "$PROJECT/$MODEL/result" &&
+sudo mkdir -p "$RESULT" &&
 CONTAINER=$(sudo docker run -d --rm --pull never --network none --shm-size 16g \
   --device /dev/mxcd --device "$GPU_CARD" --device "$GPU_RENDER" \
+  --group-add "$(stat -c '%g' /dev/mxcd)" \
   -e CUDA_VISIBLE_DEVICES=0 -e MACA_VISIBLE_DEVICES=0 \
   -e PYTHONDONTWRITEBYTECODE=1 -e HF_HUB_OFFLINE=1 -e TRANSFORMERS_OFFLINE=1 -e HF_DATASETS_OFFLINE=1 \
-  -e MODEL="$MODEL" -v "$PROJECT:/project:ro" \
-  -v "$RESULT:$RESULT" -v "$RESULT:/out" \
-  -e MODEL_OUTPUT_ROOT=/project/$MODEL/result/run \
-  -e MODEL_WARMUP=3 \
+  -v "$PROJECT:/project:ro" \
   -v "$RESULT:/project/$MODEL/result" \
   -w "/project/$MODEL" --entrypoint /bin/sleep "$IMAGE" infinity) &&
 printf '容器: %s\n结果目录: %s\n' "$CONTAINER" "$RESULT"
@@ -72,10 +70,12 @@ printf '容器: %s\n结果目录: %s\n' "$CONTAINER" "$RESULT"
 
 ### 5. 按原 C500 范围推理
 
-在容器内按下方记录的 C500 数据集和样本范围跑推理。
+在容器内直接运行模型的推理流程。`--limit 0` 会处理全部可映射的验证样本，预测结果写入 `result/run/`。
 
 ```bash
-sudo docker exec "$CONTAINER" /opt/model-envs/e07/bin/python -B inference.py --phase full --runtime native --device cuda:0 --output-root "/project/$MODEL/result/run"
+sudo docker exec "$CONTAINER" /opt/model-envs/e07/bin/python -B inference/run_pipeline.py \
+  --model-dir weights --dataset /project/dataset/ImageNet2012 \
+  --device cuda:0 --limit 0 --output "/project/$MODEL/result/run"
 ```
 
 ### 6. 运行统一评测

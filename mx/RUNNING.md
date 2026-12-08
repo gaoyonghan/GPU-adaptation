@@ -7,7 +7,7 @@
 | 任务 | 需要的配套文件 |
 | --- | --- |
 | 图像分类 | 项目 `dataset/` 和模型 `weights/`。两项 SPIDER 需要模型 README 中的专用数据挂载，使用原评测清单。 |
-| 目标检测 | 使用批测框架的模型需要原项目下 `mx-validation/detection61_20261205/framework/` 及对应 `jobs/<编号>/infer.json`、`eval.json`、`images.jsonl`。评测配置引用的 COCO 标注也要保留，部分标注位于历史 `result/` 内。作业号见模型 README。 |
+| 目标检测 | 使用批测框架的模型需要原项目下 `runs/mx-validation/detection61_20261205/framework/` 及对应 `jobs/<编号>/infer.json`、`eval.json`、`images.jsonl`。评测配置引用的 COCO 标注也要保留，部分标注位于历史 `result/` 内。作业号见模型 README。 |
 | 图像分割 | `dataset/segmentation/` 的数据、清单和划分。依模型 README 使用原模型目录与统一评分入口。 |
 | 掩码生成 | `dataset/` 内对应的数据集与索引。以模型 README 和成绩摘要的实际数据集为准。 |
 | 深度估计 | `dataset/NYUv2` 或 `dataset/KITTI`，包括原划分、深度标注和评测脚本所需的目录结构。 |
