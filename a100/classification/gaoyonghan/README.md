@@ -13,10 +13,14 @@ cd "$TASK/gaoyonghan/environment"
 
 在[模型与环境对照表](environment/README.md)中找到模型，**只执行对应环境的那一行**。新实例先解压再激活；已有该环境时直接激活。解压需要对 `/opt/model-envs/` 有写入权限。
 
+mkdir -p /opt/model-envs
+
+tar -xzf /project/classification/gaoyonghan/environment/e07-environment.tar.gz \
+    -C /opt/model-envs
 | 环境 | 首次使用：从 AOSS 解压 | 每次使用：激活 |
 | --- | --- | --- |
-| [e07](environment/README.md#e07) | `tar -xzf e07-environment.tar.gz -C /` | `source /opt/model-envs/e07/bin/activate` |
-| [e24](environment/README.md#e24) | `tar -xzf e24-environment.tar.gz -C /` | `source /opt/model-envs/e24/bin/activate` |
+| [e07](environment/README.md#e07) | `tar -xzf e07-environment.tar.gz -C /opt/model-envs` | `source /opt/model-envs/e07/bin/activate` |
+| [e24](environment/README.md#e24) | `tar -xzf e24-environment.tar.gz -C /opt/model-envs` | `source /opt/model-envs/e24/bin/activate` |
 
 ## 2. 运行推理
 
