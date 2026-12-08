@@ -15,8 +15,6 @@ cd "$TASK/gaoyonghan/environment"
 
 mkdir -p /opt/model-envs
 
-tar -xzf /project/classification/gaoyonghan/environment/e07-environment.tar.gz \
-    -C /opt/model-envs
 | 环境 | 首次使用：从 AOSS 解压 | 每次使用：激活 |
 | --- | --- | --- |
 | [e07](environment/README.md#e07) | `tar -xzf e07-environment.tar.gz -C /opt/model-envs` | `source /opt/model-envs/e07/bin/activate` |
