@@ -10,6 +10,7 @@
 
 ```bash
 cd /data/lijianxu/image-feature-extraction/zehong/models/Lin-Chen--ShareGPT4V-7B_Pretrained_vit-large336-l12
+# /data 是当前的 AFS 挂载路径。挂载位置变化时，将下方 /data 替换为实际挂载路径。
 PROJECT_ROOT="/data/lijianxu"
 DATA_ROOT="$PROJECT_ROOT/dataset"
 ENV_ROOT="$PROJECT_ROOT/env/shared"

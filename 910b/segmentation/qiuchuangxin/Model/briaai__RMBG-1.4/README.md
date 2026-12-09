@@ -25,6 +25,7 @@ cd /data/lijianxu/segmentation/qiuchuangxin/Model/briaai__RMBG-1.4
 以下步骤在同一个 Bash 会话执行。命令在本模型目录运行。
 
 ```bash
+# /data 是当前的 AFS 挂载路径。挂载位置变化时，将下方 /data 替换为实际挂载路径。
 PROJECT_ROOT="/data/lijianxu"
 DATA_ROOT="$PROJECT_ROOT/dataset"
 ENV_ROOT="$PROJECT_ROOT/env"

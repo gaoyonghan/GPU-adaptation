@@ -15,6 +15,7 @@ cd /data/lijianxu/classification/zehong/models/Sumsub--Sumsub-ffs-synthetic-1.0_
 权重目录为 `weights`。数据按推理入口默认配置准备；多个数据资产时请核对 assets.json。
 
 ```bash
+# /data 是当前的 AFS 挂载路径。挂载位置变化时，将下方 /data 替换为实际挂载路径。
 PROJECT_ROOT="/data/lijianxu"
 MODEL="Sumsub--Sumsub-ffs-synthetic-1.0_mj_5"
 MODEL_DIR="$PROJECT_ROOT/classification/zehong/models/Sumsub--Sumsub-ffs-synthetic-1.0_mj_5"

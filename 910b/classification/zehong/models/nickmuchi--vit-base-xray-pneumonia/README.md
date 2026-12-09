@@ -15,6 +15,7 @@ cd /data/lijianxu/classification/zehong/models/nickmuchi--vit-base-xray-pneumoni
 权重目录为 `weights`。数据资产路径为 `../../../../dataset/chest_xray_pneumonia`，服务器项目根下对应 `dataset/chest_xray_pneumonia`.
 
 ```bash
+# /data 是当前的 AFS 挂载路径。挂载位置变化时，将下方 /data 替换为实际挂载路径。
 PROJECT_ROOT="/data/lijianxu"
 MODEL="nickmuchi--vit-base-xray-pneumonia"
 MODEL_DIR="$PROJECT_ROOT/classification/zehong/models/nickmuchi--vit-base-xray-pneumonia"

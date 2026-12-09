@@ -10,6 +10,7 @@
 
 ```bash
 cd /data/lijianxu/image-feature-extraction/zehong/models/Xiaojie0903--genview_pretrained_models--resnet50
+# /data 是当前的 AFS 挂载路径。挂载位置变化时，将下方 /data 替换为实际挂载路径。
 PROJECT_ROOT="/data/lijianxu"
 DATA_ROOT="$PROJECT_ROOT/dataset"
 ENV_ROOT="$PROJECT_ROOT/env/shared"

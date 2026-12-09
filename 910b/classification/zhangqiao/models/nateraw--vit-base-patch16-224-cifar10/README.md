@@ -7,6 +7,7 @@
 使用分类组共享环境 `zhangqiao-classification-910b`。环境映射见 [model_environment.csv](../../environment/model_environment.csv)，环境复用与迁移方法见 [环境说明](../../environment/README.md)。环境快照记录 CANN 8.5.0、Python 3.11.16、PyTorch 2.7.1+cpu 和 torch-npu 2.7.1.post2。
 
 ```bash
+# /data 是当前的 AFS 挂载路径。挂载位置变化时，将下方 /data 替换为实际挂载路径。
 PROJECT_ROOT="/data/lijianxu"
 DATA_ROOT="$PROJECT_ROOT/dataset"
 MODEL_DIR="$PROJECT_ROOT/classification/zhangqiao/models/nateraw--vit-base-patch16-224-cifar10"

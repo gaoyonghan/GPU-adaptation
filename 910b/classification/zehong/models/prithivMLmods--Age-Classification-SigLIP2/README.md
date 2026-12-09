@@ -15,6 +15,7 @@ cd /data/lijianxu/classification/zehong/models/prithivMLmods--Age-Classification
 权重目录为 `weights`。数据资产路径为 `../../../../dataset/Age-Classification-Set`，服务器项目根下对应 `dataset/Age-Classification-Set`.
 
 ```bash
+# /data 是当前的 AFS 挂载路径。挂载位置变化时，将下方 /data 替换为实际挂载路径。
 PROJECT_ROOT="/data/lijianxu"
 MODEL="prithivMLmods--Age-Classification-SigLIP2"
 MODEL_DIR="$PROJECT_ROOT/classification/zehong/models/prithivMLmods--Age-Classification-SigLIP2"

@@ -15,6 +15,7 @@ cd /data/lijianxu/classification/zehong/models/DunnBC22--vit-base-patch16-224-in
 权重目录为 `weights`。数据资产路径为 `../../../../dataset/vegetable_dataset_arrow`，服务器项目根下对应 `dataset/vegetable_dataset_arrow`.
 
 ```bash
+# /data 是当前的 AFS 挂载路径。挂载位置变化时，将下方 /data 替换为实际挂载路径。
 PROJECT_ROOT="/data/lijianxu"
 MODEL="DunnBC22--vit-base-patch16-224-in21k_vegetables_clf"
 MODEL_DIR="$PROJECT_ROOT/classification/zehong/models/DunnBC22--vit-base-patch16-224-in21k_vegetables_clf"

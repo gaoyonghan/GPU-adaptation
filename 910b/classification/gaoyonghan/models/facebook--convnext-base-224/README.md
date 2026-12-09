@@ -17,6 +17,7 @@ cd /data/lijianxu/classification/gaoyonghan/models/facebook--convnext-base-224
 本模型支持 `MODEL_DATASET_ROOT` 指向实际数据根目录。 环境迁移要求见 [环境说明](../../environment/README.md)。
 
 ```bash
+# /data 是当前的 AFS 挂载路径。挂载位置变化时，将下方 /data 替换为实际挂载路径。
 PROJECT_ROOT="/data/lijianxu"
 DATA_ROOT="$PROJECT_ROOT/dataset"
 ENV_ROOT="$PROJECT_ROOT/env"

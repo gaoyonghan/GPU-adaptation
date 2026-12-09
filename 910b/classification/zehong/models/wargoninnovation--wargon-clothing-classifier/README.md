@@ -15,6 +15,7 @@ cd /data/lijianxu/classification/zehong/models/wargoninnovation--wargon-clothing
 权重目录为 `weights`。数据资产路径为 `../../../../dataset/clothingdataset_clean_test`，服务器项目根下对应 `dataset/clothingdataset_clean_test`.
 
 ```bash
+# /data 是当前的 AFS 挂载路径。挂载位置变化时，将下方 /data 替换为实际挂载路径。
 PROJECT_ROOT="/data/lijianxu"
 MODEL="wargoninnovation--wargon-clothing-classifier"
 MODEL_DIR="$PROJECT_ROOT/classification/zehong/models/wargoninnovation--wargon-clothing-classifier"

@@ -11,7 +11,8 @@
 设置项目根目录后，在同一 Bash 会话执行：
 
 ```bash
-PROJECT_ROOT="/your/mount/lijianxu"
+# /data 是当前的 AFS 挂载路径。挂载位置变化时，将下方 /data 替换为实际挂载路径。
+PROJECT_ROOT="/data/lijianxu"
 DATA_ROOT="$PROJECT_ROOT/dataset"
 ENV_ROOT="$PROJECT_ROOT/env"
 MODEL="Wvolf_ViT_Deepfake_Detection"
@@ -29,6 +30,31 @@ npu-smi info
 ```
 
 数据放在 `$DATASET_PATH`，权重放在 `$MODEL_DIR/weights/`。使用与本模型对应的项目数据和已校验权重。数据要求、预处理和来源记录见模型内的 `inference/`、`weights/` 及适配说明。
+
+### 运行推理和评测
+
+本模型使用统一推理入口。以下命令保留原模型参考 batch size、workers、warmup 和推理参数。先运行 1 张图的冒烟检查，再执行全量推理。每次运行生成独立目录：
+
+```bash
+RUN_TAG="$(date +%Y%m%d_%H%M%S)_$RANDOM"
+SMOKE_NAME="smoke_$RUN_TAG"
+SMOKE_DIR="$RESULT_ROOT/$SMOKE_NAME"
+FULL_NAME="full_$RUN_TAG"
+FULL_DIR="$RESULT_ROOT/$FULL_NAME"
+cd "$MODEL_DIR"
+export PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=4
+
+python -B inference.py --dataset "$DATASET_PATH" --device npu:0 \
+    --batch-size 8 --workers 4 --warmup 2 \
+    --limit 1 --run-name "$SMOKE_NAME"
+
+python -B inference.py --dataset "$DATASET_PATH" --device npu:0 \
+    --batch-size 8 --workers 4 --warmup 2 \
+     --run-name "$FULL_NAME"
+python -B "$PROJECT_ROOT/classification/evaluate.py" --run-dir "$FULL_DIR"
+```
+
+冒烟阶段通过 `--limit 1` 限制样本数；全量运行删除该参数。数据路径和参考参数应与已验证的配置一致。每次执行需使用新的结果目录。
 
 ## 无 AFS 的 Ascend 910B 推理复现
 

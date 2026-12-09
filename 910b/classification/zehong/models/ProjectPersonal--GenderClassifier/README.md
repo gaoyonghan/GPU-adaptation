@@ -15,6 +15,7 @@ cd /data/lijianxu/classification/zehong/models/ProjectPersonal--GenderClassifier
 权重目录为 `weights`。数据资产路径为 `../../../../dataset/FairFace/validation-00000-of-00001-951dbd63c8724ee1.parquet`，服务器项目根下对应 `dataset/FairFace/validation-00000-of-00001-951dbd63c8724ee1.parquet`.
 
 ```bash
+# /data 是当前的 AFS 挂载路径。挂载位置变化时，将下方 /data 替换为实际挂载路径。
 PROJECT_ROOT="/data/lijianxu"
 MODEL="ProjectPersonal--GenderClassifier"
 MODEL_DIR="$PROJECT_ROOT/classification/zehong/models/ProjectPersonal--GenderClassifier"

@@ -27,6 +27,7 @@ cd /data/lijianxu/segmentation/qiuchuangxin/Model/PramaLLC__BEN2
 使用现有数据、权重和共享环境。数据或环境单独挂载时调整对应变量。
 
 ```bash
+# /data 是当前的 AFS 挂载路径。挂载位置变化时，将下方 /data 替换为实际挂载路径。
 PROJECT_ROOT="/data/lijianxu"
 DATA_ROOT="$PROJECT_ROOT/dataset"
 ENV_ROOT="$PROJECT_ROOT/env"

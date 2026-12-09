@@ -21,6 +21,7 @@ cd /data/lijianxu/classification/gaoyonghan/models/Ahmed9275--Vit-Cifar100
 复制或移动项目后，保留 `classification/`、`dataset/` 和 `env/` 的相对目录布局。若环境另行挂载，按 `../../environment/README.md` 设置 `ENV_DIR`。模型索引中的数据文件路径是相对于模型目录解析的，数据集须放在上述相对位置。
 
 ```bash
+# /data 是当前的 AFS 挂载路径。挂载位置变化时，将下方 /data 替换为实际挂载路径。
 PROJECT_ROOT="/data/lijianxu"
 MODEL_DIR="$PROJECT_ROOT/classification/gaoyonghan/models/Ahmed9275--Vit-Cifar100"
 ENV_DIR="$PROJECT_ROOT/env/gaoyonghan/classification/npu-e07"

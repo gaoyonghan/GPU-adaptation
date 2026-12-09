@@ -15,6 +15,7 @@ cd /data/lijianxu/classification/zehong/models/edadaltocg--resnet18_cifar100
 权重目录为 `weights`。数据资产路径为 `../../../../dataset/cifar100_set`，服务器项目根下对应 `dataset/cifar100_set`.
 
 ```bash
+# /data 是当前的 AFS 挂载路径。挂载位置变化时，将下方 /data 替换为实际挂载路径。
 PROJECT_ROOT="/data/lijianxu"
 MODEL="edadaltocg--resnet18_cifar100"
 MODEL_DIR="$PROJECT_ROOT/classification/zehong/models/edadaltocg--resnet18_cifar100"

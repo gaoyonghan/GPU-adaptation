@@ -16,6 +16,7 @@
 
 ```bash
 cd /data/lijianxu/mask-generation/lirongfu/models/finegrain__finegrain-box-segmenter
+# /data 是当前的 AFS 挂载路径。挂载位置变化时，将下方 /data 替换为实际挂载路径。
 PROJECT_ROOT="/data/lijianxu"
 ENV_ROOT="$PROJECT_ROOT/env"
 MODEL="finegrain__finegrain-box-segmenter"

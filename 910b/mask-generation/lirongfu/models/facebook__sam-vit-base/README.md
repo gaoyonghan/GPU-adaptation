@@ -10,6 +10,7 @@
 
 ```bash
 cd /data/lijianxu/mask-generation/lirongfu/models/facebook__sam-vit-base
+# /data 是当前的 AFS 挂载路径。挂载位置变化时，将下方 /data 替换为实际挂载路径。
 PROJECT_ROOT="/data/lijianxu"
 MODEL="facebook__sam-vit-base"
 MODEL_DIR="$PROJECT_ROOT/mask-generation/lirongfu/models/$MODEL"

@@ -15,6 +15,7 @@ cd /data/lijianxu/classification/zhangqiao/models/aaraki--vit-base-patch16-224-i
 服务器数据集为 `/data/lijianxu/dataset/cifar-10-batches-py`，模型权重位于本目录的 `weights/`。数据和权重另行挂载时，分别修改 `DATASET_PATH` 和 `WEIGHTS`。
 
 ```bash
+# /data 是当前的 AFS 挂载路径。挂载位置变化时，将下方 /data 替换为实际挂载路径。
 PROJECT_ROOT="/data/lijianxu"
 MODEL_DIR="$PROJECT_ROOT/classification/zhangqiao/models/aaraki--vit-base-patch16-224-in21k-finetuned-cifar10"
 DATASET_PATH="$PROJECT_ROOT/dataset/cifar-10-batches-py"

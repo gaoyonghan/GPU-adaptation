@@ -15,6 +15,7 @@ cd /data/lijianxu/classification/zehong/models/histai--SPIDER-skin-model
 权重目录为 `weights`。数据资产路径为 `../../../../dataset/SPIDER-skin/SPIDER-skin`，服务器项目根下对应 `dataset/SPIDER-skin/SPIDER-skin`.
 
 ```bash
+# /data 是当前的 AFS 挂载路径。挂载位置变化时，将下方 /data 替换为实际挂载路径。
 PROJECT_ROOT="/data/lijianxu"
 MODEL="histai--SPIDER-skin-model"
 MODEL_DIR="$PROJECT_ROOT/classification/zehong/models/histai--SPIDER-skin-model"

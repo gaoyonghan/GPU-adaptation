@@ -15,6 +15,7 @@ cd /data/lijianxu/classification/zehong/models/timm--convnextv2_tiny.fcmae_ft_in
 权重目录为 `weights`。数据资产路径为 `../../../../dataset/imagenet-1k`，服务器项目根下对应 `dataset/imagenet-1k`.
 
 ```bash
+# /data 是当前的 AFS 挂载路径。挂载位置变化时，将下方 /data 替换为实际挂载路径。
 PROJECT_ROOT="/data/lijianxu"
 MODEL="timm--convnextv2_tiny.fcmae_ft_in22k_in1k_384"
 MODEL_DIR="$PROJECT_ROOT/classification/zehong/models/timm--convnextv2_tiny.fcmae_ft_in22k_in1k_384"

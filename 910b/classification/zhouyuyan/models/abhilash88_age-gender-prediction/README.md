@@ -8,15 +8,10 @@
 
 复用分类组环境 `zhouyuyan-910b`，环境映射见 [model_environment.csv](../../environment/model_environment.csv)，环境说明见 [README.md](../../environment/README.md)。记录的环境为 CANN 8.5.0、Python 3.11.16、PyTorch 2.7.1+cpu、torch-npu 2.7.1.post2 和 torchvision 0.22.1+cpu，完整依赖快照见 [zhouyuyan-910b.txt](../../environment/zhouyuyan-910b.txt)。
 
-从模型目录运行：
+模型使用 `$DATASET_PATH` 指定的数据目录，其中包含 `images/`、`meta/source.json` 和 `meta/samples.json`。模型读取本目录的 `weights/`，入口不提供单独指定权重或结果根目录的参数。
 
 ```bash
-cd /data/lijianxu/classification/zhouyuyan/models/abhilash88_age-gender-prediction
-```
-
-模型使用 `/data/lijianxu/dataset/FairFace025_validation`，其中包含 `images/`、`meta/source.json` 和 `meta/samples.json`。模型读取本目录的 `weights/`，入口不提供单独指定权重或结果根目录的参数。
-
-```bash
+# /data 是当前的 AFS 挂载路径。挂载位置变化时，将下方 /data 替换为实际挂载路径。
 PROJECT_ROOT="/data/lijianxu"
 MODEL_DIR="$PROJECT_ROOT/classification/zhouyuyan/models/abhilash88_age-gender-prediction"
 DATASET_PATH="$PROJECT_ROOT/dataset/FairFace025_validation"
@@ -29,17 +24,13 @@ python -c 'import torch, torch_npu; assert torch.npu.is_available(); print(torch
 npu-smi info
 ```
 
+### 运行推理和评测
+
 先检查数据清单和权重。`--verify-only` 不执行 NPU 推理：
 
 ```bash
 cd "$MODEL_DIR"
 python -B inference.py --dataset "$DATASET_PATH" --verify-only
-```
-
-公共评分器由评测命令直接调用。
-
-```bash
-
 ```
 
 数据和权重校验通过后，在同一 Bash 会话执行单样本检查和全量推理。入口固定使用 batch size 8、workers 4 和 warmup 2。每次运行使用新的 `--run-name`，输出位于模型目录的 `result/`。
