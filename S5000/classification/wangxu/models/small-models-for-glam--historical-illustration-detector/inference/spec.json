@@ -1,0 +1,50 @@
+{
+  "model_id": "small-models-for-glam/historical-illustration-detector",
+  "model_subdir": "small-models-for-glam/historical-illustration-detector/pytorch/3aab2a6336291b732a1552c562fd15b1bd606213",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "complete_processor_inputs": true,
+  "warmup_strategy": "first_real_batch",
+  "rank_count": 1,
+  "samples": 1896,
+  "workers": 0,
+  "qualification": "archived_a100_scored_scope",
+  "dataset": "ImageIN/ImageIn_annotations 固定范围",
+  "note": "归档 1,896 张与作者原测试集的对应关系未核实。",
+  "revision": "3aab2a6336291b732a1552c562fd15b1bd606213",
+  "safetensors_only": true,
+  "bin_only": false,
+  "batch_size": 1,
+  "warmup": 0,
+  "input": {
+    "kind": "indexed",
+    "path": "dataset/imagein_holdout_unpublished",
+    "sha256": "03cf339bffbf122127252e2ceecab2fb3aafd0f7aeb1273ea71d2a3b8254dee6",
+    "categories": [
+      {
+        "id": 0,
+        "name": "not-illustrated"
+      },
+      {
+        "id": 1,
+        "name": "illustrated"
+      }
+    ]
+  },
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/small-models-for-glam--historical-illustration-detector/result/full_20261121_092030_2cb937/m083/pytorch_fp32/standardized_classification/annotations.json",
+    "sha256": "10b2222143471b836874b33272dc230ebdab1d2c641c1ffecd05b7e6d9c8a3d0",
+    "native_source_sha256": "0bbb5b201117b3b96f5fc567648867aeb8b8d135c88c3d7dc46bfc5062c40782",
+    "prediction_path": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/small-models-for-glam--historical-illustration-detector/result/full_20261121_092030_2cb937/m083/pytorch_fp32/standardized_classification/predictions.json",
+    "execution_order": "native_prediction_log"
+  },
+  "comparison": {
+    "scope": 1896,
+    "a100_predictions_sha256": "23250161a6a517ea612e4685b8269141146903747113507ca43fecdfc2b2e8d8",
+    "a100_annotations_sha256": "10b2222143471b836874b33272dc230ebdab1d2c641c1ffecd05b7e6d9c8a3d0",
+    "preprocessing": "archived model pipeline",
+    "a100_gpu": "NVIDIA A100-SXM4-40GB"
+  }
+}

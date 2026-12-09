@@ -1,0 +1,51 @@
+{
+  "model_id": "timm/eva02_base_patch14_448.mim_in22k_ft_in22k_in1k",
+  "loader": "timm",
+  "processor": null,
+  "model_subdir": "timm/eva02_base_patch14_448.mim_in22k_ft_in22k_in1k",
+  "eager_attention": false,
+  "safetensors_only": false,
+  "cudnn_benchmark": true,
+  "batch_size": 64,
+  "workers": 8,
+  "warmup": 10,
+  "samples": 50000,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/timm--eva02_base_patch14_448.mim_in22k_ft_in22k_in1k/result/a100_full_20261117_111517/full/m111/status.json",
+    "protocol_fingerprint": "3c36bd7bb7a73ad430b6dfc7eca815b65ca27206e64342d8f827c385311ee1d2",
+    "native_source_sha256": "c9ba534a440008ea4d3738af24e0dbacc8a3faa9bd0db11d6154da1a803e43c2",
+    "execution": {
+      "python": "/root/ccr-models/bin/python",
+      "python_version": "3.10.21",
+      "cuda_visible_devices": "3",
+      "device": "cuda",
+      "BACKEND": "timm",
+      "framework": "torch",
+      "framework_version": "2.5.1",
+      "output_dtype": "torch.float32",
+      "parameter_dtype": "torch.float32",
+      "parameter_device": "cuda:0",
+      "native_environment": {
+        "device": "NVIDIA A100-SXM4-40GB",
+        "precision": "FP32",
+        "batch_size": 64,
+        "num_workers": 8,
+        "warmup_steps": 10
+      }
+    },
+    "accuracy": {
+      "image_count": 50000,
+      "top1_pct": 88.688,
+      "top5_pct": 98.724
+    },
+    "timing": {
+      "model_latency_ms_per_image": 19.9001,
+      "model_throughput_images_per_second": 50.2509,
+      "end_to_end_latency_ms_per_image": 28.1526,
+      "end_to_end_throughput_images_per_second": 35.5207
+    },
+    "preprocess": null
+  },
+  "architecture": "eva02_base_patch14_448",
+  "checkpoint": "model.safetensors"
+}

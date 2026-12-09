@@ -1,0 +1,56 @@
+{
+  "model_id": "itorrento/iabditorrentoModel",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "itorrento/iabditorrentoModel",
+  "eager_attention": false,
+  "safetensors_only": false,
+  "cudnn_benchmark": true,
+  "batch_size": 64,
+  "workers": 0,
+  "warmup": 3,
+  "samples": 4682,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/itorrento--iabditorrentoModel/result/a100_full_20261117_111517/full/m123/status.json",
+    "protocol_fingerprint": "297f8925468098e3e154b4ade82d09be76092526659f4c31b7222884ecd5e0bd",
+    "native_source_sha256": "77ec296565923b34f55a1d8676b4f7ab7721618f2f1cc1c86011949e5b78dc58",
+    "execution": {
+      "python": "/root/ccr-models/bin/python",
+      "python_version": "3.10.21",
+      "cuda_visible_devices": "3",
+      "device": "cuda",
+      "framework": "torch",
+      "framework_version": "2.5.1",
+      "output_dtype": "torch.float32",
+      "parameter_dtype": "torch.float32",
+      "parameter_device": "cuda:0",
+      "native_environment": {
+        "device": "NVIDIA A100-SXM4-40GB",
+        "precision": "FP32",
+        "batch_size": 64,
+        "warmup_steps": 3,
+        "num_workers": 0
+      }
+    },
+    "accuracy": {
+      "top1_pct": 98.8253
+    },
+    "timing": {
+      "model_latency_ms_per_image": 3.3917,
+      "model_throughput_images_per_second": 294.8417,
+      "end_to_end_latency_ms_per_image": 7.5058,
+      "end_to_end_throughput_images_per_second": 133.2308
+    },
+    "preprocess": {
+      "processor": "ViTImageProcessor"
+    }
+  },
+  "input": {
+    "kind": "parquet",
+    "path": "dataset/cats_vs_dogs/data/train-*.parquet",
+    "shards": 2,
+    "label_column": "labels"
+  },
+  "dataset": "Cats vs Dogs",
+  "warmup_strategy": "first_real_batch"
+}

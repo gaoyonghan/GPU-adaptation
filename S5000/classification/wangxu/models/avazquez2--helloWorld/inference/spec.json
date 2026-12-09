@@ -1,0 +1,57 @@
+{
+  "model_id": "avazquez2/helloWorld",
+  "revision": "ec7f94f0b02d6632fecbe103928afb68f19631ce",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "avazquez2/helloWorld",
+  "samples": 25000,
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "eager_attention": true,
+  "safetensors_only": false,
+  "batch_size": 1,
+  "warmup": 10,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "complete_processor_inputs": true,
+  "rank_softmax": true,
+  "rank_stable": true,
+  "dataset": "labelled competition train; test ground truth unavailable",
+  "limitations": [
+    "Train/reference scoring; not a Kaggle leaderboard reproduction. Record binary log loss as reference.",
+    "Local checkpoint and publisher inference components retained. Offline file paths, eval mode, batching, timing observation and reference scoring are external orchestration."
+  ],
+  "input": {
+    "kind": "indexed",
+    "path": "dataset/",
+    "sha256": "f03b341d59d6a4601dfe13d3b3fe98d1c5800720332282bffdee7ac9fd90063f",
+    "categories": [
+      {
+        "id": 0,
+        "name": "cat"
+      },
+      {
+        "id": 1,
+        "name": "dog"
+      }
+    ]
+  },
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/avazquez2--helloWorld/result/full_20261121_092030_2cb937/m176/full/m176/status.json",
+    "native_source_sha256": "cc9fd208988508e7c126b783b0157ec25b6c88601cb566094d91c8759139236b",
+    "execution": {
+      "device_in_archived_command": "cuda:0",
+      "batch_size": 1,
+      "warmup_steps": 10,
+      "requested_workers": 2,
+      "effective_workers": 0,
+      "precision": "FP32",
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true
+    },
+    "protocol_fingerprint": "b2fc1aff983760bded03a0e6f34990bf793beb0e80aab9a5ef126c05ea0954a2",
+    "timing": null,
+    "accuracy": null
+  },
+  "convolution_allow_tf32": true
+}

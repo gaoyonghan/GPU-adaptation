@@ -1,0 +1,56 @@
+{
+  "model_id": "timm/mobilenetv4_conv_small.e2400_r224_in1k",
+  "model_subdir": "timm/mobilenetv4_conv_small.e2400_r224_in1k",
+  "samples": 50000,
+  "loader": "timm",
+  "processor": "AutoImageProcessor",
+  "input": {
+    "kind": "imagenet_a100_order"
+  },
+  "dataset": "ImageNet-1K validation",
+  "precision": "FP32",
+  "batch_size": 8,
+  "workers": 2,
+  "warmup": 1,
+  "warmup_strategy": "first_real_batch",
+  "cudnn_benchmark": true,
+  "matmul_allow_tf32": true,
+  "convolution_allow_tf32": true,
+  "complete_processor_inputs": false,
+  "safetensors_only": true,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/timm--mobilenetv4_conv_small.e2400_r224_in1k/result/full_20261121_092030_2cb937/m074/m74-mobilenetv4_conv_small.e2400_r224_in1k/status.json",
+    "native_source_sha256": "437a8f8df7fc9d2f291930510718aa11a7d70a5694eb07cb8c57ddb71debf89b",
+    "execution": {
+      "matmul_allow_tf32": true,
+      "cudnn_allow_tf32": true,
+      "cudnn_benchmark": true,
+      "cudnn_deterministic": false
+    },
+    "protocol_fingerprint": "f934d3bd8a04ec1293833646e9b487dc21dce9f7ba5a0cad7d4b46002effd2f0"
+  },
+  "limitations": [
+    "A100 归档按原生 CUDA/cuDNN 后端配置运行。S5000 使用对应的 MUSA 后端开关，并记录其实际值。"
+  ],
+  "architecture": "mobilenetv4_conv_small.e2400_r224_in1k",
+  "checkpoint": "model.safetensors",
+  "timm_data_config": {
+    "input_size": [
+      3,
+      256,
+      256
+    ],
+    "crop_pct": 0.95,
+    "interpolation": "bicubic",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  }
+}

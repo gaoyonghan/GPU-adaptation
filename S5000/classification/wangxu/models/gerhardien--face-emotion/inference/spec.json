@@ -1,0 +1,67 @@
+{
+  "model_id": "gerhardien/face-emotion",
+  "revision": "88e7271a54509ce5200686811177038880514dc2",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "gerhardien/face-emotion",
+  "samples": 5212,
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "eager_attention": true,
+  "safetensors_only": true,
+  "batch_size": 1,
+  "warmup": 10,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "complete_processor_inputs": true,
+  "rank_softmax": true,
+  "rank_stable": true,
+  "dataset": "Jeneral test; four supported labels",
+  "limitations": [
+    "Four-class model evaluated only on its supported classes; do not claim full seven-class FER performance.",
+    "Local checkpoint and publisher inference components retained. Offline file paths, eval mode, batching, timing observation and reference scoring are external orchestration."
+  ],
+  "input": {
+    "kind": "indexed",
+    "path": "dataset/",
+    "sha256": "60d06452b83b454ea1e883adb808c6307945d47f8f61f08d20674e0a570cecf4",
+    "categories": [
+      {
+        "id": 0,
+        "name": "angry"
+      },
+      {
+        "id": 1,
+        "name": "happy"
+      },
+      {
+        "id": 2,
+        "name": "neutral"
+      },
+      {
+        "id": 3,
+        "name": "sad"
+      }
+    ]
+  },
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/gerhardien--face-emotion/result/full_20261121_092030_2cb937/m175/full/m175/status.json",
+    "native_source_sha256": "62590eedcc152cdcae8296aa187b7a91418cc7c901e75cf8f91eac5e3d77375d",
+    "execution": {
+      "device_in_archived_command": "cuda:0",
+      "batch_size": 1,
+      "warmup_steps": 10,
+      "requested_workers": 2,
+      "effective_workers": 0,
+      "precision": "FP32",
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true,
+      "cudnn_benchmark": false
+    },
+    "protocol_fingerprint": "2c960fac90672c735e4b360da6245cbea14cef14130aa1d2411ca1580c5ee8dc",
+    "timing": null,
+    "accuracy": null
+  },
+  "matmul_allow_tf32": false,
+  "convolution_allow_tf32": true
+}

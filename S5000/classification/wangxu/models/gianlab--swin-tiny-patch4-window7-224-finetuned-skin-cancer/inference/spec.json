@@ -1,0 +1,35 @@
+{
+  "model_id": "gianlab/swin-tiny-patch4-window7-224-finetuned-skin-cancer",
+  "model_subdir": "gianlab/swin-tiny-patch4-window7-224-finetuned-skin-cancer",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "samples": 2003,
+  "dataset": "HAM10000",
+  "input": {
+    "kind": "parquet",
+    "path": "dataset/HAM10000/data/train-*.parquet",
+    "shards": 6,
+    "verify_archived_label_mapping": true
+  },
+  "precision": "FP32",
+  "batch_size": 64,
+  "warmup": 3,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "cudnn_benchmark": true,
+  "eager_attention": false,
+  "safetensors_only": false,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/gianlab--swin-tiny-patch4-window7-224-finetuned-skin-cancer/result/a100_full_20261117_111517/full/m135/status.json",
+    "native_source_sha256": "e8fe13dc7676222d1018793b15713e29067a452586d9a7cfaf65b4d325dc1b7e",
+    "execution": {
+      "device": "NVIDIA A100-SXM4-40GB",
+      "precision": "FP32",
+      "batch_size": 64,
+      "warmup_steps": 3,
+      "num_workers": 0,
+      "peak_gpu_memory_mib": 1405.0742
+    },
+    "protocol_fingerprint": "9c870ede587207f49fbc135607ed1e643ac75c53cea7bd5a654d6436b1b8e7c0"
+  }
+}

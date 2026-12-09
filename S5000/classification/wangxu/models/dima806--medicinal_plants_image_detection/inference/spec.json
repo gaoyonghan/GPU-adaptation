@@ -1,0 +1,184 @@
+{
+  "model_id": "dima806/medicinal_plants_image_detection",
+  "model_subdir": ".",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "dataset": "indian_170",
+  "samples": 3680,
+  "batch_size": 64,
+  "workers": 8,
+  "warmup": 10,
+  "precision": "amp_bf16",
+  "cudnn_benchmark": false,
+  "eager_attention": false,
+  "safetensors_only": true,
+  "rank_softmax": false,
+  "limitations": [
+    "按原 A100 映射将 52 类合并为 46 个评测簇，取簇内 logsumexp 后评分。"
+  ],
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/dima806--medicinal_plants_image_detection/result/run_001/status.json",
+    "native_source_sha256": "278d6978b24a03e6fd828e6d63f264693760ac0a3b678d551492cf4b8552bf94",
+    "execution": {
+      "device": "cuda:0",
+      "precision": "amp_bf16",
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "torch": "2.8.0a0+5228986c39.nv25.06"
+    }
+  },
+  "use_fast": null,
+  "input": {
+    "kind": "parquet",
+    "path": "dataset/indian_170/indian_170.parquet",
+    "shards": 1,
+    "verify_archived_label_mapping": true
+  },
+  "warmup_strategy": "first_batches",
+  "checkpoint_classes": 52,
+  "output_label_groups": [
+    [
+      0
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      5
+    ],
+    [
+      6
+    ],
+    [
+      7
+    ],
+    [
+      8
+    ],
+    [
+      9,
+      50
+    ],
+    [
+      11
+    ],
+    [
+      12
+    ],
+    [
+      13
+    ],
+    [
+      14
+    ],
+    [
+      15,
+      27
+    ],
+    [
+      16
+    ],
+    [
+      17
+    ],
+    [
+      18,
+      46
+    ],
+    [
+      19
+    ],
+    [
+      20
+    ],
+    [
+      21
+    ],
+    [
+      22
+    ],
+    [
+      23
+    ],
+    [
+      24
+    ],
+    [
+      25
+    ],
+    [
+      26
+    ],
+    [
+      28
+    ],
+    [
+      29
+    ],
+    [
+      30
+    ],
+    [
+      31,
+      36
+    ],
+    [
+      32
+    ],
+    [
+      33
+    ],
+    [
+      34
+    ],
+    [
+      35
+    ],
+    [
+      37,
+      51
+    ],
+    [
+      38
+    ],
+    [
+      39
+    ],
+    [
+      40
+    ],
+    [
+      41
+    ],
+    [
+      42
+    ],
+    [
+      43
+    ],
+    [
+      44
+    ],
+    [
+      45
+    ],
+    [
+      47
+    ],
+    [
+      48
+    ],
+    [
+      49
+    ]
+  ]
+}

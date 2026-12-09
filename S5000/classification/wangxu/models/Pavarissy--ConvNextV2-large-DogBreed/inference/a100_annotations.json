@@ -1,0 +1,3883 @@
+{
+  "schema": "model-eval/classification-annotations/v1",
+  "categories": [
+    {
+      "id": 0,
+      "name": "German_shepherd_dog"
+    },
+    {
+      "id": 1,
+      "name": "Keeshond"
+    },
+    {
+      "id": 2,
+      "name": "Doberman_pinscher"
+    },
+    {
+      "id": 3,
+      "name": "Italian_greyhound"
+    },
+    {
+      "id": 4,
+      "name": "Boston_terrier"
+    },
+    {
+      "id": 5,
+      "name": "Lowchen"
+    },
+    {
+      "id": 6,
+      "name": "Newfoundland"
+    },
+    {
+      "id": 7,
+      "name": "Pharaoh_hound"
+    },
+    {
+      "id": 8,
+      "name": "Belgian_tervuren"
+    },
+    {
+      "id": 9,
+      "name": "Briard"
+    },
+    {
+      "id": 10,
+      "name": "Beagle"
+    },
+    {
+      "id": 11,
+      "name": "Collie"
+    },
+    {
+      "id": 12,
+      "name": "Great_dane"
+    },
+    {
+      "id": 13,
+      "name": "Komondor"
+    },
+    {
+      "id": 14,
+      "name": "Bluetick_coonhound"
+    },
+    {
+      "id": 15,
+      "name": "Great_pyrenees"
+    },
+    {
+      "id": 16,
+      "name": "Mastiff"
+    },
+    {
+      "id": 17,
+      "name": "Manchester_terrier"
+    },
+    {
+      "id": 18,
+      "name": "Dogue_de_bordeaux"
+    },
+    {
+      "id": 19,
+      "name": "English_toy_spaniel"
+    },
+    {
+      "id": 20,
+      "name": "Yorkshire_terrier"
+    },
+    {
+      "id": 21,
+      "name": "English_springer_spaniel"
+    },
+    {
+      "id": 22,
+      "name": "Bull_terrier"
+    },
+    {
+      "id": 23,
+      "name": "Norwegian_lundehund"
+    },
+    {
+      "id": 24,
+      "name": "Leonberger"
+    },
+    {
+      "id": 25,
+      "name": "Greater_swiss_mountain_dog"
+    },
+    {
+      "id": 26,
+      "name": "Bloodhound"
+    },
+    {
+      "id": 27,
+      "name": "Boykin_spaniel"
+    },
+    {
+      "id": 28,
+      "name": "Bulldog"
+    },
+    {
+      "id": 29,
+      "name": "Irish_terrier"
+    },
+    {
+      "id": 30,
+      "name": "Anatolian_shepherd_dog"
+    },
+    {
+      "id": 31,
+      "name": "Cairn_terrier"
+    },
+    {
+      "id": 32,
+      "name": "Boxer"
+    },
+    {
+      "id": 33,
+      "name": "Brussels_griffon"
+    },
+    {
+      "id": 34,
+      "name": "Border_terrier"
+    },
+    {
+      "id": 35,
+      "name": "Plott"
+    },
+    {
+      "id": 36,
+      "name": "Cavalier_king_charles_spaniel"
+    },
+    {
+      "id": 37,
+      "name": "Pomeranian"
+    },
+    {
+      "id": 38,
+      "name": "Nova_scotia_duck_tolling_retriever"
+    },
+    {
+      "id": 39,
+      "name": "Dalmatian"
+    },
+    {
+      "id": 40,
+      "name": "Border_collie"
+    },
+    {
+      "id": 41,
+      "name": "Norfolk_terrier"
+    },
+    {
+      "id": 42,
+      "name": "Kuvasz"
+    },
+    {
+      "id": 43,
+      "name": "American_foxhound"
+    },
+    {
+      "id": 44,
+      "name": "Chesapeake_bay_retriever"
+    },
+    {
+      "id": 45,
+      "name": "Australian_terrier"
+    },
+    {
+      "id": 46,
+      "name": "Belgian_malinois"
+    },
+    {
+      "id": 47,
+      "name": "Greyhound"
+    },
+    {
+      "id": 48,
+      "name": "Japanese_chin"
+    },
+    {
+      "id": 49,
+      "name": "Chow_chow"
+    },
+    {
+      "id": 50,
+      "name": "Icelandic_sheepdog"
+    },
+    {
+      "id": 51,
+      "name": "Bernese_mountain_dog"
+    },
+    {
+      "id": 52,
+      "name": "Chinese_shar-pei"
+    },
+    {
+      "id": 53,
+      "name": "Finnish_spitz"
+    },
+    {
+      "id": 54,
+      "name": "Giant_schnauzer"
+    },
+    {
+      "id": 55,
+      "name": "Tibetan_mastiff"
+    },
+    {
+      "id": 56,
+      "name": "Xoloitzcuintli"
+    },
+    {
+      "id": 57,
+      "name": "Pointer"
+    },
+    {
+      "id": 58,
+      "name": "Chinese_crested"
+    },
+    {
+      "id": 59,
+      "name": "Norwich_terrier"
+    },
+    {
+      "id": 60,
+      "name": "Norwegian_buhund"
+    },
+    {
+      "id": 61,
+      "name": "Flat-coated_retriever"
+    },
+    {
+      "id": 62,
+      "name": "Brittany"
+    },
+    {
+      "id": 63,
+      "name": "Old_english_sheepdog"
+    },
+    {
+      "id": 64,
+      "name": "Lakeland_terrier"
+    },
+    {
+      "id": 65,
+      "name": "German_shorthaired_pointer"
+    },
+    {
+      "id": 66,
+      "name": "English_cocker_spaniel"
+    },
+    {
+      "id": 67,
+      "name": "Portuguese_water_dog"
+    },
+    {
+      "id": 68,
+      "name": "Smooth_fox_terrier"
+    },
+    {
+      "id": 69,
+      "name": "Bullmastiff"
+    },
+    {
+      "id": 70,
+      "name": "German_pinscher"
+    },
+    {
+      "id": 71,
+      "name": "Norwegian_elkhound"
+    },
+    {
+      "id": 72,
+      "name": "Bichon_frise"
+    },
+    {
+      "id": 73,
+      "name": "Curly-coated_retriever"
+    },
+    {
+      "id": 74,
+      "name": "Petit_basset_griffon_vendeen"
+    },
+    {
+      "id": 75,
+      "name": "Entlebucher_mountain_dog"
+    },
+    {
+      "id": 76,
+      "name": "Borzoi"
+    },
+    {
+      "id": 77,
+      "name": "Parson_russell_terrier"
+    },
+    {
+      "id": 78,
+      "name": "French_bulldog"
+    },
+    {
+      "id": 79,
+      "name": "Basenji"
+    },
+    {
+      "id": 80,
+      "name": "Alaskan_malamute"
+    },
+    {
+      "id": 81,
+      "name": "Clumber_spaniel"
+    },
+    {
+      "id": 82,
+      "name": "Kerry_blue_terrier"
+    },
+    {
+      "id": 83,
+      "name": "Silky_terrier"
+    },
+    {
+      "id": 84,
+      "name": "Airedale_terrier"
+    },
+    {
+      "id": 85,
+      "name": "Havanese"
+    },
+    {
+      "id": 86,
+      "name": "Labrador_retriever"
+    },
+    {
+      "id": 87,
+      "name": "English_setter"
+    },
+    {
+      "id": 88,
+      "name": "Dandie_dinmont_terrier"
+    },
+    {
+      "id": 89,
+      "name": "Pembroke_welsh_corgi"
+    },
+    {
+      "id": 90,
+      "name": "Australian_cattle_dog"
+    },
+    {
+      "id": 91,
+      "name": "Cardigan_welsh_corgi"
+    },
+    {
+      "id": 92,
+      "name": "Otterhound"
+    },
+    {
+      "id": 93,
+      "name": "Basset_hound"
+    },
+    {
+      "id": 94,
+      "name": "Afghan_hound"
+    },
+    {
+      "id": 95,
+      "name": "Irish_water_spaniel"
+    },
+    {
+      "id": 96,
+      "name": "Akita"
+    },
+    {
+      "id": 97,
+      "name": "Field_spaniel"
+    },
+    {
+      "id": 98,
+      "name": "Miniature_schnauzer"
+    },
+    {
+      "id": 99,
+      "name": "Irish_wolfhound"
+    },
+    {
+      "id": 100,
+      "name": "Affenpinscher"
+    },
+    {
+      "id": 101,
+      "name": "Chihuahua"
+    },
+    {
+      "id": 102,
+      "name": "Dachshund"
+    },
+    {
+      "id": 103,
+      "name": "German_wirehaired_pointer"
+    },
+    {
+      "id": 104,
+      "name": "Welsh_springer_spaniel"
+    },
+    {
+      "id": 105,
+      "name": "Golden_retriever"
+    },
+    {
+      "id": 106,
+      "name": "Maltese"
+    },
+    {
+      "id": 107,
+      "name": "Irish_setter"
+    },
+    {
+      "id": 108,
+      "name": "Poodle"
+    },
+    {
+      "id": 109,
+      "name": "Neapolitan_mastiff"
+    },
+    {
+      "id": 110,
+      "name": "Cocker_spaniel"
+    },
+    {
+      "id": 111,
+      "name": "Wirehaired_pointing_griffon"
+    },
+    {
+      "id": 112,
+      "name": "Pekingese"
+    },
+    {
+      "id": 113,
+      "name": "Beauceron"
+    },
+    {
+      "id": 114,
+      "name": "Canaan_dog"
+    },
+    {
+      "id": 115,
+      "name": "Black_and_tan_coonhound"
+    },
+    {
+      "id": 116,
+      "name": "Australian_shepherd"
+    },
+    {
+      "id": 117,
+      "name": "Bedlington_terrier"
+    },
+    {
+      "id": 118,
+      "name": "Gordon_setter"
+    },
+    {
+      "id": 119,
+      "name": "Irish_red_and_white_setter"
+    },
+    {
+      "id": 120,
+      "name": "Bearded_collie"
+    },
+    {
+      "id": 121,
+      "name": "Papillon"
+    },
+    {
+      "id": 122,
+      "name": "Saint_bernard"
+    },
+    {
+      "id": 123,
+      "name": "Ibizan_hound"
+    },
+    {
+      "id": 124,
+      "name": "Lhasa_apso"
+    },
+    {
+      "id": 125,
+      "name": "American_eskimo_dog"
+    },
+    {
+      "id": 126,
+      "name": "Bouvier_des_flandres"
+    },
+    {
+      "id": 127,
+      "name": "Cane_corso"
+    },
+    {
+      "id": 128,
+      "name": "Black_russian_terrier"
+    },
+    {
+      "id": 129,
+      "name": "Belgian_sheepdog"
+    },
+    {
+      "id": 130,
+      "name": "American_staffordshire_terrier"
+    },
+    {
+      "id": 131,
+      "name": "Glen_of_imaal_terrier"
+    },
+    {
+      "id": 132,
+      "name": "American_water_spaniel"
+    }
+  ],
+  "samples": [
+    {
+      "sample_id": "001.Affenpinscher/Affenpinscher_00003.jpg",
+      "label": 100
+    },
+    {
+      "sample_id": "001.Affenpinscher/Affenpinscher_00023.jpg",
+      "label": 100
+    },
+    {
+      "sample_id": "001.Affenpinscher/Affenpinscher_00036.jpg",
+      "label": 100
+    },
+    {
+      "sample_id": "001.Affenpinscher/Affenpinscher_00047.jpg",
+      "label": 100
+    },
+    {
+      "sample_id": "001.Affenpinscher/Affenpinscher_00048.jpg",
+      "label": 100
+    },
+    {
+      "sample_id": "001.Affenpinscher/Affenpinscher_00058.jpg",
+      "label": 100
+    },
+    {
+      "sample_id": "001.Affenpinscher/Affenpinscher_00071.jpg",
+      "label": 100
+    },
+    {
+      "sample_id": "001.Affenpinscher/Affenpinscher_00078.jpg",
+      "label": 100
+    },
+    {
+      "sample_id": "002.Afghan_hound/Afghan_hound_00116.jpg",
+      "label": 94
+    },
+    {
+      "sample_id": "002.Afghan_hound/Afghan_hound_00125.jpg",
+      "label": 94
+    },
+    {
+      "sample_id": "002.Afghan_hound/Afghan_hound_00139.jpg",
+      "label": 94
+    },
+    {
+      "sample_id": "002.Afghan_hound/Afghan_hound_00141.jpg",
+      "label": 94
+    },
+    {
+      "sample_id": "002.Afghan_hound/Afghan_hound_00143.jpg",
+      "label": 94
+    },
+    {
+      "sample_id": "002.Afghan_hound/Afghan_hound_00146.jpg",
+      "label": 94
+    },
+    {
+      "sample_id": "002.Afghan_hound/Afghan_hound_00149.jpg",
+      "label": 94
+    },
+    {
+      "sample_id": "002.Afghan_hound/Afghan_hound_00151.jpg",
+      "label": 94
+    },
+    {
+      "sample_id": "003.Airedale_terrier/Airedale_terrier_00166.jpg",
+      "label": 84
+    },
+    {
+      "sample_id": "003.Airedale_terrier/Airedale_terrier_00175.jpg",
+      "label": 84
+    },
+    {
+      "sample_id": "003.Airedale_terrier/Airedale_terrier_00179.jpg",
+      "label": 84
+    },
+    {
+      "sample_id": "003.Airedale_terrier/Airedale_terrier_00207.jpg",
+      "label": 84
+    },
+    {
+      "sample_id": "003.Airedale_terrier/Airedale_terrier_00210.jpg",
+      "label": 84
+    },
+    {
+      "sample_id": "003.Airedale_terrier/Airedale_terrier_00214.jpg",
+      "label": 84
+    },
+    {
+      "sample_id": "004.Akita/Akita_00244.jpg",
+      "label": 96
+    },
+    {
+      "sample_id": "004.Akita/Akita_00258.jpg",
+      "label": 96
+    },
+    {
+      "sample_id": "004.Akita/Akita_00262.jpg",
+      "label": 96
+    },
+    {
+      "sample_id": "004.Akita/Akita_00263.jpg",
+      "label": 96
+    },
+    {
+      "sample_id": "004.Akita/Akita_00270.jpg",
+      "label": 96
+    },
+    {
+      "sample_id": "004.Akita/Akita_00276.jpg",
+      "label": 96
+    },
+    {
+      "sample_id": "004.Akita/Akita_00282.jpg",
+      "label": 96
+    },
+    {
+      "sample_id": "004.Akita/Akita_00296.jpg",
+      "label": 96
+    },
+    {
+      "sample_id": "005.Alaskan_malamute/Alaskan_malamute_00309.jpg",
+      "label": 80
+    },
+    {
+      "sample_id": "005.Alaskan_malamute/Alaskan_malamute_00330.jpg",
+      "label": 80
+    },
+    {
+      "sample_id": "005.Alaskan_malamute/Alaskan_malamute_00346.jpg",
+      "label": 80
+    },
+    {
+      "sample_id": "005.Alaskan_malamute/Alaskan_malamute_00354.jpg",
+      "label": 80
+    },
+    {
+      "sample_id": "005.Alaskan_malamute/Alaskan_malamute_00360.jpg",
+      "label": 80
+    },
+    {
+      "sample_id": "005.Alaskan_malamute/Alaskan_malamute_00362.jpg",
+      "label": 80
+    },
+    {
+      "sample_id": "005.Alaskan_malamute/Alaskan_malamute_00375.jpg",
+      "label": 80
+    },
+    {
+      "sample_id": "005.Alaskan_malamute/Alaskan_malamute_00383.jpg",
+      "label": 80
+    },
+    {
+      "sample_id": "005.Alaskan_malamute/Alaskan_malamute_00386.jpg",
+      "label": 80
+    },
+    {
+      "sample_id": "005.Alaskan_malamute/Alaskan_malamute_00387.jpg",
+      "label": 80
+    },
+    {
+      "sample_id": "006.American_eskimo_dog/American_eskimo_dog_00406.jpg",
+      "label": 125
+    },
+    {
+      "sample_id": "006.American_eskimo_dog/American_eskimo_dog_00407.jpg",
+      "label": 125
+    },
+    {
+      "sample_id": "006.American_eskimo_dog/American_eskimo_dog_00415.jpg",
+      "label": 125
+    },
+    {
+      "sample_id": "006.American_eskimo_dog/American_eskimo_dog_00451.jpg",
+      "label": 125
+    },
+    {
+      "sample_id": "006.American_eskimo_dog/American_eskimo_dog_00452.jpg",
+      "label": 125
+    },
+    {
+      "sample_id": "006.American_eskimo_dog/American_eskimo_dog_00454.jpg",
+      "label": 125
+    },
+    {
+      "sample_id": "006.American_eskimo_dog/American_eskimo_dog_00467.jpg",
+      "label": 125
+    },
+    {
+      "sample_id": "006.American_eskimo_dog/American_eskimo_dog_00471.jpg",
+      "label": 125
+    },
+    {
+      "sample_id": "007.American_foxhound/American_foxhound_00484.jpg",
+      "label": 43
+    },
+    {
+      "sample_id": "007.American_foxhound/American_foxhound_00512.jpg",
+      "label": 43
+    },
+    {
+      "sample_id": "007.American_foxhound/American_foxhound_00519.jpg",
+      "label": 43
+    },
+    {
+      "sample_id": "007.American_foxhound/American_foxhound_00522.jpg",
+      "label": 43
+    },
+    {
+      "sample_id": "007.American_foxhound/American_foxhound_00524.jpg",
+      "label": 43
+    },
+    {
+      "sample_id": "007.American_foxhound/American_foxhound_00531.jpg",
+      "label": 43
+    },
+    {
+      "sample_id": "007.American_foxhound/American_foxhound_00535.jpg",
+      "label": 43
+    },
+    {
+      "sample_id": "008.American_staffordshire_terrier/American_staffordshire_terrier_00538.jpg",
+      "label": 130
+    },
+    {
+      "sample_id": "008.American_staffordshire_terrier/American_staffordshire_terrier_00539.jpg",
+      "label": 130
+    },
+    {
+      "sample_id": "008.American_staffordshire_terrier/American_staffordshire_terrier_00540.jpg",
+      "label": 130
+    },
+    {
+      "sample_id": "008.American_staffordshire_terrier/American_staffordshire_terrier_00556.jpg",
+      "label": 130
+    },
+    {
+      "sample_id": "008.American_staffordshire_terrier/American_staffordshire_terrier_00567.jpg",
+      "label": 130
+    },
+    {
+      "sample_id": "008.American_staffordshire_terrier/American_staffordshire_terrier_00579.jpg",
+      "label": 130
+    },
+    {
+      "sample_id": "008.American_staffordshire_terrier/American_staffordshire_terrier_00580.jpg",
+      "label": 130
+    },
+    {
+      "sample_id": "008.American_staffordshire_terrier/American_staffordshire_terrier_00607.jpg",
+      "label": 130
+    },
+    {
+      "sample_id": "009.American_water_spaniel/American_water_spaniel_00624.jpg",
+      "label": 132
+    },
+    {
+      "sample_id": "009.American_water_spaniel/American_water_spaniel_00631.jpg",
+      "label": 132
+    },
+    {
+      "sample_id": "009.American_water_spaniel/American_water_spaniel_00646.jpg",
+      "label": 132
+    },
+    {
+      "sample_id": "009.American_water_spaniel/American_water_spaniel_00655.jpg",
+      "label": 132
+    },
+    {
+      "sample_id": "010.Anatolian_shepherd_dog/Anatolian_shepherd_dog_00661.jpg",
+      "label": 30
+    },
+    {
+      "sample_id": "010.Anatolian_shepherd_dog/Anatolian_shepherd_dog_00669.jpg",
+      "label": 30
+    },
+    {
+      "sample_id": "010.Anatolian_shepherd_dog/Anatolian_shepherd_dog_00673.jpg",
+      "label": 30
+    },
+    {
+      "sample_id": "010.Anatolian_shepherd_dog/Anatolian_shepherd_dog_00690.jpg",
+      "label": 30
+    },
+    {
+      "sample_id": "010.Anatolian_shepherd_dog/Anatolian_shepherd_dog_00695.jpg",
+      "label": 30
+    },
+    {
+      "sample_id": "010.Anatolian_shepherd_dog/Anatolian_shepherd_dog_00710.jpg",
+      "label": 30
+    },
+    {
+      "sample_id": "011.Australian_cattle_dog/Australian_cattle_dog_00727.jpg",
+      "label": 90
+    },
+    {
+      "sample_id": "011.Australian_cattle_dog/Australian_cattle_dog_00728.jpg",
+      "label": 90
+    },
+    {
+      "sample_id": "011.Australian_cattle_dog/Australian_cattle_dog_00730.jpg",
+      "label": 90
+    },
+    {
+      "sample_id": "011.Australian_cattle_dog/Australian_cattle_dog_00734.jpg",
+      "label": 90
+    },
+    {
+      "sample_id": "011.Australian_cattle_dog/Australian_cattle_dog_00761.jpg",
+      "label": 90
+    },
+    {
+      "sample_id": "011.Australian_cattle_dog/Australian_cattle_dog_00781.jpg",
+      "label": 90
+    },
+    {
+      "sample_id": "011.Australian_cattle_dog/Australian_cattle_dog_00788.jpg",
+      "label": 90
+    },
+    {
+      "sample_id": "011.Australian_cattle_dog/Australian_cattle_dog_00792.jpg",
+      "label": 90
+    },
+    {
+      "sample_id": "011.Australian_cattle_dog/Australian_cattle_dog_00803.jpg",
+      "label": 90
+    },
+    {
+      "sample_id": "012.Australian_shepherd/Australian_shepherd_00830.jpg",
+      "label": 116
+    },
+    {
+      "sample_id": "012.Australian_shepherd/Australian_shepherd_00836.jpg",
+      "label": 116
+    },
+    {
+      "sample_id": "012.Australian_shepherd/Australian_shepherd_00843.jpg",
+      "label": 116
+    },
+    {
+      "sample_id": "012.Australian_shepherd/Australian_shepherd_00848.jpg",
+      "label": 116
+    },
+    {
+      "sample_id": "012.Australian_shepherd/Australian_shepherd_00853.jpg",
+      "label": 116
+    },
+    {
+      "sample_id": "012.Australian_shepherd/Australian_shepherd_00864.jpg",
+      "label": 116
+    },
+    {
+      "sample_id": "012.Australian_shepherd/Australian_shepherd_00868.jpg",
+      "label": 116
+    },
+    {
+      "sample_id": "012.Australian_shepherd/Australian_shepherd_00870.jpg",
+      "label": 116
+    },
+    {
+      "sample_id": "012.Australian_shepherd/Australian_shepherd_00887.jpg",
+      "label": 116
+    },
+    {
+      "sample_id": "013.Australian_terrier/Australian_terrier_00897.jpg",
+      "label": 45
+    },
+    {
+      "sample_id": "013.Australian_terrier/Australian_terrier_00900.jpg",
+      "label": 45
+    },
+    {
+      "sample_id": "013.Australian_terrier/Australian_terrier_00918.jpg",
+      "label": 45
+    },
+    {
+      "sample_id": "013.Australian_terrier/Australian_terrier_00923.jpg",
+      "label": 45
+    },
+    {
+      "sample_id": "013.Australian_terrier/Australian_terrier_00925.jpg",
+      "label": 45
+    },
+    {
+      "sample_id": "013.Australian_terrier/Australian_terrier_00930.jpg",
+      "label": 45
+    },
+    {
+      "sample_id": "014.Basenji/Basenji_00955.jpg",
+      "label": 79
+    },
+    {
+      "sample_id": "014.Basenji/Basenji_00959.jpg",
+      "label": 79
+    },
+    {
+      "sample_id": "014.Basenji/Basenji_00961.jpg",
+      "label": 79
+    },
+    {
+      "sample_id": "014.Basenji/Basenji_00974.jpg",
+      "label": 79
+    },
+    {
+      "sample_id": "014.Basenji/Basenji_00978.jpg",
+      "label": 79
+    },
+    {
+      "sample_id": "014.Basenji/Basenji_00985.jpg",
+      "label": 79
+    },
+    {
+      "sample_id": "014.Basenji/Basenji_00987.jpg",
+      "label": 79
+    },
+    {
+      "sample_id": "014.Basenji/Basenji_01009.jpg",
+      "label": 79
+    },
+    {
+      "sample_id": "014.Basenji/Basenji_01029.jpg",
+      "label": 79
+    },
+    {
+      "sample_id": "015.Basset_hound/Basset_hound_01034.jpg",
+      "label": 93
+    },
+    {
+      "sample_id": "015.Basset_hound/Basset_hound_01044.jpg",
+      "label": 93
+    },
+    {
+      "sample_id": "015.Basset_hound/Basset_hound_01059.jpg",
+      "label": 93
+    },
+    {
+      "sample_id": "015.Basset_hound/Basset_hound_01067.jpg",
+      "label": 93
+    },
+    {
+      "sample_id": "015.Basset_hound/Basset_hound_01071.jpg",
+      "label": 93
+    },
+    {
+      "sample_id": "015.Basset_hound/Basset_hound_01080.jpg",
+      "label": 93
+    },
+    {
+      "sample_id": "015.Basset_hound/Basset_hound_01085.jpg",
+      "label": 93
+    },
+    {
+      "sample_id": "015.Basset_hound/Basset_hound_01097.jpg",
+      "label": 93
+    },
+    {
+      "sample_id": "015.Basset_hound/Basset_hound_01106.jpg",
+      "label": 93
+    },
+    {
+      "sample_id": "015.Basset_hound/Basset_hound_01121.jpg",
+      "label": 93
+    },
+    {
+      "sample_id": "016.Beagle/Beagle_01130.jpg",
+      "label": 10
+    },
+    {
+      "sample_id": "016.Beagle/Beagle_01141.jpg",
+      "label": 10
+    },
+    {
+      "sample_id": "016.Beagle/Beagle_01144.jpg",
+      "label": 10
+    },
+    {
+      "sample_id": "016.Beagle/Beagle_01150.jpg",
+      "label": 10
+    },
+    {
+      "sample_id": "016.Beagle/Beagle_01155.jpg",
+      "label": 10
+    },
+    {
+      "sample_id": "016.Beagle/Beagle_01156.jpg",
+      "label": 10
+    },
+    {
+      "sample_id": "016.Beagle/Beagle_01196.jpg",
+      "label": 10
+    },
+    {
+      "sample_id": "016.Beagle/Beagle_01197.jpg",
+      "label": 10
+    },
+    {
+      "sample_id": "017.Bearded_collie/Bearded_collie_01205.jpg",
+      "label": 120
+    },
+    {
+      "sample_id": "017.Bearded_collie/Bearded_collie_01215.jpg",
+      "label": 120
+    },
+    {
+      "sample_id": "017.Bearded_collie/Bearded_collie_01221.jpg",
+      "label": 120
+    },
+    {
+      "sample_id": "017.Bearded_collie/Bearded_collie_01227.jpg",
+      "label": 120
+    },
+    {
+      "sample_id": "017.Bearded_collie/Bearded_collie_01231.jpg",
+      "label": 120
+    },
+    {
+      "sample_id": "017.Bearded_collie/Bearded_collie_01233.jpg",
+      "label": 120
+    },
+    {
+      "sample_id": "017.Bearded_collie/Bearded_collie_01253.jpg",
+      "label": 120
+    },
+    {
+      "sample_id": "017.Bearded_collie/Bearded_collie_01274.jpg",
+      "label": 120
+    },
+    {
+      "sample_id": "018.Beauceron/Beauceron_01284.jpg",
+      "label": 113
+    },
+    {
+      "sample_id": "018.Beauceron/Beauceron_01292.jpg",
+      "label": 113
+    },
+    {
+      "sample_id": "018.Beauceron/Beauceron_01299.jpg",
+      "label": 113
+    },
+    {
+      "sample_id": "018.Beauceron/Beauceron_01303.jpg",
+      "label": 113
+    },
+    {
+      "sample_id": "018.Beauceron/Beauceron_01310.jpg",
+      "label": 113
+    },
+    {
+      "sample_id": "018.Beauceron/Beauceron_01319.jpg",
+      "label": 113
+    },
+    {
+      "sample_id": "018.Beauceron/Beauceron_01328.jpg",
+      "label": 113
+    },
+    {
+      "sample_id": "019.Bedlington_terrier/Bedlington_terrier_01340.jpg",
+      "label": 117
+    },
+    {
+      "sample_id": "019.Bedlington_terrier/Bedlington_terrier_01363.jpg",
+      "label": 117
+    },
+    {
+      "sample_id": "019.Bedlington_terrier/Bedlington_terrier_01368.jpg",
+      "label": 117
+    },
+    {
+      "sample_id": "019.Bedlington_terrier/Bedlington_terrier_01369.jpg",
+      "label": 117
+    },
+    {
+      "sample_id": "019.Bedlington_terrier/Bedlington_terrier_01381.jpg",
+      "label": 117
+    },
+    {
+      "sample_id": "019.Bedlington_terrier/Bedlington_terrier_01392.jpg",
+      "label": 117
+    },
+    {
+      "sample_id": "020.Belgian_malinois/Belgian_malinois_01407.jpg",
+      "label": 46
+    },
+    {
+      "sample_id": "020.Belgian_malinois/Belgian_malinois_01441.jpg",
+      "label": 46
+    },
+    {
+      "sample_id": "020.Belgian_malinois/Belgian_malinois_01445.jpg",
+      "label": 46
+    },
+    {
+      "sample_id": "020.Belgian_malinois/Belgian_malinois_01452.jpg",
+      "label": 46
+    },
+    {
+      "sample_id": "020.Belgian_malinois/Belgian_malinois_01460.jpg",
+      "label": 46
+    },
+    {
+      "sample_id": "020.Belgian_malinois/Belgian_malinois_01469.jpg",
+      "label": 46
+    },
+    {
+      "sample_id": "020.Belgian_malinois/Belgian_malinois_01471.jpg",
+      "label": 46
+    },
+    {
+      "sample_id": "020.Belgian_malinois/Belgian_malinois_01472.jpg",
+      "label": 46
+    },
+    {
+      "sample_id": "021.Belgian_sheepdog/Belgian_sheepdog_01482.jpg",
+      "label": 129
+    },
+    {
+      "sample_id": "021.Belgian_sheepdog/Belgian_sheepdog_01486.jpg",
+      "label": 129
+    },
+    {
+      "sample_id": "021.Belgian_sheepdog/Belgian_sheepdog_01488.jpg",
+      "label": 129
+    },
+    {
+      "sample_id": "021.Belgian_sheepdog/Belgian_sheepdog_01491.jpg",
+      "label": 129
+    },
+    {
+      "sample_id": "021.Belgian_sheepdog/Belgian_sheepdog_01540.jpg",
+      "label": 129
+    },
+    {
+      "sample_id": "021.Belgian_sheepdog/Belgian_sheepdog_01548.jpg",
+      "label": 129
+    },
+    {
+      "sample_id": "021.Belgian_sheepdog/Belgian_sheepdog_01554.jpg",
+      "label": 129
+    },
+    {
+      "sample_id": "021.Belgian_sheepdog/Belgian_sheepdog_01555.jpg",
+      "label": 129
+    },
+    {
+      "sample_id": "022.Belgian_tervuren/Belgian_tervuren_01561.jpg",
+      "label": 8
+    },
+    {
+      "sample_id": "022.Belgian_tervuren/Belgian_tervuren_01574.jpg",
+      "label": 8
+    },
+    {
+      "sample_id": "022.Belgian_tervuren/Belgian_tervuren_01585.jpg",
+      "label": 8
+    },
+    {
+      "sample_id": "022.Belgian_tervuren/Belgian_tervuren_01588.jpg",
+      "label": 8
+    },
+    {
+      "sample_id": "022.Belgian_tervuren/Belgian_tervuren_01601.jpg",
+      "label": 8
+    },
+    {
+      "sample_id": "022.Belgian_tervuren/Belgian_tervuren_01607.jpg",
+      "label": 8
+    },
+    {
+      "sample_id": "023.Bernese_mountain_dog/Bernese_mountain_dog_01617.jpg",
+      "label": 51
+    },
+    {
+      "sample_id": "023.Bernese_mountain_dog/Bernese_mountain_dog_01622.jpg",
+      "label": 51
+    },
+    {
+      "sample_id": "023.Bernese_mountain_dog/Bernese_mountain_dog_01632.jpg",
+      "label": 51
+    },
+    {
+      "sample_id": "023.Bernese_mountain_dog/Bernese_mountain_dog_01638.jpg",
+      "label": 51
+    },
+    {
+      "sample_id": "023.Bernese_mountain_dog/Bernese_mountain_dog_01646.jpg",
+      "label": 51
+    },
+    {
+      "sample_id": "023.Bernese_mountain_dog/Bernese_mountain_dog_01653.jpg",
+      "label": 51
+    },
+    {
+      "sample_id": "023.Bernese_mountain_dog/Bernese_mountain_dog_01657.jpg",
+      "label": 51
+    },
+    {
+      "sample_id": "023.Bernese_mountain_dog/Bernese_mountain_dog_01682.jpg",
+      "label": 51
+    },
+    {
+      "sample_id": "024.Bichon_frise/Bichon_frise_01707.jpg",
+      "label": 72
+    },
+    {
+      "sample_id": "024.Bichon_frise/Bichon_frise_01719.jpg",
+      "label": 72
+    },
+    {
+      "sample_id": "024.Bichon_frise/Bichon_frise_01726.jpg",
+      "label": 72
+    },
+    {
+      "sample_id": "024.Bichon_frise/Bichon_frise_01753.jpg",
+      "label": 72
+    },
+    {
+      "sample_id": "024.Bichon_frise/Bichon_frise_01757.jpg",
+      "label": 72
+    },
+    {
+      "sample_id": "024.Bichon_frise/Bichon_frise_01759.jpg",
+      "label": 72
+    },
+    {
+      "sample_id": "024.Bichon_frise/Bichon_frise_01760.jpg",
+      "label": 72
+    },
+    {
+      "sample_id": "024.Bichon_frise/Bichon_frise_01767.jpg",
+      "label": 72
+    },
+    {
+      "sample_id": "025.Black_and_tan_coonhound/Black_and_tan_coonhound_01789.jpg",
+      "label": 115
+    },
+    {
+      "sample_id": "025.Black_and_tan_coonhound/Black_and_tan_coonhound_01795.jpg",
+      "label": 115
+    },
+    {
+      "sample_id": "025.Black_and_tan_coonhound/Black_and_tan_coonhound_01801.jpg",
+      "label": 115
+    },
+    {
+      "sample_id": "025.Black_and_tan_coonhound/Black_and_tan_coonhound_01803.jpg",
+      "label": 115
+    },
+    {
+      "sample_id": "026.Black_russian_terrier/Black_russian_terrier_01827.jpg",
+      "label": 128
+    },
+    {
+      "sample_id": "026.Black_russian_terrier/Black_russian_terrier_01837.jpg",
+      "label": 128
+    },
+    {
+      "sample_id": "026.Black_russian_terrier/Black_russian_terrier_01840.jpg",
+      "label": 128
+    },
+    {
+      "sample_id": "026.Black_russian_terrier/Black_russian_terrier_01849.jpg",
+      "label": 128
+    },
+    {
+      "sample_id": "026.Black_russian_terrier/Black_russian_terrier_01868.jpg",
+      "label": 128
+    },
+    {
+      "sample_id": "027.Bloodhound/Bloodhound_01871.jpg",
+      "label": 26
+    },
+    {
+      "sample_id": "027.Bloodhound/Bloodhound_01885.jpg",
+      "label": 26
+    },
+    {
+      "sample_id": "027.Bloodhound/Bloodhound_01900.jpg",
+      "label": 26
+    },
+    {
+      "sample_id": "027.Bloodhound/Bloodhound_01906.jpg",
+      "label": 26
+    },
+    {
+      "sample_id": "027.Bloodhound/Bloodhound_01912.jpg",
+      "label": 26
+    },
+    {
+      "sample_id": "027.Bloodhound/Bloodhound_01921.jpg",
+      "label": 26
+    },
+    {
+      "sample_id": "027.Bloodhound/Bloodhound_01923.jpg",
+      "label": 26
+    },
+    {
+      "sample_id": "027.Bloodhound/Bloodhound_01934.jpg",
+      "label": 26
+    },
+    {
+      "sample_id": "028.Bluetick_coonhound/Bluetick_coonhound_01956.jpg",
+      "label": 14
+    },
+    {
+      "sample_id": "028.Bluetick_coonhound/Bluetick_coonhound_01968.jpg",
+      "label": 14
+    },
+    {
+      "sample_id": "028.Bluetick_coonhound/Bluetick_coonhound_01982.jpg",
+      "label": 14
+    },
+    {
+      "sample_id": "028.Bluetick_coonhound/Bluetick_coonhound_01989.jpg",
+      "label": 14
+    },
+    {
+      "sample_id": "029.Border_collie/Border_collie_01997.jpg",
+      "label": 40
+    },
+    {
+      "sample_id": "029.Border_collie/Border_collie_02006.jpg",
+      "label": 40
+    },
+    {
+      "sample_id": "029.Border_collie/Border_collie_02008.jpg",
+      "label": 40
+    },
+    {
+      "sample_id": "029.Border_collie/Border_collie_02035.jpg",
+      "label": 40
+    },
+    {
+      "sample_id": "029.Border_collie/Border_collie_02039.jpg",
+      "label": 40
+    },
+    {
+      "sample_id": "029.Border_collie/Border_collie_02051.jpg",
+      "label": 40
+    },
+    {
+      "sample_id": "029.Border_collie/Border_collie_02053.jpg",
+      "label": 40
+    },
+    {
+      "sample_id": "029.Border_collie/Border_collie_02056.jpg",
+      "label": 40
+    },
+    {
+      "sample_id": "029.Border_collie/Border_collie_02077.jpg",
+      "label": 40
+    },
+    {
+      "sample_id": "029.Border_collie/Border_collie_02081.jpg",
+      "label": 40
+    },
+    {
+      "sample_id": "030.Border_terrier/Border_terrier_02090.jpg",
+      "label": 34
+    },
+    {
+      "sample_id": "030.Border_terrier/Border_terrier_02096.jpg",
+      "label": 34
+    },
+    {
+      "sample_id": "030.Border_terrier/Border_terrier_02097.jpg",
+      "label": 34
+    },
+    {
+      "sample_id": "030.Border_terrier/Border_terrier_02110.jpg",
+      "label": 34
+    },
+    {
+      "sample_id": "030.Border_terrier/Border_terrier_02136.jpg",
+      "label": 34
+    },
+    {
+      "sample_id": "030.Border_terrier/Border_terrier_02141.jpg",
+      "label": 34
+    },
+    {
+      "sample_id": "030.Border_terrier/Border_terrier_02148.jpg",
+      "label": 34
+    },
+    {
+      "sample_id": "031.Borzoi/Borzoi_02154.jpg",
+      "label": 76
+    },
+    {
+      "sample_id": "031.Borzoi/Borzoi_02162.jpg",
+      "label": 76
+    },
+    {
+      "sample_id": "031.Borzoi/Borzoi_02166.jpg",
+      "label": 76
+    },
+    {
+      "sample_id": "031.Borzoi/Borzoi_02181.jpg",
+      "label": 76
+    },
+    {
+      "sample_id": "031.Borzoi/Borzoi_02183.jpg",
+      "label": 76
+    },
+    {
+      "sample_id": "031.Borzoi/Borzoi_02203.jpg",
+      "label": 76
+    },
+    {
+      "sample_id": "031.Borzoi/Borzoi_02220.jpg",
+      "label": 76
+    },
+    {
+      "sample_id": "032.Boston_terrier/Boston_terrier_02256.jpg",
+      "label": 4
+    },
+    {
+      "sample_id": "032.Boston_terrier/Boston_terrier_02260.jpg",
+      "label": 4
+    },
+    {
+      "sample_id": "032.Boston_terrier/Boston_terrier_02281.jpg",
+      "label": 4
+    },
+    {
+      "sample_id": "032.Boston_terrier/Boston_terrier_02287.jpg",
+      "label": 4
+    },
+    {
+      "sample_id": "032.Boston_terrier/Boston_terrier_02291.jpg",
+      "label": 4
+    },
+    {
+      "sample_id": "032.Boston_terrier/Boston_terrier_02294.jpg",
+      "label": 4
+    },
+    {
+      "sample_id": "032.Boston_terrier/Boston_terrier_02297.jpg",
+      "label": 4
+    },
+    {
+      "sample_id": "032.Boston_terrier/Boston_terrier_02301.jpg",
+      "label": 4
+    },
+    {
+      "sample_id": "033.Bouvier_des_flandres/Bouvier_des_flandres_02304.jpg",
+      "label": 126
+    },
+    {
+      "sample_id": "033.Bouvier_des_flandres/Bouvier_des_flandres_02305.jpg",
+      "label": 126
+    },
+    {
+      "sample_id": "033.Bouvier_des_flandres/Bouvier_des_flandres_02328.jpg",
+      "label": 126
+    },
+    {
+      "sample_id": "033.Bouvier_des_flandres/Bouvier_des_flandres_02339.jpg",
+      "label": 126
+    },
+    {
+      "sample_id": "033.Bouvier_des_flandres/Bouvier_des_flandres_02355.jpg",
+      "label": 126
+    },
+    {
+      "sample_id": "034.Boxer/Boxer_02371.jpg",
+      "label": 32
+    },
+    {
+      "sample_id": "034.Boxer/Boxer_02379.jpg",
+      "label": 32
+    },
+    {
+      "sample_id": "034.Boxer/Boxer_02381.jpg",
+      "label": 32
+    },
+    {
+      "sample_id": "034.Boxer/Boxer_02397.jpg",
+      "label": 32
+    },
+    {
+      "sample_id": "034.Boxer/Boxer_02413.jpg",
+      "label": 32
+    },
+    {
+      "sample_id": "034.Boxer/Boxer_02414.jpg",
+      "label": 32
+    },
+    {
+      "sample_id": "034.Boxer/Boxer_02426.jpg",
+      "label": 32
+    },
+    {
+      "sample_id": "034.Boxer/Boxer_02439.jpg",
+      "label": 32
+    },
+    {
+      "sample_id": "035.Boykin_spaniel/Boykin_spaniel_02441.jpg",
+      "label": 27
+    },
+    {
+      "sample_id": "035.Boykin_spaniel/Boykin_spaniel_02484.jpg",
+      "label": 27
+    },
+    {
+      "sample_id": "035.Boykin_spaniel/Boykin_spaniel_02496.jpg",
+      "label": 27
+    },
+    {
+      "sample_id": "035.Boykin_spaniel/Boykin_spaniel_02497.jpg",
+      "label": 27
+    },
+    {
+      "sample_id": "035.Boykin_spaniel/Boykin_spaniel_02500.jpg",
+      "label": 27
+    },
+    {
+      "sample_id": "035.Boykin_spaniel/Boykin_spaniel_02501.jpg",
+      "label": 27
+    },
+    {
+      "sample_id": "036.Briard/Briard_02519.jpg",
+      "label": 9
+    },
+    {
+      "sample_id": "036.Briard/Briard_02521.jpg",
+      "label": 9
+    },
+    {
+      "sample_id": "036.Briard/Briard_02533.jpg",
+      "label": 9
+    },
+    {
+      "sample_id": "036.Briard/Briard_02539.jpg",
+      "label": 9
+    },
+    {
+      "sample_id": "036.Briard/Briard_02540.jpg",
+      "label": 9
+    },
+    {
+      "sample_id": "036.Briard/Briard_02542.jpg",
+      "label": 9
+    },
+    {
+      "sample_id": "036.Briard/Briard_02560.jpg",
+      "label": 9
+    },
+    {
+      "sample_id": "036.Briard/Briard_02575.jpg",
+      "label": 9
+    },
+    {
+      "sample_id": "037.Brittany/Brittany_02591.jpg",
+      "label": 62
+    },
+    {
+      "sample_id": "037.Brittany/Brittany_02601.jpg",
+      "label": 62
+    },
+    {
+      "sample_id": "037.Brittany/Brittany_02607.jpg",
+      "label": 62
+    },
+    {
+      "sample_id": "037.Brittany/Brittany_02622.jpg",
+      "label": 62
+    },
+    {
+      "sample_id": "037.Brittany/Brittany_02633.jpg",
+      "label": 62
+    },
+    {
+      "sample_id": "037.Brittany/Brittany_02648.jpg",
+      "label": 62
+    },
+    {
+      "sample_id": "038.Brussels_griffon/Brussels_griffon_02656.jpg",
+      "label": 33
+    },
+    {
+      "sample_id": "038.Brussels_griffon/Brussels_griffon_02667.jpg",
+      "label": 33
+    },
+    {
+      "sample_id": "038.Brussels_griffon/Brussels_griffon_02678.jpg",
+      "label": 33
+    },
+    {
+      "sample_id": "038.Brussels_griffon/Brussels_griffon_02699.jpg",
+      "label": 33
+    },
+    {
+      "sample_id": "038.Brussels_griffon/Brussels_griffon_02701.jpg",
+      "label": 33
+    },
+    {
+      "sample_id": "038.Brussels_griffon/Brussels_griffon_02707.jpg",
+      "label": 33
+    },
+    {
+      "sample_id": "038.Brussels_griffon/Brussels_griffon_02716.jpg",
+      "label": 33
+    },
+    {
+      "sample_id": "039.Bull_terrier/Bull_terrier_02727.jpg",
+      "label": 22
+    },
+    {
+      "sample_id": "039.Bull_terrier/Bull_terrier_02745.jpg",
+      "label": 22
+    },
+    {
+      "sample_id": "039.Bull_terrier/Bull_terrier_02750.jpg",
+      "label": 22
+    },
+    {
+      "sample_id": "039.Bull_terrier/Bull_terrier_02767.jpg",
+      "label": 22
+    },
+    {
+      "sample_id": "039.Bull_terrier/Bull_terrier_02772.jpg",
+      "label": 22
+    },
+    {
+      "sample_id": "039.Bull_terrier/Bull_terrier_02773.jpg",
+      "label": 22
+    },
+    {
+      "sample_id": "039.Bull_terrier/Bull_terrier_02775.jpg",
+      "label": 22
+    },
+    {
+      "sample_id": "039.Bull_terrier/Bull_terrier_02789.jpg",
+      "label": 22
+    },
+    {
+      "sample_id": "039.Bull_terrier/Bull_terrier_02803.jpg",
+      "label": 22
+    },
+    {
+      "sample_id": "040.Bulldog/Bulldog_02817.jpg",
+      "label": 28
+    },
+    {
+      "sample_id": "040.Bulldog/Bulldog_02828.jpg",
+      "label": 28
+    },
+    {
+      "sample_id": "040.Bulldog/Bulldog_02834.jpg",
+      "label": 28
+    },
+    {
+      "sample_id": "040.Bulldog/Bulldog_02835.jpg",
+      "label": 28
+    },
+    {
+      "sample_id": "040.Bulldog/Bulldog_02842.jpg",
+      "label": 28
+    },
+    {
+      "sample_id": "040.Bulldog/Bulldog_02845.jpg",
+      "label": 28
+    },
+    {
+      "sample_id": "040.Bulldog/Bulldog_02846.jpg",
+      "label": 28
+    },
+    {
+      "sample_id": "041.Bullmastiff/Bullmastiff_02876.jpg",
+      "label": 69
+    },
+    {
+      "sample_id": "041.Bullmastiff/Bullmastiff_02881.jpg",
+      "label": 69
+    },
+    {
+      "sample_id": "041.Bullmastiff/Bullmastiff_02904.jpg",
+      "label": 69
+    },
+    {
+      "sample_id": "041.Bullmastiff/Bullmastiff_02921.jpg",
+      "label": 69
+    },
+    {
+      "sample_id": "041.Bullmastiff/Bullmastiff_02929.jpg",
+      "label": 69
+    },
+    {
+      "sample_id": "041.Bullmastiff/Bullmastiff_02946.jpg",
+      "label": 69
+    },
+    {
+      "sample_id": "041.Bullmastiff/Bullmastiff_02948.jpg",
+      "label": 69
+    },
+    {
+      "sample_id": "041.Bullmastiff/Bullmastiff_02950.jpg",
+      "label": 69
+    },
+    {
+      "sample_id": "041.Bullmastiff/Bullmastiff_02954.jpg",
+      "label": 69
+    },
+    {
+      "sample_id": "042.Cairn_terrier/Cairn_terrier_02965.jpg",
+      "label": 31
+    },
+    {
+      "sample_id": "042.Cairn_terrier/Cairn_terrier_02975.jpg",
+      "label": 31
+    },
+    {
+      "sample_id": "042.Cairn_terrier/Cairn_terrier_02979.jpg",
+      "label": 31
+    },
+    {
+      "sample_id": "042.Cairn_terrier/Cairn_terrier_03004.jpg",
+      "label": 31
+    },
+    {
+      "sample_id": "042.Cairn_terrier/Cairn_terrier_03010.jpg",
+      "label": 31
+    },
+    {
+      "sample_id": "042.Cairn_terrier/Cairn_terrier_03012.jpg",
+      "label": 31
+    },
+    {
+      "sample_id": "042.Cairn_terrier/Cairn_terrier_03022.jpg",
+      "label": 31
+    },
+    {
+      "sample_id": "042.Cairn_terrier/Cairn_terrier_03028.jpg",
+      "label": 31
+    },
+    {
+      "sample_id": "043.Canaan_dog/Canaan_dog_03066.jpg",
+      "label": 114
+    },
+    {
+      "sample_id": "043.Canaan_dog/Canaan_dog_03069.jpg",
+      "label": 114
+    },
+    {
+      "sample_id": "043.Canaan_dog/Canaan_dog_03072.jpg",
+      "label": 114
+    },
+    {
+      "sample_id": "043.Canaan_dog/Canaan_dog_03073.jpg",
+      "label": 114
+    },
+    {
+      "sample_id": "043.Canaan_dog/Canaan_dog_03082.jpg",
+      "label": 114
+    },
+    {
+      "sample_id": "043.Canaan_dog/Canaan_dog_03084.jpg",
+      "label": 114
+    },
+    {
+      "sample_id": "044.Cane_corso/Cane_corso_03110.jpg",
+      "label": 127
+    },
+    {
+      "sample_id": "044.Cane_corso/Cane_corso_03114.jpg",
+      "label": 127
+    },
+    {
+      "sample_id": "044.Cane_corso/Cane_corso_03117.jpg",
+      "label": 127
+    },
+    {
+      "sample_id": "044.Cane_corso/Cane_corso_03132.jpg",
+      "label": 127
+    },
+    {
+      "sample_id": "044.Cane_corso/Cane_corso_03147.jpg",
+      "label": 127
+    },
+    {
+      "sample_id": "044.Cane_corso/Cane_corso_03161.jpg",
+      "label": 127
+    },
+    {
+      "sample_id": "044.Cane_corso/Cane_corso_03166.jpg",
+      "label": 127
+    },
+    {
+      "sample_id": "044.Cane_corso/Cane_corso_03172.jpg",
+      "label": 127
+    },
+    {
+      "sample_id": "045.Cardigan_welsh_corgi/Cardigan_welsh_corgi_03182.jpg",
+      "label": 91
+    },
+    {
+      "sample_id": "045.Cardigan_welsh_corgi/Cardigan_welsh_corgi_03185.jpg",
+      "label": 91
+    },
+    {
+      "sample_id": "045.Cardigan_welsh_corgi/Cardigan_welsh_corgi_03200.jpg",
+      "label": 91
+    },
+    {
+      "sample_id": "045.Cardigan_welsh_corgi/Cardigan_welsh_corgi_03202.jpg",
+      "label": 91
+    },
+    {
+      "sample_id": "045.Cardigan_welsh_corgi/Cardigan_welsh_corgi_03204.jpg",
+      "label": 91
+    },
+    {
+      "sample_id": "045.Cardigan_welsh_corgi/Cardigan_welsh_corgi_03240.jpg",
+      "label": 91
+    },
+    {
+      "sample_id": "045.Cardigan_welsh_corgi/Cardigan_welsh_corgi_03241.jpg",
+      "label": 91
+    },
+    {
+      "sample_id": "046.Cavalier_king_charles_spaniel/Cavalier_king_charles_spaniel_03253.jpg",
+      "label": 36
+    },
+    {
+      "sample_id": "046.Cavalier_king_charles_spaniel/Cavalier_king_charles_spaniel_03254.jpg",
+      "label": 36
+    },
+    {
+      "sample_id": "046.Cavalier_king_charles_spaniel/Cavalier_king_charles_spaniel_03258.jpg",
+      "label": 36
+    },
+    {
+      "sample_id": "046.Cavalier_king_charles_spaniel/Cavalier_king_charles_spaniel_03291.jpg",
+      "label": 36
+    },
+    {
+      "sample_id": "046.Cavalier_king_charles_spaniel/Cavalier_king_charles_spaniel_03294.jpg",
+      "label": 36
+    },
+    {
+      "sample_id": "046.Cavalier_king_charles_spaniel/Cavalier_king_charles_spaniel_03309.jpg",
+      "label": 36
+    },
+    {
+      "sample_id": "046.Cavalier_king_charles_spaniel/Cavalier_king_charles_spaniel_03321.jpg",
+      "label": 36
+    },
+    {
+      "sample_id": "046.Cavalier_king_charles_spaniel/Cavalier_king_charles_spaniel_03323.jpg",
+      "label": 36
+    },
+    {
+      "sample_id": "046.Cavalier_king_charles_spaniel/Cavalier_king_charles_spaniel_03326.jpg",
+      "label": 36
+    },
+    {
+      "sample_id": "047.Chesapeake_bay_retriever/Chesapeake_bay_retriever_03339.jpg",
+      "label": 44
+    },
+    {
+      "sample_id": "047.Chesapeake_bay_retriever/Chesapeake_bay_retriever_03358.jpg",
+      "label": 44
+    },
+    {
+      "sample_id": "047.Chesapeake_bay_retriever/Chesapeake_bay_retriever_03361.jpg",
+      "label": 44
+    },
+    {
+      "sample_id": "047.Chesapeake_bay_retriever/Chesapeake_bay_retriever_03374.jpg",
+      "label": 44
+    },
+    {
+      "sample_id": "047.Chesapeake_bay_retriever/Chesapeake_bay_retriever_03386.jpg",
+      "label": 44
+    },
+    {
+      "sample_id": "047.Chesapeake_bay_retriever/Chesapeake_bay_retriever_03390.jpg",
+      "label": 44
+    },
+    {
+      "sample_id": "047.Chesapeake_bay_retriever/Chesapeake_bay_retriever_03395.jpg",
+      "label": 44
+    },
+    {
+      "sample_id": "048.Chihuahua/Chihuahua_03403.jpg",
+      "label": 101
+    },
+    {
+      "sample_id": "048.Chihuahua/Chihuahua_03405.jpg",
+      "label": 101
+    },
+    {
+      "sample_id": "048.Chihuahua/Chihuahua_03411.jpg",
+      "label": 101
+    },
+    {
+      "sample_id": "048.Chihuahua/Chihuahua_03420.jpg",
+      "label": 101
+    },
+    {
+      "sample_id": "048.Chihuahua/Chihuahua_03427.jpg",
+      "label": 101
+    },
+    {
+      "sample_id": "048.Chihuahua/Chihuahua_03448.jpg",
+      "label": 101
+    },
+    {
+      "sample_id": "048.Chihuahua/Chihuahua_03460.jpg",
+      "label": 101
+    },
+    {
+      "sample_id": "049.Chinese_crested/Chinese_crested_03484.jpg",
+      "label": 58
+    },
+    {
+      "sample_id": "049.Chinese_crested/Chinese_crested_03489.jpg",
+      "label": 58
+    },
+    {
+      "sample_id": "049.Chinese_crested/Chinese_crested_03490.jpg",
+      "label": 58
+    },
+    {
+      "sample_id": "049.Chinese_crested/Chinese_crested_03498.jpg",
+      "label": 58
+    },
+    {
+      "sample_id": "049.Chinese_crested/Chinese_crested_03508.jpg",
+      "label": 58
+    },
+    {
+      "sample_id": "049.Chinese_crested/Chinese_crested_03524.jpg",
+      "label": 58
+    },
+    {
+      "sample_id": "050.Chinese_shar-pei/Chinese_shar-pei_03535.jpg",
+      "label": 52
+    },
+    {
+      "sample_id": "050.Chinese_shar-pei/Chinese_shar-pei_03546.jpg",
+      "label": 52
+    },
+    {
+      "sample_id": "050.Chinese_shar-pei/Chinese_shar-pei_03555.jpg",
+      "label": 52
+    },
+    {
+      "sample_id": "050.Chinese_shar-pei/Chinese_shar-pei_03556.jpg",
+      "label": 52
+    },
+    {
+      "sample_id": "050.Chinese_shar-pei/Chinese_shar-pei_03568.jpg",
+      "label": 52
+    },
+    {
+      "sample_id": "050.Chinese_shar-pei/Chinese_shar-pei_03580.jpg",
+      "label": 52
+    },
+    {
+      "sample_id": "051.Chow_chow/Chow_chow_03591.jpg",
+      "label": 49
+    },
+    {
+      "sample_id": "051.Chow_chow/Chow_chow_03592.jpg",
+      "label": 49
+    },
+    {
+      "sample_id": "051.Chow_chow/Chow_chow_03599.jpg",
+      "label": 49
+    },
+    {
+      "sample_id": "051.Chow_chow/Chow_chow_03608.jpg",
+      "label": 49
+    },
+    {
+      "sample_id": "051.Chow_chow/Chow_chow_03637.jpg",
+      "label": 49
+    },
+    {
+      "sample_id": "051.Chow_chow/Chow_chow_03654.jpg",
+      "label": 49
+    },
+    {
+      "sample_id": "051.Chow_chow/Chow_chow_03660.jpg",
+      "label": 49
+    },
+    {
+      "sample_id": "051.Chow_chow/Chow_chow_03664.jpg",
+      "label": 49
+    },
+    {
+      "sample_id": "052.Clumber_spaniel/Clumber_spaniel_03680.jpg",
+      "label": 81
+    },
+    {
+      "sample_id": "052.Clumber_spaniel/Clumber_spaniel_03697.jpg",
+      "label": 81
+    },
+    {
+      "sample_id": "052.Clumber_spaniel/Clumber_spaniel_03702.jpg",
+      "label": 81
+    },
+    {
+      "sample_id": "052.Clumber_spaniel/Clumber_spaniel_03703.jpg",
+      "label": 81
+    },
+    {
+      "sample_id": "052.Clumber_spaniel/Clumber_spaniel_03712.jpg",
+      "label": 81
+    },
+    {
+      "sample_id": "052.Clumber_spaniel/Clumber_spaniel_03715.jpg",
+      "label": 81
+    },
+    {
+      "sample_id": "053.Cocker_spaniel/Cocker_spaniel_03740.jpg",
+      "label": 110
+    },
+    {
+      "sample_id": "053.Cocker_spaniel/Cocker_spaniel_03743.jpg",
+      "label": 110
+    },
+    {
+      "sample_id": "053.Cocker_spaniel/Cocker_spaniel_03748.jpg",
+      "label": 110
+    },
+    {
+      "sample_id": "053.Cocker_spaniel/Cocker_spaniel_03759.jpg",
+      "label": 110
+    },
+    {
+      "sample_id": "053.Cocker_spaniel/Cocker_spaniel_03765.jpg",
+      "label": 110
+    },
+    {
+      "sample_id": "053.Cocker_spaniel/Cocker_spaniel_03779.jpg",
+      "label": 110
+    },
+    {
+      "sample_id": "054.Collie/Collie_03790.jpg",
+      "label": 11
+    },
+    {
+      "sample_id": "054.Collie/Collie_03794.jpg",
+      "label": 11
+    },
+    {
+      "sample_id": "054.Collie/Collie_03819.jpg",
+      "label": 11
+    },
+    {
+      "sample_id": "054.Collie/Collie_03834.jpg",
+      "label": 11
+    },
+    {
+      "sample_id": "054.Collie/Collie_03835.jpg",
+      "label": 11
+    },
+    {
+      "sample_id": "054.Collie/Collie_03849.jpg",
+      "label": 11
+    },
+    {
+      "sample_id": "054.Collie/Collie_03851.jpg",
+      "label": 11
+    },
+    {
+      "sample_id": "055.Curly-coated_retriever/Curly-coated_retriever_03863.jpg",
+      "label": 73
+    },
+    {
+      "sample_id": "055.Curly-coated_retriever/Curly-coated_retriever_03870.jpg",
+      "label": 73
+    },
+    {
+      "sample_id": "055.Curly-coated_retriever/Curly-coated_retriever_03884.jpg",
+      "label": 73
+    },
+    {
+      "sample_id": "055.Curly-coated_retriever/Curly-coated_retriever_03887.jpg",
+      "label": 73
+    },
+    {
+      "sample_id": "055.Curly-coated_retriever/Curly-coated_retriever_03889.jpg",
+      "label": 73
+    },
+    {
+      "sample_id": "055.Curly-coated_retriever/Curly-coated_retriever_03893.jpg",
+      "label": 73
+    },
+    {
+      "sample_id": "055.Curly-coated_retriever/Curly-coated_retriever_03901.jpg",
+      "label": 73
+    },
+    {
+      "sample_id": "056.Dachshund/Dachshund_03946.jpg",
+      "label": 102
+    },
+    {
+      "sample_id": "056.Dachshund/Dachshund_03953.jpg",
+      "label": 102
+    },
+    {
+      "sample_id": "056.Dachshund/Dachshund_03966.jpg",
+      "label": 102
+    },
+    {
+      "sample_id": "056.Dachshund/Dachshund_03967.jpg",
+      "label": 102
+    },
+    {
+      "sample_id": "056.Dachshund/Dachshund_03987.jpg",
+      "label": 102
+    },
+    {
+      "sample_id": "056.Dachshund/Dachshund_03991.jpg",
+      "label": 102
+    },
+    {
+      "sample_id": "056.Dachshund/Dachshund_03995.jpg",
+      "label": 102
+    },
+    {
+      "sample_id": "056.Dachshund/Dachshund_03996.jpg",
+      "label": 102
+    },
+    {
+      "sample_id": "056.Dachshund/Dachshund_04003.jpg",
+      "label": 102
+    },
+    {
+      "sample_id": "057.Dalmatian/Dalmatian_04006.jpg",
+      "label": 39
+    },
+    {
+      "sample_id": "057.Dalmatian/Dalmatian_04015.jpg",
+      "label": 39
+    },
+    {
+      "sample_id": "057.Dalmatian/Dalmatian_04021.jpg",
+      "label": 39
+    },
+    {
+      "sample_id": "057.Dalmatian/Dalmatian_04030.jpg",
+      "label": 39
+    },
+    {
+      "sample_id": "057.Dalmatian/Dalmatian_04047.jpg",
+      "label": 39
+    },
+    {
+      "sample_id": "057.Dalmatian/Dalmatian_04056.jpg",
+      "label": 39
+    },
+    {
+      "sample_id": "057.Dalmatian/Dalmatian_04059.jpg",
+      "label": 39
+    },
+    {
+      "sample_id": "057.Dalmatian/Dalmatian_04060.jpg",
+      "label": 39
+    },
+    {
+      "sample_id": "057.Dalmatian/Dalmatian_04076.jpg",
+      "label": 39
+    },
+    {
+      "sample_id": "058.Dandie_dinmont_terrier/Dandie_dinmont_terrier_04108.jpg",
+      "label": 88
+    },
+    {
+      "sample_id": "058.Dandie_dinmont_terrier/Dandie_dinmont_terrier_04131.jpg",
+      "label": 88
+    },
+    {
+      "sample_id": "058.Dandie_dinmont_terrier/Dandie_dinmont_terrier_04134.jpg",
+      "label": 88
+    },
+    {
+      "sample_id": "058.Dandie_dinmont_terrier/Dandie_dinmont_terrier_04138.jpg",
+      "label": 88
+    },
+    {
+      "sample_id": "058.Dandie_dinmont_terrier/Dandie_dinmont_terrier_04142.jpg",
+      "label": 88
+    },
+    {
+      "sample_id": "058.Dandie_dinmont_terrier/Dandie_dinmont_terrier_04152.jpg",
+      "label": 88
+    },
+    {
+      "sample_id": "058.Dandie_dinmont_terrier/Dandie_dinmont_terrier_04155.jpg",
+      "label": 88
+    },
+    {
+      "sample_id": "059.Doberman_pinscher/Doberman_pinscher_04156.jpg",
+      "label": 2
+    },
+    {
+      "sample_id": "059.Doberman_pinscher/Doberman_pinscher_04169.jpg",
+      "label": 2
+    },
+    {
+      "sample_id": "059.Doberman_pinscher/Doberman_pinscher_04177.jpg",
+      "label": 2
+    },
+    {
+      "sample_id": "059.Doberman_pinscher/Doberman_pinscher_04190.jpg",
+      "label": 2
+    },
+    {
+      "sample_id": "059.Doberman_pinscher/Doberman_pinscher_04194.jpg",
+      "label": 2
+    },
+    {
+      "sample_id": "059.Doberman_pinscher/Doberman_pinscher_04203.jpg",
+      "label": 2
+    },
+    {
+      "sample_id": "060.Dogue_de_bordeaux/Dogue_de_bordeaux_04216.jpg",
+      "label": 18
+    },
+    {
+      "sample_id": "060.Dogue_de_bordeaux/Dogue_de_bordeaux_04221.jpg",
+      "label": 18
+    },
+    {
+      "sample_id": "060.Dogue_de_bordeaux/Dogue_de_bordeaux_04235.jpg",
+      "label": 18
+    },
+    {
+      "sample_id": "060.Dogue_de_bordeaux/Dogue_de_bordeaux_04246.jpg",
+      "label": 18
+    },
+    {
+      "sample_id": "060.Dogue_de_bordeaux/Dogue_de_bordeaux_04256.jpg",
+      "label": 18
+    },
+    {
+      "sample_id": "060.Dogue_de_bordeaux/Dogue_de_bordeaux_04258.jpg",
+      "label": 18
+    },
+    {
+      "sample_id": "060.Dogue_de_bordeaux/Dogue_de_bordeaux_04259.jpg",
+      "label": 18
+    },
+    {
+      "sample_id": "060.Dogue_de_bordeaux/Dogue_de_bordeaux_04281.jpg",
+      "label": 18
+    },
+    {
+      "sample_id": "061.English_cocker_spaniel/English_cocker_spaniel_04313.jpg",
+      "label": 66
+    },
+    {
+      "sample_id": "061.English_cocker_spaniel/English_cocker_spaniel_04315.jpg",
+      "label": 66
+    },
+    {
+      "sample_id": "061.English_cocker_spaniel/English_cocker_spaniel_04322.jpg",
+      "label": 66
+    },
+    {
+      "sample_id": "061.English_cocker_spaniel/English_cocker_spaniel_04323.jpg",
+      "label": 66
+    },
+    {
+      "sample_id": "061.English_cocker_spaniel/English_cocker_spaniel_04333.jpg",
+      "label": 66
+    },
+    {
+      "sample_id": "061.English_cocker_spaniel/English_cocker_spaniel_04347.jpg",
+      "label": 66
+    },
+    {
+      "sample_id": "061.English_cocker_spaniel/English_cocker_spaniel_04354.jpg",
+      "label": 66
+    },
+    {
+      "sample_id": "061.English_cocker_spaniel/English_cocker_spaniel_04359.jpg",
+      "label": 66
+    },
+    {
+      "sample_id": "062.English_setter/English_setter_04379.jpg",
+      "label": 87
+    },
+    {
+      "sample_id": "062.English_setter/English_setter_04385.jpg",
+      "label": 87
+    },
+    {
+      "sample_id": "062.English_setter/English_setter_04398.jpg",
+      "label": 87
+    },
+    {
+      "sample_id": "062.English_setter/English_setter_04399.jpg",
+      "label": 87
+    },
+    {
+      "sample_id": "062.English_setter/English_setter_04412.jpg",
+      "label": 87
+    },
+    {
+      "sample_id": "062.English_setter/English_setter_04429.jpg",
+      "label": 87
+    },
+    {
+      "sample_id": "063.English_springer_spaniel/English_springer_spaniel_04440.jpg",
+      "label": 21
+    },
+    {
+      "sample_id": "063.English_springer_spaniel/English_springer_spaniel_04446.jpg",
+      "label": 21
+    },
+    {
+      "sample_id": "063.English_springer_spaniel/English_springer_spaniel_04452.jpg",
+      "label": 21
+    },
+    {
+      "sample_id": "063.English_springer_spaniel/English_springer_spaniel_04453.jpg",
+      "label": 21
+    },
+    {
+      "sample_id": "063.English_springer_spaniel/English_springer_spaniel_04457.jpg",
+      "label": 21
+    },
+    {
+      "sample_id": "063.English_springer_spaniel/English_springer_spaniel_04484.jpg",
+      "label": 21
+    },
+    {
+      "sample_id": "063.English_springer_spaniel/English_springer_spaniel_04486.jpg",
+      "label": 21
+    },
+    {
+      "sample_id": "064.English_toy_spaniel/English_toy_spaniel_04508.jpg",
+      "label": 19
+    },
+    {
+      "sample_id": "064.English_toy_spaniel/English_toy_spaniel_04509.jpg",
+      "label": 19
+    },
+    {
+      "sample_id": "064.English_toy_spaniel/English_toy_spaniel_04513.jpg",
+      "label": 19
+    },
+    {
+      "sample_id": "064.English_toy_spaniel/English_toy_spaniel_04532.jpg",
+      "label": 19
+    },
+    {
+      "sample_id": "064.English_toy_spaniel/English_toy_spaniel_04542.jpg",
+      "label": 19
+    },
+    {
+      "sample_id": "065.Entlebucher_mountain_dog/Entlebucher_mountain_dog_04559.jpg",
+      "label": 75
+    },
+    {
+      "sample_id": "065.Entlebucher_mountain_dog/Entlebucher_mountain_dog_04561.jpg",
+      "label": 75
+    },
+    {
+      "sample_id": "065.Entlebucher_mountain_dog/Entlebucher_mountain_dog_04580.jpg",
+      "label": 75
+    },
+    {
+      "sample_id": "065.Entlebucher_mountain_dog/Entlebucher_mountain_dog_04595.jpg",
+      "label": 75
+    },
+    {
+      "sample_id": "065.Entlebucher_mountain_dog/Entlebucher_mountain_dog_04597.jpg",
+      "label": 75
+    },
+    {
+      "sample_id": "066.Field_spaniel/Field_spaniel_04608.jpg",
+      "label": 97
+    },
+    {
+      "sample_id": "066.Field_spaniel/Field_spaniel_04616.jpg",
+      "label": 97
+    },
+    {
+      "sample_id": "066.Field_spaniel/Field_spaniel_04619.jpg",
+      "label": 97
+    },
+    {
+      "sample_id": "066.Field_spaniel/Field_spaniel_04622.jpg",
+      "label": 97
+    },
+    {
+      "sample_id": "067.Finnish_spitz/Finnish_spitz_04648.jpg",
+      "label": 53
+    },
+    {
+      "sample_id": "067.Finnish_spitz/Finnish_spitz_04651.jpg",
+      "label": 53
+    },
+    {
+      "sample_id": "067.Finnish_spitz/Finnish_spitz_04661.jpg",
+      "label": 53
+    },
+    {
+      "sample_id": "067.Finnish_spitz/Finnish_spitz_04680.jpg",
+      "label": 53
+    },
+    {
+      "sample_id": "068.Flat-coated_retriever/Flat-coated_retriever_04686.jpg",
+      "label": 61
+    },
+    {
+      "sample_id": "068.Flat-coated_retriever/Flat-coated_retriever_04703.jpg",
+      "label": 61
+    },
+    {
+      "sample_id": "068.Flat-coated_retriever/Flat-coated_retriever_04704.jpg",
+      "label": 61
+    },
+    {
+      "sample_id": "068.Flat-coated_retriever/Flat-coated_retriever_04711.jpg",
+      "label": 61
+    },
+    {
+      "sample_id": "068.Flat-coated_retriever/Flat-coated_retriever_04725.jpg",
+      "label": 61
+    },
+    {
+      "sample_id": "068.Flat-coated_retriever/Flat-coated_retriever_04742.jpg",
+      "label": 61
+    },
+    {
+      "sample_id": "068.Flat-coated_retriever/Flat-coated_retriever_04745.jpg",
+      "label": 61
+    },
+    {
+      "sample_id": "068.Flat-coated_retriever/Flat-coated_retriever_04754.jpg",
+      "label": 61
+    },
+    {
+      "sample_id": "069.French_bulldog/French_bulldog_04771.jpg",
+      "label": 78
+    },
+    {
+      "sample_id": "069.French_bulldog/French_bulldog_04804.jpg",
+      "label": 78
+    },
+    {
+      "sample_id": "069.French_bulldog/French_bulldog_04806.jpg",
+      "label": 78
+    },
+    {
+      "sample_id": "069.French_bulldog/French_bulldog_04813.jpg",
+      "label": 78
+    },
+    {
+      "sample_id": "069.French_bulldog/French_bulldog_04816.jpg",
+      "label": 78
+    },
+    {
+      "sample_id": "069.French_bulldog/French_bulldog_04822.jpg",
+      "label": 78
+    },
+    {
+      "sample_id": "069.French_bulldog/French_bulldog_04824.jpg",
+      "label": 78
+    },
+    {
+      "sample_id": "070.German_pinscher/German_pinscher_04838.jpg",
+      "label": 70
+    },
+    {
+      "sample_id": "070.German_pinscher/German_pinscher_04843.jpg",
+      "label": 70
+    },
+    {
+      "sample_id": "070.German_pinscher/German_pinscher_04861.jpg",
+      "label": 70
+    },
+    {
+      "sample_id": "070.German_pinscher/German_pinscher_04863.jpg",
+      "label": 70
+    },
+    {
+      "sample_id": "070.German_pinscher/German_pinscher_04875.jpg",
+      "label": 70
+    },
+    {
+      "sample_id": "070.German_pinscher/German_pinscher_04876.jpg",
+      "label": 70
+    },
+    {
+      "sample_id": "071.German_shepherd_dog/German_shepherd_dog_04886.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "071.German_shepherd_dog/German_shepherd_dog_04910.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "071.German_shepherd_dog/German_shepherd_dog_04912.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "071.German_shepherd_dog/German_shepherd_dog_04931.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "071.German_shepherd_dog/German_shepherd_dog_04938.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "071.German_shepherd_dog/German_shepherd_dog_04955.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "071.German_shepherd_dog/German_shepherd_dog_04960.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "071.German_shepherd_dog/German_shepherd_dog_04961.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "072.German_shorthaired_pointer/German_shorthaired_pointer_04970.jpg",
+      "label": 65
+    },
+    {
+      "sample_id": "072.German_shorthaired_pointer/German_shorthaired_pointer_04971.jpg",
+      "label": 65
+    },
+    {
+      "sample_id": "072.German_shorthaired_pointer/German_shorthaired_pointer_04974.jpg",
+      "label": 65
+    },
+    {
+      "sample_id": "072.German_shorthaired_pointer/German_shorthaired_pointer_04980.jpg",
+      "label": 65
+    },
+    {
+      "sample_id": "072.German_shorthaired_pointer/German_shorthaired_pointer_04981.jpg",
+      "label": 65
+    },
+    {
+      "sample_id": "072.German_shorthaired_pointer/German_shorthaired_pointer_04986.jpg",
+      "label": 65
+    },
+    {
+      "sample_id": "073.German_wirehaired_pointer/German_wirehaired_pointer_05027.jpg",
+      "label": 103
+    },
+    {
+      "sample_id": "073.German_wirehaired_pointer/German_wirehaired_pointer_05040.jpg",
+      "label": 103
+    },
+    {
+      "sample_id": "073.German_wirehaired_pointer/German_wirehaired_pointer_05043.jpg",
+      "label": 103
+    },
+    {
+      "sample_id": "073.German_wirehaired_pointer/German_wirehaired_pointer_05060.jpg",
+      "label": 103
+    },
+    {
+      "sample_id": "073.German_wirehaired_pointer/German_wirehaired_pointer_05064.jpg",
+      "label": 103
+    },
+    {
+      "sample_id": "074.Giant_schnauzer/Giant_schnauzer_05102.jpg",
+      "label": 54
+    },
+    {
+      "sample_id": "074.Giant_schnauzer/Giant_schnauzer_05104.jpg",
+      "label": 54
+    },
+    {
+      "sample_id": "074.Giant_schnauzer/Giant_schnauzer_05107.jpg",
+      "label": 54
+    },
+    {
+      "sample_id": "074.Giant_schnauzer/Giant_schnauzer_05120.jpg",
+      "label": 54
+    },
+    {
+      "sample_id": "074.Giant_schnauzer/Giant_schnauzer_05122.jpg",
+      "label": 54
+    },
+    {
+      "sample_id": "075.Glen_of_imaal_terrier/Glen_of_imaal_terrier_05129.jpg",
+      "label": 131
+    },
+    {
+      "sample_id": "075.Glen_of_imaal_terrier/Glen_of_imaal_terrier_05143.jpg",
+      "label": 131
+    },
+    {
+      "sample_id": "075.Glen_of_imaal_terrier/Glen_of_imaal_terrier_05148.jpg",
+      "label": 131
+    },
+    {
+      "sample_id": "075.Glen_of_imaal_terrier/Glen_of_imaal_terrier_05149.jpg",
+      "label": 131
+    },
+    {
+      "sample_id": "075.Glen_of_imaal_terrier/Glen_of_imaal_terrier_05164.jpg",
+      "label": 131
+    },
+    {
+      "sample_id": "076.Golden_retriever/Golden_retriever_05220.jpg",
+      "label": 105
+    },
+    {
+      "sample_id": "076.Golden_retriever/Golden_retriever_05221.jpg",
+      "label": 105
+    },
+    {
+      "sample_id": "076.Golden_retriever/Golden_retriever_05234.jpg",
+      "label": 105
+    },
+    {
+      "sample_id": "076.Golden_retriever/Golden_retriever_05240.jpg",
+      "label": 105
+    },
+    {
+      "sample_id": "076.Golden_retriever/Golden_retriever_05241.jpg",
+      "label": 105
+    },
+    {
+      "sample_id": "076.Golden_retriever/Golden_retriever_05248.jpg",
+      "label": 105
+    },
+    {
+      "sample_id": "076.Golden_retriever/Golden_retriever_05250.jpg",
+      "label": 105
+    },
+    {
+      "sample_id": "076.Golden_retriever/Golden_retriever_05258.jpg",
+      "label": 105
+    },
+    {
+      "sample_id": "077.Gordon_setter/Gordon_setter_05265.jpg",
+      "label": 118
+    },
+    {
+      "sample_id": "077.Gordon_setter/Gordon_setter_05274.jpg",
+      "label": 118
+    },
+    {
+      "sample_id": "077.Gordon_setter/Gordon_setter_05280.jpg",
+      "label": 118
+    },
+    {
+      "sample_id": "077.Gordon_setter/Gordon_setter_05310.jpg",
+      "label": 118
+    },
+    {
+      "sample_id": "077.Gordon_setter/Gordon_setter_05312.jpg",
+      "label": 118
+    },
+    {
+      "sample_id": "078.Great_dane/Great_dane_05322.jpg",
+      "label": 12
+    },
+    {
+      "sample_id": "078.Great_dane/Great_dane_05323.jpg",
+      "label": 12
+    },
+    {
+      "sample_id": "078.Great_dane/Great_dane_05326.jpg",
+      "label": 12
+    },
+    {
+      "sample_id": "078.Great_dane/Great_dane_05329.jpg",
+      "label": 12
+    },
+    {
+      "sample_id": "078.Great_dane/Great_dane_05363.jpg",
+      "label": 12
+    },
+    {
+      "sample_id": "079.Great_pyrenees/Great_pyrenees_05365.jpg",
+      "label": 15
+    },
+    {
+      "sample_id": "079.Great_pyrenees/Great_pyrenees_05367.jpg",
+      "label": 15
+    },
+    {
+      "sample_id": "079.Great_pyrenees/Great_pyrenees_05395.jpg",
+      "label": 15
+    },
+    {
+      "sample_id": "079.Great_pyrenees/Great_pyrenees_05413.jpg",
+      "label": 15
+    },
+    {
+      "sample_id": "079.Great_pyrenees/Great_pyrenees_05415.jpg",
+      "label": 15
+    },
+    {
+      "sample_id": "079.Great_pyrenees/Great_pyrenees_05422.jpg",
+      "label": 15
+    },
+    {
+      "sample_id": "079.Great_pyrenees/Great_pyrenees_05424.jpg",
+      "label": 15
+    },
+    {
+      "sample_id": "079.Great_pyrenees/Great_pyrenees_05425.jpg",
+      "label": 15
+    },
+    {
+      "sample_id": "080.Greater_swiss_mountain_dog/Greater_swiss_mountain_dog_05451.jpg",
+      "label": 25
+    },
+    {
+      "sample_id": "080.Greater_swiss_mountain_dog/Greater_swiss_mountain_dog_05464.jpg",
+      "label": 25
+    },
+    {
+      "sample_id": "080.Greater_swiss_mountain_dog/Greater_swiss_mountain_dog_05469.jpg",
+      "label": 25
+    },
+    {
+      "sample_id": "080.Greater_swiss_mountain_dog/Greater_swiss_mountain_dog_05473.jpg",
+      "label": 25
+    },
+    {
+      "sample_id": "080.Greater_swiss_mountain_dog/Greater_swiss_mountain_dog_05486.jpg",
+      "label": 25
+    },
+    {
+      "sample_id": "081.Greyhound/Greyhound_05526.jpg",
+      "label": 47
+    },
+    {
+      "sample_id": "081.Greyhound/Greyhound_05530.jpg",
+      "label": 47
+    },
+    {
+      "sample_id": "081.Greyhound/Greyhound_05539.jpg",
+      "label": 47
+    },
+    {
+      "sample_id": "081.Greyhound/Greyhound_05542.jpg",
+      "label": 47
+    },
+    {
+      "sample_id": "081.Greyhound/Greyhound_05552.jpg",
+      "label": 47
+    },
+    {
+      "sample_id": "081.Greyhound/Greyhound_05560.jpg",
+      "label": 47
+    },
+    {
+      "sample_id": "081.Greyhound/Greyhound_05565.jpg",
+      "label": 47
+    },
+    {
+      "sample_id": "082.Havanese/Havanese_05566.jpg",
+      "label": 85
+    },
+    {
+      "sample_id": "082.Havanese/Havanese_05571.jpg",
+      "label": 85
+    },
+    {
+      "sample_id": "082.Havanese/Havanese_05574.jpg",
+      "label": 85
+    },
+    {
+      "sample_id": "082.Havanese/Havanese_05576.jpg",
+      "label": 85
+    },
+    {
+      "sample_id": "082.Havanese/Havanese_05585.jpg",
+      "label": 85
+    },
+    {
+      "sample_id": "082.Havanese/Havanese_05614.jpg",
+      "label": 85
+    },
+    {
+      "sample_id": "082.Havanese/Havanese_05625.jpg",
+      "label": 85
+    },
+    {
+      "sample_id": "082.Havanese/Havanese_05631.jpg",
+      "label": 85
+    },
+    {
+      "sample_id": "083.Ibizan_hound/Ibizan_hound_05642.jpg",
+      "label": 123
+    },
+    {
+      "sample_id": "083.Ibizan_hound/Ibizan_hound_05679.jpg",
+      "label": 123
+    },
+    {
+      "sample_id": "083.Ibizan_hound/Ibizan_hound_05682.jpg",
+      "label": 123
+    },
+    {
+      "sample_id": "083.Ibizan_hound/Ibizan_hound_05688.jpg",
+      "label": 123
+    },
+    {
+      "sample_id": "083.Ibizan_hound/Ibizan_hound_05693.jpg",
+      "label": 123
+    },
+    {
+      "sample_id": "083.Ibizan_hound/Ibizan_hound_05697.jpg",
+      "label": 123
+    },
+    {
+      "sample_id": "084.Icelandic_sheepdog/Icelandic_sheepdog_05701.jpg",
+      "label": 50
+    },
+    {
+      "sample_id": "084.Icelandic_sheepdog/Icelandic_sheepdog_05719.jpg",
+      "label": 50
+    },
+    {
+      "sample_id": "084.Icelandic_sheepdog/Icelandic_sheepdog_05733.jpg",
+      "label": 50
+    },
+    {
+      "sample_id": "084.Icelandic_sheepdog/Icelandic_sheepdog_05746.jpg",
+      "label": 50
+    },
+    {
+      "sample_id": "084.Icelandic_sheepdog/Icelandic_sheepdog_05749.jpg",
+      "label": 50
+    },
+    {
+      "sample_id": "084.Icelandic_sheepdog/Icelandic_sheepdog_05753.jpg",
+      "label": 50
+    },
+    {
+      "sample_id": "085.Irish_red_and_white_setter/Irish_red_and_white_setter_05766.jpg",
+      "label": 119
+    },
+    {
+      "sample_id": "085.Irish_red_and_white_setter/Irish_red_and_white_setter_05772.jpg",
+      "label": 119
+    },
+    {
+      "sample_id": "085.Irish_red_and_white_setter/Irish_red_and_white_setter_05789.jpg",
+      "label": 119
+    },
+    {
+      "sample_id": "085.Irish_red_and_white_setter/Irish_red_and_white_setter_05800.jpg",
+      "label": 119
+    },
+    {
+      "sample_id": "086.Irish_setter/Irish_setter_05812.jpg",
+      "label": 107
+    },
+    {
+      "sample_id": "086.Irish_setter/Irish_setter_05816.jpg",
+      "label": 107
+    },
+    {
+      "sample_id": "086.Irish_setter/Irish_setter_05818.jpg",
+      "label": 107
+    },
+    {
+      "sample_id": "086.Irish_setter/Irish_setter_05819.jpg",
+      "label": 107
+    },
+    {
+      "sample_id": "086.Irish_setter/Irish_setter_05833.jpg",
+      "label": 107
+    },
+    {
+      "sample_id": "086.Irish_setter/Irish_setter_05851.jpg",
+      "label": 107
+    },
+    {
+      "sample_id": "086.Irish_setter/Irish_setter_05860.jpg",
+      "label": 107
+    },
+    {
+      "sample_id": "087.Irish_terrier/Irish_terrier_05878.jpg",
+      "label": 29
+    },
+    {
+      "sample_id": "087.Irish_terrier/Irish_terrier_05887.jpg",
+      "label": 29
+    },
+    {
+      "sample_id": "087.Irish_terrier/Irish_terrier_05890.jpg",
+      "label": 29
+    },
+    {
+      "sample_id": "087.Irish_terrier/Irish_terrier_05895.jpg",
+      "label": 29
+    },
+    {
+      "sample_id": "087.Irish_terrier/Irish_terrier_05900.jpg",
+      "label": 29
+    },
+    {
+      "sample_id": "087.Irish_terrier/Irish_terrier_05903.jpg",
+      "label": 29
+    },
+    {
+      "sample_id": "087.Irish_terrier/Irish_terrier_05912.jpg",
+      "label": 29
+    },
+    {
+      "sample_id": "087.Irish_terrier/Irish_terrier_05924.jpg",
+      "label": 29
+    },
+    {
+      "sample_id": "088.Irish_water_spaniel/Irish_water_spaniel_05969.jpg",
+      "label": 95
+    },
+    {
+      "sample_id": "088.Irish_water_spaniel/Irish_water_spaniel_05972.jpg",
+      "label": 95
+    },
+    {
+      "sample_id": "088.Irish_water_spaniel/Irish_water_spaniel_05975.jpg",
+      "label": 95
+    },
+    {
+      "sample_id": "088.Irish_water_spaniel/Irish_water_spaniel_05983.jpg",
+      "label": 95
+    },
+    {
+      "sample_id": "088.Irish_water_spaniel/Irish_water_spaniel_06011.jpg",
+      "label": 95
+    },
+    {
+      "sample_id": "088.Irish_water_spaniel/Irish_water_spaniel_06016.jpg",
+      "label": 95
+    },
+    {
+      "sample_id": "089.Irish_wolfhound/Irish_wolfhound_06022.jpg",
+      "label": 99
+    },
+    {
+      "sample_id": "089.Irish_wolfhound/Irish_wolfhound_06029.jpg",
+      "label": 99
+    },
+    {
+      "sample_id": "089.Irish_wolfhound/Irish_wolfhound_06030.jpg",
+      "label": 99
+    },
+    {
+      "sample_id": "089.Irish_wolfhound/Irish_wolfhound_06050.jpg",
+      "label": 99
+    },
+    {
+      "sample_id": "089.Irish_wolfhound/Irish_wolfhound_06052.jpg",
+      "label": 99
+    },
+    {
+      "sample_id": "089.Irish_wolfhound/Irish_wolfhound_06063.jpg",
+      "label": 99
+    },
+    {
+      "sample_id": "089.Irish_wolfhound/Irish_wolfhound_06071.jpg",
+      "label": 99
+    },
+    {
+      "sample_id": "090.Italian_greyhound/Italian_greyhound_06114.jpg",
+      "label": 3
+    },
+    {
+      "sample_id": "090.Italian_greyhound/Italian_greyhound_06115.jpg",
+      "label": 3
+    },
+    {
+      "sample_id": "090.Italian_greyhound/Italian_greyhound_06117.jpg",
+      "label": 3
+    },
+    {
+      "sample_id": "090.Italian_greyhound/Italian_greyhound_06119.jpg",
+      "label": 3
+    },
+    {
+      "sample_id": "090.Italian_greyhound/Italian_greyhound_06137.jpg",
+      "label": 3
+    },
+    {
+      "sample_id": "090.Italian_greyhound/Italian_greyhound_06146.jpg",
+      "label": 3
+    },
+    {
+      "sample_id": "090.Italian_greyhound/Italian_greyhound_06149.jpg",
+      "label": 3
+    },
+    {
+      "sample_id": "090.Italian_greyhound/Italian_greyhound_06153.jpg",
+      "label": 3
+    },
+    {
+      "sample_id": "091.Japanese_chin/Japanese_chin_06166.jpg",
+      "label": 48
+    },
+    {
+      "sample_id": "091.Japanese_chin/Japanese_chin_06168.jpg",
+      "label": 48
+    },
+    {
+      "sample_id": "091.Japanese_chin/Japanese_chin_06169.jpg",
+      "label": 48
+    },
+    {
+      "sample_id": "091.Japanese_chin/Japanese_chin_06174.jpg",
+      "label": 48
+    },
+    {
+      "sample_id": "091.Japanese_chin/Japanese_chin_06175.jpg",
+      "label": 48
+    },
+    {
+      "sample_id": "091.Japanese_chin/Japanese_chin_06184.jpg",
+      "label": 48
+    },
+    {
+      "sample_id": "091.Japanese_chin/Japanese_chin_06225.jpg",
+      "label": 48
+    },
+    {
+      "sample_id": "092.Keeshond/Keeshond_06250.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "092.Keeshond/Keeshond_06264.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "092.Keeshond/Keeshond_06268.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "092.Keeshond/Keeshond_06270.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "092.Keeshond/Keeshond_06280.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "093.Kerry_blue_terrier/Kerry_blue_terrier_06291.jpg",
+      "label": 82
+    },
+    {
+      "sample_id": "093.Kerry_blue_terrier/Kerry_blue_terrier_06293.jpg",
+      "label": 82
+    },
+    {
+      "sample_id": "093.Kerry_blue_terrier/Kerry_blue_terrier_06310.jpg",
+      "label": 82
+    },
+    {
+      "sample_id": "093.Kerry_blue_terrier/Kerry_blue_terrier_06316.jpg",
+      "label": 82
+    },
+    {
+      "sample_id": "094.Komondor/Komondor_06366.jpg",
+      "label": 13
+    },
+    {
+      "sample_id": "094.Komondor/Komondor_06372.jpg",
+      "label": 13
+    },
+    {
+      "sample_id": "094.Komondor/Komondor_06376.jpg",
+      "label": 13
+    },
+    {
+      "sample_id": "094.Komondor/Komondor_06378.jpg",
+      "label": 13
+    },
+    {
+      "sample_id": "094.Komondor/Komondor_06382.jpg",
+      "label": 13
+    },
+    {
+      "sample_id": "095.Kuvasz/Kuvasz_06388.jpg",
+      "label": 42
+    },
+    {
+      "sample_id": "095.Kuvasz/Kuvasz_06404.jpg",
+      "label": 42
+    },
+    {
+      "sample_id": "095.Kuvasz/Kuvasz_06409.jpg",
+      "label": 42
+    },
+    {
+      "sample_id": "095.Kuvasz/Kuvasz_06420.jpg",
+      "label": 42
+    },
+    {
+      "sample_id": "095.Kuvasz/Kuvasz_06429.jpg",
+      "label": 42
+    },
+    {
+      "sample_id": "095.Kuvasz/Kuvasz_06430.jpg",
+      "label": 42
+    },
+    {
+      "sample_id": "096.Labrador_retriever/Labrador_retriever_06465.jpg",
+      "label": 86
+    },
+    {
+      "sample_id": "096.Labrador_retriever/Labrador_retriever_06466.jpg",
+      "label": 86
+    },
+    {
+      "sample_id": "096.Labrador_retriever/Labrador_retriever_06470.jpg",
+      "label": 86
+    },
+    {
+      "sample_id": "096.Labrador_retriever/Labrador_retriever_06472.jpg",
+      "label": 86
+    },
+    {
+      "sample_id": "096.Labrador_retriever/Labrador_retriever_06478.jpg",
+      "label": 86
+    },
+    {
+      "sample_id": "097.Lakeland_terrier/Lakeland_terrier_06517.jpg",
+      "label": 64
+    },
+    {
+      "sample_id": "097.Lakeland_terrier/Lakeland_terrier_06518.jpg",
+      "label": 64
+    },
+    {
+      "sample_id": "097.Lakeland_terrier/Lakeland_terrier_06528.jpg",
+      "label": 64
+    },
+    {
+      "sample_id": "097.Lakeland_terrier/Lakeland_terrier_06539.jpg",
+      "label": 64
+    },
+    {
+      "sample_id": "097.Lakeland_terrier/Lakeland_terrier_06550.jpg",
+      "label": 64
+    },
+    {
+      "sample_id": "097.Lakeland_terrier/Lakeland_terrier_06558.jpg",
+      "label": 64
+    },
+    {
+      "sample_id": "098.Leonberger/Leonberger_06566.jpg",
+      "label": 24
+    },
+    {
+      "sample_id": "098.Leonberger/Leonberger_06576.jpg",
+      "label": 24
+    },
+    {
+      "sample_id": "098.Leonberger/Leonberger_06578.jpg",
+      "label": 24
+    },
+    {
+      "sample_id": "098.Leonberger/Leonberger_06609.jpg",
+      "label": 24
+    },
+    {
+      "sample_id": "098.Leonberger/Leonberger_06617.jpg",
+      "label": 24
+    },
+    {
+      "sample_id": "099.Lhasa_apso/Lhasa_apso_06619.jpg",
+      "label": 124
+    },
+    {
+      "sample_id": "099.Lhasa_apso/Lhasa_apso_06620.jpg",
+      "label": 124
+    },
+    {
+      "sample_id": "099.Lhasa_apso/Lhasa_apso_06651.jpg",
+      "label": 124
+    },
+    {
+      "sample_id": "099.Lhasa_apso/Lhasa_apso_06666.jpg",
+      "label": 124
+    },
+    {
+      "sample_id": "099.Lhasa_apso/Lhasa_apso_06668.jpg",
+      "label": 124
+    },
+    {
+      "sample_id": "100.Lowchen/Lowchen_06685.jpg",
+      "label": 5
+    },
+    {
+      "sample_id": "100.Lowchen/Lowchen_06694.jpg",
+      "label": 5
+    },
+    {
+      "sample_id": "100.Lowchen/Lowchen_06696.jpg",
+      "label": 5
+    },
+    {
+      "sample_id": "100.Lowchen/Lowchen_06699.jpg",
+      "label": 5
+    },
+    {
+      "sample_id": "101.Maltese/Maltese_06716.jpg",
+      "label": 106
+    },
+    {
+      "sample_id": "101.Maltese/Maltese_06718.jpg",
+      "label": 106
+    },
+    {
+      "sample_id": "101.Maltese/Maltese_06728.jpg",
+      "label": 106
+    },
+    {
+      "sample_id": "101.Maltese/Maltese_06754.jpg",
+      "label": 106
+    },
+    {
+      "sample_id": "101.Maltese/Maltese_06757.jpg",
+      "label": 106
+    },
+    {
+      "sample_id": "101.Maltese/Maltese_06766.jpg",
+      "label": 106
+    },
+    {
+      "sample_id": "102.Manchester_terrier/Manchester_terrier_06778.jpg",
+      "label": 17
+    },
+    {
+      "sample_id": "102.Manchester_terrier/Manchester_terrier_06799.jpg",
+      "label": 17
+    },
+    {
+      "sample_id": "102.Manchester_terrier/Manchester_terrier_06805.jpg",
+      "label": 17
+    },
+    {
+      "sample_id": "103.Mastiff/Mastiff_06815.jpg",
+      "label": 16
+    },
+    {
+      "sample_id": "103.Mastiff/Mastiff_06825.jpg",
+      "label": 16
+    },
+    {
+      "sample_id": "103.Mastiff/Mastiff_06827.jpg",
+      "label": 16
+    },
+    {
+      "sample_id": "103.Mastiff/Mastiff_06836.jpg",
+      "label": 16
+    },
+    {
+      "sample_id": "103.Mastiff/Mastiff_06847.jpg",
+      "label": 16
+    },
+    {
+      "sample_id": "103.Mastiff/Mastiff_06873.jpg",
+      "label": 16
+    },
+    {
+      "sample_id": "103.Mastiff/Mastiff_06878.jpg",
+      "label": 16
+    },
+    {
+      "sample_id": "104.Miniature_schnauzer/Miniature_schnauzer_06892.jpg",
+      "label": 98
+    },
+    {
+      "sample_id": "104.Miniature_schnauzer/Miniature_schnauzer_06901.jpg",
+      "label": 98
+    },
+    {
+      "sample_id": "104.Miniature_schnauzer/Miniature_schnauzer_06916.jpg",
+      "label": 98
+    },
+    {
+      "sample_id": "104.Miniature_schnauzer/Miniature_schnauzer_06927.jpg",
+      "label": 98
+    },
+    {
+      "sample_id": "104.Miniature_schnauzer/Miniature_schnauzer_06930.jpg",
+      "label": 98
+    },
+    {
+      "sample_id": "105.Neapolitan_mastiff/Neapolitan_mastiff_06937.jpg",
+      "label": 109
+    },
+    {
+      "sample_id": "105.Neapolitan_mastiff/Neapolitan_mastiff_06945.jpg",
+      "label": 109
+    },
+    {
+      "sample_id": "105.Neapolitan_mastiff/Neapolitan_mastiff_06951.jpg",
+      "label": 109
+    },
+    {
+      "sample_id": "105.Neapolitan_mastiff/Neapolitan_mastiff_06958.jpg",
+      "label": 109
+    },
+    {
+      "sample_id": "106.Newfoundland/Newfoundland_06979.jpg",
+      "label": 6
+    },
+    {
+      "sample_id": "106.Newfoundland/Newfoundland_06984.jpg",
+      "label": 6
+    },
+    {
+      "sample_id": "106.Newfoundland/Newfoundland_06996.jpg",
+      "label": 6
+    },
+    {
+      "sample_id": "106.Newfoundland/Newfoundland_07007.jpg",
+      "label": 6
+    },
+    {
+      "sample_id": "106.Newfoundland/Newfoundland_07009.jpg",
+      "label": 6
+    },
+    {
+      "sample_id": "106.Newfoundland/Newfoundland_07010.jpg",
+      "label": 6
+    },
+    {
+      "sample_id": "107.Norfolk_terrier/Norfolk_terrier_07046.jpg",
+      "label": 41
+    },
+    {
+      "sample_id": "107.Norfolk_terrier/Norfolk_terrier_07052.jpg",
+      "label": 41
+    },
+    {
+      "sample_id": "107.Norfolk_terrier/Norfolk_terrier_07054.jpg",
+      "label": 41
+    },
+    {
+      "sample_id": "107.Norfolk_terrier/Norfolk_terrier_07056.jpg",
+      "label": 41
+    },
+    {
+      "sample_id": "107.Norfolk_terrier/Norfolk_terrier_07059.jpg",
+      "label": 41
+    },
+    {
+      "sample_id": "107.Norfolk_terrier/Norfolk_terrier_07081.jpg",
+      "label": 41
+    },
+    {
+      "sample_id": "108.Norwegian_buhund/Norwegian_buhund_07111.jpg",
+      "label": 60
+    },
+    {
+      "sample_id": "108.Norwegian_buhund/Norwegian_buhund_07120.jpg",
+      "label": 60
+    },
+    {
+      "sample_id": "108.Norwegian_buhund/Norwegian_buhund_07124.jpg",
+      "label": 60
+    },
+    {
+      "sample_id": "109.Norwegian_elkhound/Norwegian_elkhound_07132.jpg",
+      "label": 71
+    },
+    {
+      "sample_id": "109.Norwegian_elkhound/Norwegian_elkhound_07137.jpg",
+      "label": 71
+    },
+    {
+      "sample_id": "109.Norwegian_elkhound/Norwegian_elkhound_07163.jpg",
+      "label": 71
+    },
+    {
+      "sample_id": "109.Norwegian_elkhound/Norwegian_elkhound_07170.jpg",
+      "label": 71
+    },
+    {
+      "sample_id": "109.Norwegian_elkhound/Norwegian_elkhound_07180.jpg",
+      "label": 71
+    },
+    {
+      "sample_id": "110.Norwegian_lundehund/Norwegian_lundehund_07183.jpg",
+      "label": 23
+    },
+    {
+      "sample_id": "110.Norwegian_lundehund/Norwegian_lundehund_07186.jpg",
+      "label": 23
+    },
+    {
+      "sample_id": "110.Norwegian_lundehund/Norwegian_lundehund_07218.jpg",
+      "label": 23
+    },
+    {
+      "sample_id": "110.Norwegian_lundehund/Norwegian_lundehund_07222.jpg",
+      "label": 23
+    },
+    {
+      "sample_id": "111.Norwich_terrier/Norwich_terrier_07227.jpg",
+      "label": 59
+    },
+    {
+      "sample_id": "111.Norwich_terrier/Norwich_terrier_07229.jpg",
+      "label": 59
+    },
+    {
+      "sample_id": "111.Norwich_terrier/Norwich_terrier_07240.jpg",
+      "label": 59
+    },
+    {
+      "sample_id": "111.Norwich_terrier/Norwich_terrier_07253.jpg",
+      "label": 59
+    },
+    {
+      "sample_id": "111.Norwich_terrier/Norwich_terrier_07277.jpg",
+      "label": 59
+    },
+    {
+      "sample_id": "112.Nova_scotia_duck_tolling_retriever/Nova_scotia_duck_tolling_retriever_07281.jpg",
+      "label": 38
+    },
+    {
+      "sample_id": "112.Nova_scotia_duck_tolling_retriever/Nova_scotia_duck_tolling_retriever_07287.jpg",
+      "label": 38
+    },
+    {
+      "sample_id": "112.Nova_scotia_duck_tolling_retriever/Nova_scotia_duck_tolling_retriever_07291.jpg",
+      "label": 38
+    },
+    {
+      "sample_id": "112.Nova_scotia_duck_tolling_retriever/Nova_scotia_duck_tolling_retriever_07294.jpg",
+      "label": 38
+    },
+    {
+      "sample_id": "112.Nova_scotia_duck_tolling_retriever/Nova_scotia_duck_tolling_retriever_07316.jpg",
+      "label": 38
+    },
+    {
+      "sample_id": "112.Nova_scotia_duck_tolling_retriever/Nova_scotia_duck_tolling_retriever_07318.jpg",
+      "label": 38
+    },
+    {
+      "sample_id": "112.Nova_scotia_duck_tolling_retriever/Nova_scotia_duck_tolling_retriever_07331.jpg",
+      "label": 38
+    },
+    {
+      "sample_id": "113.Old_english_sheepdog/Old_english_sheepdog_07355.jpg",
+      "label": 63
+    },
+    {
+      "sample_id": "113.Old_english_sheepdog/Old_english_sheepdog_07359.jpg",
+      "label": 63
+    },
+    {
+      "sample_id": "113.Old_english_sheepdog/Old_english_sheepdog_07376.jpg",
+      "label": 63
+    },
+    {
+      "sample_id": "113.Old_english_sheepdog/Old_english_sheepdog_07390.jpg",
+      "label": 63
+    },
+    {
+      "sample_id": "113.Old_english_sheepdog/Old_english_sheepdog_07391.jpg",
+      "label": 63
+    },
+    {
+      "sample_id": "114.Otterhound/Otterhound_07394.jpg",
+      "label": 92
+    },
+    {
+      "sample_id": "114.Otterhound/Otterhound_07405.jpg",
+      "label": 92
+    },
+    {
+      "sample_id": "114.Otterhound/Otterhound_07430.jpg",
+      "label": 92
+    },
+    {
+      "sample_id": "114.Otterhound/Otterhound_07435.jpg",
+      "label": 92
+    },
+    {
+      "sample_id": "115.Papillon/Papillon_07440.jpg",
+      "label": 121
+    },
+    {
+      "sample_id": "115.Papillon/Papillon_07451.jpg",
+      "label": 121
+    },
+    {
+      "sample_id": "115.Papillon/Papillon_07454.jpg",
+      "label": 121
+    },
+    {
+      "sample_id": "115.Papillon/Papillon_07461.jpg",
+      "label": 121
+    },
+    {
+      "sample_id": "115.Papillon/Papillon_07466.jpg",
+      "label": 121
+    },
+    {
+      "sample_id": "115.Papillon/Papillon_07480.jpg",
+      "label": 121
+    },
+    {
+      "sample_id": "115.Papillon/Papillon_07498.jpg",
+      "label": 121
+    },
+    {
+      "sample_id": "115.Papillon/Papillon_07514.jpg",
+      "label": 121
+    },
+    {
+      "sample_id": "116.Parson_russell_terrier/Parson_russell_terrier_07529.jpg",
+      "label": 77
+    },
+    {
+      "sample_id": "116.Parson_russell_terrier/Parson_russell_terrier_07531.jpg",
+      "label": 77
+    },
+    {
+      "sample_id": "116.Parson_russell_terrier/Parson_russell_terrier_07539.jpg",
+      "label": 77
+    },
+    {
+      "sample_id": "116.Parson_russell_terrier/Parson_russell_terrier_07549.jpg",
+      "label": 77
+    },
+    {
+      "sample_id": "117.Pekingese/Pekingese_07558.jpg",
+      "label": 112
+    },
+    {
+      "sample_id": "117.Pekingese/Pekingese_07568.jpg",
+      "label": 112
+    },
+    {
+      "sample_id": "117.Pekingese/Pekingese_07581.jpg",
+      "label": 112
+    },
+    {
+      "sample_id": "117.Pekingese/Pekingese_07582.jpg",
+      "label": 112
+    },
+    {
+      "sample_id": "117.Pekingese/Pekingese_07585.jpg",
+      "label": 112
+    },
+    {
+      "sample_id": "117.Pekingese/Pekingese_07594.jpg",
+      "label": 112
+    },
+    {
+      "sample_id": "118.Pembroke_welsh_corgi/Pembroke_welsh_corgi_07619.jpg",
+      "label": 89
+    },
+    {
+      "sample_id": "118.Pembroke_welsh_corgi/Pembroke_welsh_corgi_07622.jpg",
+      "label": 89
+    },
+    {
+      "sample_id": "118.Pembroke_welsh_corgi/Pembroke_welsh_corgi_07625.jpg",
+      "label": 89
+    },
+    {
+      "sample_id": "118.Pembroke_welsh_corgi/Pembroke_welsh_corgi_07652.jpg",
+      "label": 89
+    },
+    {
+      "sample_id": "118.Pembroke_welsh_corgi/Pembroke_welsh_corgi_07658.jpg",
+      "label": 89
+    },
+    {
+      "sample_id": "118.Pembroke_welsh_corgi/Pembroke_welsh_corgi_07672.jpg",
+      "label": 89
+    },
+    {
+      "sample_id": "118.Pembroke_welsh_corgi/Pembroke_welsh_corgi_07673.jpg",
+      "label": 89
+    },
+    {
+      "sample_id": "119.Petit_basset_griffon_vendeen/Petit_basset_griffon_vendeen_07689.jpg",
+      "label": 74
+    },
+    {
+      "sample_id": "119.Petit_basset_griffon_vendeen/Petit_basset_griffon_vendeen_07691.jpg",
+      "label": 74
+    },
+    {
+      "sample_id": "119.Petit_basset_griffon_vendeen/Petit_basset_griffon_vendeen_07714.jpg",
+      "label": 74
+    },
+    {
+      "sample_id": "119.Petit_basset_griffon_vendeen/Petit_basset_griffon_vendeen_07715.jpg",
+      "label": 74
+    },
+    {
+      "sample_id": "120.Pharaoh_hound/Pharaoh_hound_07724.jpg",
+      "label": 7
+    },
+    {
+      "sample_id": "120.Pharaoh_hound/Pharaoh_hound_07728.jpg",
+      "label": 7
+    },
+    {
+      "sample_id": "120.Pharaoh_hound/Pharaoh_hound_07741.jpg",
+      "label": 7
+    },
+    {
+      "sample_id": "120.Pharaoh_hound/Pharaoh_hound_07747.jpg",
+      "label": 7
+    },
+    {
+      "sample_id": "120.Pharaoh_hound/Pharaoh_hound_07750.jpg",
+      "label": 7
+    },
+    {
+      "sample_id": "121.Plott/Plott_07792.jpg",
+      "label": 35
+    },
+    {
+      "sample_id": "121.Plott/Plott_07795.jpg",
+      "label": 35
+    },
+    {
+      "sample_id": "121.Plott/Plott_07797.jpg",
+      "label": 35
+    },
+    {
+      "sample_id": "122.Pointer/Pointer_07812.jpg",
+      "label": 57
+    },
+    {
+      "sample_id": "122.Pointer/Pointer_07821.jpg",
+      "label": 57
+    },
+    {
+      "sample_id": "122.Pointer/Pointer_07827.jpg",
+      "label": 57
+    },
+    {
+      "sample_id": "122.Pointer/Pointer_07838.jpg",
+      "label": 57
+    },
+    {
+      "sample_id": "123.Pomeranian/Pomeranian_07857.jpg",
+      "label": 37
+    },
+    {
+      "sample_id": "123.Pomeranian/Pomeranian_07858.jpg",
+      "label": 37
+    },
+    {
+      "sample_id": "123.Pomeranian/Pomeranian_07861.jpg",
+      "label": 37
+    },
+    {
+      "sample_id": "123.Pomeranian/Pomeranian_07873.jpg",
+      "label": 37
+    },
+    {
+      "sample_id": "123.Pomeranian/Pomeranian_07897.jpg",
+      "label": 37
+    },
+    {
+      "sample_id": "124.Poodle/Poodle_07903.jpg",
+      "label": 108
+    },
+    {
+      "sample_id": "124.Poodle/Poodle_07904.jpg",
+      "label": 108
+    },
+    {
+      "sample_id": "124.Poodle/Poodle_07910.jpg",
+      "label": 108
+    },
+    {
+      "sample_id": "124.Poodle/Poodle_07923.jpg",
+      "label": 108
+    },
+    {
+      "sample_id": "124.Poodle/Poodle_07925.jpg",
+      "label": 108
+    },
+    {
+      "sample_id": "124.Poodle/Poodle_07949.jpg",
+      "label": 108
+    },
+    {
+      "sample_id": "125.Portuguese_water_dog/Portuguese_water_dog_07963.jpg",
+      "label": 67
+    },
+    {
+      "sample_id": "125.Portuguese_water_dog/Portuguese_water_dog_07971.jpg",
+      "label": 67
+    },
+    {
+      "sample_id": "125.Portuguese_water_dog/Portuguese_water_dog_07975.jpg",
+      "label": 67
+    },
+    {
+      "sample_id": "125.Portuguese_water_dog/Portuguese_water_dog_07984.jpg",
+      "label": 67
+    },
+    {
+      "sample_id": "126.Saint_bernard/Saint_bernard_08019.jpg",
+      "label": 122
+    },
+    {
+      "sample_id": "126.Saint_bernard/Saint_bernard_08020.jpg",
+      "label": 122
+    },
+    {
+      "sample_id": "126.Saint_bernard/Saint_bernard_08036.jpg",
+      "label": 122
+    },
+    {
+      "sample_id": "127.Silky_terrier/Silky_terrier_08040.jpg",
+      "label": 83
+    },
+    {
+      "sample_id": "127.Silky_terrier/Silky_terrier_08055.jpg",
+      "label": 83
+    },
+    {
+      "sample_id": "127.Silky_terrier/Silky_terrier_08057.jpg",
+      "label": 83
+    },
+    {
+      "sample_id": "127.Silky_terrier/Silky_terrier_08074.jpg",
+      "label": 83
+    },
+    {
+      "sample_id": "127.Silky_terrier/Silky_terrier_08084.jpg",
+      "label": 83
+    },
+    {
+      "sample_id": "128.Smooth_fox_terrier/Smooth_fox_terrier_08110.jpg",
+      "label": 68
+    },
+    {
+      "sample_id": "128.Smooth_fox_terrier/Smooth_fox_terrier_08113.jpg",
+      "label": 68
+    },
+    {
+      "sample_id": "128.Smooth_fox_terrier/Smooth_fox_terrier_08116.jpg",
+      "label": 68
+    },
+    {
+      "sample_id": "128.Smooth_fox_terrier/Smooth_fox_terrier_08128.jpg",
+      "label": 68
+    },
+    {
+      "sample_id": "129.Tibetan_mastiff/Tibetan_mastiff_08138.jpg",
+      "label": 55
+    },
+    {
+      "sample_id": "129.Tibetan_mastiff/Tibetan_mastiff_08139.jpg",
+      "label": 55
+    },
+    {
+      "sample_id": "129.Tibetan_mastiff/Tibetan_mastiff_08140.jpg",
+      "label": 55
+    },
+    {
+      "sample_id": "129.Tibetan_mastiff/Tibetan_mastiff_08156.jpg",
+      "label": 55
+    },
+    {
+      "sample_id": "129.Tibetan_mastiff/Tibetan_mastiff_08158.jpg",
+      "label": 55
+    },
+    {
+      "sample_id": "129.Tibetan_mastiff/Tibetan_mastiff_08171.jpg",
+      "label": 55
+    },
+    {
+      "sample_id": "130.Welsh_springer_spaniel/Welsh_springer_spaniel_08190.jpg",
+      "label": 104
+    },
+    {
+      "sample_id": "130.Welsh_springer_spaniel/Welsh_springer_spaniel_08214.jpg",
+      "label": 104
+    },
+    {
+      "sample_id": "130.Welsh_springer_spaniel/Welsh_springer_spaniel_08215.jpg",
+      "label": 104
+    },
+    {
+      "sample_id": "130.Welsh_springer_spaniel/Welsh_springer_spaniel_08227.jpg",
+      "label": 104
+    },
+    {
+      "sample_id": "130.Welsh_springer_spaniel/Welsh_springer_spaniel_08237.jpg",
+      "label": 104
+    },
+    {
+      "sample_id": "131.Wirehaired_pointing_griffon/Wirehaired_pointing_griffon_08245.jpg",
+      "label": 111
+    },
+    {
+      "sample_id": "131.Wirehaired_pointing_griffon/Wirehaired_pointing_griffon_08267.jpg",
+      "label": 111
+    },
+    {
+      "sample_id": "131.Wirehaired_pointing_griffon/Wirehaired_pointing_griffon_08275.jpg",
+      "label": 111
+    },
+    {
+      "sample_id": "132.Xoloitzcuintli/Xoloitzcuintli_08281.jpg",
+      "label": 56
+    },
+    {
+      "sample_id": "132.Xoloitzcuintli/Xoloitzcuintli_08294.jpg",
+      "label": 56
+    },
+    {
+      "sample_id": "132.Xoloitzcuintli/Xoloitzcuintli_08312.jpg",
+      "label": 56
+    },
+    {
+      "sample_id": "133.Yorkshire_terrier/Yorkshire_terrier_08325.jpg",
+      "label": 20
+    },
+    {
+      "sample_id": "133.Yorkshire_terrier/Yorkshire_terrier_08326.jpg",
+      "label": 20
+    },
+    {
+      "sample_id": "133.Yorkshire_terrier/Yorkshire_terrier_08337.jpg",
+      "label": 20
+    },
+    {
+      "sample_id": "133.Yorkshire_terrier/Yorkshire_terrier_08346.jpg",
+      "label": 20
+    }
+  ]
+}

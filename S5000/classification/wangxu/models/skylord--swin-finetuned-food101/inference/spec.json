@@ -1,0 +1,56 @@
+{
+  "model_id": "skylord/swin-finetuned-food101",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "skylord/swin-finetuned-food101",
+  "eager_attention": false,
+  "safetensors_only": false,
+  "cudnn_benchmark": true,
+  "batch_size": 64,
+  "workers": 0,
+  "warmup": 3,
+  "samples": 25250,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/skylord--swin-finetuned-food101/result/a100_full_20261117_111517/full/m134/status.json",
+    "protocol_fingerprint": "89f631fde80601c3f2f6a7ea6eb13ec20a713e26f2d583f6004a57ae08f57336",
+    "native_source_sha256": "d046ceb6af2bf408269efaa6451f83cc0ba7489c44a9580969866d80f8a24897",
+    "execution": {
+      "python": "/root/ccr-models/bin/python",
+      "python_version": "3.10.21",
+      "cuda_visible_devices": "3",
+      "device": "cuda",
+      "framework": "torch",
+      "framework_version": "2.5.1",
+      "output_dtype": "torch.float32",
+      "parameter_dtype": "torch.float32",
+      "parameter_device": "cuda:0",
+      "native_environment": {
+        "device": "NVIDIA A100-SXM4-40GB",
+        "precision": "FP32",
+        "batch_size": 64,
+        "warmup_steps": 3,
+        "num_workers": 0
+      }
+    },
+    "accuracy": {
+      "top1_pct": 92.1347,
+      "top5_pct": 98.9149
+    },
+    "timing": {
+      "model_latency_ms_per_image": 4.1358,
+      "model_throughput_images_per_second": 241.7912,
+      "end_to_end_latency_ms_per_image": 17.5893,
+      "end_to_end_throughput_images_per_second": 56.8528
+    },
+    "preprocess": {
+      "processor": "ViTImageProcessor"
+    }
+  },
+  "input": {
+    "kind": "parquet",
+    "path": "dataset/food101/data/validation-*.parquet",
+    "shards": 3
+  },
+  "dataset": "Food-101",
+  "warmup_strategy": "first_real_batch"
+}

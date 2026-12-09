@@ -1,0 +1,80 @@
+{
+  "model_id": "Xenova/facial_emotions_image_detection",
+  "model_subdir": "Xenova/facial_emotions_image_detection/variants/dima806-facial_emotions_image_detection/pytorch/747cf16692eea925b54b7b543cf436848128b68d",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "complete_processor_inputs": true,
+  "warmup_strategy": "first_real_batch",
+  "rank_count": 5,
+  "samples": 7066,
+  "workers": 0,
+  "qualification": "archived_a100_scored_scope",
+  "dataset": "validation, one archive tree only (exclude duplicate images/images tree)",
+  "note": "复用 A100 修复批次，排除验证集重复目录。",
+  "revision": "747cf16692eea925b54b7b543cf436848128b68d",
+  "safetensors_only": true,
+  "bin_only": false,
+  "batch_size": 1,
+  "warmup": 10,
+  "input": {
+    "kind": "indexed",
+    "path": "dataset/datasets_171_200/facial_emotions/raw/facial-emotion-expressions.zip",
+    "sha256": "3f5d4c7342aef259d37b69eb4965f4c5ec8fac7046ca7a2d2b4c9d5908366d2c",
+    "source_index_sha256": "3f5d4c7342aef259d37b69eb4965f4c5ec8fac7046ca7a2d2b4c9d5908366d2c",
+    "categories": [
+      {
+        "id": 0,
+        "name": "sad"
+      },
+      {
+        "id": 1,
+        "name": "disgust"
+      },
+      {
+        "id": 2,
+        "name": "angry"
+      },
+      {
+        "id": 3,
+        "name": "neutral"
+      },
+      {
+        "id": 4,
+        "name": "fear"
+      },
+      {
+        "id": 5,
+        "name": "surprise"
+      },
+      {
+        "id": 6,
+        "name": "happy"
+      }
+    ]
+  },
+  "rank_softmax": true,
+  "rank_stable": true,
+  "eager_attention": true,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/Xenova--facial_emotions_image_detection/result/full_repair_20261121_092030_2cb937/m173/pytorch_fp32/standardized_classification/annotations.json",
+    "sha256": "38b62c1306e41b61f1af4f4fd63cbb41f5236d54b4f4c9f9a16f7576d596890a",
+    "native_source_sha256": "462c76711cde6f3bf5c4cb71da52ed909151eb7de419bdeb6095926f07ac9405",
+    "prediction_path": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/Xenova--facial_emotions_image_detection/result/full_repair_20261121_092030_2cb937/m173/pytorch_fp32/standardized_classification/predictions.json",
+    "execution_order": "native_prediction_log"
+  },
+  "comparison": {
+    "scope": 7066,
+    "a100_predictions_sha256": "c7e917180751a72797701c3626df474af365c1669e0c2405cf7bdbf69c8bec84",
+    "a100_annotations_sha256": "38b62c1306e41b61f1af4f4fd63cbb41f5236d54b4f4c9f9a16f7576d596890a",
+    "preprocessing": "archived model pipeline",
+    "a100_gpu": "NVIDIA A100-SXM4-40GB",
+    "a100_timing": {
+      "method": "CUDA events",
+      "mean_ms": 9.513012638113636,
+      "path": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/Xenova--facial_emotions_image_detection/result/full_repair_20261121_092030_2cb937/m173/pytorch_fp32/timing.json",
+      "limit": "requires matching NVIDIA variant and isolated timing run"
+    }
+  }
+}

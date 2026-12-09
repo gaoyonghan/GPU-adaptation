@@ -1,0 +1,998 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "anger"
+    },
+    {
+      "id": 1,
+      "name": "contempt"
+    },
+    {
+      "id": 2,
+      "name": "disgust"
+    },
+    {
+      "id": 3,
+      "name": "fear"
+    },
+    {
+      "id": 4,
+      "name": "happy"
+    },
+    {
+      "id": 5,
+      "name": "neutral"
+    },
+    {
+      "id": 6,
+      "name": "sad"
+    },
+    {
+      "id": 7,
+      "name": "surprise"
+    }
+  ],
+  "samples": [
+    {
+      "sample_id": "anger/image0000006.jpg",
+      "label": 0,
+      "image_sha256": "123ff7aa3d6f4f6a52e5dbfe59b6e881eb9bf47a17ad6852cf8e94839a46900b",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/anger/image0000006.jpg"
+    },
+    {
+      "sample_id": "anger/image0000132.jpg",
+      "label": 0,
+      "image_sha256": "11f7b3cd9e79de82bc1083c92c3bc32e5ffdad7b1fdaf00954981c9571a5df98",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/anger/image0000132.jpg"
+    },
+    {
+      "sample_id": "anger/image0000346.jpg",
+      "label": 0,
+      "image_sha256": "fee55ddfee24c09bc1a542ccca20cca8a3da5a3e1b76c8d11e9e14e31346c4ca",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/anger/image0000346.jpg"
+    },
+    {
+      "sample_id": "anger/image0000390.jpg",
+      "label": 0,
+      "image_sha256": "58dd5c119b840cb698400d2d46516bca9ce3e69f8a955f746f9f53b47f75793d",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/anger/image0000390.jpg"
+    },
+    {
+      "sample_id": "anger/image0000441.jpg",
+      "label": 0,
+      "image_sha256": "7e7bb435055f573337d191db6b8fb3ea82da9ad5328e4d268c2092d30df0c2cc",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/anger/image0000441.jpg"
+    },
+    {
+      "sample_id": "anger/image0000511.jpg",
+      "label": 0,
+      "image_sha256": "5d4444151fe84126d791d090c41bcf8562c797b09cc55eb6299312904aa5ef82",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/anger/image0000511.jpg"
+    },
+    {
+      "sample_id": "anger/image0000923.jpg",
+      "label": 0,
+      "image_sha256": "3199828a4850d2ec0570ab1411ee6d5aec1aaca57d8ffeec15e1b58c96a85067",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/anger/image0000923.jpg"
+    },
+    {
+      "sample_id": "anger/image0000972.jpg",
+      "label": 0,
+      "image_sha256": "dde058273f18b33d3798fe9f6741fa7510210a4a6050ca013027b153c8550bf8",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/anger/image0000972.jpg"
+    },
+    {
+      "sample_id": "anger/image0001086.jpg",
+      "label": 0,
+      "image_sha256": "e568cad4a473f3bbbaf558f5ae6f08071be2d7ee7269d00350d6ff27d7d83cd7",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/anger/image0001086.jpg"
+    },
+    {
+      "sample_id": "anger/image0001283.jpg",
+      "label": 0,
+      "image_sha256": "bc6c2351e5fadfcca581e499c4579c0b1bf664ceaa370e9c6c163fc17bbc41dc",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/anger/image0001283.jpg"
+    },
+    {
+      "sample_id": "anger/image0001314.jpg",
+      "label": 0,
+      "image_sha256": "f5c58e9b8afeb4022ccb6af1c11b6dacd1887fde6763ffc79f6c38a76ee0ea53",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/anger/image0001314.jpg"
+    },
+    {
+      "sample_id": "anger/image0001470.jpg",
+      "label": 0,
+      "image_sha256": "10085c8b242b1b93e64bb520ab1e929027e1136e33aefe18a509bf81ebb450bd",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/anger/image0001470.jpg"
+    },
+    {
+      "sample_id": "anger/image0001527.jpg",
+      "label": 0,
+      "image_sha256": "f42a63cac501c1dacae9cb3a41f3d74ab7e09b4ed1eddc5f156ae1a696cc0dd2",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/anger/image0001527.jpg"
+    },
+    {
+      "sample_id": "anger/image0001529.jpg",
+      "label": 0,
+      "image_sha256": "e76ccaa1d51930a7b52c167e55a033decf253d7b65db606bdc1aea66f70adb0d",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/anger/image0001529.jpg"
+    },
+    {
+      "sample_id": "anger/image0001600.jpg",
+      "label": 0,
+      "image_sha256": "d1f7427fbd6c1afacac062806f1e48d72e59ea68121c012a439f2f09d0d56938",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/anger/image0001600.jpg"
+    },
+    {
+      "sample_id": "anger/image0001778.jpg",
+      "label": 0,
+      "image_sha256": "ce749c3872c7720bdcf0b1ec38afa73559369704dc279481ddba5244857d1671",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/anger/image0001778.jpg"
+    },
+    {
+      "sample_id": "anger/image0001857.jpg",
+      "label": 0,
+      "image_sha256": "1777ea8b20720941228d711d8582edabd6b93aa2ba3b9161ed8780e6a3db92e7",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/anger/image0001857.jpg"
+    },
+    {
+      "sample_id": "anger/image0001956.jpg",
+      "label": 0,
+      "image_sha256": "9892d5b5f9c8a85de9c441985c9c46827baeaad7b1d78926dd9f0ea5c4e19f98",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/anger/image0001956.jpg"
+    },
+    {
+      "sample_id": "anger/image0001974.jpg",
+      "label": 0,
+      "image_sha256": "11d23f23b0465f158c004c8de15acfe407b62d61550d628f8350d488a899fa43",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/anger/image0001974.jpg"
+    },
+    {
+      "sample_id": "anger/image0001990.jpg",
+      "label": 0,
+      "image_sha256": "10bae0f280f57ac4fc75f931eed7a79bb16e141eac064227433474d990a52cba",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/anger/image0001990.jpg"
+    },
+    {
+      "sample_id": "contempt/ffhq_100.png",
+      "label": 1,
+      "image_sha256": "3893bb3a06564dc5b646d2d6a6ea7c026dae9aa2af01eb9c97a812dc2363b9cc",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/contempt/ffhq_100.png"
+    },
+    {
+      "sample_id": "contempt/ffhq_11.png",
+      "label": 1,
+      "image_sha256": "6ed94657cd1cea0ab4cbb2d5cf35264133249f9c8934c50ca8fc4c1b35f56285",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/contempt/ffhq_11.png"
+    },
+    {
+      "sample_id": "contempt/ffhq_15.png",
+      "label": 1,
+      "image_sha256": "7c11cf1ddf9246716370a70986a708b20f8015d0971e2a9b25a073446c74fb9f",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/contempt/ffhq_15.png"
+    },
+    {
+      "sample_id": "contempt/ffhq_19.png",
+      "label": 1,
+      "image_sha256": "0ba2a796ab42731f2a2e9ee1ecf5f42beeef95759f44abbcabbf8d81f64ea57a",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/contempt/ffhq_19.png"
+    },
+    {
+      "sample_id": "contempt/ffhq_23.png",
+      "label": 1,
+      "image_sha256": "ac95a1c2be1a7be23398d64d9eea12bac18cdb881a6f5c3813c3c53054f5f81c",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/contempt/ffhq_23.png"
+    },
+    {
+      "sample_id": "contempt/ffhq_27.png",
+      "label": 1,
+      "image_sha256": "2770743ad38ad3f593bf3c875481ab6ddd8364b79536baa2f3aa83e63a3080e5",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/contempt/ffhq_27.png"
+    },
+    {
+      "sample_id": "contempt/ffhq_28.png",
+      "label": 1,
+      "image_sha256": "ecbe3ecbbfb049cd96a06febc6733e1d059269875ff6214325efab62e96e3fd5",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/contempt/ffhq_28.png"
+    },
+    {
+      "sample_id": "contempt/ffhq_30.png",
+      "label": 1,
+      "image_sha256": "3baa252764c710b9b26707f406d7af9c69045e5f15c826be1eb746398f1c727d",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/contempt/ffhq_30.png"
+    },
+    {
+      "sample_id": "contempt/ffhq_34.png",
+      "label": 1,
+      "image_sha256": "e847138422b8ceda1e640d5a0345e321ea9bafd7a773bf8fb975e8a20cd4c9b0",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/contempt/ffhq_34.png"
+    },
+    {
+      "sample_id": "contempt/ffhq_45.png",
+      "label": 1,
+      "image_sha256": "55dd12075ba14e412f78a2352f8c562ca973cf30b7c54fa423bee7f8a58690ec",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/contempt/ffhq_45.png"
+    },
+    {
+      "sample_id": "contempt/ffhq_5.png",
+      "label": 1,
+      "image_sha256": "b430dc690ef8cf6e13c51806aae3973da94c1cee456bf15b40f8af5c06585b73",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/contempt/ffhq_5.png"
+    },
+    {
+      "sample_id": "contempt/ffhq_56.png",
+      "label": 1,
+      "image_sha256": "a93449d580f500017fc47ecfed03e22daa741e9241267634123bd8ef7e71f3df",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/contempt/ffhq_56.png"
+    },
+    {
+      "sample_id": "contempt/ffhq_65.png",
+      "label": 1,
+      "image_sha256": "46da4d10287e323521025e87e7fa31f2ed07fe4b85f6d6083b05aac4d1766d9e",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/contempt/ffhq_65.png"
+    },
+    {
+      "sample_id": "contempt/ffhq_66.png",
+      "label": 1,
+      "image_sha256": "b3d099a6ac6c8823061697c98e10571f06228852b534f5e1f5a767c2241dd573",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/contempt/ffhq_66.png"
+    },
+    {
+      "sample_id": "contempt/ffhq_8.png",
+      "label": 1,
+      "image_sha256": "90c2f339d47c37521b5bcf120d3d28a1992feba6b1512103660c2418e24dcfd1",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/contempt/ffhq_8.png"
+    },
+    {
+      "sample_id": "contempt/ffhq_95.png",
+      "label": 1,
+      "image_sha256": "38993338fe8fe43a28928f0a96518dc35be50e473234fa5aec8008da5b7743ef",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/contempt/ffhq_95.png"
+    },
+    {
+      "sample_id": "contempt/image0000999.jpg",
+      "label": 1,
+      "image_sha256": "95c1e99fee3e6657da0cb1c00a5e5764501e498690c506776c892f7e6b7353ad",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/contempt/image0000999.jpg"
+    },
+    {
+      "sample_id": "contempt/image0001046.jpg",
+      "label": 1,
+      "image_sha256": "8eeda8ced797983f51bd2ba13202da6869fff0fd1645b82a3b88648eb694503a",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/contempt/image0001046.jpg"
+    },
+    {
+      "sample_id": "contempt/image0001105.jpg",
+      "label": 1,
+      "image_sha256": "95a081bb9db430f90fb9164bbb5fdc08f3ee33f190fb486d32f9e25c90b8b305",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/contempt/image0001105.jpg"
+    },
+    {
+      "sample_id": "contempt/image0001151.jpg",
+      "label": 1,
+      "image_sha256": "29ab4566075b6e5a0bc2cec07d089770c8673cae1bcc564144e99676801bb526",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/contempt/image0001151.jpg"
+    },
+    {
+      "sample_id": "disgust/ffhq_0.png",
+      "label": 2,
+      "image_sha256": "9c642eb4ee14316dc0a979cd4a8e3098c5a8725b6f62549360b164d61a2bbec0",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/disgust/ffhq_0.png"
+    },
+    {
+      "sample_id": "disgust/ffhq_1.png",
+      "label": 2,
+      "image_sha256": "25eb26d934e8ca7fd2dfc17d27b7fdd4dae906bd032539eb919d35a70c275c5c",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/disgust/ffhq_1.png"
+    },
+    {
+      "sample_id": "disgust/ffhq_20.png",
+      "label": 2,
+      "image_sha256": "2514ef8f14650f98ce72929e60b715174da18e187da45d6b5c60778c52b3a543",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/disgust/ffhq_20.png"
+    },
+    {
+      "sample_id": "disgust/ffhq_29.png",
+      "label": 2,
+      "image_sha256": "ec64b11c2cdc8becd09348ca0533f8270a5fc8c3ae233b1fa2b7e766c82c30e6",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/disgust/ffhq_29.png"
+    },
+    {
+      "sample_id": "disgust/ffhq_30.png",
+      "label": 2,
+      "image_sha256": "fe95e0fd34ee50e4e2446bb86974e5ebc2fd857e71c2547e6a449fee19d55af2",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/disgust/ffhq_30.png"
+    },
+    {
+      "sample_id": "disgust/ffhq_34.png",
+      "label": 2,
+      "image_sha256": "8c6b3e578f6886bde999ca7315a5d0cbea1d54d0437c68feec0442e6026fa84f",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/disgust/ffhq_34.png"
+    },
+    {
+      "sample_id": "disgust/ffhq_39.png",
+      "label": 2,
+      "image_sha256": "d772b8c713201e4c95d39bb8c96c7cd95b167397f3c18e81d5ad9ab15e7f76d0",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/disgust/ffhq_39.png"
+    },
+    {
+      "sample_id": "disgust/ffhq_44.png",
+      "label": 2,
+      "image_sha256": "9de795cd0e588a96144ed1537d7213505f0efee1fa9953026d28bb3046190616",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/disgust/ffhq_44.png"
+    },
+    {
+      "sample_id": "disgust/ffhq_46.png",
+      "label": 2,
+      "image_sha256": "cdcd9c20ab37a331dbee3d148d34e26b4a5fc2adf0371e69773b7fedcb0eac43",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/disgust/ffhq_46.png"
+    },
+    {
+      "sample_id": "disgust/ffhq_53.png",
+      "label": 2,
+      "image_sha256": "ac7ee77850fa9b07d24f8d70cabb6d4a327e9c602a8c3a73a26c535ac9e690a1",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/disgust/ffhq_53.png"
+    },
+    {
+      "sample_id": "disgust/ffhq_9.png",
+      "label": 2,
+      "image_sha256": "330ea7eb6d37baf51518fed0ae55456f55c1acc1335591448e33e84443ed5abe",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/disgust/ffhq_9.png"
+    },
+    {
+      "sample_id": "disgust/image0001041.jpg",
+      "label": 2,
+      "image_sha256": "71b49ca78eec0581d206f2786e68c0c4b9f7b0670bfb9aa042cad43b064db2fa",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/disgust/image0001041.jpg"
+    },
+    {
+      "sample_id": "disgust/image0001169.jpg",
+      "label": 2,
+      "image_sha256": "7fe767ffa57821bbf77c9f78c9ddb455004b434c6cf7b10d9a94872d4dfd4d63",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/disgust/image0001169.jpg"
+    },
+    {
+      "sample_id": "disgust/image0001941.jpg",
+      "label": 2,
+      "image_sha256": "bbe2bb3dd33aed2c123ba44c51eedd0fceee3a743fa5293a584304450bec1b9c",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/disgust/image0001941.jpg"
+    },
+    {
+      "sample_id": "disgust/image0002367.jpg",
+      "label": 2,
+      "image_sha256": "d22fa46f99649d1e16d87daeb22bf909d0bb444b6e7b11cfc615f6a35a71cb07",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/disgust/image0002367.jpg"
+    },
+    {
+      "sample_id": "disgust/image0003186.jpg",
+      "label": 2,
+      "image_sha256": "bc442815a6c19a137eec315ae1df90d60a3b94e2c55238d02c197192baaeb036",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/disgust/image0003186.jpg"
+    },
+    {
+      "sample_id": "disgust/image0005965.jpg",
+      "label": 2,
+      "image_sha256": "e45c72816a4e3e2fe097c5e8d48812c7e0686416e9528dbc21917426fb48d5d4",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/disgust/image0005965.jpg"
+    },
+    {
+      "sample_id": "disgust/image0007085.jpg",
+      "label": 2,
+      "image_sha256": "e297f966022649a25f438dc78b6521e1dee18eba659bf86180d74ae15d01d833",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/disgust/image0007085.jpg"
+    },
+    {
+      "sample_id": "disgust/image0007594.jpg",
+      "label": 2,
+      "image_sha256": "2760899419b5514365797e94f4c51a4a1003ecc2b03faadf5b8164199cef414e",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/disgust/image0007594.jpg"
+    },
+    {
+      "sample_id": "disgust/image0007994.jpg",
+      "label": 2,
+      "image_sha256": "3f854e60c6e1a8e555fdaad17e96fbe6f4a2cad46db88ed3c68dc4bce0f5ad3b",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/disgust/image0007994.jpg"
+    },
+    {
+      "sample_id": "fear/image0000285.jpg",
+      "label": 3,
+      "image_sha256": "2b3e6fc73a44ec4a7e4c5a18e6c528de384d6ce6e2b8b58c5664feb32d641571",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/fear/image0000285.jpg"
+    },
+    {
+      "sample_id": "fear/image0000473.jpg",
+      "label": 3,
+      "image_sha256": "4cf277d5b5832921307aab3584e3bbed61e1144f1011418354dd152afb710e8d",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/fear/image0000473.jpg"
+    },
+    {
+      "sample_id": "fear/image0000808.jpg",
+      "label": 3,
+      "image_sha256": "84bceeaf5043a594d7fd14f66cbb764148a8c53106b076daced945c1ac64c230",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/fear/image0000808.jpg"
+    },
+    {
+      "sample_id": "fear/image0000815.jpg",
+      "label": 3,
+      "image_sha256": "6fc7d22fc76998f51eecfbf7d890de67e3c77ba4960df39410fce36d924ebbd4",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/fear/image0000815.jpg"
+    },
+    {
+      "sample_id": "fear/image0001286.jpg",
+      "label": 3,
+      "image_sha256": "7cc23042cb990b2154103d85ce87c70f19d6dec894537d55f82444dd275d5426",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/fear/image0001286.jpg"
+    },
+    {
+      "sample_id": "fear/image0001316.jpg",
+      "label": 3,
+      "image_sha256": "8abdbfdeb44981e469b27e25f74976f7518712e7af76cabcd6112c83cc64cec9",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/fear/image0001316.jpg"
+    },
+    {
+      "sample_id": "fear/image0001454.jpg",
+      "label": 3,
+      "image_sha256": "b5a1715c55d60b1451f96e30ec69cf6ac3e03e05887529e28a1ecf46be5217e5",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/fear/image0001454.jpg"
+    },
+    {
+      "sample_id": "fear/image0003629.jpg",
+      "label": 3,
+      "image_sha256": "ad7a4e7f37a884735f1d8332f404458ea85246b6f40c53a19b433ae3a4ae5109",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/fear/image0003629.jpg"
+    },
+    {
+      "sample_id": "fear/image0003731.jpg",
+      "label": 3,
+      "image_sha256": "7416e5bcd4ea010c81b19bf95575540ec501a123dbc2e084c1ae394bc94affa2",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/fear/image0003731.jpg"
+    },
+    {
+      "sample_id": "fear/image0003849.jpg",
+      "label": 3,
+      "image_sha256": "63b62cfe6258b875f92e40be4cca76672a3acfb0101b91793def441c7cab4b19",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/fear/image0003849.jpg"
+    },
+    {
+      "sample_id": "fear/image0004567.jpg",
+      "label": 3,
+      "image_sha256": "20955f936a83f235b53c8c0b52002932822b4675ed8b172eda28bfc8f45ac4c5",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/fear/image0004567.jpg"
+    },
+    {
+      "sample_id": "fear/image0004801.jpg",
+      "label": 3,
+      "image_sha256": "423371242b552358835942ee9aeebfb22e51c57b6bb98bc811b32c8b7380f5df",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/fear/image0004801.jpg"
+    },
+    {
+      "sample_id": "fear/image0005069.jpg",
+      "label": 3,
+      "image_sha256": "1e720f45b2cc8f4a9a34ed1157b98e5328bd52b551e8c97f94141ece916c1bef",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/fear/image0005069.jpg"
+    },
+    {
+      "sample_id": "fear/image0005463.jpg",
+      "label": 3,
+      "image_sha256": "0ec8893037de2f3f9001393c470fe08efc9e551eb155344669f1da55a0ca6547",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/fear/image0005463.jpg"
+    },
+    {
+      "sample_id": "fear/image0005766.jpg",
+      "label": 3,
+      "image_sha256": "9101db3b550f341b218d58fa40ccc8881fc56d8cc54b430ce93abd74a15d972c",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/fear/image0005766.jpg"
+    },
+    {
+      "sample_id": "fear/image0005816.jpg",
+      "label": 3,
+      "image_sha256": "d94b3066bd9e56ad0e741721915dcd5d6a96937698fd66de79bbed50c2fbfe30",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/fear/image0005816.jpg"
+    },
+    {
+      "sample_id": "fear/image0006519.jpg",
+      "label": 3,
+      "image_sha256": "ebfeb1c217a1a11daa31cbcaa6ad8040045afd8bba46314f661d3ab003fca022",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/fear/image0006519.jpg"
+    },
+    {
+      "sample_id": "fear/image0006738.jpg",
+      "label": 3,
+      "image_sha256": "630239bf017656989a597b06c6eae83e24208edbf5dcc00df87b4d6498829dfb",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/fear/image0006738.jpg"
+    },
+    {
+      "sample_id": "fear/image0006881.jpg",
+      "label": 3,
+      "image_sha256": "f2b8857bf5ea0c530fa8968de43cebac27bfbe0871a5be30b2e4ceb85ca2c47f",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/fear/image0006881.jpg"
+    },
+    {
+      "sample_id": "fear/image0007194.jpg",
+      "label": 3,
+      "image_sha256": "f03aeaa1194d31099b29740b63b11f87d64e392849303c357f5e01742244bafa",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/fear/image0007194.jpg"
+    },
+    {
+      "sample_id": "happy/ffhq_0.png",
+      "label": 4,
+      "image_sha256": "4fbcc70bb705fac1381878225f272e5e8e50e6819bcd5b18abafd0e6b1669194",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/happy/ffhq_0.png"
+    },
+    {
+      "sample_id": "happy/ffhq_1000.png",
+      "label": 4,
+      "image_sha256": "bfba964bea0fa376c2dcb63adb709f6ec09d21c334998e1924f9cfc49d49252c",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/happy/ffhq_1000.png"
+    },
+    {
+      "sample_id": "happy/ffhq_1008.png",
+      "label": 4,
+      "image_sha256": "dffbff964971feace3398175134ad17ef67694cc9a6bb924a81b4d330786d7a3",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/happy/ffhq_1008.png"
+    },
+    {
+      "sample_id": "happy/ffhq_1010.png",
+      "label": 4,
+      "image_sha256": "bed5a6c16060fd043afba9e018c52cbad9bb75e7c1f1be651a1a936f56ae0af9",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/happy/ffhq_1010.png"
+    },
+    {
+      "sample_id": "happy/ffhq_1011.png",
+      "label": 4,
+      "image_sha256": "b3d26d119c44d105b81c6503d5cab72d6f13951949423de6f19b4f5f4edd7c9e",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/happy/ffhq_1011.png"
+    },
+    {
+      "sample_id": "happy/ffhq_1015.png",
+      "label": 4,
+      "image_sha256": "5df18eac9f224742da0a939833c3392a29cb6e2af0c5dfc790778d9f0a7a3e5d",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/happy/ffhq_1015.png"
+    },
+    {
+      "sample_id": "happy/ffhq_1017.png",
+      "label": 4,
+      "image_sha256": "28e68bddaf5466ab3ca16be7c896904b955d2f955b6951007745c6a7e6e11875",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/happy/ffhq_1017.png"
+    },
+    {
+      "sample_id": "happy/ffhq_102.png",
+      "label": 4,
+      "image_sha256": "0655eeea6d9f9c13d1daeee766de3c47ce74b3c82cce3da326ad064bff4bb6d8",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/happy/ffhq_102.png"
+    },
+    {
+      "sample_id": "happy/ffhq_1026.png",
+      "label": 4,
+      "image_sha256": "477389129100a5017a42de97c28c5e94b163f8aadba4836c0b5fa752fb152aed",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/happy/ffhq_1026.png"
+    },
+    {
+      "sample_id": "happy/ffhq_1028.png",
+      "label": 4,
+      "image_sha256": "54531533cfe05c8f328473d4e917118186ac8bfa961446ef2f7e94df5fa602df",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/happy/ffhq_1028.png"
+    },
+    {
+      "sample_id": "happy/ffhq_1035.png",
+      "label": 4,
+      "image_sha256": "22dee1ca5ed5b143f86fd38bfc6731625da87d6691fb9a5fb405f0a0316975bb",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/happy/ffhq_1035.png"
+    },
+    {
+      "sample_id": "happy/ffhq_1047.png",
+      "label": 4,
+      "image_sha256": "711c58cfb77f26e7a69b18b1771916f80b3ff2ce4a0da2cd58ecc163c5f6050d",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/happy/ffhq_1047.png"
+    },
+    {
+      "sample_id": "happy/ffhq_105.png",
+      "label": 4,
+      "image_sha256": "2cccd45704431c8d347b2faa17edaded27c01d4b279f3ad870379fc28d9e1a8e",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/happy/ffhq_105.png"
+    },
+    {
+      "sample_id": "happy/ffhq_1051.png",
+      "label": 4,
+      "image_sha256": "42cb26337204fd8e1242200aeee3d8f8a79f113c5644c691cd3a49ec9b7fe1a4",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/happy/ffhq_1051.png"
+    },
+    {
+      "sample_id": "happy/ffhq_1052.png",
+      "label": 4,
+      "image_sha256": "b0d358c5147be4248953ccde505e4b4b1f3dd196498834b951f859c7b50510f9",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/happy/ffhq_1052.png"
+    },
+    {
+      "sample_id": "happy/ffhq_1059.png",
+      "label": 4,
+      "image_sha256": "db228d44510662daa21ff9f0e6ccf02b7d195d2708bc3a48400a4ae8edfb8a6d",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/happy/ffhq_1059.png"
+    },
+    {
+      "sample_id": "happy/ffhq_106.png",
+      "label": 4,
+      "image_sha256": "9056ff1c53d8192b860f3bd31e3d3e139854542ec77b98bfb2a79e65b44e871f",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/happy/ffhq_106.png"
+    },
+    {
+      "sample_id": "happy/ffhq_1066.png",
+      "label": 4,
+      "image_sha256": "4a1ded3bdb33c945bf8c3cf9c030d946a67ad4d24f82603057938eb09003e7ef",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/happy/ffhq_1066.png"
+    },
+    {
+      "sample_id": "happy/ffhq_1067.png",
+      "label": 4,
+      "image_sha256": "07a2b346a01f47a053be5dfec1de51752fd8ace5f6bbbe08d4a05ba62325176d",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/happy/ffhq_1067.png"
+    },
+    {
+      "sample_id": "happy/ffhq_1081.png",
+      "label": 4,
+      "image_sha256": "427c971d61163178978aaecf5e40f08d28f4b7666c6712f67b2b4fced715ec73",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/happy/ffhq_1081.png"
+    },
+    {
+      "sample_id": "neutral/ffhq_10.png",
+      "label": 5,
+      "image_sha256": "4e4da75354318d50329be305d522d126e26951b37b56671320ec6d80abc616c2",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/neutral/ffhq_10.png"
+    },
+    {
+      "sample_id": "neutral/ffhq_100.png",
+      "label": 5,
+      "image_sha256": "1b6959e17e86df3cc54caecf049c80a77bde79b47e6d106bc55922645598e049",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/neutral/ffhq_100.png"
+    },
+    {
+      "sample_id": "neutral/ffhq_1001.png",
+      "label": 5,
+      "image_sha256": "ac3c7f4c006b318811765cd7c0571c2f790789e29252438bb84b908bf8d0c888",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/neutral/ffhq_1001.png"
+    },
+    {
+      "sample_id": "neutral/ffhq_1005.png",
+      "label": 5,
+      "image_sha256": "a9fb7cd1d339dade8ab384fffd93fd929dde5d54fc5e0aafe810b3d98cf1eb8f",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/neutral/ffhq_1005.png"
+    },
+    {
+      "sample_id": "neutral/ffhq_1009.png",
+      "label": 5,
+      "image_sha256": "d191ade27e07b5a5e3eafd3effc180e12c3ce4eb958cf3b669d9f1fae06bf5b3",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/neutral/ffhq_1009.png"
+    },
+    {
+      "sample_id": "neutral/ffhq_1016.png",
+      "label": 5,
+      "image_sha256": "1181e9eb592df20ec4d677b5d008a5f4e9eafed775acc1f3d60d9c2c51c0b381",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/neutral/ffhq_1016.png"
+    },
+    {
+      "sample_id": "neutral/ffhq_1017.png",
+      "label": 5,
+      "image_sha256": "2fe9263b9ca8ae8cc3c8c40bcd0e9eef5bd0dcc4bd1df53aca7994b774465275",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/neutral/ffhq_1017.png"
+    },
+    {
+      "sample_id": "neutral/ffhq_102.png",
+      "label": 5,
+      "image_sha256": "4dc499f3e26a05fdbdd08cc4a91478b1337d2375b7e84658d852f1c4030abf93",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/neutral/ffhq_102.png"
+    },
+    {
+      "sample_id": "neutral/ffhq_1037.png",
+      "label": 5,
+      "image_sha256": "efb339af44f90808eef6aededade6854ec7281f85e28d79e8f4c8009e657a2e2",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/neutral/ffhq_1037.png"
+    },
+    {
+      "sample_id": "neutral/ffhq_1038.png",
+      "label": 5,
+      "image_sha256": "014d3bdfb8cd131e0a467c269ee57c2986aeeae3000713c3e0d072a110ec1682",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/neutral/ffhq_1038.png"
+    },
+    {
+      "sample_id": "neutral/ffhq_1041.png",
+      "label": 5,
+      "image_sha256": "2e776c2f7cfb54490de4b561a597eaa5c5e2e3cd248f82a8b8184c09e7bb897b",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/neutral/ffhq_1041.png"
+    },
+    {
+      "sample_id": "neutral/ffhq_1044.png",
+      "label": 5,
+      "image_sha256": "c617432c687871f4e63128ff6d98b1bb7587ac93d409e08bf88a3c580f7c5b7e",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/neutral/ffhq_1044.png"
+    },
+    {
+      "sample_id": "neutral/ffhq_1048.png",
+      "label": 5,
+      "image_sha256": "c6dd9c47f0d50dea9921e31ce93986bd1396530823c95a166bae465bb01a3b7a",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/neutral/ffhq_1048.png"
+    },
+    {
+      "sample_id": "neutral/ffhq_1051.png",
+      "label": 5,
+      "image_sha256": "6a87304437cfd4dca3f38b347111be4124edf8b971b8c3325b6af09d18c7d8c8",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/neutral/ffhq_1051.png"
+    },
+    {
+      "sample_id": "neutral/ffhq_1055.png",
+      "label": 5,
+      "image_sha256": "a2c24dc0a15c42d1084ad48a320be85a4bab4d27fa143bf60c562ba0efb9be75",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/neutral/ffhq_1055.png"
+    },
+    {
+      "sample_id": "neutral/ffhq_1057.png",
+      "label": 5,
+      "image_sha256": "c43ce5ee2de7cd8a6e1e42511173f801d86bef1442cf8dbb16344829eb04895c",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/neutral/ffhq_1057.png"
+    },
+    {
+      "sample_id": "neutral/ffhq_1069.png",
+      "label": 5,
+      "image_sha256": "0688eb1d2859fa3409c5bd5f84dd2140590239303cd13440239b36772a8cfa77",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/neutral/ffhq_1069.png"
+    },
+    {
+      "sample_id": "neutral/ffhq_1077.png",
+      "label": 5,
+      "image_sha256": "f4be08977ebb2a4a76ca74e9a9c9f8a17f7eedaf4e44d6d13f93a64fc9bcb8de",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/neutral/ffhq_1077.png"
+    },
+    {
+      "sample_id": "neutral/ffhq_1080.png",
+      "label": 5,
+      "image_sha256": "1544b8c1e875b25014466f5ae20e92a188e27b80d8dafce8b24d4b9d53c800b1",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/neutral/ffhq_1080.png"
+    },
+    {
+      "sample_id": "neutral/ffhq_1084.png",
+      "label": 5,
+      "image_sha256": "cad648b925b5c28709e3b4fa8cbda2d3a7b0f2c34d699ec5375ceb655b8f3801",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/neutral/ffhq_1084.png"
+    },
+    {
+      "sample_id": "sad/image0000118.jpg",
+      "label": 6,
+      "image_sha256": "b018eb7ea41217b640d482d55db1b5d9a315369ae54c0f907df6515ad3ade3ff",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/sad/image0000118.jpg"
+    },
+    {
+      "sample_id": "sad/image0000290.jpg",
+      "label": 6,
+      "image_sha256": "ddaa6afc706b4533c219033c13f60d33385d5dd524a3f88fcfea72e369f3c9e7",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/sad/image0000290.jpg"
+    },
+    {
+      "sample_id": "sad/image0000311.jpg",
+      "label": 6,
+      "image_sha256": "38ffd568ec389cfd93b630385a394dc35ecc9262fbfc48366ff8bbcf4a5e1ddb",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/sad/image0000311.jpg"
+    },
+    {
+      "sample_id": "sad/image0000354.jpg",
+      "label": 6,
+      "image_sha256": "06d4f0f504ed97bd2f247e2b33df424ecc3fad6c9898cec9297a54c077e16422",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/sad/image0000354.jpg"
+    },
+    {
+      "sample_id": "sad/image0000362.jpg",
+      "label": 6,
+      "image_sha256": "25dec0acb5822836476007d5897ac9b4f30b91d5c4e767539fad4bab343585cc",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/sad/image0000362.jpg"
+    },
+    {
+      "sample_id": "sad/image0000382.jpg",
+      "label": 6,
+      "image_sha256": "5f7da6d165ac60a7661ef5505e48c0fd96e419316904bb7810158a5efb3214f4",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/sad/image0000382.jpg"
+    },
+    {
+      "sample_id": "sad/image0000556.jpg",
+      "label": 6,
+      "image_sha256": "63498a1b8fe5fd31c9e18af476c89fc51e8db9fdec9bdeb123693b436adc7ffb",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/sad/image0000556.jpg"
+    },
+    {
+      "sample_id": "sad/image0000563.jpg",
+      "label": 6,
+      "image_sha256": "050ab5cb8108cc25e1e32665d51f93e3c98ed2954a4af39d578bfd2cdccd28bc",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/sad/image0000563.jpg"
+    },
+    {
+      "sample_id": "sad/image0000971.jpg",
+      "label": 6,
+      "image_sha256": "5df7a454db2ec740d20f7683134a02d27e3cfd3daab03cdf4eb1160ca9a0fdbc",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/sad/image0000971.jpg"
+    },
+    {
+      "sample_id": "sad/image0001002.jpg",
+      "label": 6,
+      "image_sha256": "0838f573a208b0b8a4bd32d5a8ec9e72eda69a48b0f7f482444ef87cda59aa09",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/sad/image0001002.jpg"
+    },
+    {
+      "sample_id": "sad/image0001187.jpg",
+      "label": 6,
+      "image_sha256": "e6ba70303887adee6bb71a32640a03df97199d05bdca92cd3687a330625709e6",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/sad/image0001187.jpg"
+    },
+    {
+      "sample_id": "sad/image0001320.jpg",
+      "label": 6,
+      "image_sha256": "d7c525f0ded9a78645c84d70b9e36d7fd6ea29def19cc862b9c321739791024f",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/sad/image0001320.jpg"
+    },
+    {
+      "sample_id": "sad/image0001329.jpg",
+      "label": 6,
+      "image_sha256": "4fd07ff6e98c92168b973800ca6ed8c2a68939e0a242c7f42668738c45e5f163",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/sad/image0001329.jpg"
+    },
+    {
+      "sample_id": "sad/image0001342.jpg",
+      "label": 6,
+      "image_sha256": "be390adf7334c00149f4af96cd05240c46eba64940e036f7c887da7a39220f8d",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/sad/image0001342.jpg"
+    },
+    {
+      "sample_id": "sad/image0001574.jpg",
+      "label": 6,
+      "image_sha256": "6fb04daff2edf14106e2bbe6d5da4f4222766ba99ef7f7589708e5cdc6967fd8",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/sad/image0001574.jpg"
+    },
+    {
+      "sample_id": "sad/image0001610.jpg",
+      "label": 6,
+      "image_sha256": "a427d2d6b81cfc329c51127ce5530e9b28d1f060209bb5c0394adf810a5d3f24",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/sad/image0001610.jpg"
+    },
+    {
+      "sample_id": "sad/image0001759.jpg",
+      "label": 6,
+      "image_sha256": "ea65d95456cd466faf7102a45fee76f4b500fda18f8cb769249acfa4120ebfc9",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/sad/image0001759.jpg"
+    },
+    {
+      "sample_id": "sad/image0001853.jpg",
+      "label": 6,
+      "image_sha256": "1ebfc62a5249ee29c9ac74053c35f6594d127fcf6315f40e0aa411142cca8920",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/sad/image0001853.jpg"
+    },
+    {
+      "sample_id": "sad/image0001948.jpg",
+      "label": 6,
+      "image_sha256": "ef323269aa683dd3f2e45f39849cfd471c36596ae2f80f2b410c2a6194ccb115",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/sad/image0001948.jpg"
+    },
+    {
+      "sample_id": "sad/image0002051.jpg",
+      "label": 6,
+      "image_sha256": "2c0194bd13c01f730ac4adb02fc8df3c2e5cda76dc8fc254617092a6d5db49ec",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/sad/image0002051.jpg"
+    },
+    {
+      "sample_id": "surprise/ffhq_100.png",
+      "label": 7,
+      "image_sha256": "899d38eda6620c8863fe31ca5c1fad306d1edbf52a99c19760cc144fe631bd08",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/surprise/ffhq_100.png"
+    },
+    {
+      "sample_id": "surprise/ffhq_143.png",
+      "label": 7,
+      "image_sha256": "41e65e4e6973137a243a2b070204670ceb02a8acc8eaf9705e12dcc4aefc8992",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/surprise/ffhq_143.png"
+    },
+    {
+      "sample_id": "surprise/ffhq_151.png",
+      "label": 7,
+      "image_sha256": "7aaf6ede52954b69aff34843333c657c9dd410f669b2f1a70ed14159cb794315",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/surprise/ffhq_151.png"
+    },
+    {
+      "sample_id": "surprise/ffhq_164.png",
+      "label": 7,
+      "image_sha256": "21ab5cd2b596ded2257559d7ec8d7722e143034d9c656bb7b6b38612d1b44643",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/surprise/ffhq_164.png"
+    },
+    {
+      "sample_id": "surprise/ffhq_166.png",
+      "label": 7,
+      "image_sha256": "767e132b28ecc245c9819701fe15184b32eec570f3919ddfd8ff2784aa389aa1",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/surprise/ffhq_166.png"
+    },
+    {
+      "sample_id": "surprise/ffhq_168.png",
+      "label": 7,
+      "image_sha256": "539b6a9cdc9af5191b46af86090cc917cd85651e545dfbddb11e68e419e492bd",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/surprise/ffhq_168.png"
+    },
+    {
+      "sample_id": "surprise/ffhq_177.png",
+      "label": 7,
+      "image_sha256": "8bab955260e4e458ecf358decaa0f58f83c8d6881511eebcfa91b8a48bd2d220",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/surprise/ffhq_177.png"
+    },
+    {
+      "sample_id": "surprise/ffhq_180.png",
+      "label": 7,
+      "image_sha256": "0a41aaba383c6d0ba8a8f883f5adc883bb040be7140bfd4b80a4345c71d80a1c",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/surprise/ffhq_180.png"
+    },
+    {
+      "sample_id": "surprise/ffhq_186.png",
+      "label": 7,
+      "image_sha256": "08292980ae541770344e18095e7c71263d808c590b78696d59f750880c556c92",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/surprise/ffhq_186.png"
+    },
+    {
+      "sample_id": "surprise/ffhq_189.png",
+      "label": 7,
+      "image_sha256": "5a0839566a31c19dab2d9ce7ca474974abc76b4fb427652b73b05a7aef38339f",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/surprise/ffhq_189.png"
+    },
+    {
+      "sample_id": "surprise/ffhq_191.png",
+      "label": 7,
+      "image_sha256": "5d1b6b2c9f8e17c80581928100d5b4f08553943c634bfff9ad97d39e3880ceef",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/surprise/ffhq_191.png"
+    },
+    {
+      "sample_id": "surprise/ffhq_192.png",
+      "label": 7,
+      "image_sha256": "e08b8ff608d8e4480b4385fff22750be23837a60d791221a04fdbf34c5058347",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/surprise/ffhq_192.png"
+    },
+    {
+      "sample_id": "surprise/ffhq_193.png",
+      "label": 7,
+      "image_sha256": "4c476c7129649901e4a07d02d3d9aaf2f8406fc4cd79f460ee585616a7c0e0ba",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/surprise/ffhq_193.png"
+    },
+    {
+      "sample_id": "surprise/ffhq_196.png",
+      "label": 7,
+      "image_sha256": "705b5c66c7a321861c1877221c6d28669d216f5cd94269a0bf309c04a22ac75c",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/surprise/ffhq_196.png"
+    },
+    {
+      "sample_id": "surprise/ffhq_197.png",
+      "label": 7,
+      "image_sha256": "22fd25d259ae378f9a7a760a969c5e6e3115cf683ac4bf12f3d526316295044b",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/surprise/ffhq_197.png"
+    },
+    {
+      "sample_id": "surprise/ffhq_199.png",
+      "label": 7,
+      "image_sha256": "b0a5d6aa5a0fe8a8cbda16b7cfbed5e62800426f84c62ad0bd2f0769fa34b670",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/surprise/ffhq_199.png"
+    },
+    {
+      "sample_id": "surprise/ffhq_200.png",
+      "label": 7,
+      "image_sha256": "548a9a373fe0e738096a38c818086d4950f2acfa4083f18152c84f49f4aefdfb",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/surprise/ffhq_200.png"
+    },
+    {
+      "sample_id": "surprise/ffhq_213.png",
+      "label": 7,
+      "image_sha256": "3629838a81e94d762d059ac66eebc0dcf80e23cf372da67a3cdd13aea956f0b5",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/surprise/ffhq_213.png"
+    },
+    {
+      "sample_id": "surprise/ffhq_215.png",
+      "label": 7,
+      "image_sha256": "41cc618e77cb54b9b97f7cbcbde2756120079b156cac5f1622b54562ed5d1e05",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/surprise/ffhq_215.png"
+    },
+    {
+      "sample_id": "surprise/ffhq_218.png",
+      "label": 7,
+      "image_sha256": "97f2566c32a7a22084f7f85f8230edb763ed39a46553aa6b75690def39e913c4",
+      "asset": "dataset/Visual_Emotional_Analysis/Dataset/surprise/ffhq_218.png"
+    }
+  ]
+}

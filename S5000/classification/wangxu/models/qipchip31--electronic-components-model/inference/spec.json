@@ -1,0 +1,35 @@
+{
+  "model_id": "qipchip31/electronic-components-model",
+  "model_subdir": "qipchip31/electronic-components-model",
+  "loader": "AutoModelForImageClassification",
+  "processor": "ViTImageProcessor",
+  "samples": 74,
+  "dataset": "qipchip31/electronic_components",
+  "input": {
+    "kind": "parquet",
+    "path": "dataset/electronic_components/data/test-*.parquet",
+    "shards": 1,
+    "raw_arrays": true
+  },
+  "precision": "FP32",
+  "batch_size": 32,
+  "warmup": 3,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "cudnn_benchmark": true,
+  "eager_attention": true,
+  "safetensors_only": true,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/qipchip31--electronic-components-model/result/a100_full_20261117_111517/full/m121/status.json",
+    "native_source_sha256": "3f7e9e1d5c48b11e13e446519f04ae1074eb3aa518b13f52f6ea49c3f98aa505",
+    "execution": {
+      "device": "NVIDIA A100-SXM4-40GB",
+      "precision": "FP32",
+      "batch_size": 32,
+      "warmup_steps": 3,
+      "num_workers": 0
+    },
+    "protocol_fingerprint": "87039e7ff02a2864bb8c8f051df9d251d404a98216f8e0b4fd7799f5ebdc49f8"
+  },
+  "processor_init": "defaults"
+}

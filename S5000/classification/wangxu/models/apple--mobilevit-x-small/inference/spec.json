@@ -1,0 +1,65 @@
+{
+  "model_id": "apple/mobilevit-x-small",
+  "loader": "MobileViTForImageClassification",
+  "processor": "MobileViTImageProcessor",
+  "model_subdir": "apple/mobilevit-x-small",
+  "eager_attention": false,
+  "safetensors_only": false,
+  "cudnn_benchmark": true,
+  "batch_size": 64,
+  "workers": 8,
+  "warmup": 10,
+  "samples": 50000,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/apple--mobilevit-x-small/result/a100_full_20261117_111517/full/m106/status.json",
+    "protocol_fingerprint": "fa5b82fbe12879b00388c759da0eab5f94822858d65645609db53dd517975285",
+    "native_source_sha256": "1c7bd8c7e1371adbf0f245a6534837e79989483de8a2dcafeff92c5c60f74537",
+    "execution": {
+      "python": "/root/ccr-models/bin/python",
+      "python_version": "3.10.21",
+      "cuda_visible_devices": "3",
+      "device": "cuda",
+      "framework": "torch",
+      "framework_version": "2.5.1",
+      "output_dtype": "torch.float32",
+      "parameter_dtype": "torch.float32",
+      "parameter_device": "cuda:0",
+      "native_environment": {
+        "device": "NVIDIA A100-SXM4-40GB",
+        "precision": "FP32",
+        "batch_size": 64,
+        "warmup_steps": 10,
+        "num_workers": 8
+      }
+    },
+    "accuracy": {
+      "image_count": 50000,
+      "top1_pct": 74.584,
+      "top5_pct": 92.248
+    },
+    "timing": {
+      "model_latency_ms_per_image": 0.8849,
+      "model_throughput_images_per_second": 1130.0819,
+      "end_to_end_latency_ms_per_image": 9.1476,
+      "end_to_end_throughput_images_per_second": 109.318
+    },
+    "preprocess": {
+      "_processor_class": null,
+      "do_flip_channels": true,
+      "do_resize": true,
+      "size": {
+        "shortest_edge": 288
+      },
+      "resample": 2,
+      "do_rescale": true,
+      "rescale_factor": 0.00392156862745098,
+      "do_center_crop": true,
+      "crop_size": {
+        "height": 256,
+        "width": 256
+      },
+      "do_flip_channel_order": true,
+      "image_processor_type": "MobileViTImageProcessor"
+    }
+  }
+}

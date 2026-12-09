@@ -1,0 +1,30 @@
+{
+  "model_id": "aalonso-developer/vit-base-patch16-224-in21k-clothing-classifier",
+  "model_subdir": "aalonso-developer/vit-base-patch16-224-in21k-clothing-classifier",
+  "samples": 32692,
+  "dataset": "DeepFashion official test 14-class subset",
+  "input": {
+    "kind": "folder",
+    "path": "dataset/DeepFashion-Category-and-Attribute-Prediction-Benchmark"
+  },
+  "loader": "vit_h5",
+  "processor": "AutoImageProcessor",
+  "precision": "FP32",
+  "batch_size": 64,
+  "workers": 4,
+  "warmup": 3,
+  "warmup_strategy": "first_real_batch",
+  "cudnn_benchmark": false,
+  "rank_count": 3,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/aalonso-developer--vit-base-patch16-224-in21k-clothing-classifier/result/a100_full_20261117_111517/full/m112/status.json",
+    "native_source_sha256": "07db90e1c853d25e654c618ef16a3d9c524758216d8d41940bf94b658916aef0",
+    "execution": {
+      "device": "NVIDIA A100-SXM4-40GB",
+      "precision": "FP32",
+      "batch_size": 64,
+      "num_workers": 4,
+      "warmup_steps": 3
+    }
+  }
+}

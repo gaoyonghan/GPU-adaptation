@@ -1,0 +1,57 @@
+{
+  "model_id": "microsoft/dit-large-finetuned-rvlcdip",
+  "model_subdir": "microsoft/dit-large-finetuned-rvlcdip",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "samples": 39999,
+  "dataset": "RVL-CDIP",
+  "input": {
+    "kind": "arrow",
+    "path": "dataset/RVL-CDIP/cache/aharley___rvl_cdip/default/*/*/rvl_cdip-test-*.arrow",
+    "shards": 10,
+    "archived_skipped": 1
+  },
+  "precision": "FP32",
+  "batch_size": 64,
+  "warmup": 10,
+  "workers": 8,
+  "warmup_strategy": "repeat_first",
+  "cudnn_benchmark": true,
+  "eager_attention": true,
+  "safetensors_only": false,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/microsoft--dit-large-finetuned-rvlcdip/result/a100_full_20261117_111517/full/m104/status.json",
+    "native_source_sha256": "29928ea7d70af0c7148b5b639173bc9938f43b04d09436b9c344ac1b8f610a78",
+    "execution": {
+      "device": "NVIDIA A100-SXM4-40GB",
+      "precision": "FP32",
+      "batch_size": 64,
+      "warmup_steps": 10,
+      "num_workers": 8,
+      "peak_allocated_memory_gib": 1.8531,
+      "peak_reserved_memory_gib": 2.2422
+    },
+    "protocol_fingerprint": "a9eaac44252cf7d1aa36739f672a25b372321282180e7b8ccfa6009105b025bc"
+  },
+  "output_label_map": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "limitations": [
+    "与 A100 正式运行使用同一组 Arrow 分片，test 的 40,000 条记录中有 1 条损坏，正式计分覆盖相同的 39,999 张。"
+  ]
+}

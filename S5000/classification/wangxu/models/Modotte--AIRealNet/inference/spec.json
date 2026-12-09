@@ -1,0 +1,56 @@
+{
+  "model_id": "Modotte/AIRealNet",
+  "revision": "1aeca517d3cf8e5bd9d033a73c0644c36d04143e",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "Modotte/AIRealNet",
+  "samples": 10000,
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "eager_attention": false,
+  "safetensors_only": true,
+  "batch_size": 1,
+  "warmup": 10,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "complete_processor_inputs": true,
+  "rank_softmax": true,
+  "rank_stable": true,
+  "dataset": "accepted core/test 5000 real + 5000 fake; seeded cluster sample",
+  "limitations": [
+    "Local checkpoint and publisher inference components retained. Offline file paths, eval mode, batching, timing observation and reference scoring are external orchestration."
+  ],
+  "input": {
+    "kind": "indexed",
+    "path": "dataset/",
+    "sha256": "d298309fe1760dd080a15e0c597d1d4b97d5e191bb31e45e527db764bf9c9328",
+    "categories": [
+      {
+        "id": 0,
+        "name": "artificial"
+      },
+      {
+        "id": 1,
+        "name": "real"
+      }
+    ]
+  },
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/Modotte--AIRealNet/result/full_20261121_092030_2cb937/m181/full/m181/status.json",
+    "native_source_sha256": "cc146e82eb6732c3c7149b4c3b93af766872fa34055d5ca41db8caf966fd3f1a",
+    "execution": {
+      "device_in_archived_command": "cuda:0",
+      "batch_size": 1,
+      "warmup_steps": 10,
+      "requested_workers": 2,
+      "effective_workers": 0,
+      "precision": "FP32",
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true
+    },
+    "protocol_fingerprint": "9364098643a9b46dfbe104213c1da5772b8e1dcca1b8f25ccd09f0ca126f77e7",
+    "timing": null,
+    "accuracy": null
+  },
+  "convolution_allow_tf32": true
+}

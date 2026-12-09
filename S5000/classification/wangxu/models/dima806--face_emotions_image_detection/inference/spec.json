@@ -1,0 +1,40 @@
+{
+  "model_id": "dima806/face_emotions_image_detection",
+  "model_subdir": ".",
+  "loader": "AutoModelForImageClassification",
+  "processor": "dima_resize",
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "complete_processor_inputs": true,
+  "warmup_strategy": "first_real_batch",
+  "rank_count": 1,
+  "samples": 15453,
+  "workers": 0,
+  "qualification": "archived_a100_scored_scope",
+  "dataset": "OAHEGA v2 15,453 张固定样本",
+  "note": "沿用 run_004 的六类和完整 15,453 张。A100 归档只提供端到端计时。",
+  "input": {
+    "kind": "zip",
+    "path": "dataset/face_emotions_image_detection/dataset.zip"
+  },
+  "matmul_allow_tf32": false,
+  "convolution_allow_tf32": true,
+  "batch_size": 32,
+  "warmup": 0,
+  "rank_stable": true,
+  "eager_attention": true,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/dima806--face_emotions_image_detection/result/run_004/score_classification/annotations.json",
+    "sha256": "2224f67b82ca448f92b9c47f25fc6d4b6f61982d063bbc1eaeb17deef6e43fb3",
+    "native_source_sha256": "2da0f8e005dc7c3a9e844df4dbce61a65205bd935bcd57196ef58e112804be0f",
+    "prediction_path": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/dima806--face_emotions_image_detection/result/run_004/score_classification/predictions.json",
+    "execution_order": "native_prediction_log"
+  },
+  "comparison": {
+    "scope": 15453,
+    "a100_predictions_sha256": "8cd2b86f2aef54761aed8f68000eece4be2d552d7e4074ef9df9dbc4a9946e84",
+    "a100_annotations_sha256": "2224f67b82ca448f92b9c47f25fc6d4b6f61982d063bbc1eaeb17deef6e43fb3",
+    "preprocessing": "archived model pipeline",
+    "a100_gpu": "NVIDIA A100-SXM4-40GB"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "model_id": "dima806/faces_age_detection",
+  "model_subdir": "dima806/faces_age_detection",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "samples": 10954,
+  "dataset": "FairFace",
+  "input": {
+    "kind": "parquet",
+    "path": "dataset/FairFace/0.25/validation-*.parquet",
+    "shards": 1,
+    "label_column": "age",
+    "verify_archived_label_mapping": true
+  },
+  "precision": "FP32",
+  "batch_size": 64,
+  "warmup": 3,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "cudnn_benchmark": true,
+  "eager_attention": true,
+  "safetensors_only": true,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/dima806--faces_age_detection/result/a100_full_20261117_111517/full/m116/status.json",
+    "native_source_sha256": "b505fa7ae5e347a9b7bc49f8908ed840e8d50f2d754a9150611836ab325bde00",
+    "execution": {
+      "device": "cuda",
+      "device_name": "NVIDIA A100-SXM4-40GB",
+      "torch_version": "2.5.1",
+      "cuda_available": true,
+      "batch_size": 64,
+      "num_workers": 0,
+      "warmup_steps": 3,
+      "settings_basis": "default values from the archived native source"
+    },
+    "protocol_fingerprint": "cc75b29267b329892088e3f734f9f3d49f13680d605d913a6bb1732361a9fb99"
+  }
+}

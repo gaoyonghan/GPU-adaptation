@@ -1,0 +1,34 @@
+{
+  "model_id": "Diginsa/Plant-Disease-Detection-Project",
+  "model_subdir": "Diginsa/Plant-Disease-Detection-Project",
+  "precision": "FP32",
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/Diginsa--Plant-Disease-Detection-Project/result/full_repair_20261121_092030_2cb937/m071/m71-Plant-Disease-Detection-Project/status.json",
+    "native_source_sha256": "97507b12239a6a7228d57073abd8a12913cdb2c64305f6e27933c4169219ba41",
+    "protocol_fingerprint": "17763482a45c24b3ab7a65d127a57d0bc11ee3a62a3042c0260bb65792eac96f",
+    "execution": {
+      "matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true,
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": true
+    }
+  },
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "checkpoint": "model.safetensors",
+  "dataset": "PlantVillage color/test",
+  "samples": 10709,
+  "batch_size": 8,
+  "workers": 0,
+  "warmup": 0,
+  "cudnn_benchmark": false,
+  "matmul_allow_tf32": false,
+  "convolution_allow_tf32": true,
+  "complete_processor_inputs": true,
+  "input": {
+    "kind": "zip",
+    "path": "dataset/PlantVillage/data.zip",
+    "ordered_split": "dataset/PlantVillage/splits/color_test.txt"
+  },
+  "safetensors_only": true
+}

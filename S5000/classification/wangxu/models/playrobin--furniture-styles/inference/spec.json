@@ -1,0 +1,43 @@
+{
+  "model_id": "playrobin/furniture-styles",
+  "model_subdir": ".",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "dataset": "interior_3cls",
+  "samples": 1047,
+  "batch_size": 64,
+  "workers": 8,
+  "warmup": 10,
+  "precision": "amp_bf16",
+  "cudnn_benchmark": false,
+  "eager_attention": false,
+  "safetensors_only": true,
+  "rank_softmax": false,
+  "limitations": [
+    "沿用 A100 的三类匹配口径，评分时保留真实数据集类别 ID。"
+  ],
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/playrobin--furniture-styles/result/run_001/status.json",
+    "native_source_sha256": "278d6978b24a03e6fd828e6d63f264693760ac0a3b678d551492cf4b8552bf94",
+    "execution": {
+      "device": "cuda:0",
+      "precision": "amp_bf16",
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "torch": "2.8.0a0+5228986c39.nv25.06"
+    }
+  },
+  "use_fast": null,
+  "input": {
+    "kind": "parquet",
+    "path": "dataset/interior_3cls/interior_3cls.parquet",
+    "shards": 1,
+    "verify_archived_label_mapping": true
+  },
+  "warmup_strategy": "first_batches",
+  "checkpoint_classes": 5,
+  "output_label_map": [
+    1,
+    2,
+    4
+  ]
+}

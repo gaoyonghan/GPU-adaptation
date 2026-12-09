@@ -1,0 +1,28 @@
+{
+  "model_id": "prithivMLmods/Watermark-Detection-SigLIP2",
+  "revision": "ce32ed8fe48872dd7d15e1db2602a0d50ddceae0",
+  "loader": "hf",
+  "weight_files": {
+    "config.json": "ea97d917884a70ca1f543a0ea4a916b86704c69e13797246db130f73be26685b",
+    "preprocessor_config.json": "9b36b57ebaf20f09bf4c22100ccc21877ea6bfe5aead0c00c59f8af8ccefacfc",
+    "model.safetensors": "c0cbfb77eb98b584a4f5d3aabe2ad6d96b546958cd2d9a0587f4c9793b4a42ff"
+  },
+  "dataset_key": "watermark",
+  "folder": "watermark-benchmark-v18",
+  "dataset": "Watermark Benchmark v18",
+  "split": "GLM-Verified Test",
+  "count": 259,
+  "classes": 2,
+  "dataset_source": "https://huggingface.co/datasets/langminer/watermark-benchmark-v18/tree/de7dba4a078f403b75ae8641991d831aa1440c1b",
+  "image_size": 224,
+  "limitations": [
+    "使用发布者的完整 GLM 核验划分，包含 125 张无水印和 134 张有水印。有水印包含发布商、签名、相机和图库类。评分以发布标签为准。"
+  ],
+  "positive_label": "Watermark",
+  "data_pin": {
+    "revision": "de7dba4a078f403b75ae8641991d831aa1440c1b",
+    "sha256": {
+      "watermark-benchmark-v18.tar.gz": "ec6b237238b8dca7bb15028b8d9cec99d33800fb6db143d0f10ddbef14dbeacf"
+    }
+  }
+}

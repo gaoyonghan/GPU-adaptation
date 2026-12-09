@@ -1,0 +1,31 @@
+{
+  "model_id": "prithivMLmods/facial-age-detection",
+  "model_subdir": "prithivMLmods/facial-age-detection",
+  "samples": 9165,
+  "rank_count": 1,
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "safetensors_only": true,
+  "warmup": 0,
+  "workers": 0,
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/prithivMLmods--facial-age-detection/result/full_20261121_092030_2cb937/m099/full/run_20261121_221342_667635/evaluation/standardized_classification/annotations.json",
+    "native_source_sha256": "3e11a1684fe846308a38c70583477ed2438ea6627be11a648ee6ef8d2162e31a"
+  },
+  "dataset": "Face-Age-10K 发布的完整 train 划分",
+  "batch_size": 1,
+  "input": {
+    "kind": "parquet",
+    "path": "dataset/faceage_holdout_unpublished/dataset/0000.parquet",
+    "shards": 1,
+    "manifest_row_ids": true,
+    "source_sha256": {
+      "dataset/faceage_holdout_unpublished/dataset/0000.parquet": "0a1ff63c0558467ce8aa1ebc27142c1e556d8ca4cf07131706ee5c2d4623604b"
+    }
+  },
+  "limitations": [
+    "复用 A100 的 9,165 张发布数据。原数据只公开 train，作者独立留出测试集未核验。"
+  ]
+}

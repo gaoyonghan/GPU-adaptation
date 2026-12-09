@@ -1,0 +1,91 @@
+{
+  "model_id": "timm/csatv2.r512_in1k",
+  "model_subdir": "timm/csatv2.r512_in1k",
+  "precision": "FP32",
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/timm--csatv2.r512_in1k/result/run_001/m184/full/m184/status.json",
+    "native_source_sha256": "537eb6b49367371b4f2f8d052cb658c995aa23e070ef3a89351c4eaa751653fe",
+    "protocol_fingerprint": "b98adf5ae05e9d23bc5d41c60383de663b10e343b10be0453e2ce67fb50f977d",
+    "execution": {
+      "model": "be806bc40f83cfd192774fc7621c3e408702b51b137c3dfb82f62a18278b1e63",
+      "code": {
+        "classification_capture.py": "9a9624fb52bf80d99474fcd1b7ccc35923dbf38bfe9c60d44707331d840eadac",
+        "common.py": "31f02277d361041288e9108f8d1b667996a91ae55657fc77dd62880018a64630",
+        "portable_source_revision.py": "e368f0a71385c5ea0ffd6192add0fd503f2cd3b08211a311907a39e5e36f974b",
+        "prepare.py": "8ec3eb7d310658aadcfe833bbc680471ad64fcdd2be67a1afcd608f06a3e0d20",
+        "prepare_somaset_174.py": "641cdd90252c336d7002fe5932ffa97c8bfbf0dfe0825b9c4b5902145a3ab5c4",
+        "run_model.py": "537eb6b49367371b4f2f8d052cb658c995aa23e070ef3a89351c4eaa751653fe",
+        "run_somaset_174_prediction.py": "35c2c475c5c65c4c3c35792cc3e348ec70f97de8b7f20f753dc0fb1c33d763c9",
+        "timing.py": "db23cf873121e5e9345f23488d02d7757560a25084f330a56e38d5969d448342",
+        "native_js.mjs": "0248698e4b94dd21738c8dc1214bf61d77938c49d45e5c7168ba194de25607c4"
+      },
+      "environment": {
+        "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+        "versions": {
+          "torch": "2.8.0a0+5228986c39.nv25.6",
+          "torchvision": "0.22.0a0+95f10a4e",
+          "transformers": "4.57.2",
+          "timm": "1.0.30.dev0",
+          "Pillow": "11.1.0",
+          "numpy": "1.26.4",
+          "scikit-learn": "1.5.2",
+          "pyarrow": "19.0.1",
+          "ultralytics": "8.1.34",
+          "mamba-ssm": "2.2.4"
+        },
+        "cuda_runtime": "12.9",
+        "cuda_available": true
+      },
+      "device": "cuda:0",
+      "batch_size": 1,
+      "warmup": 10,
+      "workers": 2,
+      "variant": null
+    },
+    "archived_timm_model_sha256": "a4cd7f940bdba7af7b0803f82a7b42bbbacb73e60c6a82c443f96da5fb0c17d4",
+    "archived_timm_attention_sha256": "91094ccb54a743b7e70f38431c7e330e750ce4f575d49ba34153b16829bb5622"
+  },
+  "loader": "timm",
+  "processor": "timm",
+  "architecture": "csatv2.r512_in1k",
+  "checkpoint": "model.safetensors",
+  "dataset": "ImageNet-1K validation",
+  "samples": 50000,
+  "batch_size": 1,
+  "workers": 2,
+  "warmup": 1,
+  "warmup_strategy": "random_tensor",
+  "cudnn_benchmark": true,
+  "matmul_allow_tf32": true,
+  "convolution_allow_tf32": true,
+  "input": {
+    "kind": "imagenet_a100_order"
+  },
+  "timm_data_config": {
+    "input_size": [
+      3,
+      512,
+      512
+    ],
+    "crop_pct": 1.0,
+    "interpolation": "bilinear",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "limitations": [
+    "沿用归档 timm validate.py 的单次随机输入预热。记录本机 timm 版本和 MUSA 实际后端设置。",
+    "复用 A100 归档的 CSATv2 定义、注意力实现和辅助函数，代码位于模型目录。",
+    "MUSA 对归一化维度要求连续布局。CSATv2 先整理张量步幅，再执行原 LayerNorm。"
+  ],
+  "safetensors_only": true,
+  "timm_model_source": "csatv2_a100.py",
+  "timm_model_sha256": "e6a15f6b762320ec636c1410ed39b3e9b81647174a6d8360662a487be634dfde"
+}

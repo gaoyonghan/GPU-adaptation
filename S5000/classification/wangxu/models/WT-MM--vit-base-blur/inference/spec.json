@@ -1,0 +1,35 @@
+{
+  "model_id": "WT-MM/vit-base-blur",
+  "model_subdir": ".",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "dataset": "blur_sd21",
+  "samples": 900,
+  "batch_size": 64,
+  "workers": 8,
+  "warmup": 10,
+  "precision": "amp_bf16",
+  "cudnn_benchmark": false,
+  "eager_attention": false,
+  "safetensors_only": true,
+  "rank_softmax": false,
+  "limitations": [],
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/WT-MM--vit-base-blur/result/run_001/status.json",
+    "native_source_sha256": "278d6978b24a03e6fd828e6d63f264693760ac0a3b678d551492cf4b8552bf94",
+    "execution": {
+      "device": "cuda:0",
+      "precision": "amp_bf16",
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "torch": "2.8.0a0+5228986c39.nv25.06"
+    }
+  },
+  "use_fast": null,
+  "input": {
+    "kind": "parquet",
+    "path": "dataset/blur_sd21/blur_sd21.parquet",
+    "shards": 1,
+    "verify_archived_label_mapping": true
+  },
+  "warmup_strategy": "first_real_batch"
+}

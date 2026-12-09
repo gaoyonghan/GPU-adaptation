@@ -1,0 +1,129 @@
+{
+  "model_id": "LishaV01/agriculture-crop-disease-detection",
+  "revision": "24abe2d06442f62d8168041ec539832cd39d397e",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "LishaV01/agriculture-crop-disease-detection",
+  "samples": 9708,
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "eager_attention": true,
+  "safetensors_only": true,
+  "batch_size": 8,
+  "warmup": 2,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "complete_processor_inputs": true,
+  "rank_softmax": true,
+  "rank_stable": true,
+  "dataset": "exact-name supported crop/disease classes only",
+  "limitations": [
+    "Full ViT state dict is published, no adapter_config or LoRA tensors; load original full checkpoint, no merging. Exclude nonmatching diseases rather than guess.",
+    "Local checkpoint and publisher inference components retained. Offline file paths, eval mode, batching, timing observation and reference scoring are external orchestration."
+  ],
+  "input": {
+    "kind": "indexed",
+    "path": "dataset/",
+    "sha256": "a9e38c576ae64d8a0876696ee683006eba4263f986cb316fdda24de535e7b9f9",
+    "categories": [
+      {
+        "id": 0,
+        "name": "Corn___Common_Rust"
+      },
+      {
+        "id": 1,
+        "name": "Corn___Gray_Leaf_Spot"
+      },
+      {
+        "id": 2,
+        "name": "Corn___Healthy"
+      },
+      {
+        "id": 3,
+        "name": "Invalid"
+      },
+      {
+        "id": 4,
+        "name": "Potato___Early_Blight"
+      },
+      {
+        "id": 5,
+        "name": "Potato___Healthy"
+      },
+      {
+        "id": 6,
+        "name": "Potato___Late_Blight"
+      },
+      {
+        "id": 7,
+        "name": "Rice___Brown_Spot"
+      },
+      {
+        "id": 8,
+        "name": "Rice___Healthy"
+      },
+      {
+        "id": 9,
+        "name": "Rice___Leaf_Blast"
+      },
+      {
+        "id": 10,
+        "name": "Wheat___Brown_Rust"
+      },
+      {
+        "id": 11,
+        "name": "Wheat___Healthy"
+      },
+      {
+        "id": 12,
+        "name": "Wheat___Yellow_Rust"
+      },
+      {
+        "id": 13,
+        "name": "Rice_Bacterial Blight Disease"
+      },
+      {
+        "id": 14,
+        "name": "Rice_Blast Disease"
+      },
+      {
+        "id": 15,
+        "name": "Rice_Brown Spot Disease"
+      },
+      {
+        "id": 16,
+        "name": "Rice_False Smut Disease"
+      },
+      {
+        "id": 17,
+        "name": "sugarcane_Bacterial Blight"
+      },
+      {
+        "id": 18,
+        "name": "sugarcane_Healthy"
+      },
+      {
+        "id": 19,
+        "name": "sugarcane_Red Rot"
+      }
+    ]
+  },
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/LishaV01--agriculture-crop-disease-detection/result/full_20261121_092030_2cb937/m185/full/m185/status.json",
+    "native_source_sha256": "dae3fac468c00a5067b07e4ff4d4a88ad10776f0cf5a3c43a37b958eca2ef394",
+    "execution": {
+      "device_in_archived_command": "cpu",
+      "batch_size": 8,
+      "warmup_steps": 2,
+      "requested_workers": 2,
+      "effective_workers": 0,
+      "precision": "FP32"
+    },
+    "protocol_fingerprint": "e742c117e35a071225d4d9f87e745f43ca4449d32c1b0fc8f93923c6706b7fa8",
+    "timing": null,
+    "accuracy": null
+  },
+  "processor_options": {
+    "input_data_format": "channels_last"
+  }
+}

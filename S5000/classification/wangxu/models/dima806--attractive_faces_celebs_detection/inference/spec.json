@@ -1,0 +1,41 @@
+{
+  "model_id": "dima806/attractive_faces_celebs_detection",
+  "model_subdir": "dima806/attractive_faces_celebs_detection",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "samples": 19962,
+  "dataset": "CelebA",
+  "input": {
+    "kind": "parquet",
+    "path": "dataset/CelebA/img_align+identity+attr/test-*.parquet",
+    "shards": 3,
+    "label_column": "Attractive",
+    "label_mapping": {
+      "True": 0,
+      "False": 1
+    }
+  },
+  "precision": "FP32",
+  "batch_size": 64,
+  "warmup": 3,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "cudnn_benchmark": true,
+  "eager_attention": true,
+  "safetensors_only": true,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/dima806--attractive_faces_celebs_detection/result/a100_full_20261117_111517/full/m115/status.json",
+    "native_source_sha256": "f5bf8749c4a71daf9ef33d79d89eacf8c80e5643067bc71a8bd8d59778338b80",
+    "execution": {
+      "device": "cuda",
+      "device_name": "NVIDIA A100-SXM4-40GB",
+      "torch_version": "2.5.1",
+      "cuda_available": true,
+      "batch_size": 64,
+      "num_workers": 0,
+      "warmup_steps": 3,
+      "settings_basis": "default values from the archived native source"
+    },
+    "protocol_fingerprint": "4880629085a638c3a3d5046c0e15418f0611117b8f385ad84d29a5e943dacb19"
+  }
+}

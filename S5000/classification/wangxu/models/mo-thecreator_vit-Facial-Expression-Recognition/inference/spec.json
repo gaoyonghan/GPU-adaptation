@@ -1,0 +1,21 @@
+{
+  "model_id": "mo-thecreator/vit-Facial-Expression-Recognition",
+  "revision": "5aae4f09e1da247eb0f1c1e6f53271601fcafe09",
+  "loader": "hf",
+  "weight_files": {
+    "config.json": "57bc4d60e21b97e6c0241f84a6ebecf4c19c8003193aae9f43ca1e1dabd155f8",
+    "preprocessor_config.json": "a34861a24e781942424ad790b82bc99348404a2e64ea882de88c40905851698d",
+    "model.safetensors": "eccee6db15bcbf75168e2c1f3d76b40110b94e1dfef618af6fab5efcb9828618"
+  },
+  "dataset_key": "fer",
+  "folder": "FER2013",
+  "dataset": "FER2013",
+  "split": "PrivateTest",
+  "count": 3589,
+  "classes": 7,
+  "dataset_source": "https://huggingface.co/datasets/DerrickUnleashed/FER-2013/tree/5b1d92d29dea477a4c13af5f928b2baee3744951",
+  "image_size": 224,
+  "limitations": [
+    "FER2013 是发布者列出的训练数据源。使用完整 PrivateTest，发布者未公布其训练图片清单，无法独立核实训练重叠。"
+  ]
+}

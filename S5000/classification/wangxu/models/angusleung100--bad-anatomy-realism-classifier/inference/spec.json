@@ -1,0 +1,64 @@
+{
+  "model_id": "angusleung100/bad-anatomy-realism-classifier",
+  "model_subdir": "angusleung100/bad-anatomy-realism-classifier",
+  "loader": "AutoModelForImageClassification",
+  "processor": "ViTImageProcessor",
+  "samples": 200,
+  "dataset": "anatomy-classifier",
+  "input": {
+    "kind": "folder",
+    "path": "dataset/anatomy-classifier"
+  },
+  "precision": "FP32",
+  "batch_size": 16,
+  "warmup": 3,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "cudnn_benchmark": false,
+  "eager_attention": true,
+  "safetensors_only": true,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/angusleung100--bad-anatomy-realism-classifier/result/a100_full_20261117_111517/full/m144/status.json",
+    "native_source_sha256": "68d093fbd234e1d9b01fec9460946ba3258a549298713e73785ce8ef3adf60ee",
+    "execution": {
+      "device": "cuda",
+      "device_name": "NVIDIA A100-SXM4-40GB",
+      "precision": "FP32",
+      "batch_size": 16,
+      "num_workers": 0,
+      "warmup_steps": 3,
+      "python_executable": "/root/ccr-models/bin/python",
+      "python_version": "3.10.21",
+      "torch_version": "2.5.1",
+      "transformers_version": "4.50.0",
+      "cuda_version": "12.4",
+      "offline": true
+    },
+    "protocol_fingerprint": "4dfd579237e7938c5adb8bcacc42008c2c804054ef661e11e6262fd26e3c7a4e"
+  },
+  "processor_init": "defaults",
+  "processor_kwargs": {
+    "do_resize": true,
+    "size": {
+      "height": 224,
+      "width": 224
+    },
+    "resample": 2,
+    "do_rescale": true,
+    "rescale_factor": 0.00392156862745098,
+    "do_normalize": true,
+    "image_mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_std": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "limitations": [
+    "A100 使用全部 200 张本地图像，来源未提供独立测试集。"
+  ]
+}

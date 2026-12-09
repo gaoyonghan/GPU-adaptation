@@ -1,0 +1,59 @@
+{
+  "model_id": "jaranohaal/vit-base-violence-detection",
+  "model_subdir": "jaranohaal/vit-base-violence-detection",
+  "samples": 1660,
+  "rank_count": 1,
+  "loader": "timm",
+  "processor": "timm",
+  "safetensors_only": true,
+  "warmup": 0,
+  "workers": 0,
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/jaranohaal--vit-base-violence-detection/result/full_20261121_092030_2cb937/m094/full/run_20261121_173646_427673/evaluation/standardized_classification/annotations.json",
+    "native_source_sha256": "fddffab1948638e0fff5f0fcdbd68d4b7a53c5ec101ad567c629c6c5c764cd5d",
+    "execution": {
+      "architecture": "vit_base_patch16_224",
+      "num_classes": 2,
+      "batch_size": 64,
+      "dtype": "float32",
+      "amp": false,
+      "tf32": false,
+      "attention": "timm 0.9.16默认实现，不自行改注意力算子"
+    }
+  },
+  "dataset": "Real Life Violence Situations 固定 test 划分",
+  "batch_size": 64,
+  "input": {
+    "kind": "zip",
+    "path": "dataset/violence_images_11k/real-life-violence-situations.zip",
+    "member_prefix": "new_violence/",
+    "source_sha256": {
+      "dataset/violence_images_11k/real-life-violence-situations.zip": "de3f5e4266a0d67a7767028154b37cf912cb350c50fa0ad26e2384f55e64a803"
+    }
+  },
+  "architecture": "vit_base_patch16_224",
+  "checkpoint": "model.safetensors",
+  "timm_resize_direct": true,
+  "timm_data_config": {
+    "input_size": [
+      3,
+      224,
+      224
+    ],
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "limitations": [
+    "完整复用 A100 的 1,660 张固定测试集，保留归档披露的 26 张训练集重复图片。"
+  ]
+}

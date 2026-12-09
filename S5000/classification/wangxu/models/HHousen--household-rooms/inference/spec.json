@@ -1,0 +1,69 @@
+{
+  "model_id": "HHousen/household-rooms",
+  "revision": "c80d9567f40da3d988bb01232ee66bc11c2a941f",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "HHousen/household-rooms",
+  "samples": 98,
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "eager_attention": true,
+  "safetensors_only": false,
+  "batch_size": 1,
+  "warmup": 10,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "complete_processor_inputs": true,
+  "rank_softmax": true,
+  "rank_stable": true,
+  "dataset": "MIT Indoor67 TestImages; five supported room classes",
+  "limitations": [
+    "The available archive contains 98 images from the five supported classes listed by TestImages.txt; this is the frozen selected count.",
+    "Local checkpoint and publisher inference components retained. Offline file paths, eval mode, batching, timing observation and reference scoring are external orchestration."
+  ],
+  "input": {
+    "kind": "indexed",
+    "path": "dataset/",
+    "sha256": "23be9dfa1a45b5e0cca881b20879436c3e4b3f096667c6598e5940f6c1518530",
+    "categories": [
+      {
+        "id": 0,
+        "name": "bathroom"
+      },
+      {
+        "id": 1,
+        "name": "bedroom"
+      },
+      {
+        "id": 2,
+        "name": "dining room"
+      },
+      {
+        "id": 3,
+        "name": "kitchen"
+      },
+      {
+        "id": 4,
+        "name": "living room"
+      }
+    ]
+  },
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/HHousen--household-rooms/result/full_20261121_092030_2cb937/m186/full/m186/status.json",
+    "native_source_sha256": "6729bba3e5b6c2015fad70f01e597f1f6a0558a525bf086be92986b0fb643d30",
+    "execution": {
+      "device_in_archived_command": "cuda:0",
+      "batch_size": 1,
+      "warmup_steps": 10,
+      "requested_workers": 2,
+      "effective_workers": 0,
+      "precision": "FP32",
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true
+    },
+    "protocol_fingerprint": "0abd6499861343eeae0d9d54fde00c29a7f586c6b4fe0dd8207a61af22fd943f",
+    "timing": null,
+    "accuracy": null
+  },
+  "convolution_allow_tf32": true
+}

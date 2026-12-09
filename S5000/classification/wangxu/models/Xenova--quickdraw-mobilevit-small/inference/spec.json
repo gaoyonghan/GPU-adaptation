@@ -1,0 +1,41 @@
+{
+  "model_id": "Xenova/quickdraw-mobilevit-small",
+  "model_subdir": "Xenova/quickdraw-mobilevit-small",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "samples": 250000,
+  "dataset": "quickdraw-small",
+  "input": {
+    "kind": "parquet",
+    "path": "dataset/quickdraw-small/data/test-*.parquet",
+    "shards": 1,
+    "mode": "L"
+  },
+  "precision": "FP32",
+  "batch_size": 512,
+  "warmup": 3,
+  "workers": 4,
+  "warmup_strategy": "first_real_batch",
+  "cudnn_benchmark": true,
+  "eager_attention": false,
+  "safetensors_only": false,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/Xenova--quickdraw-mobilevit-small/result/a100_full_20261117_111517/full/m113/status.json",
+    "native_source_sha256": "af9c0cd4a8fd970719b991db66be476e2b8c5c3b028592e5041d7c9318b7f36a",
+    "execution": {
+      "device": "cuda",
+      "device_name": "NVIDIA A100-SXM4-40GB",
+      "torch_version": "2.5.1",
+      "cuda_available": true,
+      "batch_size": 512,
+      "num_workers": 4,
+      "warmup_steps": 3,
+      "settings_basis": "default values from the archived native source"
+    },
+    "protocol_fingerprint": "a17c55fe3450ad9ee00e321342f4d0209f71bc7cdc1a8a8196a68684edfa105c"
+  },
+  "grayscale_channels_last": true,
+  "processor_options": {
+    "input_data_format": "channels_last"
+  }
+}

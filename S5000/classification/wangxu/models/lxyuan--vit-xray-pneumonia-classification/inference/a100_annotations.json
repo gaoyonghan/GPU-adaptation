@@ -1,0 +1,2343 @@
+{
+  "schema": "model-eval/classification-annotations/v1",
+  "categories": [
+    {
+      "id": 0,
+      "name": "NORMAL"
+    },
+    {
+      "id": 1,
+      "name": "PNEUMONIA"
+    }
+  ],
+  "samples": [
+    {
+      "sample_id": "NORMAL/IM-0001-0001_jpeg.rf.d62ecece8b7975209d7965c20b15e02a.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0015-0001_jpeg.rf.a15273bbc36b37fca2fe0474dc3f72ce.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0039-0001_jpeg.rf.0e5ae89252518d309c8c03f84824a60e.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0083-0001_jpeg.rf.d54159b6ea9b8ff827b74e6694c966f5.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0091-0001_jpeg.rf.044c31e6a94799c9ebf94be4422eba29.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0097-0001_jpeg.rf.496914a9a649dd9fd669734bab22c728.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0101-0001_jpeg.rf.44d252dce44b46910d5e5f6728b58b8b.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0109-0001_jpeg.rf.4a81763acbe539d572d08722d0bf844d.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0110-0001_jpeg.rf.78d4e64739c1361961cae87e19849055.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0143-0001_jpeg.rf.6403275db80ec1bca4bb61f3432a7ebd.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0156-0001_jpeg.rf.e0fc9cf7976be5333d6f7a53f9357d14.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0158-0001_jpeg.rf.cfc416118b7b824177fc9d6d3d42bcca.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0162-0001_jpeg.rf.4a81148ddf27fa81df26621450ae22e9.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0182-0001_jpeg.rf.2ebd4284d8af16979657ebe020659c71.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0206-0001_jpeg.rf.6f35fa913b04d7d492e60ec2b88cdc56.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0223-0001_jpeg.rf.4506824a9ba0cc4ea5e8d914849bf13c.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0243-0001_jpeg.rf.8191cb57043a7944f0ab98b094e0dfa5.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0245-0001_jpeg.rf.ee306f59722124ec99c1bbb5e6858cc5.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0250-0001_jpeg.rf.125c62c001fb8b7f4b8180811a4f7ae0.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0291-0001_jpeg.rf.ce49ddcbf8031794fd5df3f6ac6b3330.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0319-0001_jpeg.rf.647b3ee1a7a40e57839cbcd2a79a15fc.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0323-0001_jpeg.rf.c8d7d1e66ce6b6ce230395908372cb49.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0337-0001_jpeg.rf.efa484412f141d36534ec24e5ad65f58.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0365-0001_jpeg.rf.7acfdc5b80128b1a0054ff09585dc49e.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0387-0001_jpeg.rf.6b373d4a568f2b39a497026166e9347b.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0394-0001_jpeg.rf.e44ad035a29ae76a3b96a754197314df.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0432-0001_jpeg.rf.80c4d7065ffe519e43268c161436b7a8.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0447-0001_jpeg.rf.3340d90696c20213fe5826294dc06cef.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0477-0001_jpeg.rf.eb3700c06c5d0cb91591a38cfd90747c.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0478-0001_jpeg.rf.a2c9d9f60648895ac8392c32e65c7ecf.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0483-0001_jpeg.rf.f0b0bfa33dc236fad4590df8cb59dec5.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0486-0001_jpeg.rf.de846babfed16b62a958591b13d57f85.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0487-0001_jpeg.rf.8e85d7c248b16ed1a2719d7e0559ec96.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0490-0001_jpeg.rf.3fc4b1636d10043c164e8694ae3139b3.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0499-0001-0001_jpeg.rf.4b29c37b7f6c87d7dbb5dab6495871f0.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0507-0001_jpeg.rf.782758810e9afc937336b3eb3c2bd75b.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0512-0001_jpeg.rf.41bc45f605801b11fecce11351d9f67a.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0522-0001_jpeg.rf.43ff8d428f8a9559ce40908a10bd6d98.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0529-0001_jpeg.rf.7f218e52363203348a673b50acd163a1.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0539-0001-0002_jpeg.rf.7d73261894223eff1c631b4d215af311.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0543-0001_jpeg.rf.34a430063444651d8b2c53e91e0b0872.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0546-0001_jpeg.rf.e10664665aeab7738a8616ae946c2929.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0547-0001_jpeg.rf.875dda8802e791435ca1d86eff75942a.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0553-0001-0001_jpeg.rf.ba19c2434decf5197af509a1bd236716.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0560-0001_jpeg.rf.cd3b40fe82b7b9d19ce6dfa0502b414e.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0565-0001_jpeg.rf.c3acb5f114f8e1f09721eec7ddebd38e.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0588-0001_jpeg.rf.ddff2c73d162d275a841a9f5cfe9e99e.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0618-0001-0002_jpeg.rf.eaef40948d520c1ddde3490ba4b47e7c.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0637-0001_jpeg.rf.32fd1c26b36040ded87e5d21cb7957a8.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0640-0001-0002_jpeg.rf.6206fca6407dc19a46203ed0dbdd47b1.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0642-0001_jpeg.rf.9578a373ab979d43c2df314dcc1cdaea.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0651-0001_jpeg.rf.d8104123447c4994654132c2e8454c2d.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0656-0001-0001_jpeg.rf.041242083838e4e7e27412746b9430c6.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0656-0001-0002_jpeg.rf.85a8876516652a66ee59b89321da89bc.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0660-0001-0001_jpeg.rf.c9f9745c585a896b713f4ba97ba07e85.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0670-0001_jpeg.rf.5fa87d28faafd8d8ce739d1db41da254.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0682-0001_jpeg.rf.3f2d2b2503c9329211cd1ccd7a4f1a5b.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0686-0001_jpeg.rf.85c3fd8d82562aa67936e6ed18486df8.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0709-0001_jpeg.rf.8b95c77ad275d48c59552b5f4d683485.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0724-0001_jpeg.rf.c7ead753f06fa788842a9b5e3f8214b4.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/IM-0752-0001_jpeg.rf.74d65bf0c03269620819eccdfcfac0dd.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0029-0001_jpeg.rf.3f2d4b44ad59e9c1ba9185de80a4e1ac.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0030-0001_jpeg.rf.6736cfafbd25316ea83adec893854d19.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0033-0001_jpeg.rf.3d59b9880b098433a0591e0585b37346.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0041-0001_jpeg.rf.3c80a42692b7986dcd868acbc69975db.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0060-0001_jpeg.rf.e894611a7f59ba4a7121f6ec03580d63.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0066-0001_jpeg.rf.385ade2087ea177397c0ebbeabbe4a37.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0081-0001_jpeg.rf.5462d2d61ed4f7dc6085a5355fd98296.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0098-0001_jpeg.rf.05f4fda7be54a236ba65255511cc96b6.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0135-0001_jpeg.rf.ef951c777c1156741c2b68c17eb36484.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0195-0001_jpeg.rf.996ec45673bbdc5d3b38fd2d2d775f25.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0210-0001_jpeg.rf.7da5e0b38e15b1cf2f90f770684d8669.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0222-0001_jpeg.rf.f252c4c7c8d9d4a9bcdb952a6e46fa72.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0251-0001_jpeg.rf.1157c62ded23a7e40e1b206a5795d5f0.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0274-0001_jpeg.rf.3dd564c8b8e7a8f6ec97e8d7b0ec6d77.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0278-0001_jpeg.rf.3bc7b0a38968b1ed1c7b914efd71aa54.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0327-0001_jpeg.rf.f9b154c3945697625b684f182419386e.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0328-0001_jpeg.rf.2e1b13a5b88ea513931928705c8a9683.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0337-0001_jpeg.rf.841017381e843afdb48b3ce057d11feb.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0357-0001_jpeg.rf.77c23a6484a55a7d72dadae782bf407a.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0374-0001-0002_jpeg.rf.cafdc11463a2232ecc53d252ba6d394c.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0374-0001_jpeg.rf.d79d52038788b8adac0e8ace3a055dec.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0383-0001_jpeg.rf.3853ffee51fe000b4b88e2101fcf7e84.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0402-0001_jpeg.rf.7d8ec40e435f1a89a67e0fc4c340e040.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0424-0001_jpeg.rf.6cd5dedde72bfaf7dc401860edab98af.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0445-0001_jpeg.rf.3f7faafbf09f9819e9bcd3a94681bcb3.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0450-0001_jpeg.rf.b72bd8dda4beeafc156fc1c80c8b5159.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0451-0001_jpeg.rf.3d47568e69fac567babd9361008642e3.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0472-0001_jpeg.rf.61913b95742559d37a13cd4f13f5c403.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0475-0001_jpeg.rf.3aced433fbc03a6e60b9cdf3975e313b.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0479-0001_jpeg.rf.84b0338d527050f21833270343880a7b.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0482-0001_jpeg.rf.c1975bc4991bdacd44e093823e56ec0b.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0488-0001_jpeg.rf.1a103a5c63de1854b98eac7f2bad2903.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0509-0001_jpeg.rf.bcb1b6579d226237fd0a376eaac520ac.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0520-0001_jpeg.rf.115ecc73a2bc0418b1cd62f27c21ceae.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0521-0001_jpeg.rf.ed2ee5e6f5b75401774d52e15c7f5e32.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0555-0001-0002_jpeg.rf.f51c57174539c59cee35325ad73d34d3.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0578-0001_jpeg.rf.74b685a12f13c197a8b00acd57e53ae9.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0616-0001_jpeg.rf.7ff9f97508168b84d0b35a64a2b0a3dd.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0629-0001_jpeg.rf.ca873504cca9ea857de8740d34181f63.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0641-0001_jpeg.rf.ff73c499f71063a483d98c14cefb1e18.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0664-0001_jpeg.rf.1489f912da235a11fab2322fff1fe559.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0741-0001_jpeg.rf.ee2aa8c995402eb25291ad82a669af44.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0746-0001_jpeg.rf.c887a425cafe1fa1a3d2fed102ed391e.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0749-0001_jpeg.rf.be43bb4823a14e53eb24f8c5839654f4.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0753-0001_jpeg.rf.1c36dfe0f57f2f362a8d428d11c26865.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0771-0001_jpeg.rf.f36a41c58ea8fdb9a97ded1749b0f6c5.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0776-0001_jpeg.rf.726e6ce2e461524e561594f3580d9f8e.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0810-0001_jpeg.rf.aa92c54b0f7425d7421df803253d223c.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0814-0001_jpeg.rf.64a3bfccf21b14617992797b8b04aec5.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0821-0001_jpeg.rf.3349bb9347a1fe9c126eb1dfdf9d8518.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0827-0001_jpeg.rf.1880e1ed8a4272bbdda34834ad6dace7.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0830-0001_jpeg.rf.5727809c1e05d847ee515e38b5599f04.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0837-0001_jpeg.rf.f675d02d733e4c174016d0354af3d70e.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0839-0001_jpeg.rf.fdd268ff59795243b237ddc0ce42bcc3.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0841-0001_jpeg.rf.b59c5c8d2699f6cab2331afdb6f0b719.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0863-0001_jpeg.rf.ade03e19c3df4fff1809848f5dbdfc7c.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0865-0001_jpeg.rf.516f5dc0b7906f54b41c962addd86ccd.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0875-0001_jpeg.rf.368d94aeb1ff190d6835b4faf71fd531.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0897-0001_jpeg.rf.2c904c67f88e4f4238d2beaaa0029f9e.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0911-0001_jpeg.rf.6ea30e1698c3c5dbc71a0f93722fa3a3.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0933-0001_jpeg.rf.ef876232224d08768889bb7d7b8b9aca.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0935-0001_jpeg.rf.b4df79372cec97d959ac06e7ef0bf7a2.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0979-0001_jpeg.rf.0041ebe2de1cbf0fb5d57bc262e7f5da.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0983-0001-0001_jpeg.rf.0d4e583879481d21ec6808d1e61c0180.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0993-0001_jpeg.rf.50912b3322d8db9906e7087aa449a946.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-0997-0001_jpeg.rf.15fe865081df77a6e9579001c1ab08ed.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1004-0001_jpeg.rf.32261ed93b5eebe86b83d0350d3564b4.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1028-0001_jpeg.rf.ca1e029d61f703eb3a587a4ed9927d8a.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1033-0001_jpeg.rf.aa2e917ab76716e3a58e8fe1e6630cb9.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1035-0001_jpeg.rf.f200452bc989bc784d62f11224087bad.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1048-0001_jpeg.rf.9ae72a5fc5bab42a3cfd3f70085b55ec.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1052-0001_jpeg.rf.881ed55aae5c63a7bb6f5e1b2c2c4727.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1062-0001_jpeg.rf.1f45af54f71b7fb3189dc3026018c894.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1089-0001_jpeg.rf.bc3847b8089c72694781b1101760afd8.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1094-0001_jpeg.rf.459539a9047609be3ddc52a805d5e163.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1102-0001-0001_jpeg.rf.2b8113f2e63c048c057d1e6fdc38b806.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1111-0001_jpeg.rf.08bace10b7011c2c71a9c7740ffc57eb.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1114-0001_jpeg.rf.78171d3c2cc0bd8076ef1ddc927c5fa7.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1120-0001_jpeg.rf.11b7d24f47c84a8f5f523c6896fde254.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1128-0001-0002_jpeg.rf.2322bf802f03eb04ae7b3b69fc451227.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1136-0001_jpeg.rf.cc072046f43eee51a08b208582d20104.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1151-0001_jpeg.rf.efcc874dfdf0a8fc866f70b09caf4263.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1164-0001_jpeg.rf.a721e36169c56263acc46159fe613d9f.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1169-0001_jpeg.rf.655a97c0a4fe0e46361578795a2efc51.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1173-0001_jpeg.rf.f36be3e61d6410d765dcd8038037dc87.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1179-0001_jpeg.rf.9458680cf4be25e9bac8413cfabdc172.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1187-0001_jpeg.rf.e2e16275cf0ec587a760e7873e3e6c49.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1190-0001_jpeg.rf.870dfdcceb9aa17bfbc999ca5a7febcb.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1205-0001_jpeg.rf.a1940ac5deff4a4f416cad457fbf7084.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1224-0001_jpeg.rf.6b0ee86317b2edfbbe2217c25ac2c611.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1254-0001_jpeg.rf.bcf75bdb4d91feff30d0a9d7c99caed6.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1257-0001_jpeg.rf.eb02e623a17b22c48313a479d96afb38.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1262-0001_jpeg.rf.9740e02ee6cf3dae51a9164212fdee18.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1267-0001_jpeg.rf.80bc3389101c15ae28ea10e954d0c03a.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1272-0001_jpeg.rf.16b5ba8b070670f03fdaffbf4e173ad1.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1279-0001_jpeg.rf.85a9c8241bf8ee283a83ac7648b545ad.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1294-0001-0002_jpeg.rf.9c253a583e622cffb7ec79666033ee91.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1300-0001_jpeg.rf.bad00da63621e6c3556a18ccf1e525d4.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1308-0001_jpeg.rf.8a78aee34725ee155e95143b558cdc81.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1322-0001_jpeg.rf.611e6d6813e25559b739aaac9b9c7539.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1323-0001_jpeg.rf.0ecbecb034c2ad39ca60d3091855b191.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1328-0001_jpeg.rf.0b69784cc7277078f081036c746f419e.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1336-0001_jpeg.rf.7a4b75f7bd15f998de2506fe58ebe2a9.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1338-0001_jpeg.rf.1baa5e0085e42054c56fee06cc043cbd.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1344-0001_jpeg.rf.f1790be74f1009059e9be1d8169d834d.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1345-0001-0002_jpeg.rf.3870c61cf097f0c2d4a53644e88aa885.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1346-0001_jpeg.rf.e6427bb61f4b0e923021ca4c992522ba.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1347-0001_jpeg.rf.0e1883381efc4697e69dfef8bc1e7adc.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1360-0001_jpeg.rf.19fb02b6d0ff7a5fbcf172cbd09a4456.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "NORMAL/NORMAL2-IM-1412-0001_jpeg.rf.efb81d8422208280504d68c7211f6a75.jpg",
+      "label": 0
+    },
+    {
+      "sample_id": "PNEUMONIA/person1001_bacteria_2932_jpeg.rf.da096a800f1a84d64885350e45efcab5.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person100_bacteria_477_jpeg.rf.521951376f73cde99d5d6e227f6286f4.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person102_bacteria_487_jpeg.rf.684411b0ca33ddb9ff2ccabd28d255c0.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person102_virus_189_jpeg.rf.b5fd1b4e9c3be62fc8f8ad0589f4e68c.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1033_bacteria_2966_jpeg.rf.0e1e693083ebe3f320582c8ffff2da03.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1035_bacteria_2969_jpeg.rf.68f9a017751584d5476176e6c34cfdec.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person103_bacteria_489_jpeg.rf.6e8dab34505496671a19f416d2e2d2bb.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1048_bacteria_2982_jpeg.rf.465aa31447a865550d19a860c94bc4e8.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1050_bacteria_2984_jpeg.rf.7f92981188aed48f3ac16e7ebb4a1992.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1056_virus_1755_jpeg.rf.337fd199f991e0e4dfc06ba32e406646.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1058_bacteria_2992_jpeg.rf.e2a6c08c9d33e1039b64fe41f1c734a0.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1065_bacteria_2999_jpeg.rf.c03d2c4db2344af4e1324d6b82b8f4ec.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1066_bacteria_3000_jpeg.rf.b57bd37aa9967fb812047dcc0038ec2d.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1069_virus_1772_jpeg.rf.3538b9a7e751feb8a5ff41a929714047.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1071_bacteria_3005_jpeg.rf.55124e54f5ead81878a4f1bd7bf9a531.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1071_virus_1774_jpeg.rf.2d38e94028907ed58459240cefbc65ba.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1074_bacteria_3012_jpeg.rf.a1518e385c7124759b15b102927f5f93.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person108_virus_199_jpeg.rf.c679e3383e758c6bdfdd0dc04ff3fc6a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person108_virus_201_jpeg.rf.50f40664fa417e5f9a5ceba5e1a8dc62.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1102_virus_1822_jpeg.rf.de1249748869a346b0a827b5eeee4dcd.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1106_virus_1829_jpeg.rf.007ce5244fb6a238837ccadf7f5ec260.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person111_virus_209_jpeg.rf.a5212cc474d74a4c89a15006be2dadd2.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1124_virus_1851_jpeg.rf.20bb88ff209ea29b2eacd2e91e56295b.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1125_bacteria_3066_jpeg.rf.c2a47d08eecd579a22ba7470c0417b1a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person112_virus_213_jpeg.rf.0ab00d10217fd127c01ad8040f0b5d1f.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1138_virus_1877_jpeg.rf.a46dec7d56ddd0fd1705b581dd01973a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1140_virus_1885_jpeg.rf.8a7b6277f1293f139a90361853d91bcb.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1149_virus_1925_jpeg.rf.4332d226a4f2ef25fb4a89ed37309ae2.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1154_bacteria_3099_jpeg.rf.78774598ea3564466d171ce2eff84a57.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1156_bacteria_3101_jpeg.rf.c79bdfc2bd7ea542da3994ff8e8b2125.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person115_virus_219_jpeg.rf.e9cd5501cd23ae1021fce99785e07cc2.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1170_virus_1969_jpeg.rf.d320db30392afe5be8850e055783849f.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1174_virus_1980_jpeg.rf.ca0f710262d5aed38ebdd79939996aa9.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1175_virus_1981_jpeg.rf.a993adb7e45e8f4a26078570d7ab77c5.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1177_bacteria_3125_jpeg.rf.3fddd26d7c032f154e63f254b774e92e.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1179_virus_2006_jpeg.rf.ff279e8f9b035a20248fe6df031d7d37.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person117_bacteria_553_jpeg.rf.7efb4152b2e442519f5bd1780128285a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1180_virus_2011_jpeg.rf.e9961369aa43c27307241f26fc3bbaa6.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1180_virus_2015_jpeg.rf.5abf27aa7dd349b4a39995e892d2e295.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1185_bacteria_3133_jpeg.rf.48bd6840a06f07f167b605a16a674afd.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1186_bacteria_3135_jpeg.rf.a6f5c2e46fb4e6e714594e24b1cf72f1.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1192_bacteria_3141_jpeg.rf.dab0a11f8faaf7d1d40bd4084ee20879.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1206_bacteria_3158_jpeg.rf.6d5f457bf777f1aa5f33e5514eabc0a0.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1209_bacteria_3161_jpeg.rf.6cc76a0408582e3f18381d7a1b1adfd4.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1230_bacteria_3185_jpeg.rf.f99df1a6e1a1fa9d5022dd04e46582e3.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1247_virus_2115_jpeg.rf.e337ec5c3335c25dff0b373ec0940958.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person124_virus_233_jpeg.rf.012ef24290ddbbd19604d2a958201165.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person124_virus_240_jpeg.rf.a34f5a8faa510722565c10ea34b97ce0.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1253_bacteria_3211_jpeg.rf.4928e8ead80f7207bcd891b9677e319d.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person126_virus_255_jpeg.rf.c2f00e6959063253b1eaac50f4d1953a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1274_bacteria_3235_jpeg.rf.c1433cf0018cfc4b1fc9f9119c735a8d.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1276_bacteria_3239_jpeg.rf.621895f739cbbb8819952d54b4e62b0d.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person127_bacteria_603_jpeg.rf.ebf33be92ad43b33ca892ba9465ffa97.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1281_virus_2204_jpeg.rf.7d326851d0455efc4e3e1dd702cb3e5d.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1294_bacteria_3257_jpeg.rf.99563df77320c625cd93a304865eb2f9.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1301_virus_2241_jpeg.rf.6b218f9354df6a84eeddbe108c35a949.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1302_bacteria_3266_jpeg.rf.b95de2eb0f568d1aeef7b751397ced9b.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1306_bacteria_3274_jpeg.rf.e8c3056efdc702aaff3dfbd26f272668.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1306_bacteria_3276_jpeg.rf.1240bc7efda369c6a1eaa527bc78101e.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1310_bacteria_3300_jpeg.rf.5abef7f244f1964fe215bffca247269a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1311_virus_2257_jpeg.rf.51ae2e854ef3e4ae978a28d8b53b29a8.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1311_virus_2259_jpeg.rf.a4f2bf998f8f6c32f334041f209e84a7.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1312_virus_2261_jpeg.rf.86bc6a2652be86cabb57ce1d84038f47.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1320_bacteria_3344_jpeg.rf.e5ecc2c09c27fdaa24d68f671a17983a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1323_bacteria_3362_jpeg.rf.4e44e9e1e2a612761da544de77b038b8.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1327_bacteria_3374_jpeg.rf.26021bc9d0ea76ff7bf03ca37d7aabf4.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1328_virus_2295_jpeg.rf.43b84be63eda5e4bca460142039bfe7a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1329_bacteria_3377_jpeg.rf.1eb3dad6bc96af1fafc9f26ddf886156.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1333_bacteria_3383_jpeg.rf.59e99f79daa884b18eb1972da2e5e208.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1338_bacteria_3395_jpeg.rf.e4972555b211701ddcbd5d4937c56159.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1339_bacteria_3399_jpeg.rf.1eedbb2ddc71bca088c4c5c082448357.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person133_bacteria_638_jpeg.rf.7da33f7383d25e5f5e958e3fd6053fd8.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1341_bacteria_3406_jpeg.rf.d4e602df23af92252ccd9c040be3ddfc.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1343_bacteria_3418_jpeg.rf.55a154a12f1e094d0e99c0dbf3d60522.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1352_bacteria_3442_jpeg.rf.6535f426a7304bc45ce7c03c521218e4.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1352_bacteria_3444_jpeg.rf.92d19904ee90abad083659ab37b9b8a4.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1353_virus_2333_jpeg.rf.5c78e0d1635911ef7e79bf443325db9c.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1363_virus_2346_jpeg.rf.6cf39b713fd8e6562135502e52d625fa.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1365_virus_2348_jpeg.rf.3d1d9ce03c464d215e08d95ca970ee34.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1368_virus_2352_jpeg.rf.b2f8918f8b094b65a265f76cf4340717.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1372_bacteria_3499_jpeg.rf.45d6b18765d77eb85c14e8b34056c034.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1374_bacteria_3507_jpeg.rf.b609024c01d9d36384a73b9807fd2361.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1375_bacteria_3510_jpeg.rf.8d5cb5e3e8a86f0f951b35496db40389.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1380_bacteria_3515_jpeg.rf.7026fa58357495535a44c181350eb385.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1381_bacteria_3517_jpeg.rf.f3f19e5a29c9446ca6204c1b98dd66f4.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1384_bacteria_3522_jpeg.rf.6701dcbf0745b985758dee274581a07b.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1389_virus_2387_jpeg.rf.c63b15a984e175b38efb1970e365ee9a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1391_bacteria_3536_jpeg.rf.560aea13988651956a43e61c9bcae6f8.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1399_virus_2402_jpeg.rf.08429907744a62db2176f0802c8f3e09.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person139_virus_283_jpeg.rf.9ec7a2b1fb44cccd77355f987d1b4ecc.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1405_bacteria_3571_jpeg.rf.f68468cc8b58dc10b1e601655fa28ad8.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person140_virus_284_jpeg.rf.d9f6d1d41009014069be4400a0134502.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1413_bacteria_3615_jpeg.rf.5f62bd82ccc545eab78960b70e161639.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1414_bacteria_3628_jpeg.rf.7a9ccf3e9b1891d14e76291f058672a1.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1415_virus_2425_jpeg.rf.ff5099e8d52f382d8e971a1eb541d739.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1419_bacteria_3645_jpeg.rf.e4a9552f75c857e9d82fff11bbcb413e.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1423_bacteria_3650_jpeg.rf.0775f201095b51b46775d9c45b915aa3.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1424_virus_2437_jpeg.rf.2180de24d88d4f5c987ee728a9097151.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1442_bacteria_3726_jpeg.rf.6009a8c018dfd0d25d84553c8ba7176b.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1444_bacteria_3732_jpeg.rf.6ea2c9693de3deb3e0176c3858495ce2.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1449_bacteria_3745_jpeg.rf.6c89f70ab847da47ea0dcb518f1252a4.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1450_bacteria_3753_jpeg.rf.0a7d704a24b701a36af84df276a92ea0.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1463_bacteria_3809_jpeg.rf.72b757bcfc1fd463337ff8ea9808027d.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1465_virus_2530_jpeg.rf.180c0855aa6cf650104338e934442c28.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1466_virus_2543_jpeg.rf.53c870270dee8fd2cefddbfb2e7d3093.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1476_bacteria_3842_jpeg.rf.d308c5558a28ad8b88ee3a0d839f235e.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person147_bacteria_705_jpeg.rf.a0321e98cc6ad4edbcbbffdb52e025a1.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person147_bacteria_711_jpeg.rf.8fddd8bc99ede3f7a8ca6d5f19303925.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1481_bacteria_3866_jpeg.rf.d03ad3d69ffc10d8ab75953229951cb9.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1482_virus_2570_jpeg.rf.e06439d3e0cb167c21bf6d209f9d3fed.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1486_bacteria_3881_jpeg.rf.bfdcbb130e08035848f086142889d8e5.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1493_bacteria_3896_jpeg.rf.f7ae4cddf86a9bb0fcf6f51264545dee.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1496_bacteria_3911_jpeg.rf.d683b6b3c29b41d5b7d17c72882e1581.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person14_virus_44_jpeg.rf.42f12d7227cb38d68e42e668111dbd94.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1502_bacteria_3927_jpeg.rf.e9624cb703c3968862b08dece0fe8cc8.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1507_bacteria_3946_jpeg.rf.f54af063b84035e38dc9a2e989f247ff.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1510_virus_2629_jpeg.rf.c329ec280b9136ecead2709c4bd97ff4.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1513_virus_2632_jpeg.rf.d5cfa8ad084aebd471424a137a39e7cb.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1519_virus_2646_jpeg.rf.87e2bae6b0c70aa320c73505a44bc3cc.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1527_virus_2661_jpeg.rf.862cc87ab9b03a8458757efd3eeb7e89.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1528_virus_2662_jpeg.rf.7ad2f0a5c7a47fe1060336acc7e5f499.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1531_bacteria_4003_jpeg.rf.5abf76c5815c69cb9777680d1434fe1e.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1534_virus_2670_jpeg.rf.6c1d4e8b696e099ab34d5fb09ad10c48.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1535_bacteria_4015_jpeg.rf.e9b23e67a9e1390ed7a26a03f1e12d94.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1548_bacteria_4048_jpeg.rf.52a8db0a9f1236f90de713e4feb8c52b.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1550_virus_2691_jpeg.rf.43c49f6d783b70a37c5c6ac2e0b16890.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1555_bacteria_4058_jpeg.rf.5f448a1c4e9ca3aa3c42eff1473d2933.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1557_bacteria_4063_jpeg.rf.5fb77d614ccaef10c6753bb297fc8210.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1561_bacteria_4077_jpeg.rf.2b4d1fca03f218bf19467ab1758dc9df.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1571_bacteria_4110_jpeg.rf.6a4066fb09a3cf479f3fdd88a755180c.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1583_bacteria_4144_jpeg.rf.42771e6589c3ae1ab1207277ea55df3a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1595_bacteria_4183_jpeg.rf.b1402734a8b2090264fca8c4758f2758.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1596_bacteria_4184_jpeg.rf.1d196701b007365a1d47b2223a633c40.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1597_bacteria_4187_jpeg.rf.965ed38fd5b10640fcfa7708f67715f3.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1597_bacteria_4190_jpeg.rf.eb5c73efcb80cafa6700c4bfa6f26209.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person159_bacteria_746_jpeg.rf.8dc4f8c241133ada0aea18dde09fe090.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person159_bacteria_747_jpeg.rf.1b670020645de212904aaddfab48698a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1609_bacteria_4237_jpeg.rf.7a3fc3ba55cf4d486b4f0568acee2c09.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1614_virus_2800_jpeg.rf.356f2098c4955c6b1aea9503eb076cb5.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1619_bacteria_4266_jpeg.rf.c65c434b44d8e1ca7051efff48897cbb.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1628_bacteria_4295_jpeg.rf.8c9acaf971dd83271ebe0d71b6d4cc36.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person162_virus_319_jpeg.rf.da00090c02af5da12ed8a3dfb36c7d97.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person162_virus_320_jpeg.rf.ef144b3e9adbc94b0d7c17373673a281.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1634_bacteria_4334_jpeg.rf.eeeebbad33d075f77fcf22bb8715eaad.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1635_virus_2831_jpeg.rf.e9e69d6b25aa4f9946124779a46d5535.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1640_virus_2839_jpeg.rf.725791f8164de5764b47d9d00e065cb3.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1647_virus_2848_jpeg.rf.9a90e39f625bac210059bf1f9091cc66.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1648_bacteria_4373_jpeg.rf.a9a7fefcc3adf963e2d71ec5c0fb075f.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1652_bacteria_4383_jpeg.rf.0e314937f53279f7e45ad8c446b2ba69.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1660_virus_2869_jpeg.rf.c100f9944c7812da297f6e175add4f87.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1664_virus_2877_jpeg.rf.6681b49a139cc11b475e1b0b87ac8e81.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1665_bacteria_4415_jpeg.rf.5976203fc06d189dd5c47031a2bac0a7.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1668_virus_2882_jpeg.rf.91208ecf3ded318a43f02d5b0e6c1ffa.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1677_bacteria_4443_jpeg.rf.00df974223e7244fca29bb59f85a1765.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1684_bacteria_4461_jpeg.rf.e8a9b39efef696d6d0d313f65111abef.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1689_bacteria_4472_jpeg.rf.4927b5b40bfc1437bf1f0c9c1c8d1c77.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1710_bacteria_4526_jpeg.rf.ba51ad8ce39bf781ef40cd9e87292238.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1720_bacteria_4545_jpeg.rf.22ed8fc6b472e6d6612f063b3e74a2ca.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1735_bacteria_4570_jpeg.rf.2640f11ab0a5773f0b900272cc814079.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1744_bacteria_4583_jpeg.rf.12b54b3cf2ca64a58ccf68cea1068d26.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1748_bacteria_4588_jpeg.rf.d6d0d265fb5ad73d2c9d2095e298aa9f.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1784_bacteria_4631_jpeg.rf.e897579dc5e931b9a0be607db75628d8.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1796_bacteria_4644_jpeg.rf.29bdc78b5430d2e25734292c290a4e67.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1812_bacteria_4667_jpeg.rf.eefcbc161c88425d978d97d15d38709a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1835_bacteria_4699_jpeg.rf.77ee3f1cf839a02b2250d8fe18c80b70.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1847_bacteria_4716_jpeg.rf.06bc0904287184dcd91029130f740ded.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1851_bacteria_4722_jpeg.rf.034a205e358b89437089072d4f04f2da.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1857_bacteria_4729_jpeg.rf.db5673d2b41eda64070f110d6758c86b.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1875_bacteria_4756_jpeg.rf.88995c142d6a2b15b92cb048d070a6f0.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1877_bacteria_4761_jpeg.rf.33a05983cd71cd4eb8b3df7b6f562a08.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1883_bacteria_4769_jpeg.rf.dd8dce952c48827cbec9371d49ae4bde.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1923_bacteria_4831_jpeg.rf.4895bd5c9604f807600217d052c61c66.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1933_bacteria_4844_jpeg.rf.2214f6ef79c004e05fe59f214f8cc2a3.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1940_bacteria_4859_jpeg.rf.9ed483f055e1c803ed97b196e2c7c34f.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1940_bacteria_4862_jpeg.rf.ae5c61e3b8cf8c18911a4b37f952b4ab.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1945_bacteria_4872_jpeg.rf.98bd7ec132972e4b9c6ddbcb5be837b2.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person1_virus_7_jpeg.rf.f665f80c2ff0c3f841ca38ccf1bcc2ef.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person20_bacteria_64_jpeg.rf.5887626d0c7d8b7a957280f59d2706d8.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person20_bacteria_66_jpeg.rf.7644be49440e14ec61865e4d1be97c79.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person22_bacteria_77_jpeg.rf.704674153e2294cb3c7f279084edd28e.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person23_bacteria_84_jpeg.rf.c948ea8f4adc0e9767a6640e3e5ba50e.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person23_bacteria_92_jpeg.rf.9e18428f5df2d981ef8bf1cf3639c6e9.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person23_bacteria_96_jpeg.rf.f3fb27554129c58f4e1bceed5432f8af.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person255_bacteria_1165_jpeg.rf.b38163066c4c80b94791b88c20026335.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person256_bacteria_1189_jpeg.rf.d06fdc0c845d001c91ad33187b8a2edb.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person257_virus_538_jpeg.rf.5966920343a45679225815cd03d1df2f.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person258_bacteria_1209_jpeg.rf.7b1e6e812103d1fbbbf8aca3a56f6b4f.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person25_bacteria_115_jpeg.rf.f992763ce6e9c5156eb6d841771d623f.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person25_bacteria_119_jpeg.rf.075d680253bb5f73a5046e9ce323dfcd.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person262_virus_545_jpeg.rf.7188567e5e8e5952042d71a65740f38d.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person266_bacteria_1241_jpeg.rf.856871e1275b2da30607b00a0ac1ca74.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person266_bacteria_1245_jpeg.rf.ababee8e1f212f059b96fe8d77095b2c.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person266_bacteria_1249_jpeg.rf.d71852264fb496ddf0ce3e72e0205b6d.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person26_bacteria_127_jpeg.rf.364a051b4ac3e5a39c2eee0792cf1726.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person273_virus_562_jpeg.rf.a658942658e053ac6e6f11a6e84d6d72.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person274_virus_563_jpeg.rf.33561c935da705e03e1579308be30b45.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person276_bacteria_1296_jpeg.rf.7be055a4bc56f4083c5fca92c12f7474.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person278_bacteria_1314_jpeg.rf.c7f56e3893010327646b8b6ff6ec62d4.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person27_bacteria_138_jpeg.rf.c4ca9e764764967622eec2877ea1e505.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person289_virus_593_jpeg.rf.f0f7ae80d233035a283206469aedeb46.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person296_virus_613_jpeg.rf.d5979bf6478577ced24a812010b87ae6.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person299_bacteria_1417_jpeg.rf.77fa10e632bd2abbaf2fb1688dc6633e.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person301_bacteria_1427_jpeg.rf.c26a6fd92bef405fc934cd12cce3820a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person302_virus_623_jpeg.rf.6664fdf61f3d497e54cd6137eb617868.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person310_bacteria_1451_jpeg.rf.6e4c484c1a4560f21fe3b24e2045b6ce.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person312_virus_635_jpeg.rf.58505dcb97ee2e6ab5c3c902f8c6b821.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person313_bacteria_1459_jpeg.rf.c697928648d48a069b9ce23a38898e24.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person315_bacteria_1466_jpeg.rf.de7e48ae653e9ee4877237c5a619099e.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person319_bacteria_1476_jpeg.rf.e2d55900ab0897b28b65d4507cdb6b31.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person31_bacteria_164_jpeg.rf.e97572799b25898a1bfc05310401f982.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person322_virus_655_jpeg.rf.5899ab096f1c9bcc9ee62de420ec9a1a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person326_bacteria_1507_jpeg.rf.888c726e9bcd252b1f343a246256f40a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person326_virus_666_jpeg.rf.005e51873969f341082a6a1543cc14ed.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person32_virus_71_jpeg.rf.5ed32d49b33aa10d1eeeddac11916ec6.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person334_bacteria_1544_jpeg.rf.fe0f56669e4e9a1b5243b46d0424c802.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person343_virus_704_jpeg.rf.6048587e77629d0739ac896c7c31d1c4.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person346_virus_708_jpeg.rf.b015b12a5c87671c026bf8d138e0692a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person348_virus_721_jpeg.rf.355c415a7c1b9cfaf639d83b820fef09.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person350_virus_725_jpeg.rf.fe90f8af44ec1c386e5e5f49b85845d8.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person351_bacteria_1624_jpeg.rf.32e3955a6222b2786abce708605d62f7.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person351_virus_726_jpeg.rf.1ff41df5b3ae781d3bb1aa3557c17fe1.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person358_virus_737_jpeg.rf.5926a9fa03714244bf13c4c7350b2779.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person361_virus_740_jpeg.rf.0be89291715a8e316696aa5f55e6c0f2.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person363_virus_742_jpeg.rf.b8bd5935a4aaed8c4b5576c8eeddf374.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person36_bacteria_183_jpeg.rf.688ef0ce26f33e2382f6349d1eabd2e2.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person370_bacteria_1687_jpeg.rf.f52f1d492e1d6d5f57d947756e931f94.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person371_bacteria_1700_jpeg.rf.4e3e67097e9ccdcdd6ba045088e4f97d.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person374_bacteria_1711_jpeg.rf.38f4c9ae8746806f27db7765cd535a78.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person376_bacteria_1716_jpeg.rf.d6b755a16b8da2035f3c4df4b0276e2e.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person37_bacteria_187_jpeg.rf.9abd1df500d8ecce2f7e52a02e21067c.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person382_bacteria_1739_jpeg.rf.97dfc45ba3e338aae8d21409b1f3ef6a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person383_bacteria_1748_jpeg.rf.5aac60700f3598426179bb2f5dc63f9b.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person383_bacteria_1753_jpeg.rf.a43f000156d1759397b8d0e4ec9a8cd4.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person383_bacteria_1754_jpeg.rf.0bd16646bbf3c5f1e8b4176bb7e2ed87.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person38_bacteria_191_jpeg.rf.2dc6cd24e3379e8f0350e664f741410a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person391_virus_781_jpeg.rf.166ba54168e3ba894f971106a695aa62.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person396_virus_789_jpeg.rf.5c87c874b703517e3f8bd903577e4897.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person397_virus_790_jpeg.rf.acc6a13720f275cec1ebd8d6c7dde47a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person401_virus_797_jpeg.rf.cfdf90cf8feeb35bab7b9b8a96b23401.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person40_virus_87_jpeg.rf.a982d927a7bef9edfa016aef7798d8d5.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person413_bacteria_1829_jpeg.rf.9d42e584e891545e8961b771d9c1bd1a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person413_bacteria_1831_jpeg.rf.0d938f357b72eb2a69d5e3266d46eede.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person414_virus_845_jpeg.rf.1d2e4b4cfce55e1511207c3748bada77.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person416_bacteria_1840_jpeg.rf.e64f68ed833aed686e53cac6037bce6d.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person418_virus_852_jpeg.rf.44f0fe9cdabedc527e4117350d1405a2.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person420_bacteria_1850_jpeg.rf.0b9673058a769eb5d03356e7b7af5dea.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person425_bacteria_1860_jpeg.rf.c6ef11ccc9e6d6b1e502dd9abb061342.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person426_bacteria_1863_jpeg.rf.9d72b6ea473680ab80213985e076c4fd.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person427_virus_875_jpeg.rf.fe919e95319d1d1f2773d3385c4ff834.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person428_bacteria_1869_jpeg.rf.b9a00aca5a1cccf5509e7fab7f203010.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person433_bacteria_1876_jpeg.rf.ffb1183f7148eacb23a3b5545247338d.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person437_bacteria_1884_jpeg.rf.da838c3dad9313484fed49b2d6b36e2c.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person438_bacteria_1891_jpeg.rf.0c676f95bd28d8d4999b3b2431cea860.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person438_bacteria_1892_jpeg.rf.c460b7b8a7cca3677d57d0b21c281f11.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person43_bacteria_213_jpeg.rf.621c3b5b9d1d839f51f2e93b5bb6bd34.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person43_bacteria_216_jpeg.rf.5bf93fcfcba924b98d7ef24f99ea6540.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person43_virus_92_jpeg.rf.1546e067df2e609e772b263d7dd39d73.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person441_bacteria_1916_jpeg.rf.988cff4b509d506d4c622862176482b6.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person445_virus_916_jpeg.rf.fbda39f7710c332a808970fba72ea755.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person445_virus_919_jpeg.rf.76658daa3a6267fb6ea30e180476382e.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person459_virus_947_jpeg.rf.e1b28042b85cb7e4969fd39c7f07aa94.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person463_bacteria_1971_jpeg.rf.1ea4625cce91f1e63414b7f581c4255b.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person467_bacteria_1989_jpeg.rf.9f794c1cc7f332a3014aa67d22a1af52.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person469_bacteria_1992_jpeg.rf.c4e97cf7a9587b04d1b2ba66bac57e89.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person46_virus_96_jpeg.rf.5daa775fb3382faa97c33aa3c0228fa5.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person470_virus_966_jpeg.rf.604d36002915443fe56dbff1c0d6aa23.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person473_bacteria_2018_jpeg.rf.4d2dad5acd3ad6ccc683a69537aa8fd5.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person474_virus_971_jpeg.rf.1d8d97d05c13ab8699c2752a5805b4ba.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person480_virus_981_jpeg.rf.aeb5483cee91b5e460fc6b736faaba44.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person482_bacteria_2043_jpeg.rf.ca3d186ef099943887cc3a94f3a181c3.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person482_virus_984_jpeg.rf.b696b16911d4cbab570e73574e516463.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person487_bacteria_2056_jpeg.rf.88cafeab13dfa07ea40d07db64ccf2e1.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person489_bacteria_2067_jpeg.rf.68c3e6a14163ab175008e2152b3a117f.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person494_virus_1000_jpeg.rf.c636b6d93f6fd915c45808a320857456.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person500_bacteria_2111_jpeg.rf.f243dad016ec48bf8194df00e4c71d9b.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person502_virus_1011_jpeg.rf.4e20392422cfd75354c29f8175d3097d.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person504_bacteria_2129_jpeg.rf.d65cae2775d241b6eed89c9d934d19bd.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person504_bacteria_2133_jpeg.rf.15885d30084f367f4ee5b3102d2b4a2c.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person507_bacteria_2141_jpeg.rf.3c251ba5cc979c29d84f27a1e72fc456.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person508_bacteria_2142_jpeg.rf.b7c05709927a03f6e0f5430a29b50ddd.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person508_bacteria_2144_jpeg.rf.fc54b5016f0ea7d26dbc2ce01b026187.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person514_virus_1031_jpeg.rf.434c6813e72a4a4fdc815f471f530985.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person518_bacteria_2200_jpeg.rf.28b11bff6fcd1d940f24118a61e2e90c.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person520_bacteria_2203_jpeg.rf.c50180722e891b027429c4b7df633141.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person526_bacteria_2221_jpeg.rf.5690a34ba9dbd3efaaee6205040d2a04.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person527_bacteria_2225_jpeg.rf.22bac2a6310eb869eb3c4fde398762ce.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person532_virus_1054_jpeg.rf.8bd48adade5a507dfcde3d976724c1c4.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person533_virus_1055_jpeg.rf.1fe90baa14dafde9b34859692c2b1dc0.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person534_bacteria_2251_jpeg.rf.3474a24caeb873c4cc2e6824cff54d70.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person534_virus_1061_jpeg.rf.6ccc262e35225f84b62e910a85e74860.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person535_bacteria_2256_jpeg.rf.2bb14aeb4b3e9cb82125363a7598bce7.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person537_bacteria_2266_jpeg.rf.b192233ba8db09497fc72ed7eefc8c40.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person538_bacteria_2268_jpeg.rf.ed1b6aa4c4c01c47f0fc7ac559ad08be.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person540_virus_1070_jpeg.rf.a0a3be554fb15b770a4d489e649c3105.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person543_bacteria_2279_jpeg.rf.1175ebe84654a99fe517e908e12ac1c1.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person544_virus_1075_jpeg.rf.50b11a725d46201497ac55e3992f9c7a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person545_bacteria_2287_jpeg.rf.6e6ea788da03d0d4322d4a4636d775ff.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person545_bacteria_2290_jpeg.rf.359cf8a59f805c97a2898521cf864151.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person547_virus_1086_jpeg.rf.17126ab4b4e863d3e7108773da9354e2.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person548_virus_1088_jpeg.rf.8d7933b61363fb56f87c44dfb9d4abe8.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person551_virus_1091_jpeg.rf.02ccee2223d1b86dfb4b62358daf8568.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person553_virus_1093_jpeg.rf.f3f7c5fe2075fecf172591252abf729f.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person556_bacteria_2326_jpeg.rf.cac1246ece07ec8fa7c8596e19c4bd84.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person557_virus_1097_jpeg.rf.49436c4152fcdb7ddb631d775ac73a84.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person559_virus_1099_jpeg.rf.5abd20ad3af627cdfb3eed3759ab16a6.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person55_bacteria_266_jpeg.rf.d7bc3493658675d7ee4f0e6a98143d91.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person55_virus_110_jpeg.rf.92167d03d17115c18d763085de10e103.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person563_bacteria_2336_jpeg.rf.0edaeaa57af4bd8a39a556e0af6fc674.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person563_virus_1103_jpeg.rf.5f946e9d007a3491ba8a8a9f9971c286.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person564_bacteria_2346_jpeg.rf.ef1f831b2b3137976aa4b2224e18a563.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person568_bacteria_2359_jpeg.rf.54c3f950fab90951f0649f86bf1a367d.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person571_virus_1114_jpeg.rf.b0d34ce64df3f077b8a9929f683d7b90.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person576_virus_1120_jpeg.rf.12289ffdfed52936cb8d44fc92fad731.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person579_bacteria_2382_jpeg.rf.8242873c175913c2b075de16604f6f46.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person581_bacteria_2390_jpeg.rf.339bd0a12f4261ee3edcc4ab408023d6.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person581_bacteria_2392_jpeg.rf.13e1554302d2942272cfab3e48bf28e6.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person586_bacteria_2420_jpeg.rf.4e1bd5f472aaa252d67935d239f71474.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person586_virus_1130_jpeg.rf.4516be2eb2befff5d93b9c0255b456bd.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person591_virus_1139_jpeg.rf.abf1b76af37970ec78fc0a56f9dfa41c.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person592_bacteria_2431_jpeg.rf.04e207fbb5b770a5bf61f092d7b69c3e.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person596_bacteria_2447_jpeg.rf.cb13da17156d88e5562d34a7b3438e91.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person596_bacteria_2449_jpeg.rf.f7545aa7904b3dd3f54797d2f7ac8c45.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person59_virus_116_jpeg.rf.cc0512c32476a39f2033e7a2f8123d49.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person603_bacteria_2461_jpeg.rf.af1785d091b5ee5a1cb9bc1d46566bd2.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person608_virus_1175_jpeg.rf.7a552ae5d47b61a9e9b6a479f4c7d87c.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person611_bacteria_2476_jpeg.rf.5806985624ca2cfb4c98c445ea23e97f.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person61_bacteria_289_jpeg.rf.23b54aecd38ef626c7ee3b9cf41787dc.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person61_bacteria_297_jpeg.rf.da3fb3a59fe9eabab03093e132fe6800.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person61_virus_118_jpeg.rf.0f806910e6b2fc2672fcbfc63593473c.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person620_bacteria_2492_jpeg.rf.23366aadb978177816bab356a5981f44.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person628_virus_1206_jpeg.rf.84b7d34cb8c2969a56731cd4440c8dd0.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person629_bacteria_2507_jpeg.rf.5ca99aa1978a941270562b5612413a52.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person629_bacteria_2510_jpeg.rf.7884d760fe948923ef844e86597535df.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person62_bacteria_299_jpeg.rf.c1472fc5dd2f2fc8013318fb244be5ab.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person62_bacteria_301_jpeg.rf.fe52acc5f688f3f433955213b1878cfc.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person641_bacteria_2533_jpeg.rf.4d339fec6c329dfe3f7397962f1ce08a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person654_bacteria_2546_jpeg.rf.0fa7206253da7aaf705dc16f915154d4.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person656_bacteria_2548_jpeg.rf.ca36456aa45fdea8ecf2efaec096a2be.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person673_bacteria_2566_jpeg.rf.093eea44bcc576ad81be08ae5bc83ec4.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person67_bacteria_330_jpeg.rf.345b7583b11b786678d00f9b545ec1f0.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person703_virus_1300_jpeg.rf.547501ae1d888d1b562e5309b3e64e19.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person704_virus_1301_jpeg.rf.f0be7675ffcaecd5887bf0a94b0fdb87.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person706_virus_1304_jpeg.rf.e168c4856dc3212ead226b82f55e7e9b.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person713_bacteria_2614_jpeg.rf.3d3834e18ab8fbfce4d93da13a5d8aa2.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person717_bacteria_2618_jpeg.rf.577b8bd04796f90a90c7a61ee3763c34.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person71_bacteria_350_jpeg.rf.c2e454eac6bb20514436ea45690f215f.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person721_virus_1340_jpeg.rf.f45e5f3769f89b2c726577b281dafd17.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person723_virus_1342_jpeg.rf.df5cd3e98775d2e743a37c32c78ff6e3.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person734_bacteria_2637_jpeg.rf.d3d5bf6d161cf3ee15c9cb2e1cf89b3d.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person738_bacteria_2641_jpeg.rf.05c9df3e265019618d6e7cd9fe5aa443.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person73_bacteria_358_jpeg.rf.1c07c47993d8e8e8437792edd7a1a602.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person740_virus_1362_jpeg.rf.10756d4b43ba93b5c1c5658f1e2718fb.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person741_virus_1364_jpeg.rf.35bff321e1d4849cb61e6ebd9aa8d94b.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person743_virus_1366_jpeg.rf.79d25104abc97891550122f5f0c8b3fd.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person745_virus_1368_jpeg.rf.8ef0d66b0b81061d14629813382a9f4b.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person747_virus_1370_jpeg.rf.97b301914b82d842dc008af3454bb6b5.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person74_bacteria_362_jpeg.rf.9f0d76e38af25fdb6e96113d425b09f1.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person74_virus_135_jpeg.rf.75551a9090097d8f972d256168bdc448.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person759_bacteria_2663_jpeg.rf.b222f2c52aa103c80f8a33436eec0a99.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person759_virus_1387_jpeg.rf.a531472ea8bdfd7e641fd21483d6084b.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person75_bacteria_364_jpeg.rf.60e50d58dfc2c8475224dd8ff8a6f55e.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person75_bacteria_366_jpeg.rf.83fef62e0fa45e862e15b9b404535997.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person765_bacteria_2669_jpeg.rf.9f8b0b968e96ffa9f46186a47fa4248a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person771_virus_1399_jpeg.rf.1b6ad476200f37d7321ad648e5192dd5.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person774_bacteria_2678_jpeg.rf.f221aeb6d908abac475b428efcfe1461.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person775_virus_1404_jpeg.rf.9d908bfbde493ba71d6681bdd040c5b9.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person77_bacteria_377_jpeg.rf.94702ea93a5e5658b1efa438becf1d4e.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person781_virus_1412_jpeg.rf.5c9f7fbe90a8c7b63ea33e0509eb15e3.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person798_virus_1430_jpeg.rf.44864eb7121c306ec36cdc1c70c27593.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person806_virus_1440_jpeg.rf.1bb38bf4065a5b5743bf88e2a60edc55.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person819_bacteria_2730_jpeg.rf.b06738842bcdd790fda88d48157dcc59.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person82_virus_155_jpeg.rf.5ccda57a5c1c71b7bbab5f25e6bb9eb7.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person835_bacteria_2749_jpeg.rf.78be626941fefbaf5145079df184b8b6.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person835_bacteria_2750_jpeg.rf.8d6911f03ca31c85eab55e8bb60b888d.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person836_virus_1473_jpeg.rf.86d311c7584cc67c0d1ac55fba614c23.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person853_bacteria_2774_jpeg.rf.8f87f2ade0d1d646e99e20453b0ffe38.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person860_virus_1505_jpeg.rf.e00755ae3259ca0a0c014488b98145a0.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person86_virus_159_jpeg.rf.01d07b23dd82d032adf694ee44221529.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person874_bacteria_2797_jpeg.rf.0435f05d899afb3b4dfa0bbe79f39437.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person88_bacteria_438_jpeg.rf.732d677c1b941825c8b3731a6312493b.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person88_bacteria_439_jpeg.rf.89f680340fd1e81329e3bc11cbc2ed1c.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person88_virus_161_jpeg.rf.66bde48799b35c91789898c4a3f1dd2a.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person88_virus_166_jpeg.rf.b03b0c14f40b4ad3ef7320b4f3a8d8dc.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person896_bacteria_2821_jpeg.rf.2eecadc746ec64c18af940b9fe89b414.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person898_bacteria_2823_jpeg.rf.9b3fdcde836518e37d4ba442d6f699a4.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person906_bacteria_2831_jpeg.rf.929c86caed6466399d5a805958cde792.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person907_bacteria_2832_jpeg.rf.cbfe9360249978373dcfdd8ea1066bba.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person907_virus_1563_jpeg.rf.826d19700f1223ea34b81156a42204d3.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person90_virus_169_jpeg.rf.5a7dbadfc12b3d6875140235bc635549.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person90_virus_170_jpeg.rf.76a6585325f471a1dc77b442e82d87c3.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person917_bacteria_2842_jpeg.rf.c527f3a383e56440a583bf3c3ed53299.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person919_virus_1576_jpeg.rf.458f36779e5c944455d5a24841d1df1b.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person91_bacteria_445_jpeg.rf.90ed6de41a6aacdef69822be154fe1e7.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person925_bacteria_2850_jpeg.rf.cde9959a07521c3f9454199530a00ed6.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person925_virus_1582_jpeg.rf.7a256852f81ef908272b5f85f6d11f05.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person929_virus_1589_jpeg.rf.becfb3c0dd2cda1f73b7697002b47cb9.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person943_bacteria_2868_jpeg.rf.afad86fbd427d08e360bdd0df3bb4308.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person945_virus_1616_jpeg.rf.4889b5f28b00d999c41b7e819b566ddf.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person946_bacteria_2871_jpeg.rf.8ee7763ff76a1c8faa555353993823c0.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person947_bacteria_2872_jpeg.rf.09c81ae9d4729727965bfb06b2efd852.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person947_virus_1618_jpeg.rf.ba7bc4a2f4914a653a58fe64a5912451.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person94_bacteria_458_jpeg.rf.13e8fd5601bc2b6ac7216dabfe09f027.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person953_bacteria_2878_jpeg.rf.3c424365366d106c023769598e03545c.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person954_bacteria_2879_jpeg.rf.813f636b3717421715ac2fc00518a210.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person964_bacteria_2889_jpeg.rf.6777d053d24903c38470cfda5075de00.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person965_bacteria_2890_jpeg.rf.78a374348b1712a19ff66c5368d5f639.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person983_bacteria_2910_jpeg.rf.12d292757ebf36b4d8c9642872807454.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person990_bacteria_2917_jpeg.rf.b2484335c55e9dfa3e29eeb1023a273c.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person992_bacteria_2920_jpeg.rf.2f4a2e8756e2ec8fa13782772998385f.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person993_bacteria_2921_jpeg.rf.5c217727105d33ccb6f57535215a1b28.jpg",
+      "label": 1
+    },
+    {
+      "sample_id": "PNEUMONIA/person9_bacteria_39_jpeg.rf.21f588528516340bed65a13fd5c65bd5.jpg",
+      "label": 1
+    }
+  ]
+}

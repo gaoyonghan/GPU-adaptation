@@ -1,0 +1,35 @@
+{
+  "model_id": "yangy50/garbage-classification",
+  "model_subdir": "yangy50/garbage-classification",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "samples": 431,
+  "dataset": "TrashNet",
+  "input": {
+    "kind": "folder",
+    "path": "dataset/trashnet"
+  },
+  "precision": "FP32",
+  "batch_size": 64,
+  "warmup": 3,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "cudnn_benchmark": true,
+  "eager_attention": true,
+  "safetensors_only": false,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/yangy50--garbage-classification/result/a100_full_20261117_111517/full/m105/status.json",
+    "native_source_sha256": "7f7934e950ce1712529e827e13c0f09f68f5be30de7d93ac3409503e365adff9",
+    "execution": {
+      "device": "cuda",
+      "device_name": "NVIDIA A100-SXM4-40GB",
+      "torch_version": "2.5.1",
+      "cuda_available": true,
+      "batch_size": 64,
+      "num_workers": 0,
+      "warmup_steps": 3,
+      "settings_basis": "default values from the archived native source"
+    },
+    "protocol_fingerprint": "aea6e047f5b7eb0290b4abd949941e10562fecf792f9b4cda1fb7c33bfd4c8a3"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "model_id": "facebook/deit-tiny-distilled-patch16-224",
+  "loader": "DeiTForImageClassificationWithTeacher",
+  "processor": "deit_tiny_a100",
+  "model_subdir": "facebook/deit-tiny-distilled-patch16-224",
+  "eager_attention": true,
+  "safetensors_only": false,
+  "cudnn_benchmark": true,
+  "batch_size": 64,
+  "workers": 8,
+  "warmup": 10,
+  "samples": 50000,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/facebook--deit-tiny-distilled-patch16-224/result/a100_full_20261117_111517/full/m102/status.json",
+    "protocol_fingerprint": "97feedb96d12c246b7602499df28961ac782e19c955c259bc08e175cf1ad77cf",
+    "native_source_sha256": "16bb9a14635dc652b1b1fc2eb70ee7e7961d8db8e9c6d57ba24873b969584090",
+    "execution": {
+      "python": "/root/ccr-models/bin/python",
+      "python_version": "3.10.21",
+      "cuda_visible_devices": "3",
+      "device": "cuda",
+      "framework": "torch",
+      "framework_version": "2.5.1",
+      "output_dtype": "torch.float32",
+      "parameter_dtype": "torch.float32",
+      "parameter_device": "cuda:0",
+      "native_environment": {
+        "device": "NVIDIA A100-SXM4-40GB",
+        "precision": "FP32",
+        "batch_size": 64,
+        "warmup_steps": 10,
+        "num_workers": 8
+      }
+    },
+    "accuracy": {
+      "image_count": 50000,
+      "top1_pct": 74.516,
+      "top5_pct": 91.898
+    },
+    "timing": {
+      "model_latency_ms_per_image": 0.506,
+      "model_throughput_images_per_second": 1976.3365,
+      "end_to_end_latency_ms_per_image": 4.3275,
+      "end_to_end_throughput_images_per_second": 231.08
+    },
+    "preprocess": "resize shortest edge to 256, then center crop to 224"
+  }
+}

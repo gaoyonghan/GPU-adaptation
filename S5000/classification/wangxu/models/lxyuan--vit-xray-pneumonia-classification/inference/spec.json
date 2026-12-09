@@ -1,0 +1,33 @@
+{
+  "model_id": "lxyuan/vit-xray-pneumonia-classification",
+  "model_subdir": ".",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "dataset": "chest-xray-classification/data",
+  "samples": 582,
+  "batch_size": 1,
+  "workers": 0,
+  "warmup": 0,
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "eager_attention": true,
+  "safetensors_only": true,
+  "rank_softmax": true,
+  "limitations": [
+    "保留原生 Pipeline 的样本和划分；历史端到端耗时与当前同步前向口径分别记录。"
+  ],
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/lxyuan--vit-xray-pneumonia-classification/result/run_003/status.json",
+    "native_source_sha256": "6f37b30a1a2fd6549f51e02b4afaf4667ff5d53e40e77ce24d07c986d8c8c3cd",
+    "execution": {
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true
+    }
+  },
+  "input": {
+    "kind": "zip",
+    "path": "dataset/chest-xray-classification/data/test.zip"
+  },
+  "warmup_strategy": "first_real_batch",
+  "convolution_allow_tf32": true
+}

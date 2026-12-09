@@ -1,0 +1,34 @@
+{
+  "model_id": "SanketJadhav/PlantDiseaseClassifier-Resnet50",
+  "model_subdir": "SanketJadhav/PlantDiseaseClassifier-Resnet50",
+  "precision": "FP32",
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/SanketJadhav--PlantDiseaseClassifier-Resnet50/result/full_repair_20261121_092030_2cb937/m089/m89-PlantDiseaseClassifier-Resnet50/status.json",
+    "native_source_sha256": "97507b12239a6a7228d57073abd8a12913cdb2c64305f6e27933c4169219ba41",
+    "protocol_fingerprint": "eb2c5cd86a9b9117539e6c12b3f76c2cb4606c10f646d569471e83b5db3eb9e7",
+    "execution": {
+      "matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true,
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": true
+    }
+  },
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "checkpoint": "pytorch_model.bin",
+  "dataset": "PlantVillage color/test",
+  "samples": 10709,
+  "batch_size": 8,
+  "workers": 0,
+  "warmup": 0,
+  "cudnn_benchmark": false,
+  "matmul_allow_tf32": false,
+  "convolution_allow_tf32": true,
+  "complete_processor_inputs": true,
+  "input": {
+    "kind": "zip",
+    "path": "dataset/PlantVillage/data.zip",
+    "ordered_split": "dataset/PlantVillage/splits/color_test.txt"
+  },
+  "safetensors_only": false
+}

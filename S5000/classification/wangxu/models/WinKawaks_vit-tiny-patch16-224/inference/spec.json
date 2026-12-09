@@ -1,0 +1,18 @@
+{
+  "model_id": "WinKawaks/vit-tiny-patch16-224",
+  "revision": "77d1485af66b34d4ed0fe95dbb0c60c7496f950b",
+  "loader": "hf",
+  "weight_files": {
+    "config.json": "7e5aeb1add0a832153071a858bb18145cafb809e54e7fea4e5dc1183c82078f5",
+    "model.safetensors": "a9146f3ee7cf6de399190132627e4aef1aeddd13692f5b333f24629dd36c37b0",
+    "preprocessor_config.json": "90d1ae427c27d2b9dcb01f6a62ba96aa67aac2de1697c59cd212055b5035c4a2"
+  },
+  "dataset_key": "imagenet",
+  "folder": "imagenet-1k",
+  "dataset": "ImageNet-1K",
+  "split": "validation",
+  "count": 50000,
+  "classes": 1000,
+  "dataset_source": "https://huggingface.co/datasets/ILSVRC/imagenet-1k",
+  "limitations": []
+}

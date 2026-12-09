@@ -1,0 +1,73 @@
+{
+  "model_id": "microsoft/dit-base-finetuned-rvlcdip",
+  "revision": "87fb1d94bf7aad1469a1aabe19a4666da28c4947",
+  "loader": "hf",
+  "weight_files": {
+    "config.json": "7b7d7bbeff911268dbd0bf735dad4de3614c72e3a9e511a04700068b9f872f6f",
+    "preprocessor_config.json": "e04b5163749dcc966092f2dd359d88ed499f1ed5d3d8b1095d9b9d7f54b1c8be",
+    "pytorch_model.bin": "1b7a901642c36ec7e32de997683223faf02028624fb2e62a7e7e798a5dd1344e"
+  },
+  "dataset_key": "rvl",
+  "folder": "RVL-CDIP",
+  "dataset": "RVL-CDIP",
+  "split": "test",
+  "count": 39999,
+  "classes": 16,
+  "dataset_source": "https://huggingface.co/datasets/chainyo/rvl-cdip/tree/66f430a1252ea1732413a80a56a1b6e8bc74264e",
+  "limitations": [
+    "The 40,000 source test records and class counts are validated against the official manifest; all 39,999 decodable test records are evaluated, with one documented corrupt input excluded.",
+    "Parquet 发布版样本以分片与行号标识，未提供原始 TIFF 路径。",
+    "原始基准已报告存在训练集与测试集近重复。"
+  ],
+  "data_files": {
+    "data/test-00000-of-00015.parquet": "523b3fbcf13a782fa0fda80c9941112017e336d6d21e5bec1c271b6d60688036",
+    "data/test-00001-of-00015.parquet": "541616fc3263a71759508ec6a81b64699bd805fc9f3ef2b87ac9dac66d293082",
+    "data/test-00002-of-00015.parquet": "b097759c61ded9b2f3601eb4abb5023af271785774caccab854aa7761b238580",
+    "data/test-00003-of-00015.parquet": "518a12bbe963d3159fdf76d8f2fd4877e2155673399ba6f9f9e26bcd798b6ab5",
+    "data/test-00004-of-00015.parquet": "2ec2fba4b26ea7fbf146becfa4bdeb30a363e80fb3703ae28eb86d4a285c4e48",
+    "data/test-00005-of-00015.parquet": "181d70879d04dd554772d4ac17da1638cad9340f43cea99eb25e0b6530d283ab",
+    "data/test-00006-of-00015.parquet": "c742df97ba81ed2f0b177632156f7a3274957dfa2ce54e2ea4595f55d104a13e",
+    "data/test-00007-of-00015.parquet": "2921edc8fbcb7dd001dd4fd0310ee72bba543c5097fd6b16ff5845d909748605",
+    "data/test-00008-of-00015.parquet": "2ce8c00c71cc9ec262d5b3b6007f03a1840585a292a4e445dd4d39458f4cef04",
+    "data/test-00009-of-00015.parquet": "0595591ce58c51903618b2025faa54609dcd9ad141d836a22ecf2de9d6ee9243",
+    "data/test-00010-of-00015.parquet": "cb6f8b1340a0d23c89ebf6f1545f2bd3b6f8dae4e94ad62f2b08ce4e06d3bfe4",
+    "data/test-00011-of-00015.parquet": "45047ea109f98ebc5035224f1bc496431c4410d9a5bcfbb95cb848e70f0f763b",
+    "data/test-00012-of-00015.parquet": "e40010078ff622c6536d338243bc8abe1706a7edcae10adc3d057ddead96b1a5",
+    "data/test-00013-of-00015.parquet": "e830ca46603dc26a57f8db7e0122fbdacc53ba380ca0d62f7ce2f2ee04dc5658",
+    "data/test-00014-of-00015.parquet": "a881794bffde9813fbad7f549b80255f41a7fb3f9a6fd9f1ea4455d7598f57ba",
+    "test.txt": "97699c1c56425c4482632742381289b7bf855c23cd020253d7cb29df638ba1a3"
+  },
+  "dataset_revision": "66f430a1252ea1732413a80a56a1b6e8bc74264e",
+  "official_split_manifest": "https://huggingface.co/datasets/aharley/rvl_cdip/tree/03f14a4ad0a32413eff51ca10f9f511545f2bd5b",
+  "parquet_label_names": [
+    "advertisement",
+    "budget",
+    "email",
+    "file folder",
+    "form",
+    "handwritten",
+    "invoice",
+    "letter",
+    "memo",
+    "news article",
+    "presentation",
+    "questionnaire",
+    "resume",
+    "scientific publication",
+    "scientific report",
+    "specification"
+  ],
+  "source_test_count": 40000,
+  "excluded_samples": [
+    {
+      "sample_id": "test-00013-of-00015.parquet:00297",
+      "source_index": 34965,
+      "source_label": 13,
+      "model_label": 6,
+      "sha256": "100fca3aa0276755f804fdabdecffbdbc3bebe6cdc7f66c1ff5b0062b30c8b0f",
+      "source_path": "imagese/e/j/e/eje42e00/2500126531_2500126536.tif",
+      "reason": "Known corrupted TIFF: first image directory lies beyond the end of the file",
+      "reference": "https://huggingface.co/datasets/chainyo/rvl-cdip/discussions/1"
+    }
+  ]
+}

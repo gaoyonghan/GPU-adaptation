@@ -1,0 +1,44 @@
+{
+  "model_id": "haywoodsloan/ai-image-detector-dev-deploy",
+  "model_subdir": "haywoodsloan/ai-image-detector-dev-deploy",
+  "samples": 3000,
+  "dataset": "Synthbuster / RAISE 固定二分类样本",
+  "precision": "FP32",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "safetensors_only": true,
+  "batch_size": 8,
+  "warmup": 0,
+  "workers": 0,
+  "complete_processor_inputs": true,
+  "cudnn_benchmark": false,
+  "matmul_allow_tf32": false,
+  "convolution_allow_tf32": true,
+  "input": {
+    "kind": "indexed",
+    "sha256": "84e138212f597a5c065309283ef53b210d269d30f5ac3a9d103791f3146224c0",
+    "categories": [
+      {
+        "id": 0,
+        "name": "artificial"
+      },
+      {
+        "id": 1,
+        "name": "real"
+      }
+    ]
+  },
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/haywoodsloan--ai-image-detector-dev-deploy/result/full_20261121_092030_2cb937/m095/m95-ai-image-detector-dev-deploy/status.json",
+    "execution": {
+      "matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true,
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": true
+    },
+    "native_source_sha256": "97507b12239a6a7228d57073abd8a12913cdb2c64305f6e27933c4169219ba41"
+  },
+  "limitations": [
+    "固定替代评测集与 A100 档案逐样本同序，并核对 ZIP CRC32。"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "model_id": "Suzana/new-york-tokyo-london",
+  "revision": "94f338dd2a9912338fb64f316c4bbd91ab80c7af",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "Suzana/new-york-tokyo-london",
+  "samples": 1376,
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "eager_attention": true,
+  "safetensors_only": false,
+  "batch_size": 1,
+  "warmup": 10,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "complete_processor_inputs": true,
+  "rank_softmax": true,
+  "rank_stable": true,
+  "dataset": "accepted KartaView 1376, London/New York/Tokyo",
+  "limitations": [
+    "Local checkpoint and publisher inference components retained. Offline file paths, eval mode, batching, timing observation and reference scoring are external orchestration."
+  ],
+  "input": {
+    "kind": "indexed",
+    "path": "dataset/",
+    "sha256": "04069da2536b01cccb05d4116610d4f6f49cbbcff5176805b323c15a168dddea",
+    "categories": [
+      {
+        "id": 0,
+        "name": "London"
+      },
+      {
+        "id": 1,
+        "name": "New York"
+      },
+      {
+        "id": 2,
+        "name": "Tokyo"
+      }
+    ]
+  },
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/Suzana--new-york-tokyo-london/result/full_20261121_092030_2cb937/m187/full/m187/status.json",
+    "native_source_sha256": "66b44fc162940dc6b9a13116735b781e753d83945427274e89761c69a079b179",
+    "execution": {
+      "device_in_archived_command": "cuda:0",
+      "batch_size": 1,
+      "warmup_steps": 10,
+      "requested_workers": 2,
+      "effective_workers": 0,
+      "precision": "FP32",
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true
+    },
+    "protocol_fingerprint": "99eea42e8956965563d3bee8ec7d6da2a071233179a139f7d784955faf032f2a",
+    "timing": null,
+    "accuracy": null
+  },
+  "convolution_allow_tf32": true
+}

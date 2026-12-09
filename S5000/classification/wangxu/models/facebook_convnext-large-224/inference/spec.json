@@ -1,0 +1,21 @@
+{
+  "model_id": "facebook/convnext-large-224",
+  "revision": "df923d5beb3ec9c0939e094167d0ecb1b7f20e20",
+  "loader": "hf",
+  "weight_files": {
+    "config.json": "11ae6777de299e7c33b489d5ca29fb7f8c48e945f9e0e077ad8f624a37cfb348",
+    "preprocessor_config.json": "fd575b890da5a949493e1d1e7a70bfcb9e4b99fe444004d2dbfa253add254741",
+    "pytorch_model.bin": "d0fa55ea55766272823b88a8aefb2e92d8b3b85aef47d013db11b34c7f8ac114"
+  },
+  "dataset_key": "imagenet",
+  "folder": "imagenet-1k",
+  "dataset": "ImageNet-1K",
+  "split": "validation",
+  "count": 50000,
+  "classes": 1000,
+  "dataset_source": "https://huggingface.co/datasets/ILSVRC/imagenet-1k",
+  "image_size": 224,
+  "limitations": [
+    "通过已验收的 ResNet-18 类别索引逐项核对 1,000 类。"
+  ]
+}

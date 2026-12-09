@@ -1,0 +1,19 @@
+{
+  "model_id": "nvidia/MambaVision-T-1K",
+  "revision": "b1de77e17599566d98efb701c0231b1095dc3a67",
+  "loader": "mamba",
+  "weight_files": {
+    "config.json": "7b97a19dd070b4782febf59a61f8c53e4d84113139add4c9c50519543b72b2ec",
+    "model.safetensors": "4f6987be0a2ca2222f386eb750d028a05203b047d3c8dfb664c27e2295d02fc0"
+  },
+  "dataset_key": "imagenet",
+  "folder": "imagenet-1k",
+  "dataset": "ImageNet-1K",
+  "split": "validation",
+  "count": 50000,
+  "classes": 1000,
+  "dataset_source": "https://huggingface.co/datasets/ILSVRC/imagenet-1k",
+  "limitations": [
+    "使用 PyTorch/MUSA FP32 selective scan 递推和 eager 注意力，耗时对应这套实现。"
+  ]
+}

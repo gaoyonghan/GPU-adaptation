@@ -1,0 +1,18 @@
+{
+  "model_id": "google/efficientnet-b0",
+  "revision": "3d8d75d0812b65064f0151b456f869c6344bf20c",
+  "loader": "hf",
+  "weight_files": {
+    "config.json": "7056f55764f0b51fe7e27d874c65870ed5f7bda2d9f8da81d1fdc9ba2c5ac7c7",
+    "preprocessor_config.json": "6f161cb5de895bc2e041020251c315490f98b3d46b9bcbdb40fe98bda1143515",
+    "pytorch_model.bin": "30753ee4fb7d6ac093423435b2648d8e295b3120f8f3ba00cc714b2c4a34de6f"
+  },
+  "dataset_key": "imagenet",
+  "folder": "imagenet-1k",
+  "dataset": "ImageNet-1K",
+  "split": "validation",
+  "count": 50000,
+  "classes": 1000,
+  "dataset_source": "https://huggingface.co/datasets/ILSVRC/imagenet-1k",
+  "limitations": []
+}

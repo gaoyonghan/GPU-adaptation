@@ -1,0 +1,82 @@
+{
+  "model_id": "cafeai/cafe_style",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "cafeai/cafe_style",
+  "eager_attention": true,
+  "safetensors_only": false,
+  "cudnn_benchmark": false,
+  "batch_size": 16,
+  "workers": 0,
+  "warmup": 3,
+  "samples": 250,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/cafeai--cafe_style/result/a100_full_20261117_111517/full/m137/status.json",
+    "protocol_fingerprint": "13386689242d43c90b3cfa28f3601d774e9b977cf04c967e7677f14734400231",
+    "native_source_sha256": "34c15a24b0953bdf0f0bda33771c062fc6e2ec0bac7f93b9738caf212a8083e1",
+    "execution": {
+      "python": "/root/ccr-models/bin/python",
+      "python_version": "3.10.21",
+      "cuda_visible_devices": "3",
+      "device": "cuda",
+      "device_name": "NVIDIA A100-SXM4-40GB",
+      "framework": "torch",
+      "framework_version": "2.5.1",
+      "output_dtype": "torch.float32",
+      "parameter_dtype": "torch.float32",
+      "parameter_device": "cuda:0",
+      "native_environment": {
+        "device": "cuda",
+        "device_name": "NVIDIA A100-SXM4-40GB",
+        "precision": "FP32",
+        "batch_size": 16,
+        "num_workers": 0,
+        "warmup_steps": 3,
+        "python_executable": "/root/ccr-models/bin/python",
+        "python_version": "3.10.21",
+        "torch_version": "2.5.1",
+        "transformers_version": "4.50.0",
+        "cuda_version": "12.4",
+        "offline": true
+      }
+    },
+    "accuracy": null,
+    "timing": {
+      "model_forward_total_seconds": 3.026826,
+      "model_latency_ms_per_image": 12.107305,
+      "model_throughput_images_per_second": 82.5948,
+      "end_to_end_total_seconds": 8.50474,
+      "end_to_end_latency_ms_per_image": 34.018959,
+      "end_to_end_throughput_images_per_second": 29.3954,
+      "note": "预热和模型加载不计时；前向计时不含预处理及数据传输；端到端包含读图、预处理、数据传输和指标累计。"
+    },
+    "preprocess": {
+      "processor": "BeitImageProcessor",
+      "resize": {
+        "height": 384,
+        "width": 384
+      },
+      "do_center_crop": false,
+      "do_rescale": true,
+      "rescale_factor": 0.00392156862745098,
+      "resample": 2,
+      "image_mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "image_std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "image_mode": "RGB"
+    }
+  },
+  "input": {
+    "kind": "folder",
+    "path": "dataset/cafe_style_classsfication"
+  },
+  "dataset": "cafe_style_classsfication",
+  "warmup_strategy": "first_real_batch"
+}

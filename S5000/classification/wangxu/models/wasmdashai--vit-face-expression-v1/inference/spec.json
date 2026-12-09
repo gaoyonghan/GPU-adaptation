@@ -1,0 +1,42 @@
+{
+  "model_id": "wasmdashai/vit-face-expression-v1",
+  "model_subdir": "wasmdashai/vit-face-expression-v1",
+  "dataset": "FER2013 PrivateTest",
+  "samples": 3589,
+  "precision": "FP32",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "safetensors_only": true,
+  "batch_size": 16,
+  "workers": 0,
+  "warmup": 0,
+  "cudnn_benchmark": false,
+  "input": {
+    "kind": "fer_csv",
+    "path": "dataset/fer2013/deadskull7/fer2013.csv"
+  },
+  "complete_processor_inputs": true,
+  "output_label_map": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    4
+  ],
+  "rank_count": 1,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/wasmdashai--vit-face-expression-v1/result/full_20261121_092030_2cb937/m075/full/run_20261122_021308_497727/status.json",
+    "native_source_sha256": "e6ceb178a5b5415ab7b6717d98b279d250ee80b85d1b4e0a8c2113ede51afbd4",
+    "execution": {
+      "batch_size": 16,
+      "device": "cuda:0",
+      "workers": 0,
+      "warmup_steps": 0
+    }
+  },
+  "limitations": [
+    "沿用 A100 原生 Top-1 口径和 FER2013 原始类别顺序。样本范围为完整 PrivateTest。"
+  ]
+}

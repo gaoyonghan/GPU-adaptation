@@ -1,0 +1,39 @@
+{
+  "model_id": "saltacc/anime-ai-detect",
+  "revision": "a636359b75e4bb7640b679a264eb43d0ff62bc0d",
+  "loader": "hf",
+  "weight_files": {
+    "config.json": "c81a5ba32fc920a06f55e3aeabe07bf21dcc091070240766ddf4ceed59c0cb02",
+    "preprocessor_config.json": "01c9cdffdd8370915602f7a3ea412cb21d6245b5a26ea4ee0155161baeb0b2a7",
+    "pytorch_model.bin": "fac061ce4805435e1803c42f0ac76c358a63e3be3fc0c103e0e8a3f9f0b237ee"
+  },
+  "dataset_key": "anipro",
+  "folder": "AniPro",
+  "dataset": "AniPrO",
+  "split": "real + text2image paired track",
+  "count": 10000,
+  "classes": 2,
+  "dataset_source": "https://huggingface.co/datasets/YAN-LIU05/AniPro/tree/6741e22575b54f951881161506c48cb3665135d5",
+  "image_size": 224,
+  "limitations": [
+    "该口径覆盖发布的全部 5,000 张人工原图及配对的全部 5,000 张文生图。二分类仅评测整图生成来源，局部重绘分组单独发布。本数据按 CC BY-NC 4.0 用于研究评测。"
+  ],
+  "positive_label": "ai",
+  "data_pin": {
+    "revision": "6741e22575b54f951881161506c48cb3665135d5",
+    "archive_sha256": {
+      "real_part001.zip": "154bf8f12a1c052b87ffe554c2c77871d96c6aa3f42528bb7cf07f97310c61fe",
+      "real_part002.zip": "69896d61395b43e355ec3d6a9e90964a6320215d344bc244bd955a00a40e207f",
+      "real_part003.zip": "534a945106bc40cec79397bfc3464d26d53d6eaf81b83f001a6306232d144ace",
+      "real_part004.zip": "80a2687e1b810de865a29cc5e65be76f7c54066a58d43ba2f3b352de55bca63f",
+      "real_part005.zip": "04d693c4bd35f37eb7cd6bca920013903278d18792699964223df30099ad9dde",
+      "real_part006.zip": "e33b520474dbf811d61ef4d67a4dde0efa753f3e5e88c5b692ef4541400464ae",
+      "text2image_part001.zip": "8023dcb099e6c61e637c395a1dd1cab579fb9ac550d603e7d3db63d02ca34a9b",
+      "text2image_part002.zip": "dc457f5e39bfc3edb13fe54866da2bbe38faf823e62405d0c881d9ddcb4b5717",
+      "text2image_part003.zip": "c626b202e12195729278eadae919c3cb2e17bfc933364b7245e9b35aa1953bfd",
+      "text2image_part004.zip": "c6ef25512f12f65d8bcdc2443fb9362a1c40b95e3db742558133c6363c4958f9"
+    },
+    "released_bytes": 9893090590,
+    "decoded_bytes": 9890736953
+  }
+}

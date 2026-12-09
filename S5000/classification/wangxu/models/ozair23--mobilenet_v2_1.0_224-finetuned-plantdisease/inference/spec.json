@@ -1,0 +1,55 @@
+{
+  "model_id": "ozair23/mobilenet_v2_1.0_224-finetuned-plantdisease",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "ozair23/mobilenet_v2_1.0_224-finetuned-plantdisease",
+  "eager_attention": false,
+  "safetensors_only": false,
+  "cudnn_benchmark": true,
+  "batch_size": 128,
+  "workers": 0,
+  "warmup": 3,
+  "samples": 10709,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/ozair23--mobilenet_v2_1.0_224-finetuned-plantdisease/result/a100_full_20261117_111517/full/m145/status.json",
+    "protocol_fingerprint": "7c508f3fa7389c8784a024c9f8cb1d71738537768e1227447f060f039f420e0e",
+    "native_source_sha256": "4c2fd5330d0b5cea87197936bc9760e5a48a55510b61286fcf6baae17840426f",
+    "execution": {
+      "python": "/root/ccr-models/bin/python",
+      "python_version": "3.10.21",
+      "cuda_visible_devices": "3",
+      "device": "cuda",
+      "framework": "torch",
+      "framework_version": "2.5.1",
+      "output_dtype": "torch.float32",
+      "parameter_dtype": "torch.float32",
+      "parameter_device": "cuda:0",
+      "native_environment": {
+        "device": "NVIDIA A100-SXM4-40GB",
+        "precision": "FP32",
+        "batch_size": 128,
+        "warmup_steps": 3,
+        "num_workers": 0
+      }
+    },
+    "accuracy": {
+      "top1_pct": 98.9168,
+      "top5_pct": 99.972
+    },
+    "timing": {
+      "model_latency_ms_per_image": 0.4499,
+      "model_throughput_images_per_second": 2222.8299,
+      "end_to_end_latency_ms_per_image": 2.7102,
+      "end_to_end_throughput_images_per_second": 368.9723
+    },
+    "preprocess": {
+      "processor": "MobileNetV2FeatureExtractor"
+    }
+  },
+  "input": {
+    "kind": "zip",
+    "path": "dataset/PlantVillage/data.zip"
+  },
+  "dataset": "PlantVillage",
+  "warmup_strategy": "first_real_batch"
+}

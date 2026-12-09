@@ -1,0 +1,44 @@
+{
+  "model_id": "JuanMa360/room-classifier",
+  "model_subdir": "JuanMa360/room-classifier",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "samples": 5250,
+  "dataset": "house-rooms",
+  "input": {
+    "kind": "folder",
+    "path": "dataset/house-rooms/House_Room_Dataset"
+  },
+  "precision": "FP32",
+  "batch_size": 64,
+  "warmup": 3,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "cudnn_benchmark": true,
+  "eager_attention": true,
+  "safetensors_only": true,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/JuanMa360--room-classifier/result/a100_full_20261117_111517/full/m141/status.json",
+    "native_source_sha256": "cef7a14893ef5f0f61eaf7ebd19e84650a0f1e6fe643ad685d89e9c11a6d69c3",
+    "execution": {
+      "device": "NVIDIA A100-SXM4-40GB",
+      "precision": "FP32",
+      "batch_size": 64,
+      "warmup_steps": 3,
+      "num_workers": 0
+    },
+    "protocol_fingerprint": "0c075facbc43fe0f7246a01b63b0f1486e2fdc8df843a5ea5c706bae58d87f2e"
+  },
+  "checkpoint_classes": 7,
+  "output_label_map": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "rank_count": 3,
+  "limitations": [
+    "沿用 A100 的房间五类输出选择，Exterior 和 Interior 不参与排名。"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "model_id": "Anwarkh1/Skin_Cancer-Image_Classification",
+  "revision": "e37ebda4a662db26d9221c78f6c72b1cb8736ce0",
+  "loader": "hf",
+  "weight_files": {
+    "config.json": "23805260b141894dac5a42bdefd4ebf0ccb68fe7743a47d2124cfd295b047185",
+    "model.safetensors": "b8136bbbdd085cc97f69bdef01bd0c4c54262cf3ba44f5a94ebc9c8c54e85d60",
+    "preprocessor_config.json": "221410edb1f5cc05788a6c9c14cd8f8eda15a7178a9a9a870fdeb07a34e2afec"
+  },
+  "dataset_key": "isic",
+  "folder": "ISIC2018",
+  "dataset": "ISIC 2018 Task 3",
+  "split": "test",
+  "count": 1512,
+  "classes": 7,
+  "dataset_source": "https://challenge.isic-archive.com/data/#2018",
+  "limitations": [
+    "七类官方测试标注与模型类别按名称映射。测试成绩仅对应这份皮肤镜图像分类基准。"
+  ]
+}
