@@ -1,3 +1,0 @@
-Pinned native checkpoint nateraw/vit-base-patch16-224-cifar10
-Revision b55eeb4221d3a568f627078ed6f27b967810be3d
-pytorch_model.bin SHA256 5888ea39698a0fe8bb8ddeb8b41aa0d62e26585bcfc119948be1999d1fc49698
