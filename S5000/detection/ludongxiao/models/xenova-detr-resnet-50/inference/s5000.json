@@ -1,0 +1,17 @@
+{
+  "entry": "shared",
+  "dataset": "coco2017",
+  "dataset_name": "Microsoft COCO 2017 val2017",
+  "shared": "detr_coco",
+  "profiles": [
+    "transformers-4.51.3-timm-cpuvision",
+    "onnx-1.18.0-ort-1.22.1-cpuvision"
+  ],
+  "source": [
+    ".runtime"
+  ],
+  "external_assets": [
+    ".runtime",
+    "weights"
+  ]
+}

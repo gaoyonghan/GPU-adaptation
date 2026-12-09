@@ -1,0 +1,17 @@
+{
+  "model": "unity/inference-engine-blaze-face",
+  "revision": "6b3dcfdd87c36a157477329821bab552eddc8f79",
+  "model_file": "blaze_face_short_range.onnx",
+  "model_sha256": "587fa34c93de9a523e691669d2405671d67faad86e595e9a63c6d3db401f18f4",
+  "anchors_sha256": "f56366c69183510e6bcee214d26793d9148cb6a5ab6a4199c8c8c61690e19a86",
+  "unity_source_revision": "17b7d83073a594578a4420bddbcb08cfe4060b06",
+  "runtime": "Original ONNX graph executed with PyTorch/MUSA",
+  "input_shape": [
+    1,
+    128,
+    128,
+    3
+  ],
+  "input_dtype": "float32",
+  "source": "https://huggingface.co/unity/inference-engine-blaze-face"
+}

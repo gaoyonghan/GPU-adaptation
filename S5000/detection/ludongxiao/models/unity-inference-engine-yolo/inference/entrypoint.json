@@ -1,0 +1,45 @@
+{
+  "sequence": 40,
+  "model_id": "unity/inference-engine-yolo",
+  "task": "detection",
+  "commands": [
+    {
+      "arguments": [
+        "__PYTHON__",
+        "__MODEL_ROOT__/inference/native/run_model.py",
+        "--model-root",
+        "__MODEL_ROOT__/weights",
+        "--dataset-root",
+        "__DATASET_ROOT__",
+        "--source-root",
+        "__MODEL_ROOT__/resources/runtime/assets/workspace/official_sources/object_detection",
+        "--output-root",
+        "__OUTPUT_ROOT__/m040",
+        "--device",
+        "npu:0",
+        "--max-images",
+        "0"
+      ],
+      "environment": {
+        "PYTHONNOUSERSITE": "1",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "HF_HUB_OFFLINE": "1",
+        "TRANSFORMERS_OFFLINE": "1",
+        "YOLO_AUTOINSTALL": "false",
+        "CODEX_TIMING_OUTPUT_DIR": "__OUTPUT_ROOT__/timing",
+        "CODEX_TIMING_DEVICE": "npu:0",
+        "CODEX_TIMING_FRAMEWORK": "onnx",
+        "PYTHONPATH": "__MODEL_ROOT__/inference/native:__MODEL_ROOT__/resources/runtime/project/timing_runtime",
+        "TORCH_DEVICE_BACKEND_AUTOLOAD": "0"
+      }
+    }
+  ],
+  "single_model_sample": false,
+  "smoke_commands": [],
+  "state": "npu_blocked",
+  "accepts_max_images": true,
+  "accepts_smoke_flag": false,
+  "scoring_protocol": "coco",
+  "npu_device": "npu:0",
+  "reason": "Unity FP16 ONNX opset 19 has no verified Ascend backend. See NPU_ADAPTATION_FAILED.md."
+}

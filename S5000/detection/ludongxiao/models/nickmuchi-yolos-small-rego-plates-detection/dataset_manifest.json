@@ -1,0 +1,17 @@
+{
+  "title": "Car License Plate Detection",
+  "repository": "andrewmvd/car-plate-detection",
+  "version": 1,
+  "split": "all",
+  "predefined_split": false,
+  "source_url": "https://www.kaggle.com/datasets/andrewmvd/car-plate-detection",
+  "archive_sha256": "d12013de766fb6fe3b0aa81b898ad10e93dd34fab9e541c5a446b524e67a217d",
+  "scoring_annotations_sha256": "78925c81952a0c74019438a5befc49155eb8b7feff5a1f1a1742bc2a03760758",
+  "images": 433,
+  "annotations": 471,
+  "category_mapping": {
+    "VOC licence": "license plate",
+    "model license-plates": "license plate"
+  },
+  "bbox_conversion": "[xmin, ymin, xmax - xmin, ymax - ymin]"
+}

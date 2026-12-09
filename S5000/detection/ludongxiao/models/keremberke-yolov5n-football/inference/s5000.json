@@ -1,0 +1,16 @@
+{
+  "entry": "positional_dataset",
+  "dataset": "football-object-detection/valid",
+  "dataset_name": "Football-Player-Detection valid",
+  "source": [
+    "vendor/yolov5",
+    "vendor"
+  ],
+  "profiles": [
+    "yolov5-v7.0-cpuvision"
+  ],
+  "external_assets": [
+    "vendor",
+    "weights"
+  ]
+}

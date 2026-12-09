@@ -1,0 +1,14 @@
+{
+  "model": "Piero2411/YOLOV8s-Barcode-Detection",
+  "revision": "59098fa84b8258fdffdc632e36482dcbf78fc5f4",
+  "weight": "YOLOV8s_Barcode_Detection.pt",
+  "weight_sha256": "316ded312281da5d4de06c36c66fdc682bd1c2052689008237baf22eb8e4f5ed",
+  "checkpoint_ultralytics": "8.3.169",
+  "architecture": "YOLOv8s",
+  "classes": [
+    "barcode",
+    "qrcode"
+  ],
+  "dataset": "Dynamsoft-barcode-qrcode-external-test",
+  "dataset_revision": "f598e00470491e4138e80fd4b69515f38be5f2d2"
+}

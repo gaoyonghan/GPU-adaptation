@@ -1,0 +1,12 @@
+{
+  "hardware": "Ascend 910B",
+  "cann": "8.5.0",
+  "python": "3.11.17",
+  "torch": "2.7.1+cpu",
+  "torchvision": "0.22.1+cpu",
+  "torch_npu": "2.7.1.post2",
+  "environment": "npu-detection-cann850-py311-torch271",
+  "requirements": "../requirements.txt",
+  "shared_manifest": "../../../environment/npu-detection-cann850-py311-torch271.txt",
+  "validation": "fixed_tensor_and_dataset_smoke_passed"
+}

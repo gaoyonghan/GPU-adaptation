@@ -1,0 +1,14 @@
+{
+  "entry": "direct",
+  "dataset": "keremberke-table-extraction-val",
+  "dataset_name": "Table Extraction PDF valid",
+  "profiles": [
+    "ultralytics-8.0.21"
+  ],
+  "annotations_arg": true,
+  "dataset_arg": true,
+  "external_assets": [
+    "sources",
+    "weights"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "vocab": 152681,
+  "hidden": 2048,
+  "block_size": 32,
+  "n_groups": 64,
+  "packed_file": "embed_tokens_int4_packed.bin",
+  "packed_dtype": "uint8",
+  "packed_shape": [
+    152681,
+    1024
+  ],
+  "scales_file": "embed_tokens_int4_scales.bin",
+  "scales_dtype": "float16",
+  "scales_shape": [
+    152681,
+    64
+  ],
+  "zero_point": 8,
+  "scheme": "group-wise symmetric uint4 (q-8)*scale, nibbles low|high<<4 along hidden",
+  "max_abs_diff_vs_fp32": 0.01708984375,
+  "mean_rel_err_vs_fp32": 0.10263473320935858
+}

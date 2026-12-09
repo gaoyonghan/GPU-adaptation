@@ -1,0 +1,197 @@
+{
+  "model_id": "unity/inference-engine-blaze-face",
+  "model_revision": "6b3dcfdd87c36a157477329821bab552eddc8f79",
+  "model_files": [
+    {
+      "path": "README.md",
+      "bytes": 818,
+      "sha256": "fcd100a77170fd771991028175c1a41bdf0ef556c418b86d2f07b80fe1c609b6",
+      "hf_lfs_sha256_verified": false,
+      "hf_git_blob_verified": true,
+      "url": "https://huggingface.co/unity/inference-engine-blaze-face/resolve/6b3dcfdd87c36a157477329821bab552eddc8f79/README.md"
+    },
+    {
+      "path": "data/anchors.csv",
+      "bytes": 32256,
+      "sha256": "f56366c69183510e6bcee214d26793d9148cb6a5ab6a4199c8c8c61690e19a86",
+      "hf_lfs_sha256_verified": false,
+      "hf_git_blob_verified": true,
+      "url": "https://huggingface.co/unity/inference-engine-blaze-face/resolve/6b3dcfdd87c36a157477329821bab552eddc8f79/data/anchors.csv"
+    },
+    {
+      "path": "images/face.jpg",
+      "bytes": 138285,
+      "sha256": "d185554898c84b9f437a1754d8b11523cb9835fa5a4dced459454a9bda08dd59",
+      "hf_lfs_sha256_verified": true,
+      "hf_git_blob_verified": false,
+      "url": "https://huggingface.co/unity/inference-engine-blaze-face/resolve/6b3dcfdd87c36a157477329821bab552eddc8f79/images/face.jpg"
+    },
+    {
+      "path": "info.json",
+      "bytes": 277,
+      "sha256": "baf830871b1247396614d2bc2bb7e3f6bad0038915d33ae4d0adacc667f6f7f2",
+      "hf_lfs_sha256_verified": false,
+      "hf_git_blob_verified": true,
+      "url": "https://huggingface.co/unity/inference-engine-blaze-face/resolve/6b3dcfdd87c36a157477329821bab552eddc8f79/info.json"
+    },
+    {
+      "path": "models/blaze_face_short_range.onnx",
+      "bytes": 418465,
+      "sha256": "587fa34c93de9a523e691669d2405671d67faad86e595e9a63c6d3db401f18f4",
+      "hf_lfs_sha256_verified": true,
+      "hf_git_blob_verified": false,
+      "url": "https://huggingface.co/unity/inference-engine-blaze-face/resolve/6b3dcfdd87c36a157477329821bab552eddc8f79/models/blaze_face_short_range.onnx"
+    }
+  ],
+  "unity_source_revision": "17b7d83073a594578a4420bddbcb08cfe4060b06",
+  "unity_source_files": [
+    {
+      "path": "BlazeDetectionSample/Face/Assets/Data/pexels-fauxels-3184407.jpg",
+      "bytes": 1792593,
+      "sha256": "6b7893a7eb55d580a6e7673c33bc83d2d7b8092632b55dc8b3998363271a83b2",
+      "git_blob_sha1": "fbd8c7fe5a5e204ae4e7f6a3938e4c5629ae0dc7",
+      "url": "https://raw.githubusercontent.com/Unity-Technologies/inference-engine-samples/17b7d83073a594578a4420bddbcb08cfe4060b06/BlazeDetectionSample/Face/Assets/Data/pexels-fauxels-3184407.jpg"
+    },
+    {
+      "path": "BlazeDetectionSample/Face/Assets/Data/pexels-fauxels-3184407.jpg.meta",
+      "bytes": 2652,
+      "sha256": "68088e3d7a877368e133865cb817a2bfa3cae437e5cad31b7d458962d17ac56f",
+      "git_blob_sha1": "6a1885f1ee6a6d2ed40f0b3ddf24a677d8bb8ca7",
+      "url": "https://raw.githubusercontent.com/Unity-Technologies/inference-engine-samples/17b7d83073a594578a4420bddbcb08cfe4060b06/BlazeDetectionSample/Face/Assets/Data/pexels-fauxels-3184407.jpg.meta"
+    },
+    {
+      "path": "BlazeDetectionSample/Face/Assets/FaceDetection.unity",
+      "bytes": 21778,
+      "sha256": "7f9b4ba28bb42f87d9228279ca5f1fe4e856e0dc79a11606c901ef63ebabf7ff",
+      "git_blob_sha1": "a6f4631cc39a870b9a4d7df67335d201d9c02116",
+      "url": "https://raw.githubusercontent.com/Unity-Technologies/inference-engine-samples/17b7d83073a594578a4420bddbcb08cfe4060b06/BlazeDetectionSample/Face/Assets/FaceDetection.unity"
+    },
+    {
+      "path": "BlazeDetectionSample/Face/Assets/Resources/ComputeShaders/ImageTransform.compute",
+      "bytes": 1002,
+      "sha256": "33cfb4de5f1cb52a56692ac60ae3bec48bdba1818a889509c0008acd32197560",
+      "git_blob_sha1": "9467365eaa283dd645115c7716224fb6cb2c1ef7",
+      "url": "https://raw.githubusercontent.com/Unity-Technologies/inference-engine-samples/17b7d83073a594578a4420bddbcb08cfe4060b06/BlazeDetectionSample/Face/Assets/Resources/ComputeShaders/ImageTransform.compute"
+    },
+    {
+      "path": "BlazeDetectionSample/Face/Assets/Scripts/BlazeUtils.cs",
+      "bytes": 5063,
+      "sha256": "6b1c190084cbaec142dbffba542fc850e8eadd2eca72edb5602f0f805b2ac07a",
+      "git_blob_sha1": "9e8d467fa0a317df35347ec427c8da28bbcecf1b",
+      "url": "https://raw.githubusercontent.com/Unity-Technologies/inference-engine-samples/17b7d83073a594578a4420bddbcb08cfe4060b06/BlazeDetectionSample/Face/Assets/Scripts/BlazeUtils.cs"
+    },
+    {
+      "path": "BlazeDetectionSample/Face/Assets/Scripts/FaceDetection.cs",
+      "bytes": 5194,
+      "sha256": "f34707b0e5c14d0881eb7d7c7ca9a6e35324ab46281431a385ab9da677fff2db",
+      "git_blob_sha1": "d4cd5919a480313f40369b6fbc78e6e95fafcfc7",
+      "url": "https://raw.githubusercontent.com/Unity-Technologies/inference-engine-samples/17b7d83073a594578a4420bddbcb08cfe4060b06/BlazeDetectionSample/Face/Assets/Scripts/FaceDetection.cs"
+    },
+    {
+      "path": "BlazeDetectionSample/Face/ProjectSettings/ProjectSettings.asset",
+      "bytes": 24947,
+      "sha256": "599b076fea27d5897c5100145e36e5e0544d4772c8dcab19fc480a64438a563e",
+      "git_blob_sha1": "33f1ccfe7647ad02ff3748141052b599ef4eb727",
+      "url": "https://raw.githubusercontent.com/Unity-Technologies/inference-engine-samples/17b7d83073a594578a4420bddbcb08cfe4060b06/BlazeDetectionSample/Face/ProjectSettings/ProjectSettings.asset"
+    },
+    {
+      "path": "BlazeDetectionSample/Face/README.md",
+      "bytes": 4022,
+      "sha256": "395d04b86ea217dc366e1e17363650d674ddc992f91d997d10661eb0a7b2faaa",
+      "git_blob_sha1": "114ab858735058150a3009c267d26cc2f7797707",
+      "url": "https://raw.githubusercontent.com/Unity-Technologies/inference-engine-samples/17b7d83073a594578a4420bddbcb08cfe4060b06/BlazeDetectionSample/Face/README.md"
+    }
+  ],
+  "architecture": {
+    "ir_version": 7,
+    "opset": [
+      {
+        "": 13
+      },
+      {
+        "ai.onnx.ml": 2
+      }
+    ],
+    "inputs": [
+      {
+        "name": "input",
+        "dtype": 1,
+        "shape": [
+          1,
+          128,
+          128,
+          3
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "regressors",
+        "dtype": 1,
+        "shape": [
+          1,
+          896,
+          16
+        ]
+      },
+      {
+        "name": "classificators",
+        "dtype": 1,
+        "shape": [
+          1,
+          896,
+          1
+        ]
+      }
+    ],
+    "ops": {
+      "Transpose": 5,
+      "Conv": 37,
+      "Relu": 17,
+      "Add": 16,
+      "Pad": 11,
+      "MaxPool": 3,
+      "Reshape": 4,
+      "Concat": 2
+    },
+    "initializer_count": 75,
+    "initializer_parameters": 101108
+  },
+  "preprocessing": {
+    "input_layout": "NHWC",
+    "input_shape": [
+      1,
+      128,
+      128,
+      3
+    ],
+    "color": "RGB",
+    "normalization": "2 * sampled RGB01 - 1",
+    "geometry": "centered square of size S=max(width,height), scale s=S/128, offsets((w-S)/2,(h-S)/2)",
+    "array_pixel_center_mapping": "x=s*i+(w-S)/2-0.5; y=s*j+(h-S)/2-0.5",
+    "mask": "Before subtracting 0.5, x in [0,w] and y in [0,h] inclusive; outside sample RGB=0",
+    "sampling": "bilinear with edge clamp inside mask; full FP32 interpolation avoids cv2.INTER_LINEAR 1/32 coefficient quantization",
+    "unity_color_space": "ProjectSettings m_ActiveColorSpace=1 (Linear), source JPEG sRGBTexture=1",
+    "effective_sample_algorithm": "SRGB decode to linear; bilinear interpolate; shader linear-to-SRGB; normalize",
+    "shader_srgb_formula": "if c<=0.0031308:12.92*c else 1.055*(pow(abs(c),1/2.4)-0.055)",
+    "shader_srgb_formula_note": "This is the exact source expression. Standard SRGB output would subtract 0.055 after multiplication; do not silently replace the published shader expression.",
+    "bbox_continuous_mapping": "cx_image=s*(raw_x+anchor_x*128)+(w-S)/2; cy_image=s*(raw_y+anchor_y*128)+(h-S)/2; width=s*raw_w; height=s*raw_h",
+    "orientation": "Unity UV origin bottom-left is reversed by negative y scale in M; decoded conventional image arrays use top-left and positive row direction."
+  },
+  "postprocessing": {
+    "raw_output_boxes": "regressors [1,896,16]: xy center offsets,width,height,6xykeypoint offsets",
+    "raw_output_scores": "classificators [1,896,1] logits",
+    "probability": "sigmoid(clip(logit,-100,100))",
+    "anchors": 896,
+    "decode": "cx=raw_x+anchor_x*128; cy=raw_y+anchor_y*128; w=raw_w; h=raw_h",
+    "nms": "hard IoU NMS, no weighted box blending",
+    "demo_score_threshold": 0.5,
+    "demo_iou_threshold": 0.3
+  },
+  "limitations": [
+    "HF README contains a BlazePose/Pose-link typo; info.json and actual Face sample identify BlazeFace.",
+    "HF model card declares no evaluation dataset, official AP, or official AP50.",
+    "Unity native Sentis/Inference Engine execution is distinct from a PyTorch/MUSA execution of the original ONNX graph; label runtime accurately.",
+    "Following source algorithms does not prove bit-identical Unity GPU texture/pow execution without an actual Unity reference run."
+  ]
+}

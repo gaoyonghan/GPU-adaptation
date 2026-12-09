@@ -1,0 +1,14 @@
+{
+  "entry": "bucket",
+  "bucket_id": "foduucom--thermal-image-object-detection",
+  "dataset_name": "FLIR ADAS Thermal（validation，8 类）",
+  "protocol": "COCO 边界框",
+  "external_assets": [
+    "inference/native/_paddledeps",
+    "inference/native/_ppdeps",
+    "inference/native/supplemental_20260905",
+    "provenance",
+    "resources",
+    "weights"
+  ]
+}

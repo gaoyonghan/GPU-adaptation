@@ -1,0 +1,12 @@
+{
+  "entry": "shard",
+  "dataset": "coco2017",
+  "dataset_name": "Microsoft COCO 2017 val2017",
+  "ground_truth": "annotations/instances_val2017.json",
+  "profiles": [
+    "transformers-4.51.3-timm-cpuvision"
+  ],
+  "external_assets": [
+    "weights"
+  ]
+}

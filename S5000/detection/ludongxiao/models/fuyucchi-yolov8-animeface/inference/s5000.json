@@ -1,0 +1,13 @@
+{
+  "entry": "direct",
+  "dataset": "coco2017",
+  "dataset_name": "Microsoft COCO 2017 val2017",
+  "profiles": [
+    "ultralytics-8.1.9"
+  ],
+  "annotations_arg": true,
+  "protocol": "默认推理，有匹配标注时评测",
+  "external_assets": [
+    "weights"
+  ]
+}

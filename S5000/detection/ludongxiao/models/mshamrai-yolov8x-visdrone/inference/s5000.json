@@ -1,0 +1,14 @@
+{
+  "entry": "direct",
+  "dataset": "visdrone2019-det-val",
+  "dataset_name": "VisDrone2019-DET val",
+  "profiles": [
+    "ultralytics-8.0.43"
+  ],
+  "annotations_arg": true,
+  "dataset_arg": true,
+  "external_assets": [
+    "sources",
+    "weights"
+  ]
+}

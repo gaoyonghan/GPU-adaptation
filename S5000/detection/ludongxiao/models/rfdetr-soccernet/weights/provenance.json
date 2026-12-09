@@ -1,0 +1,23 @@
+{
+  "repository": "julianzu9612/RFDETR-Soccernet",
+  "revision": "1e388b922a64f2be39cbf1925e5fd5fc4f7dd771",
+  "source_url": "https://huggingface.co/julianzu9612/RFDETR-Soccernet/resolve/1e388b922a64f2be39cbf1925e5fd5fc4f7dd771/weights/checkpoint_best_regular.pth",
+  "source_checkpoint_sha256": "b9ade4bcc2316259582674ebeebbd27bb2e956480428c54114ace567237eb5f9",
+  "source_checkpoint_bytes": 1566066207,
+  "delivery_checkpoint_sha256": "d03c0982e9ed04bab483eca2837f2b4ca72bee6dd2109d12fafb506f893616f6",
+  "delivery_checkpoint_bytes": 540740088,
+  "tensor_count": 533,
+  "all_tensors_bitwise_equal": true,
+  "parameter_elements_in_state_dict": 135168544,
+  "class_names": [
+    "ball",
+    "player",
+    "referee",
+    "goalkeeper"
+  ],
+  "source_epoch_zero_based": 3,
+  "network_source": "rfdetr==1.2.1, unmodified wheel source",
+  "architecture": "RF-DETR Large, DINOv2 windowed base, hidden_dim=384",
+  "resolution": 560,
+  "extraction": "weights_only=True with argparse.Namespace allowlisted; optimizer and training objects excluded"
+}

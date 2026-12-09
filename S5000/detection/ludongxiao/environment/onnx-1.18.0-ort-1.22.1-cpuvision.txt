@@ -1,0 +1,15 @@
+# Python3.10.22, S5000 MUSA5.2; supplied matching base Torch/MUSA wheels.
+torch==2.11.0.post2+musa5.2.0
+torch-musa==2.11.0.post2+musa5.2.0
+--extra-index-url https://download.pytorch.org/whl/cpu
+torchvision==0.26.0+cpu
+onnx==1.18.0
+onnxruntime==1.22.1
+numpy==1.26.4
+pillow==12.3.0
+scipy==1.15.3
+pycocotools==2.0.11
+protobuf==7.36.2
+coloredlogs==15.0.1
+flatbuffers==25.12.19
+packaging==26.3

@@ -1,0 +1,16 @@
+{
+  "entry": "direct",
+  "dataset": "plantdoc_object_detection_test",
+  "dataset_name": "PlantDoc Object Detection TEST（237 张固定子集）",
+  "positional": true,
+  "smoke_images": 10,
+  "summary": true,
+  "profiles": [
+    "ultralytics-8.0.43-bucket",
+    "ultralytics-8.3.228-cpuvision"
+  ],
+  "external_assets": [
+    ".runtime",
+    "weights"
+  ]
+}

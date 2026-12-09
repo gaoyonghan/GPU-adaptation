@@ -1,0 +1,14 @@
+{
+  "entry": "direct",
+  "dataset": "armvectores-handwritten-text-detection-test",
+  "dataset_name": "作者手写文本检测集 test",
+  "profiles": [
+    "ultralytics-8.2.2"
+  ],
+  "annotations_arg": true,
+  "dataset_arg": true,
+  "external_assets": [
+    "sources",
+    "weights"
+  ]
+}

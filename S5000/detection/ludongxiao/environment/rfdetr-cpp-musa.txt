@@ -1,0 +1,5 @@
+# Native inference uses Python 3.10 standard library, MUSA SDK 5.2,
+# GCC 11.4, Ninja 1.10 and the CMake 3.31.10 wheel pinned in sources.sha256.
+# These pip packages are for detection/evaluate.py.
+numpy==1.26.4
+pycocotools==2.0.11

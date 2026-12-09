@@ -1,0 +1,20 @@
+{
+  "model": "foduucom/product-detection-in-shelf-yolov8",
+  "revision": "48a6547e805b83b05cfb0b48d0aaac98707bf04a",
+  "weight": "best.pt",
+  "weight_sha256": "aac44618866c15502f8158778c1b2ae0e8f66b57a9a7bce318b269c7b283b148",
+  "ultralytics": "8.0.43",
+  "architecture": "YOLOv8s",
+  "classes": [
+    "empty",
+    "product"
+  ],
+  "dataset": "SKU-110K_fixed",
+  "dataset_source": "https://github.com/eg4000/SKU110K_CVPR19",
+  "split": "test",
+  "images": 2936,
+  "scored_classes": [
+    "product"
+  ],
+  "ground_truth_boxes": 431546
+}

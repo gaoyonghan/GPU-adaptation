@@ -1,0 +1,25 @@
+{
+  "title": "Football-Player-Detection",
+  "repository": "keremberke/football-object-detection",
+  "revision": "788fb2722316ee7cad1ace2f6c94e563556a1d3e",
+  "split": "validation",
+  "archive_split": "valid",
+  "images": 243,
+  "annotations": 4513,
+  "categories": [
+    {
+      "id": 0,
+      "name": "football",
+      "supercategory": "Track-players-and-football"
+    },
+    {
+      "id": 1,
+      "name": "player",
+      "supercategory": "Track-players-and-football"
+    }
+  ],
+  "annotation_id_shift": 1,
+  "archive_sha256": "dde7550130d7cda81217655e414d6ac84631472df88a0552985315f53b6764ce",
+  "source_annotations_sha256": "a1c88e5529fc777fc3b902fc20ddf96321c4b78fb88e3537d329d9703b8c68ee",
+  "scoring_annotations_sha256": "629cddf820e3303232e17799d80499c054e8c419d1dcbab24b52cbd421c7f7ec"
+}
