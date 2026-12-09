@@ -1,0 +1,28 @@
+{
+  "model_id": "CynthiaCR/emotions_classifier",
+  "model_subdir": "converted_pt",
+  "loader": "AutoModelForImageClassification",
+  "processor": "cynthia_keras_crop",
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "warmup_strategy": "first_real_batch",
+  "workers": 0,
+  "batch_size": 16,
+  "warmup": 3,
+  "rank_count": 5,
+  "safetensors_only": true,
+  "dataset": "Visual Emotional Analysis 固定评测划分",
+  "input": {
+    "kind": "folder",
+    "path": "dataset/Visual_Emotional_Analysis/Dataset"
+  },
+  "qualification": "fixed_160_evaluation_split",
+  "note": "沿用归档的固定 8 类 160 张、原 Keras 等效预处理和已校验的转换权重。A100 缺完整 GPU 基线。",
+  "samples": 160,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/CynthiaCR--emotions_classifier/result/run_002/split_manifest.json",
+    "sha256": "c11dc3d37cb8e562541a00544a9c1b2803d7f90881dc5b82546a08659f68eeb7",
+    "native_source_sha256": "4faf38e17755cb08f5eec29829786f7c9c32bcf0448bb3dcecf606f68b568470",
+    "mode": "S5000_single_platform"
+  }
+}

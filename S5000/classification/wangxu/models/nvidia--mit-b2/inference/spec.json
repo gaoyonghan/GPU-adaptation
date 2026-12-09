@@ -1,0 +1,49 @@
+{
+  "model_id": "nvidia/mit-b2",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "nvidia/mit-b2",
+  "eager_attention": false,
+  "safetensors_only": false,
+  "cudnn_benchmark": true,
+  "batch_size": 64,
+  "workers": 8,
+  "warmup": 10,
+  "samples": 50000,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/nvidia--mit-b2/result/a100_full_20261117_111517/full/m158/status.json",
+    "protocol_fingerprint": "23003fd6b55bd42b1dec14e112e82a0005c94c867729e422bb5a5230ea2422f6",
+    "native_source_sha256": "a49b00b239e3ce5bf02a566e5662be15a102dc7bc211251cec055b66c2ebb4d1",
+    "execution": {
+      "python": "/root/ccr-models/bin/python",
+      "python_version": "3.10.21",
+      "cuda_visible_devices": "3",
+      "device": "cuda",
+      "BACKEND": "transformers",
+      "framework": "torch",
+      "framework_version": "2.5.1",
+      "output_dtype": "torch.float32",
+      "parameter_dtype": "torch.float32",
+      "parameter_device": "cuda:0",
+      "native_environment": {
+        "device": "NVIDIA A100-SXM4-40GB",
+        "precision": "FP32",
+        "batch_size": 64,
+        "num_workers": 8,
+        "warmup_steps": 10
+      }
+    },
+    "accuracy": {
+      "image_count": 50000,
+      "top1_pct": 79.454,
+      "top5_pct": 94.652
+    },
+    "timing": {
+      "model_latency_ms_per_image": 7.4073,
+      "model_throughput_images_per_second": 135.0022,
+      "end_to_end_latency_ms_per_image": 17.8475,
+      "end_to_end_throughput_images_per_second": 56.0304
+    },
+    "preprocess": null
+  }
+}

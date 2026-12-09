@@ -1,0 +1,36 @@
+{
+  "model_id": "atarensi/test_helloworldModel",
+  "model_subdir": "atarensi/test_helloworldModel",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "dataset": "Oxford-IIIT Pet 官方 test，A100 猫狗映射",
+  "samples": 3669,
+  "batch_size": 8,
+  "workers": 0,
+  "warmup": 0,
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "eager_attention": true,
+  "safetensors_only": false,
+  "rank_softmax": true,
+  "limitations": [
+    "A100 使用冻结的 Oxford-IIIT Pet 猫狗映射；与该模型未公开的原评测集分开记录。"
+  ],
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/atarensi--test_helloworldModel/result/full_20261121_092030_2cb937/m080/m80-test_helloworldModel/status.json",
+    "native_source_sha256": "0f56347544b44d66b59ba3cec702fd633be22bb40884cda0941069241f83ff85",
+    "execution": {
+      "device": "cuda:0",
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true
+    }
+  },
+  "input": {
+    "kind": "folder",
+    "path": "dataset/Oxford-IIIT-Pet/images",
+    "relative_asset_ids": true,
+    "suffix": ".jpg"
+  },
+  "warmup_strategy": "first_real_batch",
+  "convolution_allow_tf32": true
+}

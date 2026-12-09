@@ -1,0 +1,58 @@
+{
+  "model_id": "prithivMLmods/Alphabet-Sign-Language-Detection",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "prithivMLmods/Alphabet-Sign-Language-Detection",
+  "eager_attention": false,
+  "safetensors_only": false,
+  "cudnn_benchmark": true,
+  "batch_size": 64,
+  "workers": 0,
+  "warmup": 3,
+  "samples": 780,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/prithivMLmods--Alphabet-Sign-Language-Detection/result/a100_full_20261117_111517/full/m125/status.json",
+    "protocol_fingerprint": "714e655fc69c8b9f8a3169be58e92d3fe494f264b51724ca8f6b0281ff4906be",
+    "native_source_sha256": "cd4078a376ba446fc780d0e04f84004f9fde3c9b1d9c5fd1594e7d9215a290ea",
+    "execution": {
+      "python": "/root/ccr-models/bin/python",
+      "python_version": "3.10.21",
+      "cuda_visible_devices": "3",
+      "device": "cuda",
+      "device_name": "NVIDIA A100-SXM4-40GB",
+      "framework": "torch",
+      "framework_version": "2.5.1",
+      "output_dtype": "torch.float32",
+      "parameter_dtype": "torch.float32",
+      "parameter_device": "cuda:0",
+      "native_environment": {
+        "device": "NVIDIA A100-SXM4-40GB",
+        "precision": "FP32",
+        "batch_size": 64,
+        "warmup_steps": 3,
+        "num_workers": 0
+      }
+    },
+    "accuracy": {
+      "top1_pct": 67.6923,
+      "top5_pct": 92.4359
+    },
+    "timing": {
+      "model_forward_total_seconds": 2.81684,
+      "model_latency_ms_per_image": 3.611333,
+      "model_throughput_images_per_second": 276.906073,
+      "end_to_end_total_seconds": 10.608083,
+      "end_to_end_latency_ms_per_image": 13.600106,
+      "end_to_end_throughput_images_per_second": 73.528836
+    },
+    "preprocess": {
+      "processor": "SiglipImageProcessor"
+    }
+  },
+  "input": {
+    "kind": "folder",
+    "path": "dataset/asl-alphabet-test"
+  },
+  "dataset": "asl-alphabet-test",
+  "warmup_strategy": "first_real_batch"
+}

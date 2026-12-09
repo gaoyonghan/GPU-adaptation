@@ -1,0 +1,35 @@
+{
+  "model_id": "facebook/convnext-base-224",
+  "model_subdir": "facebook/convnext-base-224",
+  "samples": 50000,
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "input": {
+    "kind": "imagenet_a100_order"
+  },
+  "dataset": "ImageNet-1K validation",
+  "precision": "FP32",
+  "batch_size": 8,
+  "workers": 0,
+  "warmup": 0,
+  "warmup_strategy": "first_real_batch",
+  "cudnn_benchmark": false,
+  "matmul_allow_tf32": false,
+  "convolution_allow_tf32": true,
+  "complete_processor_inputs": true,
+  "safetensors_only": false,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/facebook--convnext-base-224/result/full_20261121_092030_2cb937/m084/m84-convnext-base-224/status.json",
+    "native_source_sha256": "97507b12239a6a7228d57073abd8a12913cdb2c64305f6e27933c4169219ba41",
+    "execution": {
+      "matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true,
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": true
+    },
+    "protocol_fingerprint": "e52fec73a24fb140428f269e684ca99256433ca2842bbd33d87adb886c734a7a"
+  },
+  "limitations": [
+    "A100 归档按原生 CUDA/cuDNN 后端配置运行。S5000 使用对应的 MUSA 后端开关，并记录其实际值。"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "model_id": "facebook/convnextv2-base-22k-224",
+  "loader": "ConvNextV2ForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "facebook/convnextv2-base-22k-224",
+  "eager_attention": false,
+  "safetensors_only": true,
+  "cudnn_benchmark": true,
+  "batch_size": 64,
+  "workers": 8,
+  "warmup": 10,
+  "samples": 50000,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/facebook--convnextv2-base-22k-224/result/a100_full_20261117_111517/full/m109/status.json",
+    "protocol_fingerprint": "613186155e3cc6162ed05c0e75276b2b0b3a04bb055343afe44066f492d16412",
+    "native_source_sha256": "5f7b799d5d435028c2c388dc05509d67fa908e35abb589184a366710034fa4ee",
+    "execution": {
+      "python": "/root/ccr-models/bin/python",
+      "python_version": "3.10.21",
+      "cuda_visible_devices": "3",
+      "device": "cuda",
+      "framework": "torch",
+      "framework_version": "2.5.1",
+      "output_dtype": "torch.float32",
+      "parameter_dtype": "torch.float32",
+      "parameter_device": "cuda:0",
+      "native_environment": {
+        "device": "NVIDIA A100-SXM4-40GB",
+        "precision": "FP32",
+        "batch_size": 64,
+        "warmup_steps": 10,
+        "num_workers": 8,
+        "peak_allocated_memory_gib": 2.619,
+        "peak_reserved_memory_gib": 2.7383
+      }
+    }
+  }
+}

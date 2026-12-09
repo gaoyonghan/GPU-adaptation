@@ -1,0 +1,40 @@
+{
+  "model_id": "Sumsub/Sumsub-ffs-synthetic-1.0_mj_200",
+  "model_subdir": ".",
+  "loader": "sumsub",
+  "processor": "sumsub",
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "complete_processor_inputs": true,
+  "warmup_strategy": "first_real_batch",
+  "rank_count": 2,
+  "samples": 5000,
+  "workers": 0,
+  "qualification": "archived_a100_scored_scope",
+  "dataset": "COCO val2017，仅真实图",
+  "note": "COCO val2017 数据全为真实图片，准确率是识别为 by human 的比例。",
+  "input": {
+    "kind": "zip",
+    "path": "dataset/COCO2017/val2017.zip"
+  },
+  "matmul_allow_tf32": false,
+  "convolution_allow_tf32": true,
+  "batch_size": 1,
+  "warmup": 3,
+  "rank_stable": true,
+  "rank_softmax": true,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/Sumsub--Sumsub-ffs-synthetic-1.0_mj_200/result/run_002/score_classification/annotations.json",
+    "sha256": "643d7b23f4d77f851f0e780b87753f26f93c1ef731cea85bcab5319cb20f6b19",
+    "native_source_sha256": "4f7676f281557a7ecd1ab40e4b3f3cd49086465f67e25cead40e39682c50661e",
+    "prediction_path": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/Sumsub--Sumsub-ffs-synthetic-1.0_mj_200/result/run_002/score_classification/predictions.json",
+    "execution_order": "native_prediction_log"
+  },
+  "comparison": {
+    "scope": 5000,
+    "a100_predictions_sha256": "54916ad12c358ab0746b27f9c71145c0fdfa7dc99a0df0590f731fb272a3ae6d",
+    "a100_annotations_sha256": "643d7b23f4d77f851f0e780b87753f26f93c1ef731cea85bcab5319cb20f6b19",
+    "preprocessing": "archived model pipeline",
+    "a100_gpu": "NVIDIA A100-SXM4-40GB"
+  }
+}

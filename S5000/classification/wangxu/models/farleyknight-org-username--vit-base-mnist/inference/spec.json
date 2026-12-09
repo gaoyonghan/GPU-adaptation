@@ -1,0 +1,55 @@
+{
+  "model_id": "farleyknight-org-username/vit-base-mnist",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "farleyknight-org-username/vit-base-mnist",
+  "eager_attention": false,
+  "safetensors_only": false,
+  "cudnn_benchmark": true,
+  "batch_size": 128,
+  "workers": 4,
+  "warmup": 10,
+  "samples": 10000,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/farleyknight-org-username--vit-base-mnist/result/a100_full_20261117_111517/full/m136/status.json",
+    "protocol_fingerprint": "0918996e51f28ede603ca2d42fe028af56d934ecc331b60dcfc5fc3a425a065d",
+    "native_source_sha256": "b041357030ae904de370c57036b3d3649f47c09fa777a50edbb47a8560002b18",
+    "execution": {
+      "python": "/root/ccr-models/bin/python",
+      "python_version": "3.10.21",
+      "cuda_visible_devices": "3",
+      "device": "cuda",
+      "framework": "torch",
+      "framework_version": "2.5.1",
+      "output_dtype": "torch.float32",
+      "parameter_dtype": "torch.float32",
+      "parameter_device": "cuda:0",
+      "native_environment": {
+        "device": "NVIDIA A100-SXM4-40GB",
+        "precision": "FP32",
+        "batch_size": 128,
+        "warmup_steps": 10,
+        "num_workers": 4
+      }
+    },
+    "accuracy": {
+      "image_count": 10000,
+      "top1_pct": 99.22,
+      "top5_pct": 100.0
+    },
+    "timing": {
+      "model_latency_ms_per_image": 3.3884,
+      "model_throughput_images_per_second": 295.1238,
+      "end_to_end_latency_ms_per_image": 3.5301,
+      "end_to_end_throughput_images_per_second": 283.2817
+    },
+    "preprocess": null
+  },
+  "input": {
+    "kind": "parquet",
+    "path": "dataset/mnist/test-*.parquet",
+    "shards": 1
+  },
+  "dataset": "MNIST",
+  "warmup_strategy": "first_real_batch"
+}

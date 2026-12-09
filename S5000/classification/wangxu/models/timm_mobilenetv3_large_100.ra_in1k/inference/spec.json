@@ -1,0 +1,17 @@
+{
+  "model_id": "timm/mobilenetv3_large_100.ra_in1k",
+  "revision": "96f46a1c52932f27492dff66c72378eb99b443a7",
+  "loader": "timm",
+  "weight_files": {
+    "config.json": "0823b9dd769e485a33b12783116b511ed7035961db29372c792577193e44f751",
+    "model.safetensors": "f425af34cc1cead2b5d6211f789a1f30b94835dc32f9c0fcc5a916e4fd2dde85"
+  },
+  "dataset_key": "imagenet",
+  "folder": "imagenet-1k",
+  "dataset": "ImageNet-1K",
+  "split": "validation",
+  "count": 50000,
+  "classes": 1000,
+  "dataset_source": "https://huggingface.co/datasets/ILSVRC/imagenet-1k",
+  "limitations": []
+}

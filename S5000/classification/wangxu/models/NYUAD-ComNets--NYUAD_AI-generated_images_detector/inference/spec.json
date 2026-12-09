@@ -1,0 +1,51 @@
+{
+  "model_id": "NYUAD-ComNets/NYUAD_AI-generated_images_detector",
+  "model_subdir": "NYUAD-ComNets/NYUAD_AI-generated_images_detector",
+  "samples": 900,
+  "dataset": "Synthbuster / RAISE 900 图固定三分类",
+  "precision": "FP32",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "safetensors_only": true,
+  "eager_attention": true,
+  "batch_size": 1,
+  "workers": 0,
+  "warmup": 0,
+  "cpu_threads": 2,
+  "cudnn_benchmark": false,
+  "rank_softmax": true,
+  "input": {
+    "kind": "indexed",
+    "sha256": "fb410a02036028923707955237ddea0e3b009e973620af09dfe6f9a2d105af28",
+    "categories": [
+      {
+        "id": 0,
+        "name": "dalle"
+      },
+      {
+        "id": 1,
+        "name": "real"
+      },
+      {
+        "id": 2,
+        "name": "sd"
+      }
+    ]
+  },
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/NYUAD-ComNets--NYUAD_AI-generated_images_detector/result/full_repair_20261121_092030_2cb937/m072/status.json",
+    "native_index_sha256": "8b1c288ef7dd48507c02db9533ec4d369d3f2e62a141f641d0a7c2c3e558e6fe",
+    "native_source_sha256": "33f9990d4f77b71ac37898ab36f39eedd06ad20b896d0f06070b5184a0acaeba",
+    "execution": {
+      "dtype": "float32",
+      "batch_size": 1,
+      "device": "CUDA",
+      "attention": "eager",
+      "tf32": false,
+      "postprocess": "官方 image-classification pipeline softmax；按 config.id2label 映射；argmax 三分类，不自行设真假阈值。"
+    }
+  },
+  "limitations": [
+    "按 A100 归档的固定 900 张和原始标签评分，逐样本核对 ZIP CRC32。该集合为公开替代评测集。"
+  ]
+}

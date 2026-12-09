@@ -1,0 +1,461 @@
+{
+  "model_id": "Ahmed9275/Vit-Cifar100",
+  "model_subdir": ".",
+  "samples": 10000,
+  "dataset": "CIFAR-100 test",
+  "precision": "FP32",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "input": {
+    "kind": "indexed",
+    "sha256": "9a5342648d18afbe90f22017ac01e6ce17dac2abbc211571b81285a4b593e194",
+    "categories": [
+      {
+        "id": 0,
+        "name": "apple"
+      },
+      {
+        "id": 1,
+        "name": "aquarium_fish"
+      },
+      {
+        "id": 2,
+        "name": "baby"
+      },
+      {
+        "id": 3,
+        "name": "bear"
+      },
+      {
+        "id": 4,
+        "name": "beaver"
+      },
+      {
+        "id": 5,
+        "name": "bed"
+      },
+      {
+        "id": 6,
+        "name": "bee"
+      },
+      {
+        "id": 7,
+        "name": "beetle"
+      },
+      {
+        "id": 8,
+        "name": "bicycle"
+      },
+      {
+        "id": 9,
+        "name": "bottle"
+      },
+      {
+        "id": 10,
+        "name": "bowl"
+      },
+      {
+        "id": 11,
+        "name": "boy"
+      },
+      {
+        "id": 12,
+        "name": "bridge"
+      },
+      {
+        "id": 13,
+        "name": "bus"
+      },
+      {
+        "id": 14,
+        "name": "butterfly"
+      },
+      {
+        "id": 15,
+        "name": "camel"
+      },
+      {
+        "id": 16,
+        "name": "can"
+      },
+      {
+        "id": 17,
+        "name": "castle"
+      },
+      {
+        "id": 18,
+        "name": "caterpillar"
+      },
+      {
+        "id": 19,
+        "name": "cattle"
+      },
+      {
+        "id": 20,
+        "name": "chair"
+      },
+      {
+        "id": 21,
+        "name": "chimpanzee"
+      },
+      {
+        "id": 22,
+        "name": "clock"
+      },
+      {
+        "id": 23,
+        "name": "cloud"
+      },
+      {
+        "id": 24,
+        "name": "cockroach"
+      },
+      {
+        "id": 25,
+        "name": "couch"
+      },
+      {
+        "id": 26,
+        "name": "cra"
+      },
+      {
+        "id": 27,
+        "name": "crocodile"
+      },
+      {
+        "id": 28,
+        "name": "cup"
+      },
+      {
+        "id": 29,
+        "name": "dinosaur"
+      },
+      {
+        "id": 30,
+        "name": "dolphin"
+      },
+      {
+        "id": 31,
+        "name": "elephant"
+      },
+      {
+        "id": 32,
+        "name": "flatfish"
+      },
+      {
+        "id": 33,
+        "name": "forest"
+      },
+      {
+        "id": 34,
+        "name": "fox"
+      },
+      {
+        "id": 35,
+        "name": "girl"
+      },
+      {
+        "id": 36,
+        "name": "hamster"
+      },
+      {
+        "id": 37,
+        "name": "house"
+      },
+      {
+        "id": 38,
+        "name": "kangaroo"
+      },
+      {
+        "id": 39,
+        "name": "keyboard"
+      },
+      {
+        "id": 40,
+        "name": "lamp"
+      },
+      {
+        "id": 41,
+        "name": "lawn_mower"
+      },
+      {
+        "id": 42,
+        "name": "leopard"
+      },
+      {
+        "id": 43,
+        "name": "lion"
+      },
+      {
+        "id": 44,
+        "name": "lizard"
+      },
+      {
+        "id": 45,
+        "name": "lobster"
+      },
+      {
+        "id": 46,
+        "name": "man"
+      },
+      {
+        "id": 47,
+        "name": "maple_tree"
+      },
+      {
+        "id": 48,
+        "name": "motorcycle"
+      },
+      {
+        "id": 49,
+        "name": "mountain"
+      },
+      {
+        "id": 50,
+        "name": "mouse"
+      },
+      {
+        "id": 51,
+        "name": "mushroom"
+      },
+      {
+        "id": 52,
+        "name": "oak_tree"
+      },
+      {
+        "id": 53,
+        "name": "orange"
+      },
+      {
+        "id": 54,
+        "name": "orchid"
+      },
+      {
+        "id": 55,
+        "name": "otter"
+      },
+      {
+        "id": 56,
+        "name": "palm_tree"
+      },
+      {
+        "id": 57,
+        "name": "pear"
+      },
+      {
+        "id": 58,
+        "name": "pickup_truck"
+      },
+      {
+        "id": 59,
+        "name": "pine_tree"
+      },
+      {
+        "id": 60,
+        "name": "plain"
+      },
+      {
+        "id": 61,
+        "name": "plate"
+      },
+      {
+        "id": 62,
+        "name": "poppy"
+      },
+      {
+        "id": 63,
+        "name": "porcupine"
+      },
+      {
+        "id": 64,
+        "name": "possum"
+      },
+      {
+        "id": 65,
+        "name": "rabbit"
+      },
+      {
+        "id": 66,
+        "name": "raccoon"
+      },
+      {
+        "id": 67,
+        "name": "ray"
+      },
+      {
+        "id": 68,
+        "name": "road"
+      },
+      {
+        "id": 69,
+        "name": "rocket"
+      },
+      {
+        "id": 70,
+        "name": "rose"
+      },
+      {
+        "id": 71,
+        "name": "sea"
+      },
+      {
+        "id": 72,
+        "name": "seal"
+      },
+      {
+        "id": 73,
+        "name": "shark"
+      },
+      {
+        "id": 74,
+        "name": "shrew"
+      },
+      {
+        "id": 75,
+        "name": "skunk"
+      },
+      {
+        "id": 76,
+        "name": "skyscraper"
+      },
+      {
+        "id": 77,
+        "name": "snail"
+      },
+      {
+        "id": 78,
+        "name": "snake"
+      },
+      {
+        "id": 79,
+        "name": "spider"
+      },
+      {
+        "id": 80,
+        "name": "squirrel"
+      },
+      {
+        "id": 81,
+        "name": "streetcar"
+      },
+      {
+        "id": 82,
+        "name": "sunflower"
+      },
+      {
+        "id": 83,
+        "name": "sweet_pepper"
+      },
+      {
+        "id": 84,
+        "name": "table"
+      },
+      {
+        "id": 85,
+        "name": "tank"
+      },
+      {
+        "id": 86,
+        "name": "telephone"
+      },
+      {
+        "id": 87,
+        "name": "television"
+      },
+      {
+        "id": 88,
+        "name": "tiger"
+      },
+      {
+        "id": 89,
+        "name": "tractor"
+      },
+      {
+        "id": 90,
+        "name": "train"
+      },
+      {
+        "id": 91,
+        "name": "trout"
+      },
+      {
+        "id": 92,
+        "name": "tulip"
+      },
+      {
+        "id": 93,
+        "name": "turtle"
+      },
+      {
+        "id": 94,
+        "name": "wardrobe"
+      },
+      {
+        "id": 95,
+        "name": "whale"
+      },
+      {
+        "id": 96,
+        "name": "willow_tree"
+      },
+      {
+        "id": 97,
+        "name": "wolf"
+      },
+      {
+        "id": 98,
+        "name": "woman"
+      },
+      {
+        "id": 99,
+        "name": "worm"
+      }
+    ]
+  },
+  "batch_size": 1,
+  "warmup": 10,
+  "workers": 0,
+  "complete_processor_inputs": true,
+  "rank_softmax": true,
+  "rank_stable": true,
+  "warmup_strategy": "first_real_batch",
+  "cudnn_benchmark": false,
+  "matmul_allow_tf32": false,
+  "convolution_allow_tf32": true,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/Ahmed9275--Vit-Cifar100/result/full_20261121_092030_2cb937/full/m195/status.json",
+    "native_source_sha256": "4ee0b2755426013b4483c25fb2986ad2af81a8166d61b05d3429baf7b6f42c84",
+    "execution": {
+      "model": "5add47f8dbf041a87b690f04e0a59d5b2c561d1fafb529af00a2bf41509b558b",
+      "code": {
+        "common.py": "1bb55638ff82b35601544377184ba2b32efc97eb26a89738037574ba6948a071",
+        "prepare.py": "165f3193d34aa44fffa23fd8a4af999d0466d8e4bb51f871fcf5623081de8d6a",
+        "run_model.py": "4ee0b2755426013b4483c25fb2986ad2af81a8166d61b05d3429baf7b6f42c84",
+        "timing.py": "db23cf873121e5e9345f23488d02d7757560a25084f330a56e38d5969d448342"
+      },
+      "environment": {
+        "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+        "versions": {
+          "torch": "2.8.0a0+5228986c39.nv25.6",
+          "torchvision": "0.22.0a0+95f10a4e",
+          "transformers": "4.50.0",
+          "timm": "1.0.15",
+          "Pillow": "11.1.0",
+          "numpy": "1.26.4",
+          "scikit-learn": "1.5.2",
+          "pyarrow": "19.0.1",
+          "ultralytics": "8.4.155",
+          "mamba-ssm": "2.2.4"
+        },
+        "cuda_runtime": "12.9",
+        "cuda_available": true
+      },
+      "device": "cuda:0",
+      "batch_size": 1,
+      "warmup": 10,
+      "workers": 2,
+      "variant": null
+    },
+    "protocol_fingerprint": "733f6b06f906e61ef53e9e203cd1bffe13433cbdeaf7752fb50351a31ba0661a"
+  }
+}

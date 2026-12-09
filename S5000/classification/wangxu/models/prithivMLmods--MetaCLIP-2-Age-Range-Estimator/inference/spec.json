@@ -1,0 +1,69 @@
+{
+  "model_id": "prithivMLmods/MetaCLIP-2-Age-Range-Estimator",
+  "revision": "7b80ac7d3bce892d6507496d2f6e89ef02b1d30a",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "prithivMLmods/MetaCLIP-2-Age-Range-Estimator",
+  "samples": 19016,
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "eager_attention": false,
+  "safetensors_only": true,
+  "batch_size": 1,
+  "warmup": 10,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "complete_processor_inputs": true,
+  "rank_softmax": true,
+  "rank_stable": true,
+  "dataset": "published train; no independent test",
+  "limitations": [
+    "Full-precision probabilities retained for metrics; publisher demo rounds probabilities to three decimals only for Gradio display. Display rounding is not used to rank classes.",
+    "Local checkpoint and publisher inference components retained. Offline file paths, eval mode, batching, timing observation and reference scoring are external orchestration."
+  ],
+  "input": {
+    "kind": "indexed",
+    "path": "dataset/",
+    "sha256": "a1091f5394cc83c7244b66226aee4feaa8a42d5b27ebbdbc44be55d0f7531ad1",
+    "categories": [
+      {
+        "id": 0,
+        "name": "Child 0-12"
+      },
+      {
+        "id": 1,
+        "name": "Teenager 13-20"
+      },
+      {
+        "id": 2,
+        "name": "Adult 21-44"
+      },
+      {
+        "id": 3,
+        "name": "Middle Age 45-64"
+      },
+      {
+        "id": 4,
+        "name": "Aged 65+"
+      }
+    ]
+  },
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/prithivMLmods--MetaCLIP-2-Age-Range-Estimator/result/full_20261121_092030_2cb937/m183/full/m183/status.json",
+    "native_source_sha256": "535d3a9997cb5bed739bd06c8bac24f811a5f070f1234c00a6c2cce15157dc9a",
+    "execution": {
+      "device_in_archived_command": "cuda:0",
+      "batch_size": 1,
+      "warmup_steps": 10,
+      "requested_workers": 2,
+      "effective_workers": 0,
+      "precision": "FP32",
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true
+    },
+    "protocol_fingerprint": "84ce14ee8d4dae4968aec5d0279998947eebd836c0f3c8ef6b513850410c9942",
+    "timing": null,
+    "accuracy": null
+  },
+  "convolution_allow_tf32": true
+}

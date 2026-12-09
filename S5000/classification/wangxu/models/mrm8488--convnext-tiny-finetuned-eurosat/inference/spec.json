@@ -1,0 +1,88 @@
+{
+  "model_id": "mrm8488/convnext-tiny-finetuned-eurosat",
+  "revision": "9f1b3fb7a672ce1e393e95626217571df208775f",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "mrm8488/convnext-tiny-finetuned-eurosat",
+  "samples": 27000,
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "eager_attention": false,
+  "safetensors_only": true,
+  "batch_size": 1,
+  "warmup": 10,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "complete_processor_inputs": true,
+  "rank_softmax": true,
+  "rank_stable": true,
+  "dataset": "EuroSAT demo entire train, 27000; author held-out split unknown",
+  "limitations": [
+    "Local checkpoint and publisher inference components retained. Offline file paths, eval mode, batching, timing observation and reference scoring are external orchestration."
+  ],
+  "input": {
+    "kind": "indexed",
+    "path": "dataset/",
+    "sha256": "025a62d0ad0ae3b49b67f882192fc5f4be2701d534a87d09c030bbc3cdc2b5e4",
+    "categories": [
+      {
+        "id": 0,
+        "name": "AnnualCrop"
+      },
+      {
+        "id": 1,
+        "name": "Forest"
+      },
+      {
+        "id": 2,
+        "name": "HerbaceousVegetation"
+      },
+      {
+        "id": 3,
+        "name": "Highway"
+      },
+      {
+        "id": 4,
+        "name": "Industrial"
+      },
+      {
+        "id": 5,
+        "name": "Pasture"
+      },
+      {
+        "id": 6,
+        "name": "PermanentCrop"
+      },
+      {
+        "id": 7,
+        "name": "Residential"
+      },
+      {
+        "id": 8,
+        "name": "River"
+      },
+      {
+        "id": 9,
+        "name": "SeaLake"
+      }
+    ]
+  },
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/mrm8488--convnext-tiny-finetuned-eurosat/result/full_20261121_092030_2cb937/m194/full/m194/status.json",
+    "native_source_sha256": "99466f5c0e0c632c49c0a53b24057410069fb3a5e138d40b0b073e1106be129f",
+    "execution": {
+      "device_in_archived_command": "cuda:0",
+      "batch_size": 1,
+      "warmup_steps": 10,
+      "requested_workers": 2,
+      "effective_workers": 0,
+      "precision": "FP32",
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true
+    },
+    "protocol_fingerprint": "34968e2b8dc3c78787a7aaa60deffaa25cc53d4dd0b08b105708c508c92a9a58",
+    "timing": null,
+    "accuracy": null
+  },
+  "convolution_allow_tf32": true
+}

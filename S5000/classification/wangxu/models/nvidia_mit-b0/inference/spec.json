@@ -1,0 +1,21 @@
+{
+  "model_id": "nvidia/mit-b0",
+  "revision": "80983a413c30d36a39c20203974ae7807835e2b4",
+  "loader": "hf",
+  "weight_files": {
+    "config.json": "e2378ac7c7a6981d6bdd1d9ccf29b611264c382afce89c561f39c9291164ff91",
+    "preprocessor_config.json": "d96ab2cb112985c19d5ea32f1d1f2369104fc78b1379f5ce26e33ca8646202a7",
+    "pytorch_model.bin": "4af8348c2a802bf76115d34797ff5ce1d9f110bb8593c22d9b66d8bd7fa227fc"
+  },
+  "dataset_key": "imagenet",
+  "folder": "imagenet-1k",
+  "dataset": "ImageNet-1K",
+  "split": "validation",
+  "count": 50000,
+  "classes": 1000,
+  "dataset_source": "https://huggingface.co/datasets/ILSVRC/imagenet-1k",
+  "limitations": [
+    "采用检查点附带的 512×512 预处理配置。"
+  ],
+  "image_size": 512
+}

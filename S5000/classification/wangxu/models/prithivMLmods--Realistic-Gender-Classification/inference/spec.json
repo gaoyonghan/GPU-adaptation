@@ -1,0 +1,57 @@
+{
+  "model_id": "prithivMLmods/Realistic-Gender-Classification",
+  "revision": "f2651e15953b3779aea922a73f6b016c66e8b05b",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "prithivMLmods/Realistic-Gender-Classification",
+  "samples": 3200,
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "eager_attention": false,
+  "safetensors_only": true,
+  "batch_size": 1,
+  "warmup": 10,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "complete_processor_inputs": true,
+  "rank_softmax": true,
+  "rank_stable": true,
+  "dataset": "published Train shards; no independent test",
+  "limitations": [
+    "Full-precision probabilities retained for metrics; publisher demo rounds probabilities to three decimals only for Gradio display. Display rounding is not used to rank classes.",
+    "Local checkpoint and publisher inference components retained. Offline file paths, eval mode, batching, timing observation and reference scoring are external orchestration."
+  ],
+  "input": {
+    "kind": "indexed",
+    "path": "dataset/",
+    "sha256": "c8b4bf234119be9e5bd4ee13aa72077a29b7de3c236a1ef5dc5ff83a9b4e8c1c",
+    "categories": [
+      {
+        "id": 0,
+        "name": "female portrait"
+      },
+      {
+        "id": 1,
+        "name": "male portrait"
+      }
+    ]
+  },
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/prithivMLmods--Realistic-Gender-Classification/result/full_20261121_092030_2cb937/m180/full/m180/status.json",
+    "native_source_sha256": "5f4e2af7915aa2d1885542e3d8abaaf659e79800a6ccb5460373a1bff24ebfaa",
+    "execution": {
+      "device_in_archived_command": "cuda:0",
+      "batch_size": 1,
+      "warmup_steps": 10,
+      "requested_workers": 2,
+      "effective_workers": 0,
+      "precision": "FP32",
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true
+    },
+    "protocol_fingerprint": "9b8e206d2b2ccfda1849a17d5836b94c4246acedcb28da50bde5cc620cca92c4",
+    "timing": null,
+    "accuracy": null
+  },
+  "convolution_allow_tf32": true
+}

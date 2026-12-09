@@ -1,0 +1,33 @@
+{
+  "model_id": "edadaltocg/resnet18_cifar10",
+  "model_subdir": "edadaltocg/resnet18_cifar10",
+  "loader": "cifar10_resnet18",
+  "processor": "AutoImageProcessor",
+  "samples": 10000,
+  "dataset": "CIFAR-10",
+  "input": {
+    "kind": "cifar10",
+    "path": "dataset/CIFAR-10/test_batch"
+  },
+  "precision": "FP32",
+  "batch_size": 256,
+  "warmup": 10,
+  "workers": 4,
+  "warmup_strategy": "first_real_batch",
+  "cudnn_benchmark": true,
+  "eager_attention": false,
+  "safetensors_only": false,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/edadaltocg--resnet18_cifar10/result/a100_full_20261117_111517/full/m110/status.json",
+    "native_source_sha256": "27496fa0db7473ea324ee862b0bb703c9c65f0dbdfd1fc4960f1bc5472038f93",
+    "execution": {
+      "device": "NVIDIA A100-SXM4-40GB",
+      "precision": "FP32",
+      "batch_size": 256,
+      "warmup_steps": 10,
+      "num_workers": 4
+    },
+    "protocol_fingerprint": "217c5029ea725242ed0a0724dd20ccb9d651dad7cf712bd7f08040f26fe4be93"
+  },
+  "checkpoint": "pytorch_model.bin"
+}

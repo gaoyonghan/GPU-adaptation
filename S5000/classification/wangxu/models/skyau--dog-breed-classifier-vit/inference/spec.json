@@ -1,0 +1,34 @@
+{
+  "model_id": "skyau/dog-breed-classifier-vit",
+  "model_subdir": "skyau/dog-breed-classifier-vit",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "samples": 8580,
+  "dataset": "Stanford Dogs",
+  "input": {
+    "kind": "parquet",
+    "path": "dataset/stanford-dogs/data/test-*.parquet",
+    "shards": 1,
+    "verify_archived_label_mapping": true
+  },
+  "precision": "FP32",
+  "batch_size": 128,
+  "warmup": 10,
+  "workers": 4,
+  "warmup_strategy": "first_real_batch",
+  "cudnn_benchmark": true,
+  "eager_attention": true,
+  "safetensors_only": false,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/skyau--dog-breed-classifier-vit/result/a100_full_20261117_111517/full/m107/status.json",
+    "native_source_sha256": "f484db0fe8a7b64a83290e38195ad07737d7aa3bc678d229f5365681d8c1cd5b",
+    "execution": {
+      "device": "NVIDIA A100-SXM4-40GB",
+      "precision": "FP32",
+      "batch_size": 128,
+      "warmup_steps": 10,
+      "num_workers": 4
+    },
+    "protocol_fingerprint": "0eea08e8cf4f1dbe9924a3e162692cd8dec4f80b8c0448c2bf67ca9e5729be5f"
+  }
+}

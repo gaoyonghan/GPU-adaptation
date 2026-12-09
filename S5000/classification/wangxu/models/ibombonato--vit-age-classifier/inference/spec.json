@@ -1,0 +1,92 @@
+{
+  "model_id": "ibombonato/vit-age-classifier",
+  "model_subdir": "ibombonato/vit-age-classifier",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "complete_processor_inputs": true,
+  "warmup_strategy": "first_real_batch",
+  "rank_count": 1,
+  "samples": 10954,
+  "workers": 0,
+  "qualification": "full_a100_inference_and_archived_labeled_subset",
+  "dataset": "FairFace 0.25 validation",
+  "note": "FairFace 0.25 验证集，限定归档年龄范围和映射纳入的 8,417 张。 先对模型十类输出取 argmax，再将 70–80、80–90、90–100 合并到 70+。",
+  "batch_size": 1,
+  "warmup": 10,
+  "input": {
+    "kind": "indexed",
+    "path": "dataset/FairFace/0.25/validation-00000-of-00001-951dbd63c8724ee1.parquet",
+    "sha256": "b38be3803b7948d0930b33c2b22e2cf931e3be4dbcd5e86dcc63b36840a0da80",
+    "source_index_sha256": "463efcef02d5742b29be85903b829befeb39c4197dce033bec91544be799920a",
+    "categories": [
+      {
+        "id": 0,
+        "name": "0-10"
+      },
+      {
+        "id": 1,
+        "name": "10-20"
+      },
+      {
+        "id": 2,
+        "name": "20-30"
+      },
+      {
+        "id": 3,
+        "name": "30-40"
+      },
+      {
+        "id": 4,
+        "name": "40-50"
+      },
+      {
+        "id": 5,
+        "name": "50-60"
+      },
+      {
+        "id": 6,
+        "name": "60-70"
+      },
+      {
+        "id": 7,
+        "name": "70+"
+      }
+    ]
+  },
+  "rank_softmax": true,
+  "rank_stable": true,
+  "revision": "bc39c91226024da05693ce11422eb79d6c538443",
+  "checkpoint_classes": 10,
+  "prediction_output_map": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    7,
+    7
+  ],
+  "save_raw_logits": true,
+  "eager_attention": true,
+  "matmul_allow_tf32": false,
+  "convolution_allow_tf32": true,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/ibombonato--vit-age-classifier/result/full_20261121_092030_2cb937/m190/full/m190/standardized_classification/annotations.json",
+    "sha256": "25a01fb580a3abeb7c7b4a281c0739b8dd86a10b259090b9dc6d2b37f632481b",
+    "native_source_sha256": "3a06452bc1c3c6dbc4f0118914a879880db25d6762465b969526efa524fccd7e",
+    "prediction_path": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/ibombonato--vit-age-classifier/result/full_20261121_092030_2cb937/m190/full/m190/standardized_classification/predictions.json",
+    "execution_order": "native_prediction_log"
+  },
+  "comparison": {
+    "scope": 8417,
+    "a100_predictions_sha256": "cbbf7dab124c83c5f26f7155c5ebff6dbbc71851e270a97601f488d7f58b100f",
+    "a100_annotations_sha256": "25a01fb580a3abeb7c7b4a281c0739b8dd86a10b259090b9dc6d2b37f632481b",
+    "preprocessing": "archived model pipeline"
+  },
+  "scored_samples": 8417
+}

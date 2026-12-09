@@ -1,0 +1,35 @@
+{
+  "model_id": "Pavarissy/ConvNextV2-large-DogBreed",
+  "model_subdir": ".",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "dataset": "dogImages/dogImages/test",
+  "samples": 836,
+  "batch_size": 8,
+  "workers": 0,
+  "warmup": 1,
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "eager_attention": false,
+  "safetensors_only": true,
+  "rank_softmax": true,
+  "limitations": [
+    "保留原生 Pipeline 的样本和划分；历史端到端耗时与当前同步前向口径分别记录。",
+    "A100 原生记录只提供 Top-1，S5000 同次前向生成的 Top-5 单独保留。"
+  ],
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/Pavarissy--ConvNextV2-large-DogBreed/result/run_002/status.json",
+    "native_source_sha256": "f4ea6a3e3abd8d28783640dcdd59481265deec4b9702a27517f07edcd621dc5f",
+    "execution": {
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true
+    }
+  },
+  "input": {
+    "kind": "folder",
+    "path": "dataset/dogImages/dogImages/test",
+    "relative_asset_ids": true
+  },
+  "warmup_strategy": "first_real_batch",
+  "convolution_allow_tf32": true
+}

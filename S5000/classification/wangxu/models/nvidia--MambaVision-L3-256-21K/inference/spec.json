@@ -1,0 +1,45 @@
+{
+  "model_id": "nvidia/MambaVision-L3-256-21K",
+  "model_subdir": "nvidia/MambaVision-L3-256-21K",
+  "loader": "mamba",
+  "processor": "AutoImageProcessor",
+  "dataset": "ImageNet-1K validation",
+  "samples": 50000,
+  "batch_size": 64,
+  "workers": 8,
+  "warmup": 10,
+  "precision": "FP32",
+  "cudnn_benchmark": true,
+  "eager_attention": false,
+  "safetensors_only": true,
+  "rank_softmax": false,
+  "limitations": [
+    "CUDA selective scan 由既有项目的 PyTorch/MUSA 实现替代，前向耗时包含适配实现的开销。"
+  ],
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/nvidia--MambaVision-L3-256-21K/result/a100_full_20261117_111517/full/m147/status.json",
+    "native_source_sha256": "32d2c352bf8c76e85b2bc1b652f54db90652229547b7627d86fcdf19d542b55a",
+    "execution": {
+      "native_execution": {
+        "python": "/root/ccr-models/bin/python",
+        "python_version": "3.10.21",
+        "cuda_visible_devices": "3",
+        "device": "cuda",
+        "BACKEND": "mambavision",
+        "framework": "torch",
+        "framework_version": "2.5.1",
+        "output_dtype": "torch.float32",
+        "parameter_dtype": "torch.float32",
+        "parameter_device": "cuda:0",
+        "native_environment": {
+          "device": "NVIDIA A100-SXM4-40GB",
+          "precision": "FP32",
+          "batch_size": 64,
+          "num_workers": 8,
+          "warmup_steps": 10
+        }
+      }
+    }
+  },
+  "mamba_size": 256
+}

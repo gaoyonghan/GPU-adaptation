@@ -1,0 +1,102 @@
+{
+  "model_id": "giacomoarienti/nsfw-classifier",
+  "revision": "29f43cab33874e62db8a1973bd0f84b0c69ff057",
+  "image_size": 224,
+  "native_labels": [
+    "drawings",
+    "hentai",
+    "neutral",
+    "porn",
+    "sexy"
+  ],
+  "native_to_target": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "files": [
+    {
+      "path": "config.json",
+      "size": 843,
+      "sha256": "cf32f4194452a6a780e33b9b47480f1edb760a2e4cb59978433c51dd858a83de",
+      "label": null
+    },
+    {
+      "path": "preprocessor_config.json",
+      "size": 327,
+      "sha256": "b09d2030f83f2a59d12c717d41a9135a3f0c1ba0a2a5df694dbc40f77735daed",
+      "label": null
+    },
+    {
+      "path": "model.safetensors",
+      "size": 343233204,
+      "sha256": "56ef6f545166e33eee39486ba05a413335e05814227699d31e029f5a15df373e",
+      "label": null
+    }
+  ],
+  "dataset": {
+    "id": "strangerguardhf/NSFW-MultiDomain-Classification",
+    "directory": "NSFW-MultiDomain-Classification",
+    "revision": "47f3b485a1fc38d4887103d5c1340b6c1bfa9f2c",
+    "labels": [
+      "drawings",
+      "hentai",
+      "neutral",
+      "porn",
+      "sexy"
+    ],
+    "source_labels": [
+      "anime drawing",
+      "hentai",
+      "neutral",
+      "porn",
+      "sexy"
+    ],
+    "counts": [
+      5600,
+      4180,
+      5503,
+      5600,
+      5600
+    ],
+    "files": [
+      {
+        "path": "Nsfw_MultiDomain281%29.parquet",
+        "size": 503607308,
+        "sha256": "7fcc113a8230af4a69380549cfa8ad198474b2a6bd3b963ca185a1246a1dc259",
+        "label": null
+      },
+      {
+        "path": "Nsfw_MultiDomain282%29.parquet",
+        "size": 504315272,
+        "sha256": "1e20f2550f15de5a7f270e80e984e09fff278bfbc1bc84e2afc8d60602c25d00",
+        "label": null
+      },
+      {
+        "path": "Nsfw_MultiDomain283%29.parquet",
+        "size": 526556563,
+        "sha256": "44fc56c1937d75c9678d2074f88840fe77bfb4d2f851c9092fe986b615bc5eee",
+        "label": null
+      },
+      {
+        "path": "Nsfw_MultiDomain284%29.parquet",
+        "size": 500369989,
+        "sha256": "bf7aaa19b30419ce6a4fb96626aed75c6dcfa9b8ae63e0dc057b8bc178ce77d5",
+        "label": null
+      },
+      {
+        "path": "Nsfw_MultiDomain285%29.parquet",
+        "size": 302013016,
+        "sha256": "eba770c9579d247e627e12b313e167c64b5b365885af4211c139292e6dadd365",
+        "label": null
+      }
+    ],
+    "qualification": "本地五个官方分片的全量评测",
+    "limitations": [
+      "发布数据未提供独立测试切分，训练集重叠未核实。anime drawing 对应模型的 drawings。五个类别全部参与 Top-5，指标恒为 100%，正式对比使用 Top-1 和 Macro-F1。"
+    ]
+  },
+  "backend": "transformers"
+}

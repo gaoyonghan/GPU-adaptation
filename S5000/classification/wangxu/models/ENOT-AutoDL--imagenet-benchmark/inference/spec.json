@@ -1,0 +1,33 @@
+{
+  "model_id": "ENOT-AutoDL/imagenet-benchmark",
+  "model_subdir": "ENOT-AutoDL/imagenet-benchmark",
+  "samples": 50000,
+  "precision": "FP32",
+  "dataset": "ImageNet-1K validation",
+  "loader": "enot_resnet",
+  "processor": "publisher test.py",
+  "input": {
+    "kind": "imagenet_a100_order"
+  },
+  "checkpoint": "ResNet-50/ResNet50-ENOT-x2.pth",
+  "batch_size": 8,
+  "workers": 0,
+  "warmup": 0,
+  "cudnn_benchmark": false,
+  "matmul_allow_tf32": false,
+  "convolution_allow_tf32": true,
+  "convolution_deterministic": true,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/ENOT-AutoDL--imagenet-benchmark/result/full_repair_20261121_092030_2cb937/m091/m91-imagenet-benchmark/status.json",
+    "native_source_sha256": "ecc06a4c5e6019a466d496b856b765921eed2034ce6a326517a42775ed5283f9",
+    "execution": {
+      "matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true,
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": true
+    }
+  },
+  "limitations": [
+    "沿用实际 A100 正式运行的 ResNet50-ENOT-x2 权重和 EMA 参数。模型与数据按固定散列校验。"
+  ]
+}

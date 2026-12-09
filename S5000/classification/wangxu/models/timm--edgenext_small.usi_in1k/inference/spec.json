@@ -1,0 +1,46 @@
+{
+  "model_id": "timm/edgenext_small.usi_in1k",
+  "loader": "timm",
+  "processor": null,
+  "model_subdir": ".",
+  "eager_attention": false,
+  "safetensors_only": false,
+  "cudnn_benchmark": false,
+  "batch_size": 64,
+  "workers": 16,
+  "warmup": 0,
+  "samples": 50000,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/timm--edgenext_small.usi_in1k/result/run_20261129/status.json",
+    "protocol_fingerprint": null,
+    "native_source_sha256": "95c6bf18fc6fbc827d73df439be00b70eff341ddf1864e9f4254fa1c22207b58",
+    "execution": {
+      "archived_device": "CUDA (native source)",
+      "batch_size": 64,
+      "preprocess_workers": 16,
+      "warmup_steps": 0,
+      "precision": "FP32",
+      "processor_input_size": [
+        3,
+        256,
+        256
+      ],
+      "crop_pct": 0.95
+    },
+    "accuracy": {
+      "top1_pct": 81.06400000000001,
+      "top5_pct": 95.336
+    }
+  },
+  "input": {
+    "kind": "parquet",
+    "path": "dataset/imagenet-1k-parquet/data/validation-*.parquet",
+    "shards": 14,
+    "sequential_ids": true
+  },
+  "dataset": "ImageNet-1K validation Parquet",
+  "preproc_pool": "threads",
+  "rank_softmax": true,
+  "architecture": "edgenext_small.usi_in1k",
+  "checkpoint": "model.safetensors"
+}

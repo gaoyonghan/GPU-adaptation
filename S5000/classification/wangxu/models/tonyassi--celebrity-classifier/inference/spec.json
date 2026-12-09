@@ -1,0 +1,35 @@
+{
+  "model_id": "tonyassi/celebrity-classifier",
+  "model_subdir": "tonyassi/celebrity-classifier",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "samples": 3637,
+  "dataset": "celebrity-1000",
+  "input": {
+    "kind": "parquet",
+    "path": "dataset/celebrity-1000/data/train-*.parquet",
+    "shards": 1,
+    "verify_archived_label_mapping": true
+  },
+  "precision": "FP32",
+  "batch_size": 64,
+  "warmup": 3,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "cudnn_benchmark": true,
+  "eager_attention": true,
+  "safetensors_only": true,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/tonyassi--celebrity-classifier/result/a100_full_20261117_111517/full/m117/status.json",
+    "native_source_sha256": "847b2277e99f08344c14eb66afc2b53e4d8cea409e6cb827fbd3a2e1e7192df6",
+    "execution": {
+      "device": "NVIDIA A100-SXM4-40GB",
+      "precision": "FP32",
+      "batch_size": 64,
+      "warmup_steps": 3,
+      "num_workers": 0,
+      "peak_gpu_memory_mib": 856.2759
+    },
+    "protocol_fingerprint": "c29023bf67c8ddd54f51b1348bb638f68ecb911c05a10831204be170a7c9fbfb"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "model_id": "LH-Tech-AI/GyroScope",
+  "model_subdir": "LH-Tech-AI/GyroScope",
+  "samples": 200000,
+  "dataset": "ImageNet-1K val × 四个旋转角度",
+  "precision": "FP32",
+  "loader": "ResNetForImageClassification",
+  "processor": "gyroscope",
+  "safetensors_only": true,
+  "batch_size": 128,
+  "warmup": 10,
+  "workers": 4,
+  "cudnn_benchmark": true,
+  "rank_count": 1,
+  "input": {
+    "kind": "rotated_imagenet"
+  },
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/LH-Tech-AI--GyroScope/result/a100_full_20261117_111517/full/m152/status.json",
+    "execution": {
+      "device": "NVIDIA A100-SXM4-40GB",
+      "precision": "FP32",
+      "batch_size": 128,
+      "num_workers": 4,
+      "warmup_steps": 10
+    },
+    "native_source_sha256": "ab5ab37f423731d774847d62ed11a381690afa7cecf4f3bf06d7cd1046ffda68"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "model_id": "timm/vit_large_patch14_clip_224.openai_ft_in12k_in1k",
+  "revision": "45cad63750adee24904a67fe329b419ec758c540",
+  "loader": "timm",
+  "weight_files": {
+    "config.json": "2ed11f9981a7bef32e13b9be1f07e206e4b44b564adf921c6e1c725bf4dc1e9b",
+    "model.safetensors": "9e21b1637f0dcb73240b4228df52813f50602b2c0c7fa7977ba14ba20c7548dc"
+  },
+  "dataset_key": "imagenet",
+  "folder": "imagenet-1k",
+  "dataset": "ImageNet-1K",
+  "split": "validation",
+  "count": 50000,
+  "classes": 1000,
+  "dataset_source": "https://huggingface.co/datasets/ILSVRC/imagenet-1k",
+  "limitations": []
+}

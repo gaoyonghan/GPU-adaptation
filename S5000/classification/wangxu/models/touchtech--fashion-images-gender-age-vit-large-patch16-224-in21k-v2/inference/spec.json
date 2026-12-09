@@ -1,0 +1,38 @@
+{
+  "model_id": "touchtech/fashion-images-gender-age-vit-large-patch16-224-in21k-v2",
+  "model_subdir": "touchtech/fashion-images-gender-age-vit-large-patch16-224-in21k-v2",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "complete_processor_inputs": true,
+  "warmup_strategy": "first_real_batch",
+  "rank_count": 1,
+  "samples": 50,
+  "workers": 0,
+  "qualification": "archived_a100_scored_scope",
+  "dataset": "touchtech/fashion-images-gender-age-vit-large-patch16-224-in21k-v2 归档评测范围",
+  "note": "PA-100K 与 ImageNet 固定替代范围，结论限定 50 张。",
+  "batch_size": 8,
+  "warmup": 0,
+  "cpu_threads": 8,
+  "use_fast": null,
+  "input": {
+    "kind": "folder",
+    "path": "dataset/proxy90"
+  },
+  "eager_attention": true,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/touchtech--fashion-images-gender-age-vit-large-patch16-224-in21k-v2/result/full_20261121_092030_2cb937/m090/standardized_classification/annotations.json",
+    "sha256": "9aaf5dee62b48b74b948b82dd7570c7dbda9ed0b35355dde03cf038d64f4196c",
+    "native_source_sha256": "5e5dab29addd8fcf2c5dfb869236d37ae45e67ec724305fc26f1a3ae3fc6ca92",
+    "prediction_path": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/touchtech--fashion-images-gender-age-vit-large-patch16-224-in21k-v2/result/full_20261121_092030_2cb937/m090/standardized_classification/predictions.json",
+    "execution_order": "native_prediction_log"
+  },
+  "comparison": {
+    "scope": 50,
+    "a100_predictions_sha256": "0461deb35f37a833bbf6fd0f7b00a7b7a8c3103ca8befb10cdc8312fe51492a5",
+    "a100_annotations_sha256": "9aaf5dee62b48b74b948b82dd7570c7dbda9ed0b35355dde03cf038d64f4196c",
+    "preprocessing": "archived model pipeline"
+  }
+}

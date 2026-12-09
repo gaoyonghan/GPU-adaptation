@@ -1,0 +1,275 @@
+{
+  "schema": "model-eval/classification-annotations/v1",
+  "categories": [
+    {
+      "id": 0,
+      "name": "skinny"
+    },
+    {
+      "id": 1,
+      "name": "ordinary"
+    },
+    {
+      "id": 2,
+      "name": "overweight"
+    },
+    {
+      "id": 3,
+      "name": "hulk"
+    }
+  ],
+  "samples": [
+    {
+      "sample_id": "celeb-fbi-train-04269",
+      "label": 0,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/skinny/celeb-fbi-train-04269.jpg",
+      "image_sha256": "cae130651366f3782a719cf96b9547c22ae4febe2af1ee58cb1aa0c69fa90b7d"
+    },
+    {
+      "sample_id": "celeb-fbi-train-05153",
+      "label": 0,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/skinny/celeb-fbi-train-05153.jpg",
+      "image_sha256": "0bae63ea61590a4d2202ef5fe0dcde8d26aadc7bbcce3f9fa7254c2fd1e7224e"
+    },
+    {
+      "sample_id": "celeb-fbi-train-02777",
+      "label": 0,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/skinny/celeb-fbi-train-02777.jpg",
+      "image_sha256": "87c6a160fdb8bccd44842a9bef122582860ace949f62b1a62db8d9545d96e4be"
+    },
+    {
+      "sample_id": "celeb-fbi-train-04780",
+      "label": 0,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/skinny/celeb-fbi-train-04780.jpg",
+      "image_sha256": "8bacf4218f21accd3185b05c9e6f9c966ebefc716b06e1b4220af2f3ce39e7cf"
+    },
+    {
+      "sample_id": "celeb-fbi-train-04201",
+      "label": 0,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/skinny/celeb-fbi-train-04201.jpg",
+      "image_sha256": "c27eef3d2c5ebcbeb52df1c691b2ef219e36b70c1fed40b82700c613bc57d534"
+    },
+    {
+      "sample_id": "celeb-fbi-train-01521",
+      "label": 0,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/skinny/celeb-fbi-train-01521.jpg",
+      "image_sha256": "12c5947f2ff46e060cb88afa8ede048862aa91819bf4aff2c11d1c0050e3c221"
+    },
+    {
+      "sample_id": "celeb-fbi-train-05788",
+      "label": 0,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/skinny/celeb-fbi-train-05788.jpg",
+      "image_sha256": "47a06aa9e6d99f92dd5a43a6147481cd51cadb59d55689c90d4e6d432dd865c8"
+    },
+    {
+      "sample_id": "celeb-fbi-train-05982",
+      "label": 0,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/skinny/celeb-fbi-train-05982.jpg",
+      "image_sha256": "60ae5a098df1088d5f5fab248aa9a195d241265030c25cf37c997c6131647c79"
+    },
+    {
+      "sample_id": "celeb-fbi-train-06139",
+      "label": 0,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/skinny/celeb-fbi-train-06139.jpg",
+      "image_sha256": "9654ebebc5e2cff64a01c52f96e9327921e4730b6295c22ee2948d4663ed9431"
+    },
+    {
+      "sample_id": "celeb-fbi-train-06096",
+      "label": 0,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/skinny/celeb-fbi-train-06096.jpg",
+      "image_sha256": "d04a60532b8995c9a92d3965190deadbe5dfd4d61d864ecadfc8b72a16ef6c0c"
+    },
+    {
+      "sample_id": "celeb-fbi-train-05472",
+      "label": 0,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/skinny/celeb-fbi-train-05472.jpg",
+      "image_sha256": "0008b56b384bbb1c4347b79c04b4fc56bcb194bd5ae8a1ba268b9e0b9aaf298c"
+    },
+    {
+      "sample_id": "celeb-fbi-train-03291",
+      "label": 0,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/skinny/celeb-fbi-train-03291.jpg",
+      "image_sha256": "dc9ae70d551f8cfc84e5515b7a8ce5aa434c0c1548b0c9229ee6a6a2456a8c77"
+    },
+    {
+      "sample_id": "celeb-fbi-train-00392",
+      "label": 1,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/ordinary/celeb-fbi-train-00392.jpg",
+      "image_sha256": "72e24a670dab3822fc30eb917b497bba2e776c4f667e57202e32a5462eca7d0a"
+    },
+    {
+      "sample_id": "celeb-fbi-train-04954",
+      "label": 1,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/ordinary/celeb-fbi-train-04954.jpg",
+      "image_sha256": "a09c6b710075dd2c4f82f3b87c21aac9e62d91a8736561bb5f4f5043883dcfcf"
+    },
+    {
+      "sample_id": "celeb-fbi-train-01883",
+      "label": 1,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/ordinary/celeb-fbi-train-01883.jpg",
+      "image_sha256": "30695067e68610aaac761b1756ca479f020dc357c875de2d496f01228b9b15f1"
+    },
+    {
+      "sample_id": "celeb-fbi-train-01477",
+      "label": 1,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/ordinary/celeb-fbi-train-01477.jpg",
+      "image_sha256": "ee824766048bf9da9bb17d8caed1838e6c4d39f62d502e90c57e6c851f9d8167"
+    },
+    {
+      "sample_id": "celeb-fbi-train-03458",
+      "label": 1,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/ordinary/celeb-fbi-train-03458.jpg",
+      "image_sha256": "bdd1443738e2406b763bcbacb0146a9bf712787e68488dcc4d1c23428dd23c2e"
+    },
+    {
+      "sample_id": "celeb-fbi-train-04415",
+      "label": 1,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/ordinary/celeb-fbi-train-04415.jpg",
+      "image_sha256": "0fa250a8cd7600ebf4c03b140757bbe56b06f314efc87723357af4f0c0acf2c0"
+    },
+    {
+      "sample_id": "celeb-fbi-train-05593",
+      "label": 1,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/ordinary/celeb-fbi-train-05593.jpg",
+      "image_sha256": "4c7fb1b8438e18fa40eb23f1f7a27ec49ef1f6fba66e4a94514c36edcde0d64c"
+    },
+    {
+      "sample_id": "celeb-fbi-train-04765",
+      "label": 1,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/ordinary/celeb-fbi-train-04765.jpg",
+      "image_sha256": "e7d5e431aae04edf59e446bc66558ae1cb2a856ba5cb49a46570b9014c53bd63"
+    },
+    {
+      "sample_id": "celeb-fbi-train-00092",
+      "label": 1,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/ordinary/celeb-fbi-train-00092.jpg",
+      "image_sha256": "2abf4223be77683d4310b4a1a7b85afabd2ee64f44bc8d0c019e5ae3abdb3f59"
+    },
+    {
+      "sample_id": "celeb-fbi-train-01056",
+      "label": 1,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/ordinary/celeb-fbi-train-01056.jpg",
+      "image_sha256": "af9abb310da534f9ff0224323cc0cfcb8b4ae33a3cced898e57f6d5635f0f2c7"
+    },
+    {
+      "sample_id": "celeb-fbi-train-04307",
+      "label": 1,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/ordinary/celeb-fbi-train-04307.jpg",
+      "image_sha256": "8c12eb44ac3fc6a1cfc973c7cef642946d488d7847088005d0a84e6a78c64878"
+    },
+    {
+      "sample_id": "celeb-fbi-train-06047",
+      "label": 1,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/ordinary/celeb-fbi-train-06047.jpg",
+      "image_sha256": "2e0d9b1be2f7c962a6611cd2fd64ac38e8c75fd4b842992170a4d1754470fc01"
+    },
+    {
+      "sample_id": "celeb-fbi-train-04549",
+      "label": 2,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/overweight/celeb-fbi-train-04549.jpg",
+      "image_sha256": "8a27193a42c1896562705e442b2b0f431f9cf2fcac68c03cae917a232ec8e6e1"
+    },
+    {
+      "sample_id": "celeb-fbi-train-00293",
+      "label": 2,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/overweight/celeb-fbi-train-00293.jpg",
+      "image_sha256": "cf85c20d81cd420e9e1bd2e2a481022760776ed47ecda8db7292b5b48ef7af31"
+    },
+    {
+      "sample_id": "celeb-fbi-train-05547",
+      "label": 2,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/overweight/celeb-fbi-train-05547.jpg",
+      "image_sha256": "5c4bf93cb7a89f7961a9e832d17f9f99f04100e7296979fbe41c6cd0ca10162e"
+    },
+    {
+      "sample_id": "celeb-fbi-train-04804",
+      "label": 2,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/overweight/celeb-fbi-train-04804.jpg",
+      "image_sha256": "2483dbffa7d3e37d94408f98dd4bbd6422bcd96ccc0d66291906008d8d638fba"
+    },
+    {
+      "sample_id": "celeb-fbi-train-03721",
+      "label": 2,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/overweight/celeb-fbi-train-03721.jpg",
+      "image_sha256": "23cc37316b859d52a576aa6a50635e563c5618949e32c73aeaad6c1e87c2d63a"
+    },
+    {
+      "sample_id": "celeb-fbi-train-04696",
+      "label": 2,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/overweight/celeb-fbi-train-04696.jpg",
+      "image_sha256": "9031590ceaf2305cc37b26c674d14f754a14e22e896b0b52c0300e53370144b7"
+    },
+    {
+      "sample_id": "celeb-fbi-train-03868",
+      "label": 2,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/overweight/celeb-fbi-train-03868.jpg",
+      "image_sha256": "67c70b60ec3b143a83c3d24d3b627dac4c33e5ddb82dac2a36069cf786ac30d6"
+    },
+    {
+      "sample_id": "celeb-fbi-train-03959",
+      "label": 2,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/overweight/celeb-fbi-train-03959.jpg",
+      "image_sha256": "7132c8c31379cdadcf75c5ec96524026cb1870995934c1cdac44df25e61aa7f7"
+    },
+    {
+      "sample_id": "celeb-fbi-train-03069",
+      "label": 2,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/overweight/celeb-fbi-train-03069.jpg",
+      "image_sha256": "985b6e52eea9f3a696fda6b9a972d9960ac63a306213c4dfc234f8c356955ec7"
+    },
+    {
+      "sample_id": "celeb-fbi-train-01968",
+      "label": 2,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/overweight/celeb-fbi-train-01968.jpg",
+      "image_sha256": "69d59f66d1cb260460cb83cfb90b0fb9978b411394a5d736d4f38d6d28296066"
+    },
+    {
+      "sample_id": "celeb-fbi-train-04980",
+      "label": 2,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/overweight/celeb-fbi-train-04980.jpg",
+      "image_sha256": "f190c3f2ca03168a7adc9bac1577a021897c4bcb9a9ebf907dbf36449eba388a"
+    },
+    {
+      "sample_id": "celeb-fbi-train-01200",
+      "label": 2,
+      "source_label": null,
+      "asset": "dataset/model174_proxy_3class_v1/images/overweight/celeb-fbi-train-01200.jpg",
+      "image_sha256": "5e7c269755f82ccd622865f6a0bb9a37cfef35cfe3336e83eae0d1457c03656f"
+    }
+  ]
+}

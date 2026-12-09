@@ -1,0 +1,236 @@
+{
+  "model_id": "Anzhc/Race-Classification-FairFace-YOLOv8",
+  "samples": 10954,
+  "data_path": "dataset/FairFace/0.25/validation-00000-of-00001-951dbd63c8724ee1.parquet",
+  "data_size": 63189799,
+  "index_sha256": "b56cee0f8fecb105002232c01bb897cda320dc5fd1ec1b93366bf6fbbac87d28",
+  "variants": {
+    "Race-CLS-FairFace_yolo11l.pt": {
+      "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/Anzhc--Race-Classification-FairFace-YOLOv8/result/full_20261121_092030_2cb937/m177/full/m177-Race-CLS-FairFace_yolo11l/status.json",
+      "execution": {
+        "model": "c6a640d885e734d7b143604977775d023d6a7aea47f4caa2534ddf8278a63662",
+        "code": {
+          "a100_smoke_environment.py": "d1423d44c81047c67f76147f8fe1ae559cbf73cea4206bd549c44324e71b3929",
+          "classification_capture.py": "9a9624fb52bf80d99474fcd1b7ccc35923dbf38bfe9c60d44707331d840eadac",
+          "common.py": "918394afb8f8d109685fae16b6041fc717893c55415f9cd967d708391c96d6cc",
+          "portable_source_revision.py": "e368f0a71385c5ea0ffd6192add0fd503f2cd3b08211a311907a39e5e36f974b",
+          "prepare.py": "d992d2520280e879b6b328ff4587fc9b2257b09047a4cd3fbf3e735bb8c24fc6",
+          "prepare_somaset_174.py": "641cdd90252c336d7002fe5932ffa97c8bfbf0dfe0825b9c4b5902145a3ab5c4",
+          "run_model.py": "16cf8f0f1c33265eefb4f5a330f2fc0ce1632130ddbec652b148cae469b8b5fa",
+          "run_somaset_174_prediction.py": "35c2c475c5c65c4c3c35792cc3e348ec70f97de8b7f20f753dc0fb1c33d763c9",
+          "timing.py": "db23cf873121e5e9345f23488d02d7757560a25084f330a56e38d5969d448342",
+          "native_js.mjs": "0248698e4b94dd21738c8dc1214bf61d77938c49d45e5c7168ba194de25607c4"
+        },
+        "environment": {
+          "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+          "versions": {
+            "torch": "2.8.0a0+5228986c39.nv25.6",
+            "torchvision": "0.22.0a0+95f10a4e",
+            "transformers": "4.50.0",
+            "timm": "1.0.15",
+            "Pillow": "11.1.0",
+            "numpy": "1.26.4",
+            "scikit-learn": "1.5.2",
+            "pyarrow": "19.0.1",
+            "ultralytics": "8.4.155",
+            "mamba-ssm": "2.2.4"
+          },
+          "cuda_runtime": "12.9",
+          "cuda_available": true
+        },
+        "device": "cuda:0",
+        "batch_size": 1,
+        "warmup": 10,
+        "workers": 2,
+        "variant": "Race-CLS-FairFace_yolo11l.pt"
+      },
+      "native_timed_images": 10954,
+      "forward_ms_per_image": 8.191569199690706,
+      "top1_accuracy": 0.732517801716268,
+      "top5_accuracy": 0.992879313492788,
+      "native_prediction_stream_sha256": "d1d4aa772081beddf2badae78face8005fc906e8116f4b4131746fe377b2fe6e"
+    },
+    "Race-CLS-FairFace_yolo11x.pt": {
+      "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/Anzhc--Race-Classification-FairFace-YOLOv8/result/full_20261121_092030_2cb937/m177/full/m177-Race-CLS-FairFace_yolo11x/status.json",
+      "execution": {
+        "model": "c6a640d885e734d7b143604977775d023d6a7aea47f4caa2534ddf8278a63662",
+        "code": {
+          "a100_smoke_environment.py": "d1423d44c81047c67f76147f8fe1ae559cbf73cea4206bd549c44324e71b3929",
+          "classification_capture.py": "9a9624fb52bf80d99474fcd1b7ccc35923dbf38bfe9c60d44707331d840eadac",
+          "common.py": "918394afb8f8d109685fae16b6041fc717893c55415f9cd967d708391c96d6cc",
+          "portable_source_revision.py": "e368f0a71385c5ea0ffd6192add0fd503f2cd3b08211a311907a39e5e36f974b",
+          "prepare.py": "d992d2520280e879b6b328ff4587fc9b2257b09047a4cd3fbf3e735bb8c24fc6",
+          "prepare_somaset_174.py": "641cdd90252c336d7002fe5932ffa97c8bfbf0dfe0825b9c4b5902145a3ab5c4",
+          "run_model.py": "16cf8f0f1c33265eefb4f5a330f2fc0ce1632130ddbec652b148cae469b8b5fa",
+          "run_somaset_174_prediction.py": "35c2c475c5c65c4c3c35792cc3e348ec70f97de8b7f20f753dc0fb1c33d763c9",
+          "timing.py": "db23cf873121e5e9345f23488d02d7757560a25084f330a56e38d5969d448342",
+          "native_js.mjs": "0248698e4b94dd21738c8dc1214bf61d77938c49d45e5c7168ba194de25607c4"
+        },
+        "environment": {
+          "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+          "versions": {
+            "torch": "2.8.0a0+5228986c39.nv25.6",
+            "torchvision": "0.22.0a0+95f10a4e",
+            "transformers": "4.50.0",
+            "timm": "1.0.15",
+            "Pillow": "11.1.0",
+            "numpy": "1.26.4",
+            "scikit-learn": "1.5.2",
+            "pyarrow": "19.0.1",
+            "ultralytics": "8.4.155",
+            "mamba-ssm": "2.2.4"
+          },
+          "cuda_runtime": "12.9",
+          "cuda_available": true
+        },
+        "device": "cuda:0",
+        "batch_size": 1,
+        "warmup": 10,
+        "workers": 2,
+        "variant": "Race-CLS-FairFace_yolo11x.pt"
+      },
+      "native_timed_images": 10954,
+      "forward_ms_per_image": 8.427045652474504,
+      "top1_accuracy": 0.7348000730326821,
+      "top5_accuracy": 0.9937922220193537,
+      "native_prediction_stream_sha256": "a7637261658082262cfcfa114d714d4500941e7a74d9b903af6db5a167a604f7"
+    },
+    "Race-CLS-FairFace_yolov8m.pt": {
+      "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/Anzhc--Race-Classification-FairFace-YOLOv8/result/full_20261121_092030_2cb937/m177/full/m177-Race-CLS-FairFace_yolov8m/status.json",
+      "execution": {
+        "model": "c6a640d885e734d7b143604977775d023d6a7aea47f4caa2534ddf8278a63662",
+        "code": {
+          "a100_smoke_environment.py": "d1423d44c81047c67f76147f8fe1ae559cbf73cea4206bd549c44324e71b3929",
+          "classification_capture.py": "9a9624fb52bf80d99474fcd1b7ccc35923dbf38bfe9c60d44707331d840eadac",
+          "common.py": "918394afb8f8d109685fae16b6041fc717893c55415f9cd967d708391c96d6cc",
+          "portable_source_revision.py": "e368f0a71385c5ea0ffd6192add0fd503f2cd3b08211a311907a39e5e36f974b",
+          "prepare.py": "d992d2520280e879b6b328ff4587fc9b2257b09047a4cd3fbf3e735bb8c24fc6",
+          "prepare_somaset_174.py": "641cdd90252c336d7002fe5932ffa97c8bfbf0dfe0825b9c4b5902145a3ab5c4",
+          "run_model.py": "16cf8f0f1c33265eefb4f5a330f2fc0ce1632130ddbec652b148cae469b8b5fa",
+          "run_somaset_174_prediction.py": "35c2c475c5c65c4c3c35792cc3e348ec70f97de8b7f20f753dc0fb1c33d763c9",
+          "timing.py": "db23cf873121e5e9345f23488d02d7757560a25084f330a56e38d5969d448342",
+          "native_js.mjs": "0248698e4b94dd21738c8dc1214bf61d77938c49d45e5c7168ba194de25607c4"
+        },
+        "environment": {
+          "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+          "versions": {
+            "torch": "2.8.0a0+5228986c39.nv25.6",
+            "torchvision": "0.22.0a0+95f10a4e",
+            "transformers": "4.50.0",
+            "timm": "1.0.15",
+            "Pillow": "11.1.0",
+            "numpy": "1.26.4",
+            "scikit-learn": "1.5.2",
+            "pyarrow": "19.0.1",
+            "ultralytics": "8.4.155",
+            "mamba-ssm": "2.2.4"
+          },
+          "cuda_runtime": "12.9",
+          "cuda_available": true
+        },
+        "device": "cuda:0",
+        "batch_size": 1,
+        "warmup": 10,
+        "workers": 2,
+        "variant": "Race-CLS-FairFace_yolov8m.pt"
+      },
+      "native_timed_images": 10954,
+      "forward_ms_per_image": 4.468067864937919,
+      "top1_accuracy": 0.7253058243563995,
+      "top5_accuracy": 0.9937922220193537,
+      "native_prediction_stream_sha256": "6eb3c670c73059001b69384adf071e4eb4f9d92d4cf61dbd1d4ce0a02105dc81"
+    },
+    "Race-CLS-FairFace_yolov8n.pt": {
+      "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/Anzhc--Race-Classification-FairFace-YOLOv8/result/full_20261121_092030_2cb937/m177/full/m177-Race-CLS-FairFace_yolov8n/status.json",
+      "execution": {
+        "model": "c6a640d885e734d7b143604977775d023d6a7aea47f4caa2534ddf8278a63662",
+        "code": {
+          "a100_smoke_environment.py": "d1423d44c81047c67f76147f8fe1ae559cbf73cea4206bd549c44324e71b3929",
+          "classification_capture.py": "9a9624fb52bf80d99474fcd1b7ccc35923dbf38bfe9c60d44707331d840eadac",
+          "common.py": "918394afb8f8d109685fae16b6041fc717893c55415f9cd967d708391c96d6cc",
+          "portable_source_revision.py": "e368f0a71385c5ea0ffd6192add0fd503f2cd3b08211a311907a39e5e36f974b",
+          "prepare.py": "d992d2520280e879b6b328ff4587fc9b2257b09047a4cd3fbf3e735bb8c24fc6",
+          "prepare_somaset_174.py": "641cdd90252c336d7002fe5932ffa97c8bfbf0dfe0825b9c4b5902145a3ab5c4",
+          "run_model.py": "16cf8f0f1c33265eefb4f5a330f2fc0ce1632130ddbec652b148cae469b8b5fa",
+          "run_somaset_174_prediction.py": "35c2c475c5c65c4c3c35792cc3e348ec70f97de8b7f20f753dc0fb1c33d763c9",
+          "timing.py": "db23cf873121e5e9345f23488d02d7757560a25084f330a56e38d5969d448342",
+          "native_js.mjs": "0248698e4b94dd21738c8dc1214bf61d77938c49d45e5c7168ba194de25607c4"
+        },
+        "environment": {
+          "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+          "versions": {
+            "torch": "2.8.0a0+5228986c39.nv25.6",
+            "torchvision": "0.22.0a0+95f10a4e",
+            "transformers": "4.50.0",
+            "timm": "1.0.15",
+            "Pillow": "11.1.0",
+            "numpy": "1.26.4",
+            "scikit-learn": "1.5.2",
+            "pyarrow": "19.0.1",
+            "ultralytics": "8.4.155",
+            "mamba-ssm": "2.2.4"
+          },
+          "cuda_runtime": "12.9",
+          "cuda_available": true
+        },
+        "device": "cuda:0",
+        "batch_size": 1,
+        "warmup": 10,
+        "workers": 2,
+        "variant": "Race-CLS-FairFace_yolov8n.pt"
+      },
+      "native_timed_images": 10954,
+      "forward_ms_per_image": 3.3920258076163305,
+      "top1_accuracy": 0.7170896476173088,
+      "top5_accuracy": 0.9930618951981012,
+      "native_prediction_stream_sha256": "b79c4e9af629fcfc239bd78adafd8ee4ba817088fed34ba58ac4afc77849fa03"
+    },
+    "Race-CLS-FairFace_yolov8s.pt": {
+      "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/Anzhc--Race-Classification-FairFace-YOLOv8/result/full_20261121_092030_2cb937/m177/full/m177-Race-CLS-FairFace_yolov8s/status.json",
+      "execution": {
+        "model": "c6a640d885e734d7b143604977775d023d6a7aea47f4caa2534ddf8278a63662",
+        "code": {
+          "a100_smoke_environment.py": "d1423d44c81047c67f76147f8fe1ae559cbf73cea4206bd549c44324e71b3929",
+          "classification_capture.py": "9a9624fb52bf80d99474fcd1b7ccc35923dbf38bfe9c60d44707331d840eadac",
+          "common.py": "918394afb8f8d109685fae16b6041fc717893c55415f9cd967d708391c96d6cc",
+          "portable_source_revision.py": "e368f0a71385c5ea0ffd6192add0fd503f2cd3b08211a311907a39e5e36f974b",
+          "prepare.py": "d992d2520280e879b6b328ff4587fc9b2257b09047a4cd3fbf3e735bb8c24fc6",
+          "prepare_somaset_174.py": "641cdd90252c336d7002fe5932ffa97c8bfbf0dfe0825b9c4b5902145a3ab5c4",
+          "run_model.py": "16cf8f0f1c33265eefb4f5a330f2fc0ce1632130ddbec652b148cae469b8b5fa",
+          "run_somaset_174_prediction.py": "35c2c475c5c65c4c3c35792cc3e348ec70f97de8b7f20f753dc0fb1c33d763c9",
+          "timing.py": "db23cf873121e5e9345f23488d02d7757560a25084f330a56e38d5969d448342",
+          "native_js.mjs": "0248698e4b94dd21738c8dc1214bf61d77938c49d45e5c7168ba194de25607c4"
+        },
+        "environment": {
+          "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+          "versions": {
+            "torch": "2.8.0a0+5228986c39.nv25.6",
+            "torchvision": "0.22.0a0+95f10a4e",
+            "transformers": "4.50.0",
+            "timm": "1.0.15",
+            "Pillow": "11.1.0",
+            "numpy": "1.26.4",
+            "scikit-learn": "1.5.2",
+            "pyarrow": "19.0.1",
+            "ultralytics": "8.4.155",
+            "mamba-ssm": "2.2.4"
+          },
+          "cuda_runtime": "12.9",
+          "cuda_available": true
+        },
+        "device": "cuda:0",
+        "batch_size": 1,
+        "warmup": 10,
+        "workers": 2,
+        "variant": "Race-CLS-FairFace_yolov8s.pt"
+      },
+      "native_timed_images": 10954,
+      "forward_ms_per_image": 3.0398580381027456,
+      "top1_accuracy": 0.7207412817235713,
+      "top5_accuracy": 0.9931531860507578,
+      "native_prediction_stream_sha256": "1840b4a72a289fc8b021c4dcf8a5deca5b31852413fe223e0c87d1c56082da82"
+    }
+  },
+  "orders_sha256": "0e0d73630043dc026cbbd9beb8d4cc40b4b92a5565f3d9b05878cb1b521a2383",
+  "a100_native_source_sha256": "16cf8f0f1c33265eefb4f5a330f2fc0ce1632130ddbec652b148cae469b8b5fa"
+}

@@ -1,0 +1,68 @@
+# nateraw/vit-age-classifier
+
+## 权重
+
+上游来源为 https://huggingface.co/nateraw/vit-age-classifier 。
+权重与官方配置放入本模型的 `weights/`。
+
+## 数据集
+
+FairFace。使用 dataset/FairFace/val.pt 中的验证集，共 10,954 张、9 个年龄段。
+
+## 运行命令
+
+推理入口待接入，后续从仓库根目录运行本模型的 `inference.py`。
+
+## 预期输出
+
+推理生成标准分类结果，保存到本模型的 `result/<run-id>/`，
+再通过仓库公共 `classification/evaluate.py` 评分。
+
+## 已知限制
+
+需核对数据集标签与模型输出的对应关系，推理和评分待验证。
+
+<!-- face-checklist-start -->
+## 权重与数据集
+
+上游模型为 [nateraw/vit-age-classifier](https://huggingface.co/nateraw/vit-age-classifier/tree/4b5acc345d9692c3ff4f45d250531afd3a3da0ef)，
+固定提交为 `4b5acc345d9692c3ff4f45d250531afd3a3da0ef`。权重及配置位于 `weights/`，校验清单为 `weights/model_files.sha256`。
+
+使用仓库共享的 `dataset/FairFace/val.pt`，
+评测划分为 `validation`，共 10954 张、9 类。
+`inference.py` 包含原始数据读取、RGB 转换、官方预处理、标签映射和标准结果转换。
+
+## 运行命令
+
+按[环境说明](../../environment/README.md)激活 `wangxu_musa`，从仓库根目录执行。
+
+    model='classification/wangxu/models/nateraw_vit-age-classifier'
+    run="$model/result/full_s5000_$(TZ=Asia/Shanghai date +%Y%m%d_%H%M%S_%N)"
+    python -B "$model/inference.py" --output-dir "$run" &&
+    python -B classification/evaluate.py --run-dir "$run"
+
+默认使用 `musa:0` 和上述完整划分。增加 `--limit 32` 可进行功能检查。
+
+## 预期输出
+
+`result/<run-id>/` 保存 `summary.json`、`samples.csv`、`predictions.csv`、
+`run.log`、运行源码快照和 `inference_output.json`。
+公共评分器读取 `standardized_classification/`，
+生成 `evaluation_summary.json` 和 `standardized_classification/metrics.json`。
+
+## 已知限制
+
+本次结果采用 MTT S5000、FP32、eager、batch size 32、4 个加载进程、
+CPU intra-op/inter-op 各 1、预热 1 批，关闭 AMP 和 TF32。
+前向计时在每批前向前后同步 GPU，排除预热、数据处理和传输。
+结果对应上述公开划分，模型训练数据与评测数据的重叠情况尚未独立核实。
+
+## 已核验的全量结果
+
+完成时间为 `2026-11-26T10:18:19.883089+08:00`。
+结果见 [`result/full_s5000_20261126_101734_146101854/`](result/full_s5000_20261126_101734_146101854/)。
+
+| Top-1 | Top-5 | 平均前向（ms/张） |
+|---:|---:|---:|
+| 60.8454% | 99.8083% | 2.0645 |
+<!-- face-checklist-end -->

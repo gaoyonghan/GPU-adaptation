@@ -1,0 +1,20 @@
+{
+  "model_id": "rizvandwiki/gender-classification-2",
+  "revision": "a999f3503a6893e3dc75350dd623f4219c71e3b9",
+  "loader": "hf",
+  "weight_files": {
+    "config.json": "465812192ef6ed28961218482eff60d4cb68395b80ef6ad354b5133493cf4b2e",
+    "model.safetensors": "870a9cfb711ae21637ff145cc5496aa16bf6768b988ae3a09190eb23e6db2064",
+    "preprocessor_config.json": "a34861a24e781942424ad790b82bc99348404a2e64ea882de88c40905851698d"
+  },
+  "dataset_key": "fairface",
+  "folder": "FairFace",
+  "dataset": "FairFace",
+  "split": "validation",
+  "count": 10954,
+  "classes": 2,
+  "dataset_source": "https://github.com/joojs/fairface",
+  "limitations": [
+    "指标衡量与 FairFace 的 Female/Male 标注一致性，未核实训练样本重叠。"
+  ]
+}

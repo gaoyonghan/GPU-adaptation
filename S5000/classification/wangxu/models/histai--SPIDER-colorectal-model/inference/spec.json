@@ -1,0 +1,38 @@
+{
+  "model_id": "histai/SPIDER-colorectal-model",
+  "model_subdir": "histai/SPIDER-colorectal-model",
+  "samples": 13193,
+  "precision": "FP32",
+  "dataset": "SPIDER-colorectal 官方 slide-level test",
+  "loader": "AutoModel",
+  "processor": "AutoImageProcessor",
+  "use_fast": null,
+  "archived_model_code": true,
+  "safetensors_only": true,
+  "rank_count": 3,
+  "input": {
+    "kind": "spider",
+    "path": "dataset/SPIDER-colorectal/SPIDER-colorectal/test-images.zip",
+    "metadata": "dataset/SPIDER-colorectal/SPIDER-colorectal/metadata.json"
+  },
+  "batch_size": 2,
+  "workers": 0,
+  "warmup": 3,
+  "warmup_strategy": "first_real_batch",
+  "cudnn_benchmark": false,
+  "matmul_allow_tf32": true,
+  "convolution_allow_tf32": true,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/histai--SPIDER-colorectal-model/result/a100_full_20261117_111517/full/m146/status.json",
+    "execution": {
+      "device": "NVIDIA A100-SXM4-40GB",
+      "precision": "FP32 with TF32 matrix multiplication enabled",
+      "batch_size": 2,
+      "warmup_steps": 3
+    },
+    "native_source_sha256": "332f29fd0ed6722c7aa4c8c7b51fda2e5a7d69ff07ceb601b4b7facc91089b18"
+  },
+  "limitations": [
+    "与 A100 一致用 25 块 224×224 patch 拼接每张输入。公共评分保存 Top-1，模型摘要同时保存 Top-3。"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "model_id": "akahana/vit-base-cats-vs-dogs",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "akahana/vit-base-cats-vs-dogs",
+  "eager_attention": false,
+  "safetensors_only": false,
+  "cudnn_benchmark": true,
+  "batch_size": 64,
+  "workers": 0,
+  "warmup": 3,
+  "samples": 4682,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/akahana--vit-base-cats-vs-dogs/result/a100_full_20261117_111517/full/m154/status.json",
+    "protocol_fingerprint": "b374ff7a1397d4a117ddb8580292a15b60999d636c25f30e51512b6341b991b2",
+    "native_source_sha256": "5eb656dc1bde1a80809fd5df5a0b680b4677e1783f64d1b24dd3105fc762998f",
+    "execution": {
+      "python": "/root/ccr-models/bin/python",
+      "python_version": "3.10.21",
+      "cuda_visible_devices": "3",
+      "device": "cuda",
+      "framework": "torch",
+      "framework_version": "2.5.1",
+      "output_dtype": "torch.float32",
+      "parameter_dtype": "torch.float32",
+      "parameter_device": "cuda:0",
+      "native_environment": {
+        "device": "NVIDIA A100-SXM4-40GB",
+        "precision": "FP32",
+        "batch_size": 64,
+        "warmup_steps": 3,
+        "num_workers": 0
+      }
+    },
+    "accuracy": {
+      "top1_pct": 99.0816
+    },
+    "timing": {
+      "model_latency_ms_per_image": 3.33,
+      "model_throughput_images_per_second": 300.3003,
+      "end_to_end_latency_ms_per_image": 7.2254,
+      "end_to_end_throughput_images_per_second": 138.4005
+    },
+    "preprocess": {
+      "processor": "ViTImageProcessor"
+    }
+  },
+  "input": {
+    "kind": "parquet",
+    "path": "dataset/cats_vs_dogs/data/train-*.parquet",
+    "shards": 2,
+    "label_column": "labels"
+  },
+  "dataset": "Cats vs Dogs",
+  "warmup_strategy": "first_real_batch"
+}

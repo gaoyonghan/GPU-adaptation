@@ -1,0 +1,49 @@
+{
+  "model_id": "facebook/convnext-base-224-22k-1k",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "facebook/convnext-base-224-22k-1k",
+  "eager_attention": false,
+  "safetensors_only": false,
+  "cudnn_benchmark": true,
+  "batch_size": 64,
+  "workers": 8,
+  "warmup": 10,
+  "samples": 50000,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/facebook--convnext-base-224-22k-1k/result/a100_full_20261117_111517/full/m155/status.json",
+    "protocol_fingerprint": "1bb98e968fecfd94ddd488f9469cd784a948cf3a329f538deba5d394c90e2a96",
+    "native_source_sha256": "5c05de48878d5a7fc175c5335d9d0efceae1796c8d8774fb289748e70fe30b98",
+    "execution": {
+      "python": "/root/ccr-models/bin/python",
+      "python_version": "3.10.21",
+      "cuda_visible_devices": "3",
+      "device": "cuda",
+      "BACKEND": "transformers",
+      "framework": "torch",
+      "framework_version": "2.5.1",
+      "output_dtype": "torch.float32",
+      "parameter_dtype": "torch.float32",
+      "parameter_device": "cuda:0",
+      "native_environment": {
+        "device": "NVIDIA A100-SXM4-40GB",
+        "precision": "FP32",
+        "batch_size": 64,
+        "num_workers": 8,
+        "warmup_steps": 10
+      }
+    },
+    "accuracy": {
+      "image_count": 50000,
+      "top1_pct": 85.822,
+      "top5_pct": 97.858
+    },
+    "timing": {
+      "model_latency_ms_per_image": 3.8409,
+      "model_throughput_images_per_second": 260.356,
+      "end_to_end_latency_ms_per_image": 14.1202,
+      "end_to_end_throughput_images_per_second": 70.8207
+    },
+    "preprocess": null
+  }
+}

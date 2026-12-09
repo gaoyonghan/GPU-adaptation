@@ -1,0 +1,88 @@
+{
+  "model_id": "arize-ai/resnet-50-fashion-mnist-quality-drift",
+  "revision": "104610943e0d62797b614bf6f72b5a2ecbf8f8f9",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "arize-ai/resnet-50-fashion-mnist-quality-drift",
+  "samples": 10000,
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "eager_attention": false,
+  "safetensors_only": false,
+  "batch_size": 1,
+  "warmup": 10,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "complete_processor_inputs": true,
+  "rank_softmax": true,
+  "rank_stable": true,
+  "dataset": "standard Fashion-MNIST test, not quality_drift variant",
+  "limitations": [
+    "Local checkpoint and publisher inference components retained. Offline file paths, eval mode, batching, timing observation and reference scoring are external orchestration."
+  ],
+  "input": {
+    "kind": "indexed",
+    "path": "dataset/",
+    "sha256": "7af4916f09d0740514b4c1928ddfa6a351c60026d5b665deb56f99b646472bb5",
+    "categories": [
+      {
+        "id": 0,
+        "name": "T-shirt"
+      },
+      {
+        "id": 1,
+        "name": "Trouser"
+      },
+      {
+        "id": 2,
+        "name": "Pullover"
+      },
+      {
+        "id": 3,
+        "name": "Dress"
+      },
+      {
+        "id": 4,
+        "name": "Coat"
+      },
+      {
+        "id": 5,
+        "name": "Sandal"
+      },
+      {
+        "id": 6,
+        "name": "Shirt"
+      },
+      {
+        "id": 7,
+        "name": "Sneaker"
+      },
+      {
+        "id": 8,
+        "name": "Bag"
+      },
+      {
+        "id": 9,
+        "name": "Ankle-boot"
+      }
+    ]
+  },
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/arize-ai--resnet-50-fashion-mnist-quality-drift/result/full_20261121_092030_2cb937/m197/full/m197/status.json",
+    "native_source_sha256": "9eb33f41e9982175b467664b7c545f8b93be9a37affe2921f822c18c61f8eefe",
+    "execution": {
+      "device_in_archived_command": "cuda:0",
+      "batch_size": 1,
+      "warmup_steps": 10,
+      "requested_workers": 2,
+      "effective_workers": 0,
+      "precision": "FP32",
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true
+    },
+    "protocol_fingerprint": "a7577f6a2ac4848004a55baa5a5e269f1de99a8f57d06370b16c9aae0bdb94d2",
+    "timing": null,
+    "accuracy": null
+  },
+  "convolution_allow_tf32": true
+}

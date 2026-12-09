@@ -1,0 +1,36 @@
+{
+  "model_id": "prithivMLmods/open-deepfake-detection",
+  "model_subdir": "prithivMLmods/open-deepfake-detection",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "samples": 152598,
+  "dataset": "AIGCDetectionBenchmark",
+  "input": {
+    "kind": "folder",
+    "path": "dataset/AIGCDetectionBenchmark/test"
+  },
+  "precision": "FP32",
+  "batch_size": 512,
+  "warmup": 3,
+  "workers": 4,
+  "warmup_strategy": "first_real_batch",
+  "cudnn_benchmark": true,
+  "eager_attention": false,
+  "safetensors_only": true,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/prithivMLmods--open-deepfake-detection/result/a100_full_20261117_111517/full/m148/status.json",
+    "native_source_sha256": "f14de4c3f891d593380d0ce154af06e0a6584ed8e2210acd1392cba093b4979a",
+    "execution": {
+      "device": "NVIDIA A100-SXM4-40GB",
+      "precision": "FP32",
+      "batch_size": 512,
+      "warmup_steps": 3,
+      "num_workers": 4
+    },
+    "protocol_fingerprint": "8c0e340972fdc2eb11ed6494992461b5b24c878d69c19676d277362a1896a197"
+  },
+  "load_truncated_images": true,
+  "limitations": [
+    "与 A100 同样启用 Pillow 的 LOAD_TRUNCATED_IMAGES，按可解码部分处理截断图。"
+  ]
+}

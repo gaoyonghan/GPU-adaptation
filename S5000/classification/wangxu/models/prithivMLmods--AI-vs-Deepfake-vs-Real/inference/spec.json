@@ -1,0 +1,59 @@
+{
+  "model_id": "prithivMLmods/AI-vs-Deepfake-vs-Real",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "prithivMLmods/AI-vs-Deepfake-vs-Real",
+  "eager_attention": false,
+  "safetensors_only": false,
+  "cudnn_benchmark": true,
+  "batch_size": 128,
+  "workers": 0,
+  "warmup": 3,
+  "samples": 9999,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/prithivMLmods--AI-vs-Deepfake-vs-Real/result/a100_full_20261117_111517/full/m124/status.json",
+    "protocol_fingerprint": "9c61a60dc2f9cbf1577bb18c78799e1c0580cc4a5d79637a2bcc17c9d4d17137",
+    "native_source_sha256": "54b76ca77733833fcf793720050735270a4e016eb29dc94d854eb297cf708e05",
+    "execution": {
+      "python": "/root/ccr-models/bin/python",
+      "python_version": "3.10.21",
+      "cuda_visible_devices": "3",
+      "device": "cuda",
+      "device_name": "NVIDIA A100-SXM4-40GB",
+      "framework": "torch",
+      "framework_version": "2.5.1",
+      "output_dtype": "torch.float32",
+      "parameter_dtype": "torch.float32",
+      "parameter_device": "cuda:0",
+      "native_environment": {
+        "device": "NVIDIA A100-SXM4-40GB",
+        "precision": "FP32",
+        "batch_size": 128,
+        "warmup_steps": 3,
+        "num_workers": 0
+      }
+    },
+    "accuracy": {
+      "top1_pct": 97.6098,
+      "top3_pct": 100.0
+    },
+    "timing": {
+      "model_forward_total_seconds": 32.645179,
+      "model_latency_ms_per_image": 3.264844,
+      "model_throughput_images_per_second": 306.29331,
+      "end_to_end_total_seconds": 224.356033,
+      "end_to_end_latency_ms_per_image": 22.437847,
+      "end_to_end_throughput_images_per_second": 44.567556
+    },
+    "preprocess": {
+      "processor": "ViTImageProcessor"
+    }
+  },
+  "input": {
+    "kind": "parquet",
+    "path": "dataset/AI-vs-Deepfake-vs-Real/*.parquet",
+    "shards": 4
+  },
+  "dataset": "AI-vs-Deepfake-vs-Real",
+  "warmup_strategy": "first_real_batch"
+}

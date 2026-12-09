@@ -1,0 +1,41 @@
+{
+  "model_id": "PriyamSheta/EmotionClassModel",
+  "model_subdir": "PriyamSheta/EmotionClassModel",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "samples": 1473,
+  "dataset": "FER2013",
+  "input": {
+    "kind": "parquet",
+    "path": "dataset/fer2013/data/privateTest-00000-of-00001-4b8a0715cf1b7560.parquet",
+    "shards": 1,
+    "label_mapping": {
+      "3": 0,
+      "4": 1
+    }
+  },
+  "precision": "FP32",
+  "batch_size": 64,
+  "warmup": 3,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "cudnn_benchmark": true,
+  "eager_attention": true,
+  "safetensors_only": false,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/PriyamSheta--EmotionClassModel/result/a100_full_20261117_111517/full/m139/status.json",
+    "native_source_sha256": "c28cac8732e25e2611930954b33a83a58c9ad96ce7cc112f9804806f85f3b78c",
+    "execution": {
+      "device": "NVIDIA A100-SXM4-40GB",
+      "precision": "FP32",
+      "batch_size": 64,
+      "warmup_steps": 3,
+      "num_workers": 0,
+      "peak_gpu_memory_mib": 853.4927
+    },
+    "protocol_fingerprint": "344c5f19f8e16783d18d56cf5608e9bdf46247d6e0ccfdd12d17601cfa686b3c"
+  },
+  "limitations": [
+    "与 A100 一致，只覆盖 FER2013 PrivateTest 中全部 Happy 与 Sad 样本。"
+  ]
+}

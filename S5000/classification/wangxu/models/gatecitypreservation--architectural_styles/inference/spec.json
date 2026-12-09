@@ -1,0 +1,66 @@
+{
+  "model_id": "gatecitypreservation/architectural_styles",
+  "model_subdir": "gatecitypreservation/architectural_styles",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "complete_processor_inputs": true,
+  "warmup_strategy": "first_real_batch",
+  "rank_count": 1,
+  "samples": 1539,
+  "workers": 0,
+  "qualification": "full_a100_inference_and_archived_labeled_subset",
+  "dataset": "three previously selected candidate styles, one archive tree",
+  "note": "建筑风格替代集，限定公共评分纳入的 1,175 张。",
+  "batch_size": 1,
+  "warmup": 10,
+  "input": {
+    "kind": "indexed",
+    "path": "dataset/datasets_171_200/architectural_styles/raw/architectural-styles-dataset.zip",
+    "sha256": "631b65daafa56c6802f08716f0fdceb7602bb7e809dbdcb78556ad56fe8aac9e",
+    "source_index_sha256": "5f79e9e94271f424c55f6c899033c16eb3055017508a293d379381b7c694fc9a",
+    "categories": [
+      {
+        "id": 0,
+        "name": "classical revival architecture"
+      },
+      {
+        "id": 1,
+        "name": "craftsman bungalow architecture"
+      },
+      {
+        "id": 2,
+        "name": "mid-century modern ranch"
+      },
+      {
+        "id": 3,
+        "name": "queen anne architecture"
+      },
+      {
+        "id": 4,
+        "name": "tudor cottage architecture"
+      }
+    ]
+  },
+  "rank_softmax": true,
+  "rank_stable": true,
+  "revision": "ae57ad5ef7d339c28bee56b608e4e8830284c8f3",
+  "eager_attention": true,
+  "matmul_allow_tf32": false,
+  "convolution_allow_tf32": true,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/gatecitypreservation--architectural_styles/result/full_20261121_092030_2cb937/m189/full/m189/standardized_classification/annotations.json",
+    "sha256": "30d7a5db8f22c745dc28913ddbd2224fbb36efeb0a265dc4338543fe86cdc42a",
+    "native_source_sha256": "a160b6c4c70b866fda2dc1e13f04fdd4ff3555f83ac727e23de74e2e55c4ef39",
+    "prediction_path": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/gatecitypreservation--architectural_styles/result/full_20261121_092030_2cb937/m189/full/m189/standardized_classification/predictions.json",
+    "execution_order": "native_prediction_log"
+  },
+  "comparison": {
+    "scope": 1175,
+    "a100_predictions_sha256": "dd62ca1d2e0161d06ecc49458423cc89b41b4e5cb1a18507a15643e31ceb14cf",
+    "a100_annotations_sha256": "30d7a5db8f22c745dc28913ddbd2224fbb36efeb0a265dc4338543fe86cdc42a",
+    "preprocessing": "archived model pipeline"
+  },
+  "scored_samples": 1175
+}

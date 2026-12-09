@@ -1,0 +1,56 @@
+{
+  "model_id": "dima806/closed_eyes_image_detection",
+  "revision": "8a2180a6c303b7cb42e5a42c43cb8155a6af30a0",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "dima806/closed_eyes_image_detection",
+  "samples": 4474,
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "eager_attention": true,
+  "safetensors_only": true,
+  "batch_size": 1,
+  "warmup": 10,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "complete_processor_inputs": true,
+  "rank_softmax": true,
+  "rank_stable": true,
+  "dataset": "publisher PreparedData/test",
+  "limitations": [
+    "Local checkpoint and publisher inference components retained. Offline file paths, eval mode, batching, timing observation and reference scoring are external orchestration."
+  ],
+  "input": {
+    "kind": "indexed",
+    "path": "dataset/",
+    "sha256": "f6700a99f5b7b31821e443baab7a949e92fac1660fed6014c9ee4781b145de20",
+    "categories": [
+      {
+        "id": 0,
+        "name": "closeEye"
+      },
+      {
+        "id": 1,
+        "name": "openEye"
+      }
+    ]
+  },
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/dima806--closed_eyes_image_detection/result/full_20261121_092030_2cb937/m171/full/m171/status.json",
+    "native_source_sha256": "7449bc5352a7bbc2a69211e3efa72fa866c4eb3251fda97971de0e58c7af2e1d",
+    "execution": {
+      "device_in_archived_command": "cuda:0",
+      "batch_size": 1,
+      "warmup_steps": 10,
+      "requested_workers": 2,
+      "effective_workers": 0,
+      "precision": "FP32",
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true
+    },
+    "protocol_fingerprint": "c3c410376b2cd9706d11b4b68f5055edf83097b8960285ab6d67b6119ebda965",
+    "timing": null,
+    "accuracy": null
+  },
+  "convolution_allow_tf32": true
+}

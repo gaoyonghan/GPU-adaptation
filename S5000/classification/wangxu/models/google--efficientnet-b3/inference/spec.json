@@ -1,0 +1,40 @@
+{
+  "model_id": "google/efficientnet-b3",
+  "model_subdir": "google/efficientnet-b3",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "complete_processor_inputs": true,
+  "warmup_strategy": "first_real_batch",
+  "rank_count": 5,
+  "samples": 50000,
+  "workers": 0,
+  "qualification": "archived_a100_scored_scope",
+  "dataset": "ImageNet-1K 完整验证集",
+  "note": "使用经设备证据确认的 NVIDIA A100 PyTorch FP32 运行。",
+  "revision": "130db5303a4beac0bd515b81620bb2ebbf06ea41",
+  "safetensors_only": false,
+  "bin_only": true,
+  "batch_size": 8,
+  "warmup": 0,
+  "input": {
+    "kind": "folder",
+    "path": "dataset/ImageNet-1K/val"
+  },
+  "cpu_threads": 2,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/google--efficientnet-b3/result/full_20261121_092030_2cb937/m088/pytorch_fp32/standardized_classification/annotations.json",
+    "sha256": "83fbe84519f8d8af9baeb438c01f60cf57e3b94d5f1732860526280b1effd443",
+    "native_source_sha256": "c61c6508930f78ad7d7dd0022374f97e51858ad995f884a25f6588f14da78f73",
+    "prediction_path": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/google--efficientnet-b3/result/full_20261121_092030_2cb937/m088/pytorch_fp32/standardized_classification/predictions.json",
+    "execution_order": "native_prediction_log"
+  },
+  "comparison": {
+    "scope": 50000,
+    "a100_predictions_sha256": "f394789d763fa7b3a797be361c6dc8cdf2687cbb80a5e85db0cd844762e27afe",
+    "a100_annotations_sha256": "83fbe84519f8d8af9baeb438c01f60cf57e3b94d5f1732860526280b1effd443",
+    "preprocessing": "archived model pipeline",
+    "a100_gpu": "NVIDIA A100-SXM4-40GB"
+  }
+}

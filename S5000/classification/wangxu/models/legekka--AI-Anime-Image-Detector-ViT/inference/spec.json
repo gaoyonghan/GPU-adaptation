@@ -1,0 +1,36 @@
+{
+  "model_id": "legekka/AI-Anime-Image-Detector-ViT",
+  "model_subdir": "legekka/AI-Anime-Image-Detector-ViT",
+  "samples": 3000,
+  "dataset": "AnimeDL-2M 固定评测清单",
+  "precision": "FP32",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "use_fast": null,
+  "input": {
+    "kind": "folder",
+    "a100_absolute_ids": true
+  },
+  "safetensors_only": true,
+  "batch_size": 8,
+  "warmup": 0,
+  "workers": 0,
+  "cpu_threads": 8,
+  "cudnn_benchmark": false,
+  "complete_processor_inputs": true,
+  "rank_softmax": true,
+  "limitations": [
+    "沿用 A100 的 3,000 张固定样本和逐图 SHA-256 校验。该样本范围是本地替代评测集。"
+  ],
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/legekka--AI-Anime-Image-Detector-ViT/result/full_20261121_092030_2cb937/m076/metrics.json",
+    "native_source_sha256": "436e3789f7a10f9d9136908f6cf911b127b174275194391115bfee6b582495f6",
+    "manifest_sha256": "b48bf3b2e1a8245c35ec38465e0c03920f69827aec2c189f98a1298079c58480",
+    "execution": {
+      "batch_size": 8,
+      "cpu_threads": 8,
+      "workers": 0,
+      "warmup_steps": 0
+    }
+  }
+}

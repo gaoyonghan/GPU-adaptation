@@ -1,0 +1,28 @@
+{
+  "model_id": "Kaludi/food-category-classification-v2.0",
+  "revision": "66bc2994c1c707f23cae3ed32eacfbae5e571b08",
+  "loader": "hf",
+  "weight_files": {
+    "config.json": "7053459da72680c100033bbf55a88880ec2d6d609306d5956283485a808e16ed",
+    "preprocessor_config.json": "60d7e7aab498a422f4079c3d4379f2f5ad991c0f44c878f556c45fb49de68ebf",
+    "pytorch_model.bin": "fb36c9df3e8c559100e59187c5d653352534bf1bb8422cdbd03a3d84930b8ca9"
+  },
+  "dataset_key": "kaludi",
+  "folder": "food-category-classification-v2.0",
+  "dataset": "Kaludi Food Category Classification v2.0",
+  "split": "valid",
+  "count": 300,
+  "classes": 12,
+  "dataset_source": "https://huggingface.co/datasets/Kaludi/food-category-classification-v2.0/tree/052f26ea41986a0bcc6fac0f8ca05c3f5c5c7068",
+  "image_size": 224,
+  "limitations": [
+    "使用模型发布者公开的数据集的完整验证集。该验证集可能已用于模型开发，成绩按发布版验证集报告。"
+  ],
+  "data_pin": {
+    "revision": "052f26ea41986a0bcc6fac0f8ca05c3f5c5c7068",
+    "sha256": {
+      "processed/valid/dataset.arrow": "2499078481c4e3e01e1d7cc314b682d2c63f5ec5656c5dc3537e17054909b59b",
+      "processed/valid/dataset_info.json": "792519859a386afb869b728c18275554eb47dc1606dc094dbe3b139132071eaa"
+    }
+  }
+}

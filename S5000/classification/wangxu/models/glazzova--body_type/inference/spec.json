@@ -1,0 +1,28 @@
+{
+  "model_id": "glazzova/body_type",
+  "model_subdir": "glazzova/body_type",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "warmup_strategy": "first_real_batch",
+  "workers": 0,
+  "batch_size": 4,
+  "warmup": 1,
+  "rank_count": 4,
+  "rank_softmax": true,
+  "dataset": "36 张带标签体型诊断集",
+  "input": {
+    "kind": "folder",
+    "path": "dataset/model174_proxy_3class_v1"
+  },
+  "qualification": "three_class_diagnostic_subset",
+  "note": "保留原生四类输出。诊断集真值覆盖三类，预测 hulk 计错。历史 CPU 分数没有纳入 A100 对比。",
+  "samples": 36,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/glazzova--body_type/result/full_20261121_092030_2cb937/m174/full/standardized_classification/annotations.json",
+    "sha256": "f48bc97c9a2369f968e0ffc67dbab13b6129cd74b4009683db12974357c995ba",
+    "native_source_sha256": "b02e507128f0aca77bed05f878c97f24b059d1267d3caf59dccc06869b25e799",
+    "mode": "S5000_single_platform"
+  }
+}

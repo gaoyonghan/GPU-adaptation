@@ -1,0 +1,51 @@
+{
+  "model_id": "timm/davit_base.msft_in1k",
+  "loader": "timm",
+  "processor": null,
+  "model_subdir": "timm/davit_base.msft_in1k",
+  "eager_attention": false,
+  "safetensors_only": false,
+  "cudnn_benchmark": true,
+  "batch_size": 64,
+  "workers": 8,
+  "warmup": 10,
+  "samples": 50000,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/timm--davit_base.msft_in1k/result/a100_full_20261117_111517/full/m138/status.json",
+    "protocol_fingerprint": "34847217ea5bc2bdf11821666f75547c4f7b3a30f9abe19455aa1afaa772b189",
+    "native_source_sha256": "c7e484ee4688e80c2988afec72bd10b94adb020e2a4d48e0ee47d2a1fcfc5074",
+    "execution": {
+      "python": "/root/ccr-models/bin/python",
+      "python_version": "3.10.21",
+      "cuda_visible_devices": "3",
+      "device": "cuda",
+      "BACKEND": "timm",
+      "framework": "torch",
+      "framework_version": "2.5.1",
+      "output_dtype": "torch.float32",
+      "parameter_dtype": "torch.float32",
+      "parameter_device": "cuda:0",
+      "native_environment": {
+        "device": "NVIDIA A100-SXM4-40GB",
+        "precision": "FP32",
+        "batch_size": 64,
+        "num_workers": 8,
+        "warmup_steps": 10
+      }
+    },
+    "accuracy": {
+      "image_count": 50000,
+      "top1_pct": 84.65,
+      "top5_pct": 97.018
+    },
+    "timing": {
+      "model_latency_ms_per_image": 4.0257,
+      "model_throughput_images_per_second": 248.4059,
+      "end_to_end_latency_ms_per_image": 12.0348,
+      "end_to_end_throughput_images_per_second": 83.0922
+    },
+    "preprocess": null
+  },
+  "architecture": "davit_base.msft_in1k",
+  "checkpoint": "model.safetensors"
+}

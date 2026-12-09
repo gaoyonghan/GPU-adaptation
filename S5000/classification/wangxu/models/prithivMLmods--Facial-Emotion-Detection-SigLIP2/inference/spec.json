@@ -1,0 +1,73 @@
+{
+  "model_id": "prithivMLmods/Facial-Emotion-Detection-SigLIP2",
+  "revision": "5a352c0bab8d6b94308ca60d196fc53fd1dd5f05",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "model_subdir": "prithivMLmods/Facial-Emotion-Detection-SigLIP2",
+  "samples": 15453,
+  "precision": "FP32",
+  "cudnn_benchmark": false,
+  "eager_attention": false,
+  "safetensors_only": true,
+  "batch_size": 1,
+  "warmup": 10,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "complete_processor_inputs": true,
+  "rank_softmax": true,
+  "rank_stable": true,
+  "dataset": "all published OAHEGA images; no independent split",
+  "limitations": [
+    "Full-precision probabilities retained for metrics; publisher demo rounds probabilities to three decimals only for Gradio display. Display rounding is not used to rank classes.",
+    "Local checkpoint and publisher inference components retained. Offline file paths, eval mode, batching, timing observation and reference scoring are external orchestration."
+  ],
+  "input": {
+    "kind": "indexed",
+    "path": "dataset/",
+    "sha256": "d699cb5a30dafc874f20056c2960b039d943d5563ca40f33ebbc5879069b7147",
+    "categories": [
+      {
+        "id": 0,
+        "name": "Ahegao"
+      },
+      {
+        "id": 1,
+        "name": "Angry"
+      },
+      {
+        "id": 2,
+        "name": "Happy"
+      },
+      {
+        "id": 3,
+        "name": "Neutral"
+      },
+      {
+        "id": 4,
+        "name": "Sad"
+      },
+      {
+        "id": 5,
+        "name": "Surprise"
+      }
+    ]
+  },
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/prithivMLmods--Facial-Emotion-Detection-SigLIP2/result/full_20261121_092030_2cb937/m178/full/m178/status.json",
+    "native_source_sha256": "b967f045e34a54cc90b52819218dbd90c16be60f432a1bdc5885793c704acabc",
+    "execution": {
+      "device_in_archived_command": "cuda:0",
+      "batch_size": 1,
+      "warmup_steps": 10,
+      "requested_workers": 2,
+      "effective_workers": 0,
+      "precision": "FP32",
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true
+    },
+    "protocol_fingerprint": "1dc66a455456ecc0b002acb7f7fe58f7d2189847c605a5d7616af25e495b55c0",
+    "timing": null,
+    "accuracy": null
+  },
+  "convolution_allow_tf32": true
+}

@@ -1,0 +1,35 @@
+{
+  "model_id": "mrm8488/vit-base-patch16-224_finetuned-kvasirv2-colonoscopy",
+  "model_subdir": "mrm8488/vit-base-patch16-224_finetuned-kvasirv2-colonoscopy",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "samples": 800,
+  "dataset": "Kvasir-v2",
+  "input": {
+    "kind": "folder",
+    "path": "dataset/Kvasir_V2/kvasir-dataset-v2"
+  },
+  "precision": "FP32",
+  "batch_size": 64,
+  "warmup": 3,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "cudnn_benchmark": true,
+  "eager_attention": true,
+  "safetensors_only": true,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/mrm8488--vit-base-patch16-224_finetuned-kvasirv2-colonoscopy/result/a100_full_20261117_111517/full/m157/status.json",
+    "native_source_sha256": "6e09510b8553774260d405856e75ba8f1c176bf4c8770c85994bdca1906a886b",
+    "execution": {
+      "device": "cuda",
+      "device_name": "NVIDIA A100-SXM4-40GB",
+      "torch_version": "2.5.1",
+      "cuda_available": true,
+      "batch_size": 64,
+      "num_workers": 0,
+      "warmup_steps": 3,
+      "settings_basis": "default values from the archived native source"
+    },
+    "protocol_fingerprint": "2220771ebed11874b2376d9677a9c88e345a83d8826e822ffe02b57dd251843f"
+  }
+}

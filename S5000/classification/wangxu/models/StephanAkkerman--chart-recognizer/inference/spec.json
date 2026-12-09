@@ -1,0 +1,41 @@
+{
+  "model_id": "StephanAkkerman/chart-recognizer",
+  "model_subdir": "StephanAkkerman/chart-recognizer",
+  "loader": "timm",
+  "processor": "AutoImageProcessor",
+  "samples": 58501,
+  "dataset": "HVPD Chart Identification Subset (CIS)",
+  "input": {
+    "kind": "zip",
+    "path": "dataset/HVPD/CIS.zip",
+    "basename_labels": {
+      "chart_": 0,
+      "just_image_": 1
+    }
+  },
+  "precision": "FP32",
+  "batch_size": 256,
+  "warmup": 5,
+  "workers": 4,
+  "warmup_strategy": "first_real_batch",
+  "cudnn_benchmark": true,
+  "eager_attention": false,
+  "safetensors_only": true,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/StephanAkkerman--chart-recognizer/result/a100_full_20261117_111517/full/m120/status.json",
+    "native_source_sha256": "bc70ec6aeb8f81e78dba8e95c1963abca2cf83c2a3d843d4368291660c98e10c",
+    "execution": {
+      "device": "cuda",
+      "device_name": "NVIDIA A100-SXM4-40GB",
+      "torch_version": "2.5.1",
+      "timm_version": "1.0.15",
+      "batch_size": 256,
+      "num_workers": 4,
+      "warmup_steps": 5,
+      "settings_basis": "default values from the archived native source"
+    },
+    "protocol_fingerprint": "787725bb50f22fc0c5f4b1f33275334d7d7c06148b3311b5e1eae4aaa6ee4012"
+  },
+  "architecture": "efficientnet_b0",
+  "checkpoint": "model.safetensors"
+}

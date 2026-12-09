@@ -1,0 +1,39 @@
+{
+  "model_id": "RickyIG/emotion_face_image_classification_v3",
+  "model_subdir": "RickyIG/emotion_face_image_classification_v3",
+  "loader": "AutoModelForImageClassification",
+  "processor": "AutoImageProcessor",
+  "samples": 3153,
+  "dataset": "FER+",
+  "input": {
+    "kind": "parquet",
+    "path": "dataset/fer2013/data/privateTest-00000-of-00001-4b8a0715cf1b7560.parquet",
+    "shards": 1,
+    "ferplus_private_test": "dataset/FERPlus/fer2013new.csv"
+  },
+  "precision": "FP32",
+  "batch_size": 64,
+  "warmup": 3,
+  "workers": 0,
+  "warmup_strategy": "first_real_batch",
+  "cudnn_benchmark": true,
+  "eager_attention": true,
+  "safetensors_only": false,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/RickyIG--emotion_face_image_classification_v3/result/a100_full_20261117_111517/full/m142/status.json",
+    "native_source_sha256": "068ad0b4e001eb4eecfa8e6cbf92b36342275af8215871fe56804d0615bd4ab6",
+    "execution": {
+      "device": "NVIDIA A100-SXM4-40GB",
+      "precision": "FP32",
+      "batch_size": 64,
+      "warmup_steps": 3,
+      "num_workers": 0,
+      "peak_gpu_memory_mib": 853.5156
+    },
+    "protocol_fingerprint": "b594088da7de5bd39539122eec039bd19f7c48243183147575127e022c4033a3"
+  },
+  "rank_count": 3,
+  "limitations": [
+    "沿用 A100 的 FER+ 多数票筛选和 Top-3 排名。"
+  ]
+}

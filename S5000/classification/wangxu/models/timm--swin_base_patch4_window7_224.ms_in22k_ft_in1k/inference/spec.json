@@ -1,0 +1,53 @@
+{
+  "model_id": "timm/swin_base_patch4_window7_224.ms_in22k_ft_in1k",
+  "model_subdir": ".",
+  "loader": "timm",
+  "processor": "AutoImageProcessor",
+  "samples": 50000,
+  "dataset": "imagenet1k_val",
+  "input": {
+    "kind": "folder",
+    "path": "dataset/imagenet1k_val/val",
+    "relative_asset_ids": true
+  },
+  "precision": "amp_bf16",
+  "batch_size": 64,
+  "warmup": 10,
+  "workers": 8,
+  "warmup_strategy": "first_real_batch",
+  "cudnn_benchmark": false,
+  "eager_attention": false,
+  "safetensors_only": true,
+  "baseline": {
+    "archive": "shenligong/model inference for GPU adaptation/classification/gaoyonghan/models/timm--swin_base_patch4_window7_224.ms_in22k_ft_in1k/result/run_001/status.json",
+    "native_source_sha256": "278d6978b24a03e6fd828e6d63f264693760ac0a3b678d551492cf4b8552bf94",
+    "execution": {
+      "sequence": 164,
+      "model_id": "timm/swin_base_patch4_window7_224.ms_in22k_ft_in1k",
+      "phase": "full",
+      "state": "completed",
+      "images": 50000,
+      "dataset": "imagenet1k_val",
+      "dataset_format": "imagefolder",
+      "align_mode": "none",
+      "align_map": null,
+      "transform": "处理器默认",
+      "device": "cuda:0",
+      "precision": "amp_bf16",
+      "batch_size": 64,
+      "torch": "2.8.0a0+5228986c39.nv25.06",
+      "cuda": "12.9",
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "predictions": "predictions.jsonl",
+      "predictions_sha256": "4d8bdec3c652e628f680218571b381a496e9c8ad346fc7d74df2d3d970ea72c2",
+      "run_wall_seconds": 246.16,
+      "num_workers": 8,
+      "warmup_steps": 10
+    },
+    "protocol_fingerprint": null
+  },
+  "use_fast": null,
+  "architecture": "swin_base_patch4_window7_224.ms_in22k_ft_in1k",
+  "checkpoint": "model.safetensors",
+  "legacy_swin_buffers": true
+}
