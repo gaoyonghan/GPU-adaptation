@@ -1,0 +1,14 @@
+{
+  "model": "facebook/detr-resnet-50",
+  "revision": "1d5f47bd3bdd2c4bbfa585418ffe6da5028b4c0b",
+  "weight_sha256": "830f5e2eeaada8c8c8281779dcc8ab12833972eb8514ed0a35be6c1d4420ad81",
+  "backend": "detection",
+  "backbone": "resnet50",
+  "dilation": false,
+  "dataset_dir": "coco2017",
+  "images_dir": "val2017",
+  "annotations": "annotations/instances_val2017.json",
+  "dataset_name": "Microsoft COCO 2017 Object Detection",
+  "split": "val2017",
+  "expected_images": 5000
+}

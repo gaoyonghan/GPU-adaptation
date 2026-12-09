@@ -1,0 +1,23 @@
+# Python 3.10.22 on S5000, MUSA 5.2.
+--extra-index-url https://download.pytorch.org/whl/cpu
+datasets==2.21.0
+matplotlib==3.10.9
+numpy==1.26.4
+opencv-python-headless==4.11.0.86
+packaging==26.3
+pandas==2.3.3
+pillow==12.3.0
+psutil==7.2.2
+py-cpuinfo==9.0.0
+pycocotools==2.0.11
+pyyaml==6.0.3
+requests==2.34.2
+scipy==1.15.3
+torch==2.11.0.post2+musa5.2.0
+torch-musa==2.11.0.post2+musa5.2.0
+torchvision==0.26.0+cpu
+tqdm==4.70.1
+ultralytics==8.4.21
+polars==2.0.0
+polars-runtime-32==2.0.0
+ultralytics-thop==2.2.5

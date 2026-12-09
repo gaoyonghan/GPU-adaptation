@@ -1,0 +1,13 @@
+{
+  "entry": "shared",
+  "dataset": "coco2017",
+  "dataset_name": "Microsoft COCO 2017 val2017",
+  "shared": "yolo_coco",
+  "profiles": [
+    "ultralytics-8.4.113-cpuvision"
+  ],
+  "ground_truth": "annotations/instances_val2017.json",
+  "external_assets": [
+    "weights"
+  ]
+}

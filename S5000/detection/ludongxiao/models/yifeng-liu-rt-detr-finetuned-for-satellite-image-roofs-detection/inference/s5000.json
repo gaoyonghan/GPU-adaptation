@@ -1,0 +1,14 @@
+{
+  "entry": "direct",
+  "dataset": "satellite-building-segmentation",
+  "dataset_name": "Satellite Building Segmentation validation",
+  "profiles": [
+    "transformers-4.51.3-cpuvision"
+  ],
+  "annotations_arg": true,
+  "dataset_arg": true,
+  "external_assets": [
+    "sources",
+    "weights"
+  ]
+}

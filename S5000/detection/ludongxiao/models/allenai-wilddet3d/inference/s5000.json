@@ -1,0 +1,22 @@
+{
+  "entry": "wilddet",
+  "dataset": "wilddet3d_val",
+  "dataset_name": "WildDet3D InTheWild v3 val",
+  "protocol": "WildDet3D 原生 3D",
+  "profiles": [
+    "transformers-4.51.3-timm-cpuvision"
+  ],
+  "source": [
+    "native",
+    ".runtime",
+    "source/WildDet3D",
+    "source/WildDet3D/third_party/sam3",
+    "source/WildDet3D/third_party/lingbot_depth",
+    "source/_deps/utils3d"
+  ],
+  "external_assets": [
+    ".runtime",
+    "source",
+    "weights"
+  ]
+}

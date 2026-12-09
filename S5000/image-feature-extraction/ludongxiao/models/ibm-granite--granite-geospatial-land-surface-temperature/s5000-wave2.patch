@@ -1,0 +1,71 @@
+--- a/inference/model.py
++++ b/inference/model.py
+@@ -11,10 +11,11 @@
+ BATCH_SIZE = 64
+ NUM_WORKERS = 8
+ WARMUP_STEPS = 3
+-os.environ.setdefault('CUDA_VISIBLE_DEVICES', GPU_ID)
++os.environ.setdefault('MUSA_VISIBLE_DEVICES', GPU_ID)
+ os.environ.setdefault('HF_ENDPOINT', 'https://hf-mirror.com')
+ os.environ.setdefault('HF_HUB_CACHE', str(Path(__file__).parent.parent/'weights/.runtime_cache'))
+ import torch
++import torch_musa
+ try:
+     from terratorch.models.model import AuxiliaryHead
+     from terratorch.tasks.tiled_inference import TiledInferenceParameters
+@@ -75,8 +76,8 @@
+     raise ValueError(f'无法识别的输出结构: {type(outputs)}')
+ 
+ def main():
+-    if not torch.cuda.is_available():
+-        raise RuntimeError('CUDA不可用，请检查环境；不自动改用CPU')
++    if not torch.musa.is_available():
++        raise RuntimeError('MUSA不可用，请检查环境；不自动改用CPU')
+     snapshot = snapshot_download(MODEL_ID, allow_patterns=['config.yaml', 'LST_model.ckpt', '*.json', '*.py'])
+     ckpt_path = hf_hub_download(repo_id=MODEL_ID, filename='LST_model.ckpt')
+     config_path = hf_hub_download(repo_id=MODEL_ID, filename='config.yaml')
+@@ -84,7 +85,7 @@
+     with compatible_config(config_path) as runtime_config:
+         infer_module = LightningInferenceModel.from_config(runtime_config, ckpt_path)
+     model = infer_module.model
+-    model.cuda().eval()
++    model.to("musa:0").eval()
+     output_dir = RUN_ARGS.output_dir.absolute()
+     output_dir.mkdir(parents=True, exist_ok=False)
+     print_model_and_environment(model, output_dir)
+--- a/inference/utils/print_model_info.py
++++ b/inference/utils/print_model_info.py
+@@ -55,6 +55,9 @@
+     elif device.type == "musa":
+         math = {"matmul_reduced_precision": bool(torch.musa.matmul.allow_tf32),
+                 "conv_reduced_precision": bool(torch.backends.mudnn.allow_tf32)}
++    elif device.type == "musa":
++        math = {"matmul_reduced_precision": bool(torch.musa.matmul.allow_tf32),
++                "conv_reduced_precision": bool(torch.backends.mudnn.allow_tf32)}
+     elif device.type == "npu":
+         math = {"matmul_reduced_precision": bool(torch.npu.matmul.allow_hf32),
+                 "conv_reduced_precision": bool(torch.npu.conv.allow_hf32)}
+@@ -80,6 +83,10 @@
+         props = torch.musa.get_device_properties(device)
+         environment["musa"] = {"name": props.name, "total_memory_bytes": props.total_memory,
+                                "runtime": getattr(torch.version, "musa", None)}
++    elif device.type == "musa":
++        props = torch.musa.get_device_properties(device)
++        environment["musa"] = {"name": props.name, "total_memory_bytes": props.total_memory,
++                               "runtime": getattr(torch.version, "musa", None)}
+     elif device.type == "npu":
+         environment["npu"] = {"name": torch.npu.get_device_name(device),
+                               "ASCEND_HOME_PATH": os.environ.get("ASCEND_HOME_PATH"),
+--- a/inference/utils/evaluate_model.py
++++ b/inference/utils/evaluate_model.py
+@@ -145,6 +145,9 @@
+     if device.type == "cuda":
+         math = {"matmul_reduced_precision": bool(torch.backends.cuda.matmul.allow_tf32),
+                 "conv_reduced_precision": bool(torch.backends.cudnn.allow_tf32)}
++    elif device.type == "musa":
++        math = {"matmul_reduced_precision": bool(torch.musa.matmul.allow_tf32),
++                "conv_reduced_precision": bool(torch.backends.mudnn.allow_tf32)}
+     elif device.type == "musa":
+         math = {"matmul_reduced_precision": bool(torch.musa.matmul.allow_tf32),
+                 "conv_reduced_precision": bool(torch.backends.mudnn.allow_tf32)}
+

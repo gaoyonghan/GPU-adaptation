@@ -1,0 +1,15 @@
+{
+  "entry": "locate",
+  "dataset": "refcoco-benchmark",
+  "dataset_name": "RefCOCO UNC val",
+  "protocol": "RefCOCO grounding",
+  "profiles": [
+    "onnx-1.18.0-ort-1.22.1-cpuvision",
+    "transformers-4.51.3-cpuvision"
+  ],
+  "external_assets": [
+    "runtime",
+    "sources",
+    "weights"
+  ]
+}

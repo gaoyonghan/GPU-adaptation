@@ -1,0 +1,87 @@
+--- a/inference/model.py
++++ b/inference/model.py
+@@ -15,10 +15,11 @@
+ IMAGE_SIZE = 320
+ PATCH_SIZE_M = 40
+ OUTPUT_GRID = 32
+-os.environ.setdefault('CUDA_VISIBLE_DEVICES', GPU_ID)
++os.environ.setdefault('MUSA_VISIBLE_DEVICES', GPU_ID)
+ os.environ.setdefault('HF_ENDPOINT', 'https://hf-mirror.com')
+ os.environ.setdefault('HF_HUB_CACHE', str(Path(__file__).resolve().parents[1] / 'weights/.runtime_cache'))
+ import torch
++import torch_musa
+ from huggingface_hub import snapshot_download
+ from inference.utils.evaluate_model import evaluate_model
+ from inference.utils.print_model_info import print_model_and_environment
+@@ -64,14 +65,14 @@
+     return outputs[0]
+ 
+ def main():
+-    if not torch.cuda.is_available():
+-        raise RuntimeError('CUDA不可用，请检查环境；不自动改用CPU')
++    if not torch.musa.is_available():
++        raise RuntimeError('MUSA不可用，请检查环境；不自动改用CPU')
+     sys.path.insert(0, str(UNIVERSAT_REPO))
+     from hubconf import UniverSat
+     snapshot = snapshot_download(MODEL_ID, allow_patterns=['*.safetensors', '*.json'])
+     processor = PrepareBatch(BUNDLE_DIR / 'normalization.json')
+     model = UniverSat.from_pretrained(str(snapshot), compile=False)
+-    model.cuda().eval()
++    model.to("musa:0").eval()
+     code_revision = 'vendored-source'.strip()
+     output_dir = RUN_ARGS.output_dir.resolve()
+     output_dir.mkdir(parents=True, exist_ok=False)
+--- a/inference/utils/evaluate_model.py
++++ b/inference/utils/evaluate_model.py
+@@ -43,9 +43,9 @@
+ def _time_forward(model, inputs, forward_fn, device, precision):
+     """参考分类案例：设备事件仅包围真实前向，输出选择/回传在此函数外。"""
+     with precision_context(device, precision):
+-        if device.type in {"cuda", "npu"}:
++        if device.type in {"cuda", "npu", "musa"}:
+             # 迁移关键点：使用对应设备的Event和Stream，不能只改model.to(device)。
+-            api = torch.cuda if device.type == "cuda" else torch.npu
++            api = getattr(torch, device.type)
+             begin, end = api.Event(enable_timing=True), api.Event(enable_timing=True)
+             stream = api.current_stream(device)
+             begin.record(stream)
+@@ -142,12 +142,15 @@
+     if device.type == "cuda":
+         math = {"matmul_reduced_precision": bool(torch.backends.cuda.matmul.allow_tf32),
+                 "conv_reduced_precision": bool(torch.backends.cudnn.allow_tf32)}
++    elif device.type == "musa":
++        math = {"matmul_reduced_precision": bool(torch.musa.matmul.allow_tf32),
++                "conv_reduced_precision": bool(torch.backends.mudnn.allow_tf32)}
+     elif device.type == "npu":
+         math = {"matmul_reduced_precision": bool(torch.npu.matmul.allow_hf32),
+                 "conv_reduced_precision": bool(torch.npu.conv.allow_hf32)}
+     else:
+         math = {"matmul_reduced_precision": False, "conv_reduced_precision": False}
+-    api = torch.cuda if device.type == "cuda" else torch.npu if device.type == "npu" else None
++    api = getattr(torch, device.type) if device.type in {"cuda", "npu", "musa"} else None
+     config = {
+         "schema": SCHEMA, "model": model_info, "preprocessing": preprocessing_info,
+         "output": {"name": output_name, "selection": "full_tensor_in_original_order"},
+--- a/inference/utils/print_model_info.py
++++ b/inference/utils/print_model_info.py
+@@ -52,6 +52,9 @@
+     if device.type == "cuda":
+         math = {"matmul_reduced_precision": bool(torch.backends.cuda.matmul.allow_tf32),
+                 "conv_reduced_precision": bool(torch.backends.cudnn.allow_tf32)}
++    elif device.type == "musa":
++        math = {"matmul_reduced_precision": bool(torch.musa.matmul.allow_tf32),
++                "conv_reduced_precision": bool(torch.backends.mudnn.allow_tf32)}
+     elif device.type == "npu":
+         math = {"matmul_reduced_precision": bool(torch.npu.matmul.allow_hf32),
+                 "conv_reduced_precision": bool(torch.npu.conv.allow_hf32)}
+@@ -71,6 +74,10 @@
+                                "cudnn": torch.backends.cudnn.version(),
+                                "visible_devices": os.environ.get("CUDA_VISIBLE_DEVICES")}
+         environment["device_status"] = command(["nvidia-smi", "--query-gpu=index,name,uuid,driver_version,memory.used,utilization.gpu", "--format=csv"])
++    elif device.type == "musa":
++        props = torch.musa.get_device_properties(device)
++        environment["musa"] = {"name": props.name, "total_memory_bytes": props.total_memory,
++                               "runtime": getattr(torch.version, "musa", None)}
+     elif device.type == "npu":
+         environment["npu"] = {"name": torch.npu.get_device_name(device),
+                               "ASCEND_HOME_PATH": os.environ.get("ASCEND_HOME_PATH"),

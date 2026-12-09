@@ -1,0 +1,34 @@
+{
+  "sequence": 55,
+  "model_id": "iitolstykh/YOLO-Face-Person-Detector",
+  "task": "detection",
+  "commands": [
+    {
+      "arguments": [
+        "__PYTHON__",
+        "__MODEL_ROOT__/inference/native/run_model.py",
+        "--dataset-root",
+        "__DATASET_ROOT__",
+        "--output-root",
+        "__OUTPUT_ROOT__/m055",
+        "--device",
+        "npu:0",
+        "--max-images",
+        "0"
+      ],
+      "environment": {
+        "PYTHONNOUSERSITE": "1",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "HF_HUB_OFFLINE": "1",
+        "TRANSFORMERS_OFFLINE": "1",
+        "YOLO_AUTOINSTALL": "false"
+      }
+    }
+  ],
+  "single_model_sample": false,
+  "smoke_commands": [],
+  "state": "runnable",
+  "accepts_max_images": true,
+  "accepts_smoke_flag": false,
+  "scoring_protocol": "coco"
+}

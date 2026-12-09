@@ -1,0 +1,294 @@
+"""Audit the pinned FP32 YOLOv10m ONNX graph, complete COCO80 run and its evidence."""
+
+import csv
+import hashlib
+import json
+import math
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PROJECT = ROOT.parents[3]
+MODEL = "onnx-community/yolov10m"
+REVISION = "ccbc5b387ba1bf7352fdd75c6fc2fec4220d6486"
+WEIGHT = "89b526498a6d55f869a6ab52e3a2eb20ad45b3711c1f7de3dd9ca0b399dfd6d7"
+WEIGHT_BYTES = 61659339
+EXPECTED_FILES = {
+    "model.onnx": WEIGHT,
+    "config.json": "b516086d7b32f0914a0317d9dcd1819785ad90486852798fe999f5adb1728daf",
+    "preprocessor_config.json": "88055f08998f4609ededb2f723beff2114fb4e3bba4f30d286e16f3867cbc738",
+}
+EXPECTED_BACKEND = "Original ONNX nodes/initializers implemented with PyTorch tensors on selected device; not ONNX Runtime MUSA EP"
+EXPECTED_OPS = {
+    "Conv", "Sigmoid", "Mul", "Split", "Add", "Concat", "MaxPool",
+    "Reshape", "Transpose", "MatMul", "Softmax", "Resize", "Sub",
+    "ReduceMax", "TopK", "Unsqueeze", "Tile", "GatherElements",
+    "Flatten", "Mod", "Div", "Cast",
+}
+EXPECTED_PROCESSOR = dict(
+    do_normalize=False, do_pad=True, do_rescale=True, do_resize=True,
+    feature_extractor_type="ImageFeatureExtractor", pad_size=640,
+    resample=2, rescale_factor=1/255, size={"longest_edge": 640},
+)
+EXPECTED_MATCHING = (
+    "All 300 rows; exact class-ID constraint with equal per-class counts; "
+    "Hungarian matching separately within each class, minimizing "
+    "sum(abs(candidate_xyxy-reference_xyxy))/640 + abs(candidate_score-reference_score). "
+    "No confidence filtering, omitted rows, cross-class matches or relaxed tolerances."
+)
+ANNOTATIONS = "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f"
+EVALUATOR = "0269061cffb8a1c30c831fdf4601e6ef6160f289d495042dc8134a4383088c10"
+POLICY = dict(
+    iou_type="bbox",
+    iou_thresholds=[(50 + 5 * i) / 100 for i in range(10)],
+    recall_thresholds=[i / 100 for i in range(101)],
+    max_detections=[1, 10, 100],
+    area_ranges=[[0, 1e10], [0, 1024], [1024, 9216], [9216, 1e10]],
+    area_labels=["all", "small", "medium", "large"],
+    use_categories=True, score_unit="fraction", undefined_metric=None,
+)
+
+
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def digest(path):
+    value = hashlib.sha256()
+    with path.open("rb") as stream:
+        for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+            value.update(chunk)
+    return value.hexdigest()
+
+
+def content_digest(value):
+    encoded = json.dumps(
+        value, ensure_ascii=False, sort_keys=True, separators=(",", ":"), allow_nan=False
+    ).encode("utf-8")
+    return hashlib.sha256(encoded).hexdigest()
+
+
+def finite(value):
+    return type(value) in (int, float) and math.isfinite(value)
+
+
+def main():
+    latest_path = ROOT / "result/latest_run.json"
+    latest = read(latest_path)
+    assert latest["state"] == "completed" and latest["model"] == MODEL
+    folder = Path(latest["run_dir"]).resolve(strict=True)
+    assert folder.parent == (ROOT / "result").resolve()
+    run, info = read(folder / "run.json"), read(folder / "model_info.json")
+    bundle = folder / "standardized_detection"
+    metrics, protocol = read(bundle / "metrics.json"), read(bundle / "protocol.json")
+    official_path = PROJECT / "dataset/coco2017/annotations/instances_val2017.json"
+    official = read(official_path)
+    assert digest(official_path) == run["annotations_sha256"] == ANNOTATIONS
+    assert read(bundle / "annotations.json") == official
+    assert len(official["images"]) == 5000 and len(official["categories"]) == 80
+    assert len(official["annotations"]) == 36781
+    image_ids = sorted(row["id"] for row in official["images"])
+    images = {row["id"]: row for row in official["images"]}
+    classes = {row["id"]: row["name"] for row in official["categories"]}
+    assert len(images) == 5000 and len(classes) == 80
+    assert run["completed_image_ids"] == protocol["completed_image_ids"] == image_ids
+    assert run["model"] == protocol["model"] == metrics["model"] == MODEL
+    assert run["dataset"] == "coco2017_val" and run["scope"] == "full"
+    assert {row["id"]: row["name"] for row in run["categories"]} == classes
+    assert protocol["schema"] == metrics["protocol"] == "model-eval/score-coco-bbox/v1"
+    assert protocol["scoring_ready"] is True
+    assert protocol["evaluation"] == metrics["evaluation"] == POLICY
+    assert protocol.get("new_metric_policy", False) is False
+    assert metrics["new_metric_policy"] is False
+    assert protocol["dataset"] == metrics["dataset"] == dict(
+        id="coco2017_val", scope="full", ground_truth="official",
+        ground_truth_source_sha256=ANNOTATIONS,
+    )
+    output_manifest = read(folder / "inference_output.json")
+    assert output_manifest == dict(
+        state="completed", task="detection", scoring_ready=True,
+        bundles=["standardized_detection"],
+    )
+
+    predictions = read(folder / "predictions.json")
+    assert 0 < len(predictions) <= 5000 * 300
+    assert len(predictions) == run["prediction_count"] == protocol["prediction_count"]
+    counts = {image_id: 0 for image_id in image_ids}
+    for row in predictions:
+        assert set(row) == {"image_id", "category_id", "bbox", "score"}
+        assert type(row["image_id"]) is int and row["image_id"] in images
+        assert type(row["category_id"]) is int and row["category_id"] in classes
+        assert finite(row["score"]) and 0 <= row["score"] <= 1
+        box = row["bbox"]
+        assert isinstance(box, list) and len(box) == 4 and all(map(finite, box))
+        assert box[2] > 0 and box[3] > 0
+        counts[row["image_id"]] += 1
+    assert max(counts.values()) <= 300
+    prediction_hash = digest(folder / "predictions.json")
+    assert prediction_hash == digest(bundle / "predictions.json") == run["predictions_sha256"]
+    assert protocol["artifact_sha256"] == metrics["input_sha256"] == {
+        "annotations.json": digest(bundle / "annotations.json"),
+        "predictions.json": prediction_hash,
+    }
+    assert metrics["input_content_sha256"] == dict(
+        annotations=content_digest(official), predictions=content_digest(predictions)
+    )
+    assert metrics["protocol_sha256"] == content_digest(protocol)
+    del predictions
+
+    with (folder / "forward_timings.csv").open(newline="", encoding="utf-8") as stream:
+        rows = list(csv.DictReader(stream))
+    assert len(rows) == 5000 and [int(row["image_id"]) for row in rows] == image_ids
+    assert all(row["file_name"] == images[int(row["image_id"])]["file_name"] for row in rows)
+    values = [float(row["forward_seconds"]) for row in rows]
+    assert all(math.isfinite(value) and value > 0 for value in values)
+    total = math.fsum(values)
+    assert run["timing"]["actual_timed_images"] == 5000
+    assert run["timing"]["warmup_iterations"] == 20
+    assert math.isclose(total, run["timing"]["total_forward_seconds"], rel_tol=0, abs_tol=1e-9)
+    assert math.isclose(1000 * total / 5000, run["timing"]["average_forward_ms_per_image"], rel_tol=0, abs_tol=1e-12)
+    assert run["device"] == info["device"] == "musa:0" and info["dtype"] == "float32"
+    assert info["execution_backend"] == EXPECTED_BACKEND
+    assert info["published_weight_file"] == "onnx/model.onnx"
+    assert info["variant"] == "original unquantized FP32"
+    assert info["image_size"] == [640, 640]
+    assert info["padding"] == "right and bottom zeros; original top-left origin"
+    assert info["output_shape"] == [1, 300, 6]
+    assert info["output_columns"] == ["xmin", "ymin", "xmax", "ymax", "score", "label_index"]
+    assert info["confidence_threshold"] == 0.0
+    assert {key: info["processor"][key] for key in EXPECTED_PROCESSOR} == EXPECTED_PROCESSOR
+    assert info["processor"]["backend"].startswith("Pillow RGB bilinear resize / NumPy CPU")
+    graph = info["graph_summary"]
+    assert graph["model_sha256"] == WEIGHT
+    assert graph["nodes"] == 422 and graph["initializers"] == 257 and graph["opset"] == 13
+    assert graph["input_name"] == "images" and graph["input_shape"] == [1, 3, 640, 640]
+    assert graph["output_name"] == "output0" and graph["output_shape"] == [1, 300, 6]
+    assert set(graph["op_counts"]) == EXPECTED_OPS
+    assert all(type(value) is int and value > 0 for value in graph["op_counts"].values())
+    assert sum(graph["op_counts"].values()) == 422
+    assert graph["topk_policy"] in ("float32_exact_integer_keys", "stable_argsort")
+    assert graph["topk_tie_rule"] == "ONNX lower original index first; scores remain unmodified"
+    assert graph["execution"] == "Original ONNX node order and initializer tensors evaluated using PyTorch on the input device; no runtime CPU fallback"
+    assert type(graph["floating_initializer_elements"]) is int and graph["floating_initializer_elements"] > 0
+    assert run["math_settings"] == dict(dtype="float32", batch_size=1, tf32=False)
+    assert metrics["scope"] == dict(
+        images=5000, completed_images=5000, categories=80,
+        predictions=run["prediction_count"],
+        empty_prediction_images=sum(value == 0 for value in counts.values()),
+    )
+    assert metrics["schema"] == "model-eval/metrics/v1" and metrics["metric_unit"] == "fraction"
+    assert metrics["inference_executed"] is False
+    assert all(value is None or (finite(value) and 0 <= value <= 1) for value in metrics["metrics"].values())
+    assert all(finite(metrics["metrics"][key]) for key in ("AP", "AP50"))
+    assert {row["category_id"]: row["name"] for row in metrics["per_category"]} == classes
+    summary = read(folder / "evaluation_summary.json")
+    assert summary["state"] == "completed" and summary["task"] == "detection"
+    assert len(summary["results"]) == 1 and summary["results"][0]["metrics"] == metrics
+    assert Path(summary["results"][0]["bundle"]).resolve() == bundle.resolve()
+    assert digest(PROJECT / "detection/evaluate.py") == latest["evaluator_sha256"] == EVALUATOR
+
+    source_manifest_path = ROOT / "weights/source_manifest.json"
+    source = read(source_manifest_path)
+    assert source["repository"] == MODEL and source["revision"] == REVISION
+    assert source["sha256"] == EXPECTED_FILES
+    assert source["published_weight_file"] == "onnx/model.onnx"
+    assert source["weight_bytes"] == WEIGHT_BYTES
+    weight_hashes = {}
+    for name, expected in EXPECTED_FILES.items():
+        weight_hashes[name] = digest(ROOT / "weights" / name)
+        assert weight_hashes[name] == expected
+    assert weight_hashes["model.onnx"] == info["weight_sha256"] == WEIGHT
+    assert info["weight_revision"] == REVISION
+    assert (ROOT / "weights/model.onnx").stat().st_size == WEIGHT_BYTES
+    config = read(ROOT / "weights/config.json")
+    labels = {int(key): value for key, value in config["id2label"].items()}
+    ordered_categories = sorted(official["categories"], key=lambda row: row["id"])
+    assert set(labels) == set(range(80)) and config["model_type"] == "yolov10"
+    assert [labels[index] for index in range(80)] == [row["name"] for row in ordered_categories]
+    if "label2id" in config:
+        assert config["label2id"] == {name: index for index, name in labels.items()}
+    assert read(ROOT / "weights/preprocessor_config.json") == EXPECTED_PROCESSOR
+    assert info["category_mapping"] == [
+        dict(label_index=index, checkpoint_name=row["name"], category_id=row["id"], coco_name=row["name"])
+        for index, row in enumerate(ordered_categories)
+    ]
+
+    runtime_path = ROOT / "result/runtime_validation.json"
+    runtime = read(runtime_path)
+    assert runtime["status"] == "passed" and runtime["model"] == MODEL
+    assert runtime["tf32"] is False and runtime["annotations_sha256"] == ANNOTATIONS
+    assert runtime["physical_gpu"] == "4" and latest["physical_gpu"] == 4
+    assert runtime["device_name"] == "MTT S5000"
+    assert runtime["weight_sha256"] == WEIGHT
+    assert runtime["onnx"] == info["onnx_version"]
+    assert runtime["onnxruntime"] == info["onnxruntime_cpu_reference_version"]
+    assert runtime["ort_providers"] == ["CPUExecutionProvider"]
+    assert runtime["ort_input_name"] == "images" and runtime["ort_output_name"] == "output0"
+    assert runtime["matching_method"] == EXPECTED_MATCHING
+    assert runtime["tolerances"] == dict(
+        boxes_atol_pixels=0.05, boxes_rtol=1e-4, scores_atol=1e-4, scores_rtol=1e-3,
+    )
+    assert {row["image_id"] for row in runtime["cases"]} == {139, 39769, 289594}
+    assert len(runtime["cases"]) == 3
+    for case in runtime["cases"]:
+        image = images[case["image_id"]]
+        assert case["status"] == "passed" and case["file_name"] == image["file_name"]
+        assert case["image_sha256"] == digest(official_path.parents[1] / "val2017" / image["file_name"])
+        assert case["output_shape"] == [1, 300, 6] and case["input_shape"] == [1, 3, 640, 640]
+        assert set(case["decoded_predictions"]) == {"onnxruntime_cpu", "torch_cpu", "musa"}
+        assert all(type(value) is int and 0 <= value <= 300 for value in case["decoded_predictions"].values())
+        assert len(case["comparisons"]) == 2
+        assert {row["candidate"] for row in case["comparisons"]} == {"PyTorch CPU FP32", "MUSA FP32"}
+        for comparison in case["comparisons"]:
+            assert comparison["status"] == "passed" and comparison["reference"] == "ONNX Runtime CPU FP32"
+            assert comparison["rows"] == 300 and comparison["all_classes_equal"] is True
+            ref_counts, actual_counts = comparison["reference_class_counts"], comparison["candidate_class_counts"]
+            assert ref_counts == actual_counts and len(ref_counts) == 80 and sum(ref_counts) == 300
+            assert all(type(value) is int and value >= 0 for value in ref_counts)
+            assert sorted(comparison["matched_candidate_indices"]) == list(range(300))
+            for key in ("boxes_max_absolute_difference_pixels", "scores_max_absolute_difference", "mean_matching_cost"):
+                assert finite(comparison[key]) and comparison[key] >= 0
+            assert comparison["scores_max_absolute_difference"] <= 0.001100000001
+    assert runtime["model_info"] == info
+    assert runtime["cpu_model_info"]["weight_sha256"] == WEIGHT
+    assert runtime["cpu_model_info"]["weight_revision"] == REVISION
+    assert runtime["cpu_model_info"]["device"] == "cpu" and runtime["cpu_model_info"]["dtype"] == "float32"
+    assert runtime["cpu_model_info"]["graph_summary"]["model_sha256"] == WEIGHT
+
+    evidence_paths = [
+        latest_path, runtime_path, source_manifest_path,
+        PROJECT / "detection/evaluate.py",
+        *(folder / name for name in (
+            "run.json", "model_info.json", "predictions.json", "forward_timings.csv",
+            "inference_output.json", "evaluation_summary.json",
+            "standardized_detection/annotations.json", "standardized_detection/predictions.json",
+            "standardized_detection/protocol.json", "standardized_detection/metrics.json",
+        )),
+        ROOT / "inference.py", *sorted((ROOT / "inference").glob("*.py")),
+    ]
+    evidence = {str(path): digest(path) for path in evidence_paths}
+    snapshot = folder / "evaluation_sources/source_sha256.json"
+    if snapshot.is_file():
+        for name, expected in read(snapshot).items():
+            path = (snapshot.parent / name).resolve(strict=True)
+            assert path.is_relative_to(snapshot.parent.resolve()) and digest(path) == expected
+            current_source = ROOT / name
+            if name.startswith(("inference/", "weights/")) or name == "inference.py":
+                assert current_source.is_file() and digest(current_source) == expected
+        evidence[str(snapshot)] = digest(snapshot)
+    report = dict(
+        status="passed", model=MODEL, run_dir=str(folder), images=5000, categories=80,
+        ground_truth_boxes=36781, predictions=run["prediction_count"], metrics=metrics["metrics"],
+        average_forward_ms_per_image=1000 * total / 5000, total_forward_seconds=total,
+        official_annotation_sha256=ANNOTATIONS, evaluator_sha256=EVALUATOR,
+        weight_sha256=WEIGHT, weight_revision=REVISION,
+        weight_file_sha256=weight_hashes, execution_backend=EXPECTED_BACKEND,
+        graph_summary=graph, maximum_output_rows_per_image=300, evidence_sha256=evidence,
+    )
+    (folder / "delivery_audit.json").write_text(
+        json.dumps(report, indent=2, allow_nan=False) + "\n", encoding="utf-8"
+    )
+    print(json.dumps(report, indent=2, allow_nan=False))
+
+
+if __name__ == "__main__":
+    main()

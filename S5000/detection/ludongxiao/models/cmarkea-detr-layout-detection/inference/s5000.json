@@ -1,0 +1,14 @@
+{
+  "entry": "shared",
+  "dataset": "doclaynet_test",
+  "dataset_name": "IBM DocLayNet Core test",
+  "shared": "detr_coco",
+  "profiles": [
+    "transformers-4.51.3-timm-cpuvision",
+    "onnx-1.18.0-ort-1.22.1-cpuvision"
+  ],
+  "protocol": "COCO bbox + 前景宏平均像素 F1",
+  "external_assets": [
+    "weights"
+  ]
+}

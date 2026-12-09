@@ -1,0 +1,6 @@
+--- ultralytics/yolo/utils/__init__.py
++++ ultralytics/yolo/utils/__init__.py
+@@ -401,2 +401,2 @@
+     elif LINUX:
+-        path = Path.home() / '.config' / sub_dir
++        path = Path(os.environ.get('YOLO_CONFIG_DIR', Path.home() / '.config' / sub_dir))

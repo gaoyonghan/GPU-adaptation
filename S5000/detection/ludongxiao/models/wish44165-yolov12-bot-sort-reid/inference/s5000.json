@@ -1,0 +1,14 @@
+{
+  "entry": "tracking",
+  "dataset": "antiuav-track3",
+  "dataset_name": "Anti-UAV Track 3 val",
+  "profiles": [
+    "ultralytics-8.3.228-cpuvision"
+  ],
+  "protocol": "逐帧 COCO bbox",
+  "external_assets": [
+    "reid_runtime",
+    "sources",
+    "weights"
+  ]
+}

@@ -1,0 +1,86 @@
+--- a/inference/model.py
++++ b/inference/model.py
+@@ -29,10 +29,10 @@
+  return outputs
+ 
+ def extract(a):
+- if a.device.startswith('npu'):
+-  import torch_npu
+-  if not torch.npu.is_available():raise RuntimeError('NPU unavailable; source CANN set_env.sh first')
+-  torch.npu.set_device(a.device)
++ if a.device.startswith('musa'):
++  import torch_musa
++  if not torch.musa.is_available():raise RuntimeError('MUSA unavailable')
++  torch.musa.set_device(a.device)
+  elif not torch.cuda.is_available():raise RuntimeError('CUDA unavailable')
+  snapshot=a.weights
+  if FAMILY=='hf':
+--- a/inference/utils/print_model_info.py
++++ b/inference/utils/print_model_info.py
+@@ -55,6 +55,9 @@
+     elif device.type == "musa":
+         math = {"matmul_reduced_precision": bool(torch.musa.matmul.allow_tf32),
+                 "conv_reduced_precision": bool(torch.backends.mudnn.allow_tf32)}
++    elif device.type == "musa":
++        math = {"matmul_reduced_precision": bool(torch.musa.matmul.allow_tf32),
++                "conv_reduced_precision": bool(torch.backends.mudnn.allow_tf32)}
+     elif device.type == "npu":
+         math = {"matmul_reduced_precision": bool(torch.npu.matmul.allow_hf32),
+                 "conv_reduced_precision": bool(torch.npu.conv.allow_hf32)}
+@@ -78,6 +81,10 @@
+         props = torch.musa.get_device_properties(device)
+         environment["musa"] = {"name": props.name, "total_memory_bytes": props.total_memory,
+                                "runtime": getattr(torch.version, "musa", None)}
++    elif device.type == "musa":
++        props = torch.musa.get_device_properties(device)
++        environment["musa"] = {"name": props.name, "total_memory_bytes": props.total_memory,
++                               "runtime": getattr(torch.version, "musa", None)}
+     elif device.type == "npu":
+         environment["npu"] = {"name": torch.npu.get_device_name(device),
+                               "ASCEND_HOME_PATH": os.environ.get("ASCEND_HOME_PATH"),
+--- a/inference/utils/evaluate_model.py
++++ b/inference/utils/evaluate_model.py
+@@ -137,6 +137,9 @@
+     if device.type == "cuda":
+         math = {"matmul_reduced_precision": bool(torch.backends.cuda.matmul.allow_tf32),
+                 "conv_reduced_precision": bool(torch.backends.cudnn.allow_tf32)}
++    elif device.type == "musa":
++        math = {"matmul_reduced_precision": bool(torch.musa.matmul.allow_tf32),
++                "conv_reduced_precision": bool(torch.backends.mudnn.allow_tf32)}
+     elif device.type == "musa":
+         math = {"matmul_reduced_precision": bool(torch.musa.matmul.allow_tf32),
+                 "conv_reduced_precision": bool(torch.backends.mudnn.allow_tf32)}
+--- a/inference/utils/evaluate_native.py
++++ b/inference/utils/evaluate_native.py
+@@ -57,9 +57,9 @@
+ def _time_forward(model, inputs, forward_fn, device, precision):
+     """参考分类案例：设备事件仅包围真实前向，输出选择/回传在此函数外。"""
+     with precision_context(device, precision):
+-        if device.type in {"cuda", "npu"}:
++        if device.type in {"cuda", "npu", "musa"}:
+             # 迁移关键点：使用对应设备的Event和Stream，不能只改model.to(device)。
+-            api = torch.cuda if device.type == "cuda" else torch.npu
++            api = getattr(torch, device.type)
+             begin, end = (
+                 api.Event(enable_timing=True),
+                 api.Event(enable_timing=True),
+@@ -232,6 +232,9 @@
+                 torch.backends.cudnn.allow_tf32
+             ),
+         }
++    elif device.type == "musa":
++        math = {"matmul_reduced_precision": bool(torch.musa.matmul.allow_tf32),
++                "conv_reduced_precision": bool(torch.backends.mudnn.allow_tf32)}
+     elif device.type == "npu":
+         math = {
+             "matmul_reduced_precision": bool(torch.npu.matmul.allow_hf32),
+@@ -246,7 +249,7 @@
+     api = (
+         torch.cuda
+         if device.type == "cuda"
+-        else torch.npu if device.type == "npu" else None
++        else getattr(torch, device.type) if device.type in {"npu", "musa"} else None
+     )
+ 
+     config = {
+

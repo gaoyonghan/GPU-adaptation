@@ -1,0 +1,14 @@
+{
+  "entry": "direct",
+  "dataset": "lvis_v1",
+  "dataset_name": "LVIS v1 val",
+  "profiles": [
+    "transformers-4.51.3-cpuvision",
+    "lvis-0.5.3"
+  ],
+  "protocol": "LVIS v1（见模型 README）",
+  "native_score": "score_lvis.py",
+  "external_assets": [
+    "weights"
+  ]
+}

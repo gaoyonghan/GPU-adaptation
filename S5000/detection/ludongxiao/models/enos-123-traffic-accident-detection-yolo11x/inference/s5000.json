@@ -1,0 +1,13 @@
+{
+  "entry": "direct",
+  "dataset": "roboflow-traffic-accident-detection-v1-val",
+  "dataset_name": "Roboflow Traffic Accident Detection v1 val",
+  "profiles": [
+    "ultralytics-8.4.21"
+  ],
+  "annotations_arg": true,
+  "external_assets": [
+    "sources",
+    "weights"
+  ]
+}

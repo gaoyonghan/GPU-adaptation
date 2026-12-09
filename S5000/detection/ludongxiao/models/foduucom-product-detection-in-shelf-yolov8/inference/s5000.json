@@ -1,0 +1,16 @@
+{
+  "entry": "sku",
+  "dataset": "sku110k_test",
+  "dataset_name": "SKU-110K_fixed test",
+  "smoke_images": 10,
+  "protocol": "COCO bbox + SKU-110K Challenge",
+  "profiles": [
+    "ultralytics-8.0.43-bucket",
+    "ultralytics-8.3.228-cpuvision"
+  ],
+  "external_assets": [
+    ".runtime",
+    "official",
+    "weights"
+  ]
+}

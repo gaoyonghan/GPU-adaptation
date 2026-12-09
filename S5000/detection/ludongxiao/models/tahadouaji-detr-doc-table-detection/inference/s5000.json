@@ -1,0 +1,12 @@
+{
+  "entry": "shard",
+  "dataset": "icdar2019_ctdar_tracka_test",
+  "dataset_name": "ICDAR 2019 cTDaR Track A test",
+  "ground_truth": "annotations.json",
+  "profiles": [
+    "transformers-4.51.3-timm-cpuvision"
+  ],
+  "external_assets": [
+    "weights"
+  ]
+}
