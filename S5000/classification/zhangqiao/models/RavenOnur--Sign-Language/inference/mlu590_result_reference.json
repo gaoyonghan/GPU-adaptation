@@ -1,0 +1,25 @@
+{
+  "rows": 7172,
+  "top1_sha256": "6bd8173c519b0c28eaa89ba8cab614e6b0c3ddc576b0f2258bcac001493fdb88",
+  "top5_sha256": "1a5accd599d2fbcf3de955ae9b959eb22e6b7c878cdc432a01abab25b7c53b80",
+  "metrics": {
+    "accuracy": 0.11015058561070831,
+    "top1_accuracy": 0.11015058561070831,
+    "top5_accuracy": 0.28653095370886783,
+    "balanced_accuracy": 0.1253720554900948,
+    "macro_precision_over_evaluated_target_classes": 0.06326200115933256,
+    "macro_recall_over_evaluated_target_classes": 0.1253720554900948,
+    "macro_f1_over_evaluated_target_classes": 0.06862535090457485,
+    "weighted_f1": 0.06440368448484707
+  },
+  "timing": {
+    "definition": "synchronized forward total / actual timed images * 1000; excludes CSV parsing, preprocessing, H2D, D2H and scoring; includes first forward",
+    "phase": "full",
+    "batch_size": 32,
+    "dtype": "torch.float32",
+    "device": "MLU590-M9D",
+    "forward_seconds": 7.323225961998105,
+    "timed_images": 7172,
+    "mean_forward_ms_per_image": 1.0210856054096633
+  }
+}

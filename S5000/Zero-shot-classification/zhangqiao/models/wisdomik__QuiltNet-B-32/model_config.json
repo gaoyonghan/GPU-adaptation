@@ -1,0 +1,82 @@
+{
+  "model_id": "wisdomik/QuiltNet-B-32",
+  "revision": "8ce77289ce35a90b2f1db1137dfa4bc2df175e33",
+  "scope": "user_decision_all_77_top20",
+  "historical_task": "QuiltNet官方评测器",
+  "backend": "OpenCLIP local config/checkpoint",
+  "runtime_backend": "OpenCLIP",
+  "handoff_status": "native_entry_integrated",
+  "historical_acceptance": "严格官方指标对齐",
+  "official_datasets": "PatchCamelyon official test",
+  "native_evaluator": "evaluation_audit/evaluate_quiltnet_pcam_official.py",
+  "weight_reference": "weights",
+  "evidence": [
+    {
+      "source": "results/quiltnet_pcam_official/summary.json",
+      "snapshot": "../../.maintenance/result_reorganization/originals/wisdomik__QuiltNet-B-32/result/history/evidence_01.json"
+    }
+  ],
+  "remaining_work": [],
+  "a100_validated": false,
+  "official_dataset": null,
+  "standard_dataset": null,
+  "primary_metrics": [
+    "top1_accuracy"
+  ],
+  "metric_unit": "fraction",
+  "classification_protocol_status": "native_protocol_and_historical_result_indexed",
+  "official_claim": null,
+  "weight_reference_before_packaging": "models/wisdomik/QuiltNet-B-32",
+  "current_evaluation": {
+    "evaluations": [
+      {
+        "dataset": "PatchCamelyon official test, 32,768 rows",
+        "metric": "top1_accuracy",
+        "value": 0.645477294921875,
+        "metric_unit": "fraction",
+        "sample_count": 32768,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_01",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      }
+    ],
+    "evaluator": "inference/s5000/run_quilt_paired.py",
+    "source_evaluator": "evaluation_audit/evaluate_quiltnet_pcam_official.py",
+    "weight_directory": "weights",
+    "default_entry_status": "native_entry_static_checks_passed",
+    "full_gpu_rerun_verified_in_current_layout": false,
+    "adapter_original_path": "/data/zhoujianjie/environment_setup/run_quilt_paired.py",
+    "adapter_dependencies_status": "requires_environment_setup_and_original_runtime_path_adaptation",
+    "entrypoint": "inference.py"
+  },
+  "native_entry": {
+    "runner": "direct",
+    "arguments": [],
+    "required_paths": [
+      "weights/download_receipt.json",
+      "inference/s5000/run_quilt_paired.py",
+      "/data/zhoujianjie/environment_setup/run_model.py",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
+      "/data/model inference for GPU adaptation/zero-shot-classification/zhoujianjie/dataset_indexes/pcam_test"
+    ],
+    "default_output": "result/a100_<UTC timestamp>"
+  },
+  "required_model_files": [
+    "config.json",
+    "download_receipt.json",
+    "merges.txt",
+    "open_clip_config.json",
+    "preprocessor_config.json",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "vocab.json"
+  ]
+}

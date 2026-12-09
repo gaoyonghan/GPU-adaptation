@@ -1,0 +1,126 @@
+{
+  "model": "magic-leap-community/superpoint",
+  "matcher": {
+    "name": "mutual_nearest_neighbor",
+    "descriptor_normalization": "L2",
+    "nearest_metric": "maximum cosine similarity; equivalent to minimum normalized L2 distance",
+    "ratio_test": false,
+    "descriptor_distance_threshold": null,
+    "ties": "first descriptor index returned by torch.argmax",
+    "score": "(clamp(cosine_similarity,-1,1)+1)/2; not calibrated probability"
+  },
+  "weights_sha256": {
+    "config.json": "3a63c1b043b4ede26fdbaddcbf4d97add21ae1191ba0248e26b38880aab286d6",
+    "preprocessor_config.json": "e5e65c8f05df6039c96e545998ef9b16d150453defeee47c7a640ba9109a71fc",
+    "model.safetensors": "1daf35c4ed78b386f7a8d3744f8160e72a30a749360a04a27ae886ff5a3ce23e"
+  },
+  "evaluator_sha256": "94b2a584a8d54af5f67a862c0feb795c638be79196939519a0581c4aefe45b20",
+  "pair_manifest_sha256": "e1f40c4e3ace2c0e97d8df79f7f64a2c2f84af3d85cf917dcd1aad21f490dfbf",
+  "protocol": {
+    "schema": "hpatches-matching-v1",
+    "model": "magic-leap-community/superpoint",
+    "device": "mlu:0",
+    "dtype": "float32",
+    "matmul_tf32": false,
+    "convolution_tf32": false,
+    "batch_size_pairs": 1,
+    "max_keypoints_per_image": 1024,
+    "resize_long_edge_max": 1024,
+    "upsample": false,
+    "resize_interpolation": "PIL bilinear",
+    "resize_coordinate_mapping": "(resized_xy+0.5)/actual_scale-0.5",
+    "color": "PIL grayscale replicated to RGB after resize; float32 [0,1]",
+    "nms_radius": 4,
+    "detection_threshold": 0.005,
+    "border_removal_distance": 4,
+    "matcher": {
+      "name": "mutual_nearest_neighbor",
+      "descriptor_normalization": "L2",
+      "nearest_metric": "maximum cosine similarity; equivalent to minimum normalized L2 distance",
+      "ratio_test": false,
+      "descriptor_distance_threshold": null,
+      "ties": "first descriptor index returned by torch.argmax",
+      "score": "(clamp(cosine_similarity,-1,1)+1)/2; not calibrated probability"
+    },
+    "warmup_pairs": 5,
+    "all_sequences": false,
+    "excluded_sequences": [
+      "i_contruction",
+      "i_crownnight",
+      "i_dc",
+      "i_pencils",
+      "i_whitebuilding",
+      "v_artisans",
+      "v_astronautis",
+      "v_talent"
+    ],
+    "limit_pairs": 0,
+    "num_sequences": 108,
+    "num_pairs": 540,
+    "feature_caching": false,
+    "timing_definition": "synchronized wall time of SuperPoint(image0)+SuperPoint(image1)+mutual nearest-neighbor matching; excludes load, CPU resize, H2D, D2H, disk I/O, CPU homography estimation",
+    "weights_sha256": "1daf35c4ed78b386f7a8d3744f8160e72a30a749360a04a27ae886ff5a3ce23e",
+    "config_sha256": "3a63c1b043b4ede26fdbaddcbf4d97add21ae1191ba0248e26b38880aab286d6",
+    "preprocessor_config_sha256": "e5e65c8f05df6039c96e545998ef9b16d150453defeee47c7a640ba9109a71fc",
+    "weight_loading": {
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "mismatched_keys": [],
+      "error_msgs": []
+    },
+    "versions": {
+      "python": "3.12.3",
+      "torch": "2.11.0+cpu",
+      "device_runtime": {
+        "backend": "mlu",
+        "torch_mlu": "1.33.1+torch2.11.0",
+        "cnnl_tf32": false,
+        "matmul_tf32": false
+      },
+      "transformers": "4.57.1"
+    },
+    "implementation_sha256": {
+      "adapter.py": "f2e27785a1d73f820321629ed68b116a119bbc451f8ff6e170a01193e0f55518",
+      "predict.py": "a1cc2276b907a22310d95b2f687e2d9bec94b07dda59ef1ea7e5d0887ad9692b",
+      "common.py": "41c576d0a5b67cff0d662ad4e5b9a7a51437be88cbbe2385d19bd0a7fcc1c7c9",
+      "device_runtime.py": "2f1065763102d87d77bb20d1bddb0245c332852eb01e941cc64861d39fbb862c"
+    }
+  },
+  "metrics": {
+    "num_pairs": 540,
+    "zero_match_pairs": 0,
+    "homography_estimation_failures": 0,
+    "mean_matches_per_pair": 519.0907407407408,
+    "matching_precision_macro": {
+      "1": 0.3151474155496732,
+      "3": 0.6546384956190363,
+      "5": 0.7337625573965857
+    },
+    "matching_precision_micro": {
+      "1": 0.3416122921490213,
+      "3": 0.7043441345087029,
+      "5": 0.7859290996721475
+    },
+    "homography_success_rate": {
+      "1": 0.3925925925925926,
+      "3": 0.7351851851851852,
+      "5": 0.8537037037037037
+    },
+    "homography_auc": {
+      "1": 0.17956581092879373,
+      "3": 0.45540898008564823,
+      "5": 0.5984121998794061
+    }
+  },
+  "timing": {
+    "timed_pairs": 540,
+    "timed_images": 1080,
+    "feature_extraction_total_seconds": 13.28136932104826,
+    "matching_total_seconds": 0.3766604159027338,
+    "forward_total_seconds": 13.658029736950994,
+    "mean_forward_ms_per_pair": 25.292647661020357,
+    "mean_forward_ms_per_image_equivalent": 12.646323830510179,
+    "run_wall_seconds_including_warmup_and_io": 30.240541772916913
+  },
+  "cuda_hardware_tested": false
+}

@@ -1,0 +1,104 @@
+{
+  "state": "completed",
+  "model": "facebook/deit-small-patch16-224",
+  "dataset": "ImageNet-1K",
+  "split": "validation",
+  "samples": 50000,
+  "classes": 1000,
+  "batch_size": 32,
+  "result": "/home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/facebook_deit-small-patch16-224/result/run_001",
+  "metrics": {
+    "accuracy": 0.77138,
+    "top1_accuracy": 0.77138,
+    "top5_accuracy": 0.93052,
+    "balanced_accuracy": 0.7713800000000001,
+    "macro_precision_over_evaluated_target_classes": 0.7761297586886527,
+    "macro_recall_over_evaluated_target_classes": 0.7713800000000001,
+    "macro_f1_over_evaluated_target_classes": 0.767369824632677,
+    "weighted_f1": 0.7673698246326772
+  },
+  "timing": {
+    "forward_seconds": 32.76891512051225,
+    "forward_ms_per_image": 0.655378302410245,
+    "mean_forward_ms_per_image": 0.655378302410245,
+    "measured_batches": 1563,
+    "timed_images": 50000,
+    "unit": "ms/image",
+    "averaging": "Total measured forward seconds * 1000 / evaluated image count; includes the final partial batch, excludes warmup.",
+    "forward_scope": "Wall time per model forward with MUSA synchronization immediately before the timer and after the forward; excludes input transfer, decode, preprocessing, postprocessing and result writes."
+  },
+  "original_labels_verified": true,
+  "class_order_verified": true,
+  "weight_loading": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "declared_architecture": [
+    "ViTForImageClassification"
+  ],
+  "preprocessing": {
+    "source": "local official preprocessor_config.json",
+    "input_shape": [
+      3,
+      224,
+      224
+    ],
+    "rgb": true,
+    "random_augmentation": false,
+    "processor_configuration": {
+      "_processor_class": null,
+      "do_resize": true,
+      "do_rescale": true,
+      "do_normalize": true,
+      "size": {
+        "height": 224,
+        "width": 224
+      },
+      "resample": 2,
+      "rescale_factor": 0.00392156862745098,
+      "image_mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "image_std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "do_convert_rgb": null,
+      "image_processor_type": "ViTImageProcessor"
+    }
+  },
+  "cpu_musa_validation": {
+    "samples": [
+      "ILSVRC2012_val_00021531_n07734744.JPEG",
+      "ILSVRC2012_val_00019552_n02841315.JPEG",
+      "ILSVRC2012_val_00000775_n02514041.JPEG"
+    ],
+    "max_abs_logit_difference": 4.363059997558594e-05,
+    "cpu_top1": [
+      992,
+      447,
+      389
+    ],
+    "musa_top1": [
+      992,
+      447,
+      389
+    ],
+    "passed": true
+  },
+  "scorer_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5",
+  "environment": {
+    "python": "3.10.22",
+    "platform": "Linux-5.15.0-105-generic-x86_64-with-glibc2.35",
+    "torch": "2.11.0.post2+musa5.2.0",
+    "torch_musa": "2.11.0.post2+musa5.2.0",
+    "transformers": "4.57.6",
+    "numpy": "1.26.4",
+    "pillow": "12.3.0"
+  }
+}

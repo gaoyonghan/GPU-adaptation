@@ -1,0 +1,35 @@
+{
+  "schema": "hengxiang/single-label-dataset/v1",
+  "task": "single_label_classification",
+  "dataset_id": "kather_crc_val_he_7k",
+  "split": "test",
+  "sample_count": 7180,
+  "class_count": 9,
+  "asset_root": "../../../../../../dataset/kather_crc_val_he_7k",
+  "source": {
+    "native_main_metric": "weighted_f1",
+    "class_codes": [
+      "ADI",
+      "BACK",
+      "DEB",
+      "LYM",
+      "MUC",
+      "MUS",
+      "NORM",
+      "STR",
+      "TUM"
+    ]
+  },
+  "source_annotations_sha256": {
+    "datasets/evaluation/plip_kather_crc_val_he_7k_official/kather_test.csv": "0e8200036722a706945b51a6cb58f2dc6f98d5d89a6f60131a0712f490218a4f"
+  },
+  "artifact_sha256": {
+    "classes.json": "fe7e88128c5995225c82d1a09ed2dcf554e16fc1990e8756a16438a061e51a3a",
+    "samples.jsonl": "68601f38e3320a17816955efe94e6e93483bcc44631ec4ae2d7debdbc92e7840"
+  },
+  "preprocessing": "model-specific frozen official preprocessing, not applied to stored data",
+  "class_names_role": "name is for display/scoring only; native_name preserves source text; model prompts remain model-specific",
+  "native_empty_class_name_ids": [],
+  "official_acceptance": "not assessed by dataset normalization",
+  "source_asset_content_hashes_recomputed": false
+}

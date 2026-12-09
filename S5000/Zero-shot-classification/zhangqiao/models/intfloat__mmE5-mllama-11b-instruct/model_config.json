@@ -1,0 +1,87 @@
+{
+  "model_id": "intfloat/mmE5-mllama-11b-instruct",
+  "revision": "cbb328b9bf9ff5362c852c3166931903226d46f1",
+  "scope": "user_decision_all_77_top20",
+  "historical_task": "MMEB官方评测器",
+  "backend": "Transformers MllamaForConditionalGeneration (GPU/CPU dispatch)",
+  "runtime_backend": "Transformers MllamaForConditionalGeneration (GPU/CPU dispatch)",
+  "handoff_status": "native_entry_integrated",
+  "historical_acceptance": "严格官方指标对齐",
+  "official_datasets": "MMEB Country211 official test",
+  "native_evaluator": "evaluation_audit/evaluate_mme5_country211_official.py",
+  "weight_reference": "weights",
+  "evidence": [
+    {
+      "source": "results/mme5_mmeb_official/country211_strict/summary.json",
+      "snapshot": "../../.maintenance/result_reorganization/originals/intfloat__mmE5-mllama-11b-instruct/result/history/evidence_01.json"
+    }
+  ],
+  "remaining_work": [],
+  "a100_validated": false,
+  "official_dataset": null,
+  "standard_dataset": null,
+  "primary_metrics": [
+    "top1_accuracy"
+  ],
+  "metric_unit": "fraction",
+  "classification_protocol_status": "native_protocol_and_historical_result_indexed",
+  "official_claim": null,
+  "weight_reference_before_packaging": "models/intfloat/mmE5-mllama-11b-instruct",
+  "current_evaluation": {
+    "evaluations": [
+      {
+        "dataset": "MMEB Country211 official test",
+        "metric": "top1_accuracy",
+        "value": 0.354,
+        "metric_unit": "fraction",
+        "sample_count": 1000,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_01",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      }
+    ],
+    "evaluator": "inference/s5000/mme5_native_a100.py",
+    "source_evaluator": "evaluation_audit/evaluate_mme5_country211_official.py",
+    "weight_directory": "weights",
+    "default_entry_status": "native_entry_static_checks_passed",
+    "full_gpu_rerun_verified_in_current_layout": false,
+    "adapter_original_path": "/data/zhoujianjie/environment_setup/mme5_native_a100.py",
+    "adapter_dependencies_status": "requires_environment_setup_and_original_runtime_path_adaptation",
+    "protocol_note": "The original evaluator calls the metric Precision@1/acc; its 211 fixed country-name candidates form a single-label classification task.",
+    "entrypoint": "inference.py"
+  },
+  "native_entry": {
+    "runner": "special",
+    "arguments": [],
+    "required_paths": [
+      "weights/download_receipt.json",
+      "inference/s5000/mme5_native_a100.py",
+      "/data/zhoujianjie/environment_setup/run_model.py",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
+      "/data/model inference for GPU adaptation/dataset/mmeb_runtime",
+      "/data/zhoujianjie/environment_setup/mme5_dataset_root",
+      "/data/zhoujianjie/environment_setup/mme5_image_root",
+      "/data/zhoujianjie/environment_setup/native_mme5_python.py",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/mmE5_official_4818cdf"
+    ],
+    "default_output": "result/a100_<UTC timestamp>"
+  },
+  "required_model_files": [
+    "config.json",
+    "download_receipt.json",
+    "generation_config.json",
+    "model.safetensors.index.json",
+    "modules.json",
+    "preprocessor_config.json",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "samples": [
+    "ILSVRC2012_val_00027555_n01824575.JPEG",
+    "ILSVRC2012_val_00017692_n02123597.JPEG",
+    "ILSVRC2012_val_00047220_n04399382.JPEG"
+  ],
+  "includes_unmapped_class_image": true,
+  "max_abs_logit_error": 6.866455078125e-05,
+  "native_top1_equal": true,
+  "restricted_top1_equal": true,
+  "rtol": 0.001,
+  "atol": 0.0001,
+  "output_shape": [
+    3,
+    21843
+  ],
+  "device": "musa:2"
+}

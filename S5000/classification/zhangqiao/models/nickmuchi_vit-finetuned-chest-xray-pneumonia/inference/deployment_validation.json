@@ -1,0 +1,98 @@
+{
+  "status": "completed",
+  "images": 624,
+  "split": "test",
+  "normal": 234,
+  "pneumonia": 390,
+  "metrics": {
+    "accuracy": 0.9535256410256411,
+    "top1_accuracy": 0.9535256410256411,
+    "top5_accuracy": null,
+    "balanced_accuracy": 0.9491452991452991,
+    "macro_precision_over_evaluated_target_classes": 0.9515052377647797,
+    "macro_recall_over_evaluated_target_classes": 0.9491452991452991,
+    "macro_f1_over_evaluated_target_classes": 0.9502986857825567,
+    "weighted_f1": 0.9534647550776583
+  },
+  "metric_status": {
+    "top5_accuracy": "not_applicable_fewer_than_five_classes"
+  },
+  "per_class": [
+    {
+      "category_id": 0,
+      "support": 234,
+      "precision": 0.9437229437229437,
+      "recall": 0.9316239316239316,
+      "f1": 0.9376344086021505
+    },
+    {
+      "category_id": 1,
+      "support": 390,
+      "precision": 0.9592875318066157,
+      "recall": 0.9666666666666667,
+      "f1": 0.9629629629629629
+    }
+  ],
+  "confusion_matrix": {
+    "NORMAL->NORMAL": 218,
+    "NORMAL->PNEUMONIA": 16,
+    "PNEUMONIA->PNEUMONIA": 377,
+    "PNEUMONIA->NORMAL": 13
+  },
+  "timing": {
+    "forward_seconds": 1.2772117862477899,
+    "forward_ms_per_image": 2.046813760012484,
+    "mean_forward_ms_per_image": 2.046813760012484,
+    "measured_batches": 20,
+    "timed_images": 624,
+    "unit": "ms/image",
+    "averaging": "Total measured forward seconds * 1000 / evaluated image count; includes the final partial batch, excludes warmup.",
+    "forward_scope": "Wall time per model forward with MUSA synchronization immediately before the timer and after the forward; excludes input transfer, decode, preprocessing, postprocessing and result writes."
+  },
+  "execution": {
+    "hostname": "ecs-ee681bdb",
+    "pid": 559950,
+    "python_executable": "/home/ecs-user/workspace/shared/miniconda3/envs/wangxu_musa/bin/python",
+    "backend": "musa",
+    "model_parameter_device": "musa:1",
+    "model_parameter_dtype": "torch.float32",
+    "input_device": "musa:1",
+    "output_device": "musa:1",
+    "first_input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "first_output_shape": [
+      32,
+      2
+    ]
+  },
+  "weight_loading": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "unified_matches_native": true,
+  "folder_label_checks": 624,
+  "cpu_musa": {
+    "samples": [
+      "NORMAL/IM-0001-0001.jpeg",
+      "PNEUMONIA/person100_bacteria_475.jpeg",
+      "PNEUMONIA/person99_bacteria_474.jpeg"
+    ],
+    "max_abs_logit_error": 1.7881393432617188e-06,
+    "top1_equal": true,
+    "rtol": 0.001,
+    "atol": 0.0001,
+    "shape": [
+      3,
+      2
+    ]
+  },
+  "shared_evaluator_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5",
+  "entry_sha256": "4f07e1e3ae50465b5b6183650ee62444b6ee48b5901cbf8544f6191cf7be1cd2",
+  "reference_unchanged": true
+}

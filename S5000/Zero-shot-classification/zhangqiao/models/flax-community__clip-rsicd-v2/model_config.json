@@ -1,0 +1,81 @@
+{
+  "model_id": "flax-community/clip-rsicd-v2",
+  "revision": "fbe163da0609a2f185c22bb3af7b54ebad5a1800",
+  "scope": "user_decision_all_77_top20",
+  "historical_task": "RSICD官方评测器",
+  "backend": "Transformers AutoModel/AutoProcessor",
+  "runtime_backend": "Transformers AutoModel/AutoProcessor",
+  "handoff_status": "native_entry_integrated",
+  "historical_acceptance": "严格官方指标对齐",
+  "official_datasets": "RSICD official test",
+  "native_evaluator": "evaluation_audit/evaluate_clip_rsicd_official.py",
+  "weight_reference": "weights",
+  "evidence": [
+    {
+      "source": "results/clip_rsicd_official/flax-community/clip-rsicd-v2/summary.json",
+      "snapshot": "../../.maintenance/result_reorganization/originals/flax-community__clip-rsicd-v2/result/history/evidence_01.json"
+    }
+  ],
+  "remaining_work": [],
+  "a100_validated": false,
+  "official_dataset": null,
+  "standard_dataset": null,
+  "primary_metrics": [
+    "top1_accuracy"
+  ],
+  "metric_unit": "fraction",
+  "classification_protocol_status": "native_protocol_and_historical_result_indexed",
+  "official_claim": null,
+  "weight_reference_before_packaging": "models/flax-community/clip-rsicd-v2",
+  "current_evaluation": {
+    "evaluations": [
+      {
+        "dataset": "RSICD official labeled test subset",
+        "metric": "top1_accuracy",
+        "value": 0.8899707887049659,
+        "metric_unit": "fraction",
+        "sample_count": 1027,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_01",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      }
+    ],
+    "evaluator": "inference/s5000/evaluate_clip_rsicd_a100.py",
+    "source_evaluator": "evaluation_audit/evaluate_clip_rsicd_official.py",
+    "weight_directory": "weights",
+    "default_entry_status": "native_entry_static_checks_passed",
+    "full_gpu_rerun_verified_in_current_layout": false,
+    "adapter_original_path": "/data/zhoujianjie/environment_setup/evaluate_clip_rsicd_a100.py",
+    "adapter_dependencies_status": "requires_environment_setup_and_original_runtime_path_adaptation",
+    "entrypoint": "inference.py"
+  },
+  "native_entry": {
+    "runner": "rsicd",
+    "arguments": [],
+    "required_paths": [
+      "weights/download_receipt.json",
+      "inference/s5000/evaluate_clip_rsicd_a100.py",
+      "/data/zhoujianjie/environment_setup/run_model.py",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
+      "/data/zhoujianjie/model_inference_for_GPU_adaptation/dataset/raw/rsicd_test_labeled",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/b09_rsicd_download_manifest.json"
+    ],
+    "default_output": "result/a100_<UTC timestamp>"
+  },
+  "required_model_files": [
+    "config.json",
+    "download_receipt.json",
+    "merges.txt",
+    "preprocessor_config.json",
+    "special_tokens_map.json",
+    "tokenizer_config.json",
+    "vocab.json"
+  ]
+}

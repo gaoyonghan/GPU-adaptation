@@ -1,0 +1,79 @@
+{
+  "model_id": "woweenie/open-clip-vit-h-nsfw-finetune",
+  "revision": "8e9492ce2c49615ede3643ecae7414faf62f556c",
+  "scope": "user_decision_all_77_top20",
+  "historical_task": "内容安全诊断评测器",
+  "backend": "OpenCLIP local config/checkpoint",
+  "runtime_backend": "OpenCLIP",
+  "handoff_status": "native_entry_integrated",
+  "historical_acceptance": "无同checkpoint官方指标，冻结4090实测值",
+  "official_datasets": "—",
+  "native_evaluator": "evaluation_audit/evaluate_nsfw_cashbox_diagnostic.py",
+  "weight_reference": "weights",
+  "evidence": [
+    {
+      "source": "evaluation_audit/self_defined_baseline_registry.json",
+      "snapshot": "../../.maintenance/result_reorganization/originals/woweenie__open-clip-vit-h-nsfw-finetune/result/history/evidence_01.json"
+    }
+  ],
+  "remaining_work": [],
+  "a100_validated": false,
+  "official_dataset": null,
+  "standard_dataset": null,
+  "primary_metrics": [
+    "top1_accuracy"
+  ],
+  "metric_unit": "fraction",
+  "classification_protocol_status": "native_protocol_and_historical_result_indexed",
+  "official_claim": null,
+  "weight_reference_before_packaging": "models/woweenie/open-clip-vit-h-nsfw-finetune",
+  "current_evaluation": {
+    "evaluations": [
+      {
+        "dataset": "cashbox_v6",
+        "metric": "top1_accuracy",
+        "value": 0.856773,
+        "metric_unit": "fraction",
+        "sample_count": 40928,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_01",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      }
+    ],
+    "evaluator": "inference/s5000/run_restored_top1_a100.py",
+    "source_evaluator": "evaluation_audit/evaluate_nsfw_cashbox_diagnostic.py",
+    "weight_directory": "weights",
+    "default_entry_status": "native_entry_static_checks_passed",
+    "full_gpu_rerun_verified_in_current_layout": false,
+    "entrypoint": "inference.py"
+  },
+  "native_entry": {
+    "runner": "restored",
+    "arguments": [],
+    "required_paths": [
+      "weights/download_receipt.json",
+      "inference/s5000/run_restored_top1_a100.py",
+      "/data/zhoujianjie/environment_setup/run_model.py",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
+      "/data/model inference for GPU adaptation/dataset/nsfw_cashbox_v6",
+      "inference/s5000/cashbox_shards.json"
+    ],
+    "default_output": "result/a100_<UTC timestamp>"
+  },
+  "required_model_files": [
+    "download_receipt.json",
+    "merges.txt",
+    "open_clip_config.json",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "vocab.json"
+  ]
+}

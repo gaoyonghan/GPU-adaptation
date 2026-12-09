@@ -1,0 +1,56 @@
+{
+  "model_id": "google/siglip-base-patch16-256-multilingual",
+  "baseline_commit": "147bd8985184ad8db8ca19052e20587baf78c409",
+  "runs": [
+    {
+      "task": "ImageNet-1K 零样本分类（工程补测）",
+      "script": "inference/s5000/imagenet_supplement.py",
+      "result_path": "../../.maintenance/result_reorganization/originals/google__siglip-base-patch16-256-multilingual/result/a100_classification_supplement/20261127T141007/metrics.json",
+      "run_status": "completed",
+      "summary_path": "result/results.json"
+    }
+  ],
+  "sources": [
+    {
+      "file": "inference/s5000/imagenet_supplement.py",
+      "original_a100_path": "/data/zhoujianjie/archive/runs/classification_top1_supplement_20261127/worker.py"
+    },
+    {
+      "file": "inference/s5000/imagenet_native_a100.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/imagenet_native_a100.py"
+    },
+    {
+      "file": "inference/s5000/imagenet1k_official_spec.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/imagenet1k_official_spec.py"
+    },
+    {
+      "file": "inference/s5000/official_22_models.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/official_22_models.py"
+    },
+    {
+      "file": "inference/s5000/prepare_siglip_mteb_flickr30k_official.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/prepare_siglip_mteb_flickr30k_official.py"
+    },
+    {
+      "file": "inference/s5000/LICENSE",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/big_vision/LICENSE",
+      "provenance": "License from the local copy of the Big Vision source repository."
+    },
+    {
+      "file": "inference/s5000/class_names.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/big_vision/big_vision/datasets/imagenet/class_names.py"
+    },
+    {
+      "file": "inference/s5000/prompt_engineering_constants.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/big_vision/big_vision/evaluators/proj/image_text/prompt_engineering_constants.py"
+    },
+    {
+      "file": "inference/s5000/run_model.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/run_model.py"
+    },
+    {
+      "file": "inference/s5000/siglip_native_a100.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/siglip_native_a100.py"
+    }
+  ]
+}
