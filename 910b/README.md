@@ -46,7 +46,7 @@ docker pull swr.cn-south-1.myhuaweicloud.com/ascendhub/cann:8.5.0-910b-ubuntu22.
 ```
 ## 复现入口
 
-接下来的复现说明以'模型 README '即models/ 或 Model/下的 README.md 的评测协议为准。**每个README下提供两种复现示例**
+接下来的复现说明以**模型 README**，即models/ 或 Model/下的 README.md 的评测协议为准。**每个README下提供两种复现示例**暂未提供可以新建工作区并复用AFS资产的直接可用示例。读者可以根据自己的需求使用以下两种复现方案，**具体示例方案均在模型 README下提供**
 
 ### 1.基于本地AFS上现有的工作区
 
