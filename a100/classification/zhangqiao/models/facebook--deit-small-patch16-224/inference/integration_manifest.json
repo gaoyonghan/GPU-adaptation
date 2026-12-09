@@ -1,0 +1,70 @@
+{
+  "source_root": "/root/Image_Classification/facebook_deit-small-patch16-224",
+  "copied_files": [
+    {
+      "source": "/root/Image_Classification/facebook_deit-small-patch16-224/model.safetensors",
+      "destination": "weights/model.safetensors",
+      "sha256": "aad9d62d6a6a04e597ae664d33c95820ec26930f2b63bba0e1b935cff280f5be"
+    },
+    {
+      "source": "/root/Image_Classification/facebook_deit-small-patch16-224/config.json",
+      "destination": "weights/config.json",
+      "sha256": "c1a9b0aa133d5bb35a118f55310c5a0bd4e0c8d478dbef2bd01532b900d4790c"
+    },
+    {
+      "source": "/root/Image_Classification/facebook_deit-small-patch16-224/preprocessor_config.json",
+      "destination": "weights/preprocessor_config.json",
+      "sha256": "90d1ae427c27d2b9dcb01f6a62ba96aa67aac2de1697c59cd212055b5035c4a2"
+    },
+    {
+      "source": "/root/Image_Classification/facebook_deit-small-patch16-224/runs/mlu590-full/annotations.json",
+      "destination": "result/annotations.json",
+      "sha256": "171af34303334bbeab10981be04fd434fdbf0f0b5448eedfaef73a772e1ffb67"
+    },
+    {
+      "source": "/root/Image_Classification/facebook_deit-small-patch16-224/runs/mlu590-full/forward_timing.json",
+      "destination": "result/forward_timing.json",
+      "sha256": "9d8ab8859747996204421bf420c4f539601046f7ac114e5c508b6550afae457b"
+    },
+    {
+      "source": "/root/Image_Classification/facebook_deit-small-patch16-224/runs/mlu590-full/metrics.json",
+      "destination": "result/metrics.json",
+      "sha256": "9a84805faeafdd00269738ef588daf11f52396ea86991ad0bca40d6be6099153"
+    },
+    {
+      "source": "/root/Image_Classification/facebook_deit-small-patch16-224/runs/mlu590-full/predictions.json",
+      "destination": "result/predictions.json",
+      "sha256": "bb0fcff42bb92d0ee5e9066727bccf283ddd99483f5577cba7cd9723dc406316"
+    },
+    {
+      "source": "/root/Image_Classification/facebook_deit-small-patch16-224/runs/mlu590-full/protocol.json",
+      "destination": "result/protocol.json",
+      "sha256": "b80015b6dcd1116729b3663d5e47d0f44eaab459f0a27c78b2796d3ea84ec458"
+    }
+  ],
+  "historical_full_results_copied": true,
+  "full_inference_rerun": false,
+  "inference_entry_sha256": "49fe08b5e6072583e4c138cf31197d2d07824060d9be26c3e6fc62e3a8513011",
+  "worker_sha256": "335162861e283b4b2c2edf737c05fa54875bfde36b8853a7eea2af7abc2d00e7",
+  "source_worker_sha256": "fe6cdfa854b2bd3c2b02f7573e3dbc11a8c1a776877105d811db1783b203047f",
+  "fresh_mlu_validation": {
+    "images": 33,
+    "device": "mlu:0",
+    "dtype": "torch.float32",
+    "actual_input_size": [
+      3,
+      224,
+      224
+    ],
+    "batch_size": 32,
+    "successful": true,
+    "top1": 0.7575757575757576,
+    "top5": 1.0,
+    "different_top1_samples_vs_history": 0,
+    "different_top5_rankings_vs_history": 0,
+    "production_full_results_preserved": true,
+    "full_inference_rerun": false,
+    "note": "Actual new-entry MLU inference/scoring in isolated clone, including a final short batch; temporary files removed"
+  },
+  "historical_full_metrics_exactly_equal": true
+}
