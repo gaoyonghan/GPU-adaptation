@@ -31,12 +31,22 @@ model inference for GPU adaptation/
 
 ## 运行单个模型
 
-先在 A100 终端进入项目目录。首次运行脚本会把 `environment/segmentation-venvs.tar.gz` 解压到 `/opt/segmentation-env/`。完成后直接在当前终端运行后续命令。
+先在 A100 终端进入项目目录。首先将`environment/segmentation-venvs.tar.gz` 解压到指定目录，这里以解压到 `/opt/segmentation-env/`为例。完成后直接在当前终端运行后续命令。
 
 ```bash
-cd '/data/model inference for GPU adaptation/segmentation/qiuchuangxin'
-python environment/activate_env.py
+mkdir -p /opt/segmentation-env
+cd '/mnt/aoss/model inference for GPU adaptation/segmentation/qiuchuangxin'
 ```
+| 环境 | 首次使用：从 AOSS 压缩包恢复 | 每次使用：激活当前终端 |
+| --- | --- | --- |
+| `venv`（常规模型推理、导出和评测） | `tar -xzf environment/segmentation-venvs.tar.gz -C /opt/segmentation-env` | `source /opt/segmentation-env/venv/bin/activate` |
+| `venv_tf`（TensorFlow 模型推理） | `tar -xzf environment/segmentation-venvs.tar.gz -C /opt/segmentation-env` | `source /opt/segmentation-env/venv_tf/bin/activate"` |
+
+三个 TensorFlow 模型的完整名称：
+
+- `Narsil__pet-segmentation`
+- `keras-io__semantic-segmentation`
+- `SerdarHelli__Segmentation-of-Teeth-in-Panoramic-X-ray-Image-Using-U-Net`
 
 在项目根目录运行 CLIPSeg 推理、导出和评测。
 
