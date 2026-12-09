@@ -1,0 +1,59 @@
+Two virtual environments are pre-installed in this docker container:
+1. pytorch: For training.
+2. pytorch_infer: For inference.
+
+By default, the container starts with the inference environment.
+To switch to the training environment, run the following command:
+source /torch/venv3/pytorch/bin/activate
+
+Output: /project/classification/zhangqiao/models/amrul-hzz--watermark_detector/result/run_001
+[W1120 11:10:56.132502200 version.cpp:210] Torch MLU version: 1.33.1+torch2.11.0. Compiled at: Jun 25 2026 20:19:59. CNToolkit compile version: 4.7.1. CNNL compile version: 2.2.11. CNNLExtra compile version: 2.4.0. CNCL compile version: 1.30.6. MLU-OPS compile version: 1.11.1
+[W1120 11:10:56.132539760 version.cpp:220] Current runtime lib versions: CNRT: 7.7.2, CNNL: 2.2.14, CNNLExtra: 2.4.0, CNCL: 1.30.8, MLU-OPS: 1.12.0, Driver: 6.5.42
+Inference 32/22762
+Inference 512/22762
+Inference 1024/22762
+Inference 1536/22762
+Inference 2048/22762
+Inference 2560/22762
+Inference 3072/22762
+Inference 3584/22762
+Inference 4096/22762
+Inference 4608/22762
+Inference 5120/22762
+Inference 5632/22762
+Inference 6144/22762
+Inference 6656/22762
+Inference 7168/22762
+Inference 7684/22762
+Inference 8196/22762
+Inference 8708/22762
+Inference 9220/22762
+Inference 9732/22762
+Inference 10244/22762
+Inference 10756/22762
+Inference 11268/22762
+Inference 11780/22762
+Inference 12292/22762
+Inference 12804/22762
+Inference 13316/22762
+Inference 13828/22762
+Inference 14340/22762
+Inference 14852/22762
+Inference 15367/22762
+Inference 15879/22762
+Inference 16391/22762
+Inference 16903/22762
+Inference 17415/22762
+Inference 17927/22762
+Inference 18439/22762
+Inference 18951/22762
+Inference 19463/22762
+Inference 19975/22762
+Inference 20487/22762
+Inference 20999/22762
+Inference 21511/22762
+Inference 22023/22762
+Inference 22535/22762
+Inference 22762/22762
+{'definition': 'synchronized forward total / actual timed images * 1000; excludes preprocessing, H2D, D2H and scoring; includes first forward', 'phase': 'full', 'batch_size': 32, 'dtype': 'torch.float32', 'device': 'MLU590-M9D', 'forward_seconds': 23.156562320888042, 'timed_images': 22762, 'mean_forward_ms_per_image': 1.017334255376858, 'inference_pipeline_wall_seconds': 152.02523095719516}
+Standardized inference output: /project/classification/zhangqiao/models/amrul-hzz--watermark_detector/.inference-7ardsws0/run/inference_output.json

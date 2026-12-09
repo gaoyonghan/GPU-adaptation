@@ -1,0 +1,9 @@
+Two virtual environments are pre-installed in this docker container:
+1. pytorch: For training.
+2. pytorch_infer: For inference.
+
+By default, the container starts with the inference environment.
+To switch to the training environment, run the following command:
+source /torch/venv3/pytorch/bin/activate
+
+{"state": "completed", "task": "classification", "scored_bundles": 1}

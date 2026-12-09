@@ -1,0 +1,80 @@
+{
+  "model_id": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+  "revision": "9f341de24bfb00180f1b847274256e9b65a3a32e",
+  "scope": "user_decision_all_77_top20",
+  "historical_task": "BiomedCLIP官方评测器",
+  "backend": "OpenCLIP local config/checkpoint",
+  "runtime_backend": "OpenCLIP",
+  "handoff_status": "native_entry_integrated",
+  "historical_acceptance": "严格官方指标对齐",
+  "official_datasets": "PatchCamelyon official test",
+  "native_evaluator": "evaluation_audit/evaluate_biomedclip_pcam_official.py",
+  "weight_reference": "weights",
+  "evidence": [
+    {
+      "source": "results/biomedclip_pcam_official/summary.json",
+      "snapshot": "../../.maintenance/result_reorganization/originals/microsoft__BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/result/history/evidence_01.json"
+    }
+  ],
+  "remaining_work": [],
+  "a100_validated": false,
+  "official_dataset": null,
+  "standard_dataset": null,
+  "primary_metrics": [
+    "top1_accuracy"
+  ],
+  "metric_unit": "fraction",
+  "classification_protocol_status": "native_protocol_and_historical_result_indexed",
+  "official_claim": null,
+  "weight_reference_before_packaging": "models/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+  "current_evaluation": {
+    "evaluations": [
+      {
+        "dataset": "PatchCamelyon test",
+        "metric": "top1_accuracy",
+        "value": 0.726654052734375,
+        "metric_unit": "fraction",
+        "sample_count": 32768,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_01",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      }
+    ],
+    "evaluator": "inference/s5000/run_biomed_paired.py",
+    "source_evaluator": "evaluation_audit/evaluate_biomedclip_pcam_official.py",
+    "weight_directory": "weights",
+    "default_entry_status": "native_entry_static_checks_passed",
+    "full_gpu_rerun_verified_in_current_layout": false,
+    "adapter_original_path": "/data/zhoujianjie/environment_setup/run_biomed_paired.py",
+    "adapter_dependencies_status": "requires_environment_setup_and_original_runtime_path_adaptation",
+    "entrypoint": "inference.py"
+  },
+  "native_entry": {
+    "runner": "direct",
+    "arguments": [],
+    "required_paths": [
+      "weights/download_receipt.json",
+      "inference/s5000/run_biomed_paired.py",
+      "/data/zhoujianjie/environment_setup/run_model.py",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
+      "/data/model inference for GPU adaptation/zero-shot-classification/zhoujianjie/dataset_indexes/pcam_test"
+    ],
+    "default_output": "result/a100_<UTC timestamp>"
+  },
+  "required_model_files": [
+    "config.json",
+    "download_receipt.json",
+    "open_clip_config.json",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "vocab.txt"
+  ]
+}

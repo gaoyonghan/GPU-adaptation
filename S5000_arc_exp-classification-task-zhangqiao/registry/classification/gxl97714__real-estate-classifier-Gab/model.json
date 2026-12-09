@@ -1,0 +1,15 @@
+{
+  "component": "portable_classifier",
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/gxl97714__real-estate-classifier-Gab",
+    "image_dir": "/workspace/dataset",
+    "benchmark": "dataset",
+    "s5000": {
+      "weights_dir": "gxl97714__real-estate-classifier-Gab",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset",
+      "dataset_mount": "/workspace/dataset",
+      "smoke_samples": 4
+    }
+  }
+}

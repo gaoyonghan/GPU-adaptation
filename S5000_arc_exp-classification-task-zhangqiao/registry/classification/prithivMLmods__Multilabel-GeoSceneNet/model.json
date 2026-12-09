@@ -1,0 +1,15 @@
+{
+  "component": "portable_classifier",
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/prithivMLmods__Multilabel-GeoSceneNet",
+    "image_dir": "/workspace/dataset",
+    "benchmark": "geoscenenet-single-label",
+    "s5000": {
+      "weights_dir": "prithivMLmods__Multilabel-GeoSceneNet",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset",
+      "dataset_mount": "/workspace/dataset",
+      "smoke_samples": 4
+    }
+  }
+}

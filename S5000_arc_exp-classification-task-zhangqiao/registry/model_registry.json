@@ -1,0 +1,607 @@
+{
+  "microsoft/resnet-34": {
+    "task": "classification",
+    "lineage": "direct_score_classification",
+    "recipe": "classification/microsoft--resnet-34/model.json"
+  },
+  "facebook/convnext-small-224": {
+    "task": "classification",
+    "lineage": "direct_score_classification",
+    "recipe": "classification/facebook--convnext-small-224/model.json"
+  },
+  "Bazaar/cv_solar_panel_defect_detection": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/Bazaar__cv_solar_panel_defect_detection/model.json"
+  },
+  "Devarshi/Brain_Tumor_Classification": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/Devarshi--Brain_Tumor_Classification/model.json"
+  },
+  "Dewa/dog_emotion_v3": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/Dewa__dog_emotion_v3/model.json"
+  },
+  "EdBianchi/vit-fire-detection": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/EdBianchi_vit-fire-detection/model.json"
+  },
+  "Ganesh-KSV/vit-face-recognition-1": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/Ganesh-KSV__vit-face-recognition-1/model.json"
+  },
+  "Illia56/Illia56-Military-Aircraft-Detection": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/Illia56_Illia56-Military-Aircraft-Detection/model.json"
+  },
+  "InfoBayAI/resnet18-mri-anatomy-classifier": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/InfoBayAI__resnet18-mri-anatomy-classifier/model.json"
+  },
+  "JuanMa360/room-classification": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/JuanMa360__room-classification/model.json"
+  },
+  "OSCF/TrapperAI-v02.2024": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/OSCF__TrapperAI-v02.2024/model.json"
+  },
+  "Parveshiiii/breast-cancer-detector": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/Parveshiiii__breast-cancer-detector/model.json"
+  },
+  "RavenOnur/Sign-Language": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/RavenOnur--Sign-Language/model.json"
+  },
+  "ShimaGh/Brain-Tumor-Detection": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/ShimaGh__Brain-Tumor-Detection/model.json"
+  },
+  "SixAILab/nepa-base-patch14-224-sft": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/SixAILab__nepa-base-patch14-224-sft/model.json"
+  },
+  "Sumsub/Sumsub-ffs-synthetic-1.0_sd_5": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/Sumsub__Sumsub-ffs-synthetic-1.0_sd_5/model.json"
+  },
+  "Vishaltiwari2019/food_classifier_one": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/Vishaltiwari2019__food_classifier_one/model.json"
+  },
+  "aaraki/vit-base-patch16-224-in21k-finetuned-cifar10": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/aaraki_vit-base-patch16-224-in21k-finetuned-cifar10/model.json"
+  },
+  "amrul-hzz/watermark_detector": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/amrul-hzz--watermark_detector/model.json"
+  },
+  "apple/coreml-FastViT-MA36": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/apple_coreml-FastViT-MA36/model.json"
+  },
+  "apple/mobileclip_s0_timm": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/apple_mobileclip_s0_timm/model.json"
+  },
+  "apple/mobilevitv2-1.0-imagenet1k-256": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/apple_mobilevitv2-1.0-imagenet1k-256/model.json"
+  },
+  "ashduino101/furry-species-classification": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/ashduino101__furry-species-classification/model.json"
+  },
+  "ashish-001/deepfake-detection-using-ViT": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/ashish-001__deepfake-detection-using-ViT/model.json"
+  },
+  "asyafalni/arabichar-v3": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/asyafalni__arabichar-v3/model.json"
+  },
+  "boluobobo/ItsNotAI-ai-detector-v2": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/boluobobo__ItsNotAI-ai-detector-v2/model.json"
+  },
+  "capcheck/ai-image-detection": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/capcheck__ai-image-detection/model.json"
+  },
+  "cledoux42/GenderNew_v002": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/cledoux42__GenderNew_v002/model.json"
+  },
+  "dima806/animal_151_types_image_detection": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/dima806__animal_151_types_image_detection/model.json"
+  },
+  "dima806/farm_insects_image_detection": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/dima806__farm_insects_image_detection/model.json"
+  },
+  "dima806/smoker_image_classification": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/dima806__smoker_image_classification/model.json"
+  },
+  "dima806/vehicle_10_types_image_detection": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/dima806__vehicle_10_types_image_detection/model.json"
+  },
+  "dima806/yoga_pose_image_classification": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/dima806__yoga_pose_image_classification/model.json"
+  },
+  "dima806/mushrooms_image_detection": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/dima806_mushrooms_image_detection/model.json"
+  },
+  "edadaltocg/resnet18_cifar100": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/edadaltocg--resnet18_cifar100/model.json"
+  },
+  "facebook/convnext-base-384-22k-1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/facebook--convnext-base-384-22k-1k/model.json"
+  },
+  "facebook/convnext-xlarge-384-22k-1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/facebook--convnext-xlarge-384-22k-1k/model.json"
+  },
+  "facebook/convnextv2-base-1k-224": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/facebook--convnextv2-base-1k-224/model.json"
+  },
+  "facebook/convnextv2-huge-22k-384": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/facebook--convnextv2-huge-22k-384/model.json"
+  },
+  "facebook/convnextv2-large-22k-384": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/facebook--convnextv2-large-22k-384/model.json"
+  },
+  "facebook/convnextv2-tiny-22k-224": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/facebook--convnextv2-tiny-22k-224/model.json"
+  },
+  "facebook/convnextv2-tiny-22k-384": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/facebook--convnextv2-tiny-22k-384/model.json"
+  },
+  "facebook/data2vec-vision-large-ft1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/facebook--data2vec-vision-large-ft1k/model.json"
+  },
+  "facebook/levit-128S": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/facebook--levit-128S/model.json"
+  },
+  "facebook/convnextv2-huge-22k-512": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/facebook_convnextv2-huge-22k-512/model.json"
+  },
+  "facebook/deit-small-patch16-224": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/facebook_deit-small-patch16-224/model.json"
+  },
+  "flatmoon102/fruits_and_vegetables_image_classification": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/flatmoon102__fruits_and_vegetables_image_classification/model.json"
+  },
+  "glazzova/body_complexion": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/glazzova__body_complexion/model.json"
+  },
+  "google/bit-50": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/google--bit-50/model.json"
+  },
+  "google/efficientnet-b2": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/google--efficientnet-b2/model.json"
+  },
+  "google/mobilenet_v2_1.4_224": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/google--mobilenet_v2_1.4_224/model.json"
+  },
+  "gtfintechlab/ipomine-yolov8-classifier": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/gtfintechlab__ipomine-yolov8-classifier/model.json"
+  },
+  "gxl97714/real-estate-classifier-Gab": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/gxl97714__real-estate-classifier-Gab/model.json"
+  },
+  "hungdang1610/gender": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/hungdang1610__gender/model.json"
+  },
+  "ianpan/mammoscreen": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/ianpan__mammoscreen/model.json"
+  },
+  "imatag/stable-signature-bzh-detector-resnet18": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/imatag__stable-signature-bzh-detector-resnet18/model.json"
+  },
+  "jameslahm/lsnet_b": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/jameslahm__lsnet_b/model.json"
+  },
+  "kawaimasa/kawai-aesthetic-scorer-convnextv2": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/kawaimasa__kawai-aesthetic-scorer-convnextv2/model.json"
+  },
+  "microsoft/beit-base-patch16-384": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/microsoft--beit-base-patch16-384/model.json"
+  },
+  "microsoft/swin-large-patch4-window12-384": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/microsoft--swin-large-patch4-window12-384/model.json"
+  },
+  "microsoft/swinv2-base-patch4-window12-192-22k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/microsoft--swinv2-base-patch4-window12-192-22k/model.json"
+  },
+  "microsoft/swinv2-large-patch4-window12to16-192to256-22kto1k-ft": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/microsoft--swinv2-large-patch4-window12to16-192to256-22kto1k-ft/model.json"
+  },
+  "microsoft/swinv2-large-patch4-window12to24-192to384-22kto1k-ft": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/microsoft--swinv2-large-patch4-window12to24-192to384-22kto1k-ft/model.json"
+  },
+  "microsoft/swinv2-tiny-patch4-window8-256": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/microsoft_swinv2-tiny-patch4-window8-256/model.json"
+  },
+  "nateraw/vit-base-patch16-224-cifar10": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/nateraw--vit-base-patch16-224-cifar10/model.json"
+  },
+  "nickmuchi/vit-finetuned-chest-xray-pneumonia": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/nickmuchi_vit-finetuned-chest-xray-pneumonia/model.json"
+  },
+  "nvidia/MambaVision-L-1K": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/nvidia--MambaVision-L-1K/model.json"
+  },
+  "nvidia/MambaVision-L-21K": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/nvidia--MambaVision-L-21K/model.json"
+  },
+  "nvidia/mit-b1": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/nvidia--mit-b1/model.json"
+  },
+  "nvidia/MambaVision-L2-512-21K": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/nvidia__MambaVision-L2-512-21K/model.json"
+  },
+  "ongkn/attraction-classifier": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/ongkn__attraction-classifier/model.json"
+  },
+  "onnx-community/age-gender-prediction-ONNX": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/onnx-community__age-gender-prediction-ONNX/model.json"
+  },
+  "prithivMLmods/AI-vs-Deepfake-vs-Real-v2.0": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/prithivMLmods__AI-vs-Deepfake-vs-Real-v2.0/model.json"
+  },
+  "prithivMLmods/AIorNot-SigLIP2": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/prithivMLmods__AIorNot-SigLIP2/model.json"
+  },
+  "prithivMLmods/Augmented-Waste-Classifier-SigLIP2": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/prithivMLmods__Augmented-Waste-Classifier-SigLIP2/model.json"
+  },
+  "prithivMLmods/Bird-Species-Classifier-526": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/prithivMLmods__Bird-Species-Classifier-526/model.json"
+  },
+  "prithivMLmods/Bone-Fracture-Detection": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/prithivMLmods__Bone-Fracture-Detection/model.json"
+  },
+  "prithivMLmods/Deepfake-Detect-Siglip2": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/prithivMLmods__Deepfake-Detect-Siglip2/model.json"
+  },
+  "prithivMLmods/Deepfake-Detection-Exp-02-22": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/prithivMLmods__Deepfake-Detection-Exp-02-22/model.json"
+  },
+  "prithivMLmods/Fashion-Mnist-SigLIP2": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/prithivMLmods__Fashion-Mnist-SigLIP2/model.json"
+  },
+  "prithivMLmods/Mnist-Digits-SigLIP2": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/prithivMLmods__Mnist-Digits-SigLIP2/model.json"
+  },
+  "prithivMLmods/Multilabel-GeoSceneNet": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/prithivMLmods__Multilabel-GeoSceneNet/model.json"
+  },
+  "prithivMLmods/Trash-Net": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/prithivMLmods__Trash-Net/model.json"
+  },
+  "prithivMLmods/open-scene-detection": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/prithivMLmods__open-scene-detection/model.json"
+  },
+  "rvv-karma/Human-Action-Recognition-VIT-Base-patch16-224": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/rvv-karma--Human-Action-Recognition-VIT-Base-patch16-224/model.json"
+  },
+  "strangerguardhf/nsfw-image-detection": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/strangerguardhf_nsfw-image-detection/model.json"
+  },
+  "subh71/medical": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/subh71__medical/model.json"
+  },
+  "timm/convnext_base.clip_laion2b_augreg_ft_in12k_in1k_384": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--convnext_base.clip_laion2b_augreg_ft_in12k_in1k_384/model.json"
+  },
+  "timm/convnext_large_mlp.clip_laion2b_soup_ft_in12k_in1k_320": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--convnext_large_mlp.clip_laion2b_soup_ft_in12k_in1k_320/model.json"
+  },
+  "timm/convnext_xxlarge.clip_laion2b_soup_ft_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--convnext_xxlarge.clip_laion2b_soup_ft_in1k/model.json"
+  },
+  "timm/convnextv2_nano.fcmae_ft_in22k_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--convnextv2_nano.fcmae_ft_in22k_in1k/model.json"
+  },
+  "timm/convnextv2_tiny.fcmae_ft_in22k_in1k_384": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--convnextv2_tiny.fcmae_ft_in22k_in1k_384/model.json"
+  },
+  "timm/efficientformer_l1.snap_dist_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--efficientformer_l1.snap_dist_in1k/model.json"
+  },
+  "timm/efficientnet_b3.ra2_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--efficientnet_b3.ra2_in1k/model.json"
+  },
+  "timm/efficientvit_b0.r224_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--efficientvit_b0.r224_in1k/model.json"
+  },
+  "timm/eva02_base_patch14_448.mim_in22k_ft_in22k_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--eva02_base_patch14_448.mim_in22k_ft_in22k_in1k/model.json"
+  },
+  "timm/eva02_tiny_patch14_336.mim_in22k_ft_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--eva02_tiny_patch14_336.mim_in22k_ft_in1k/model.json"
+  },
+  "timm/maxvit_xlarge_tf_512.in21k_ft_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--maxvit_xlarge_tf_512.in21k_ft_in1k/model.json"
+  },
+  "timm/mobilenetv2_100.ra_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--mobilenetv2_100.ra_in1k/model.json"
+  },
+  "timm/mobilenetv4_conv_small_050.e3000_r224_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--mobilenetv4_conv_small_050.e3000_r224_in1k/model.json"
+  },
+  "timm/mobilenetv4_hybrid_large.ix_e600_r384_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--mobilenetv4_hybrid_large.ix_e600_r384_in1k/model.json"
+  },
+  "timm/tf_efficientnetv2_m.in21k_ft_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--tf_efficientnetv2_m.in21k_ft_in1k/model.json"
+  },
+  "timm/tf_efficientnetv2_xl.in21k_ft_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--tf_efficientnetv2_xl.in21k_ft_in1k/model.json"
+  },
+  "timm/vit_base_patch16_clip_384.laion2b_ft_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--vit_base_patch16_clip_384.laion2b_ft_in1k/model.json"
+  },
+  "timm/vit_base_patch32_clip_448.laion2b_ft_in12k_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--vit_base_patch32_clip_448.laion2b_ft_in12k_in1k/model.json"
+  },
+  "timm/vit_base_patch8_224.augreg2_in21k_ft_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--vit_base_patch8_224.augreg2_in21k_ft_in1k/model.json"
+  },
+  "timm/vit_base_r50_s16_384.orig_in21k_ft_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--vit_base_r50_s16_384.orig_in21k_ft_in1k/model.json"
+  },
+  "timm/vit_small_patch16_224.augreg_in21k_ft_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--vit_small_patch16_224.augreg_in21k_ft_in1k/model.json"
+  },
+  "timm/vit_tiny_patch16_224.augreg_in21k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--vit_tiny_patch16_224.augreg_in21k/model.json"
+  },
+  "timm/vit_tiny_patch16_224.augreg_in21k_ft_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm--vit_tiny_patch16_224.augreg_in21k_ft_in1k/model.json"
+  },
+  "timm/inception_v4.tf_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm__inception_v4.tf_in1k/model.json"
+  },
+  "timm/mobilenetv4_conv_aa_large.e230_r448_in12k_ft_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm__mobilenetv4_conv_aa_large.e230_r448_in12k_ft_in1k/model.json"
+  },
+  "timm/naflexvit_base_patch16_par_gap.e300_s576_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm__naflexvit_base_patch16_par_gap.e300_s576_in1k/model.json"
+  },
+  "timm/vit_base_patch16_rope_reg1_gap_256.sbb_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm__vit_base_patch16_rope_reg1_gap_256.sbb_in1k/model.json"
+  },
+  "timm/vit_mediumd_patch16_reg4_gap_384.sbb2_e200_in12k_ft_in1k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm__vit_mediumd_patch16_reg4_gap_384.sbb2_e200_in12k_ft_in1k/model.json"
+  },
+  "timm/vit_base_patch16_224.augreg_in21k": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/timm_vit_base_patch16_224.augreg_in21k/model.json"
+  },
+  "touchtech/fashion-images-gender-age": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/touchtech__fashion-images-gender-age/model.json"
+  },
+  "ufal/vit-historical-page": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/ufal__vit-historical-page/model.json"
+  },
+  "valentinocc/dog-breed-classifier": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/valentinocc__dog-breed-classifier/model.json"
+  },
+  "varun1505/face-characteristics": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/varun1505__face-characteristics/model.json"
+  },
+  "whizystems/NSFW-filterization": {
+    "task": "classification",
+    "lineage": "native_dataset_classification",
+    "recipe": "classification/whizystems__NSFW-filterization/model.json"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "component": "transformers_classifier",
+  "dataset_reader": "indexed_directory",
+  "seed": 42,
+  "processor_class": "AutoImageProcessor",
+  "processor_options": {
+    "use_fast": false
+  },
+  "model_class": "ViTForImageClassification",
+  "model_options": {
+    "use_safetensors": true,
+    "attn_implementation": "eager"
+  },
+  "dataset_function": "load_mushrooms",
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/dima806_mushrooms_image_detection",
+    "image_dir": "/evaluation-data",
+    "benchmark": "dataset",
+    "s5000": {
+      "weights_dir": "dima806_mushrooms_image_detection",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset/Mushroom-Species/dataset",
+      "dataset_mount": "/evaluation-data",
+      "smoke_samples": 32
+    }
+  }
+}

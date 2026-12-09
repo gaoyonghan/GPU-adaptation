@@ -1,0 +1,17 @@
+{
+  "component": "transformers_classifier",
+  "dataset_reader": "arrow",
+  "processor_class": "AutoFeatureExtractor",
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/microsoft--swin-large-patch4-window12-384",
+    "image_dir": "/workspace/dataset/ILSVRC___imagenet-1k",
+    "benchmark": "ILSVRC___imagenet-1k",
+    "s5000": {
+      "weights_dir": "microsoft--swin-large-patch4-window12-384",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset/ILSVRC___imagenet-1k",
+      "dataset_mount": "/workspace/dataset/ILSVRC___imagenet-1k",
+      "smoke_samples": 4
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "component": "transformers_classifier",
+  "dataset_reader": "indexed_directory",
+  "seed": 42,
+  "processor_class": "AutoImageProcessor",
+  "processor_options": {
+    "use_fast": false
+  },
+  "model_class": "SiglipForImageClassification",
+  "model_options": {
+    "use_safetensors": true,
+    "attn_implementation": "eager"
+  },
+  "dataset_function": "load_parquet_dataset",
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/strangerguardhf_nsfw-image-detection",
+    "image_dir": "/evaluation-data",
+    "benchmark": "NSFW-MultiDomain-Classification",
+    "s5000": {
+      "weights_dir": "strangerguardhf_nsfw-image-detection",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset/NSFW-MultiDomain-Classification",
+      "dataset_mount": "/evaluation-data",
+      "smoke_samples": 32
+    }
+  }
+}

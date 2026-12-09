@@ -1,0 +1,18 @@
+{
+  "component": "timm_classifier",
+  "model_name": "mobilenetv4_conv_small_050.e3000_r224_in1k",
+  "dataset_reader": "arrow_native",
+  "classic_transform": true,
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/timm--mobilenetv4_conv_small_050.e3000_r224_in1k",
+    "image_dir": "/workspace/dataset/ILSVRC___imagenet-1k",
+    "benchmark": "ILSVRC___imagenet-1k",
+    "s5000": {
+      "weights_dir": "timm--mobilenetv4_conv_small_050.e3000_r224_in1k",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset/ILSVRC___imagenet-1k",
+      "dataset_mount": "/workspace/dataset/ILSVRC___imagenet-1k",
+      "smoke_samples": 4
+    }
+  }
+}

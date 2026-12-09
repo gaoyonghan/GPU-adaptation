@@ -1,0 +1,15 @@
+{
+  "component": "portable_classifier",
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/onnx-community__age-gender-prediction-ONNX",
+    "image_dir": "/workspace/dataset",
+    "benchmark": "dataset",
+    "s5000": {
+      "weights_dir": "onnx-community__age-gender-prediction-ONNX",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset",
+      "dataset_mount": "/workspace/dataset",
+      "smoke_samples": 4
+    }
+  }
+}

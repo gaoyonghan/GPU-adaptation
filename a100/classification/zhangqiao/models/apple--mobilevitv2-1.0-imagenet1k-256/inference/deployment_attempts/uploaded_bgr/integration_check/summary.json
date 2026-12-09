@@ -1,0 +1,181 @@
+{
+  "status": "completed",
+  "started_at": "2026-11-17T10:47:57.176669+08:00",
+  "evaluated_count": 64,
+  "correct_count": 41,
+  "top1_accuracy_percent": 64.0625,
+  "top5_correct_count": 54,
+  "top5_accuracy_percent": 84.375,
+  "arguments": {
+    "data_root": "/home/ecs-user/model inference for GPU adaptation/dataset/imagenet-1k/val",
+    "manifest": "/home/ecs-user/model inference for GPU adaptation/dataset/imagenet-1k/hf_labels.csv",
+    "model_dir": "/home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/apple_mobilevitv2-1.0-imagenet1k-256/weights",
+    "synsets": "/home/ecs-user/model inference for GPU adaptation/dataset/imagenet-1k/imagenet1k_synsets.txt",
+    "dataset_name": "ImageNet-1K validation",
+    "expected_samples": 50000,
+    "limit": 64,
+    "seed": 42,
+    "batch_size": 32,
+    "workers": 4,
+    "device": 2,
+    "warmup": 1,
+    "progress_every": 10,
+    "output_dir": "classification/zhangqiao/models/apple_mobilevitv2-1.0-imagenet1k-256/result/integration_check",
+    "validate_only": false
+  },
+  "output_dir": "/home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/apple_mobilevitv2-1.0-imagenet1k-256/inference/deployment_attempts/uploaded_bgr/integration_check",
+  "failure_policy": "Stop on any invalid input, decode error or runtime failure; never silently skip images.",
+  "model_id": "apple/mobilevitv2-1.0-imagenet1k-256",
+  "verified_model_revision": null,
+  "model_dir": "/home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/apple_mobilevitv2-1.0-imagenet1k-256/weights",
+  "model_file_sha256": {
+    "config.json": "025dd04b3d71de340d01f2909731745f1af30023b5220167e2408e2aa8be5620",
+    "preprocessor_config.json": "0f1bb7db9c49c956067122e0f0f19e9a07e14b90d33d6b77f91a0d05fefa5bcf",
+    "pytorch_model.bin": "895b830a71a8cce260b2f45d2691d1bd075e843b9d5182f778b5c07d23ae2933"
+  },
+  "script_sha256": "31e2ac226ab6d31a73985b6cbe3aaf3f547801dbe89d408661a18f90ff7ed091",
+  "synsets_sha256": "70002b0ff5de60a3a17a82dbfcff291931f96225ddf941ad2e182fc39e183d15",
+  "dataset": {
+    "name": "ImageNet-1K validation",
+    "root": "/home/ecs-user/model inference for GPU adaptation/dataset/imagenet-1k/val",
+    "layout": "csv_manifest",
+    "manifest": "/home/ecs-user/model inference for GPU adaptation/dataset/imagenet-1k/hf_labels.csv",
+    "manifest_sha256": "f7736117da2825dc0c721dcd41b28d8ea0dccd045acf7b9eb85c0c510748d0b5",
+    "indexed_count": 50000,
+    "selected_count": 64,
+    "indexed_class_count": 1000,
+    "coverage": "random_subset",
+    "subset_seed": 42,
+    "index_sha256": "b566043ad81009b6819daebe63f9a14fcb4b71c357d6ac9e343be82f6ff16fb7",
+    "index_hash_scope": "Ordered relative paths, canonical targets and file sizes; not image-content hashes."
+  },
+  "preprocessing": {
+    "source": "local official preprocessor_config.json",
+    "input_shape": [
+      3,
+      256,
+      256
+    ],
+    "source_color": "RGB",
+    "model_channel_order": "BGR",
+    "random_augmentation": false,
+    "processor_configuration": {
+      "_processor_class": null,
+      "image_processor_type": "MobileViTImageProcessor",
+      "do_resize": true,
+      "size": {
+        "shortest_edge": 288
+      },
+      "resample": 2,
+      "do_rescale": true,
+      "rescale_factor": 0.00392156862745098,
+      "do_center_crop": true,
+      "crop_size": {
+        "height": 256,
+        "width": 256
+      },
+      "do_flip_channel_order": true,
+      "do_reduce_labels": false
+    }
+  },
+  "weight_loading": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "execution": {
+    "hostname": "ecs-ee681bdb",
+    "pid": 2640975,
+    "python_executable": "/home/ecs-user/workspace/shared/miniconda3/envs/wangxu_musa/bin/python",
+    "backend": "musa",
+    "model_parameter_device": "musa:2",
+    "model_parameter_dtype": "torch.float32",
+    "input_device": "musa:2",
+    "output_device": "musa:2",
+    "first_input_shape": [
+      32,
+      3,
+      256,
+      256
+    ],
+    "first_output_shape": [
+      32,
+      1000
+    ]
+  },
+  "environment": {
+    "python": "3.10.22",
+    "platform": "Linux-5.15.0-105-generic-x86_64-with-glibc2.35",
+    "torch": "2.11.0.post2+musa5.2.0",
+    "torch_musa": "2.11.0.post2+musa5.2.0",
+    "transformers": "4.57.6",
+    "numpy": "1.26.4",
+    "pillow": "12.3.0"
+  },
+  "gpu": {
+    "name": "MTT S5000",
+    "device": "musa:2",
+    "visible_count": 8
+  },
+  "settings": {
+    "dtype": "float32",
+    "execution_mode": "eager",
+    "batch_size": 32,
+    "workers": 4,
+    "warmup_batches": 1,
+    "amp_enabled": false,
+    "matmul_allow_tf32": false,
+    "mudnn_allow_tf32": false,
+    "cpu_threads": 1,
+    "cpu_interop_threads": 1,
+    "worker_thread_records": [
+      {
+        "worker_id": 0,
+        "pid": 2641287,
+        "cpu_threads": 1,
+        "cpu_interop_threads": 1
+      },
+      {
+        "worker_id": 1,
+        "pid": 2641288,
+        "cpu_threads": 1,
+        "cpu_interop_threads": 1
+      },
+      {
+        "worker_id": 2,
+        "pid": 2641289,
+        "cpu_threads": 1,
+        "cpu_interop_threads": 1
+      },
+      {
+        "worker_id": 3,
+        "pid": 2641290,
+        "cpu_threads": 1,
+        "cpu_interop_threads": 1
+      }
+    ]
+  },
+  "metrics": {
+    "top1": "Highest-scoring class equals the canonical target ID",
+    "top5": "Canonical target ID is present among the five highest-scoring classes",
+    "ranking": "Descending logits; exact ties choose lower canonical class ID first"
+  },
+  "prediction_schema_version": 2,
+  "single_image_check": {
+    "file_name": "ILSVRC2012_val_00021531_n07734744.JPEG",
+    "top1_id": 992
+  },
+  "timing": {
+    "forward_seconds": 0.04598965588957071,
+    "forward_ms_per_image": 0.7185883732745424,
+    "mean_forward_ms_per_image": 0.7185883732745424,
+    "measured_batches": 2,
+    "timed_images": 64,
+    "unit": "ms/image",
+    "averaging": "Total measured forward seconds * 1000 / evaluated image count; includes the final partial batch, excludes warmup.",
+    "forward_scope": "Wall time per model forward with MUSA synchronization immediately before the timer and after the forward; excludes input transfer, decode, preprocessing, postprocessing and result writes."
+  },
+  "scoring_bundle": "/home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/apple_mobilevitv2-1.0-imagenet1k-256/inference/deployment_attempts/uploaded_bgr/integration_check/standardized_classification",
+  "finished_at": "2026-11-17T10:48:15.608678+08:00"
+}

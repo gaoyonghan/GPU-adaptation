@@ -1,0 +1,79 @@
+{
+  "model_id": "zer0int/LongCLIP-GmP-ViT-L-14",
+  "revision": "b476fa98520cd6af531f6b612443e72e41b6fb79",
+  "scope": "user_decision_all_77_top20",
+  "historical_task": "ObjectNet MVT诊断评测器",
+  "backend": "Transformers AutoModel/AutoProcessor",
+  "runtime_backend": "Transformers AutoModel/AutoProcessor",
+  "handoff_status": "native_entry_integrated",
+  "historical_acceptance": "近似公开参考，非严格官方复现",
+  "official_datasets": "—",
+  "native_evaluator": "evaluation_audit/evaluate_zer0int_remaining_mvt_diagnostic.py",
+  "weight_reference": "weights",
+  "evidence": [
+    {
+      "source": "results/zer0int_remaining_mvt_diagnostic/zer0int/LongCLIP-GmP-ViT-L-14/summary.json",
+      "snapshot": "../../.maintenance/result_reorganization/originals/zer0int__LongCLIP-GmP-ViT-L-14/result/history/evidence_01.json"
+    }
+  ],
+  "remaining_work": [],
+  "a100_validated": false,
+  "official_dataset": null,
+  "standard_dataset": null,
+  "primary_metrics": [
+    "top1_accuracy"
+  ],
+  "metric_unit": "fraction",
+  "classification_protocol_status": "native_protocol_and_historical_result_indexed",
+  "official_claim": null,
+  "weight_reference_before_packaging": "models/zer0int/LongCLIP-GmP-ViT-L-14",
+  "current_evaluation": {
+    "evaluations": [
+      {
+        "dataset": "ObjectNet-MVT 2023, deterministic 50-label vocabulary",
+        "metric": "top1_accuracy",
+        "value": 0.872144,
+        "metric_unit": "fraction",
+        "sample_count": 4771,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_01",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      }
+    ],
+    "evaluator": "inference/s5000/run_restored_top1_a100.py",
+    "source_evaluator": "evaluation_audit/evaluate_zer0int_remaining_mvt_diagnostic.py",
+    "weight_directory": "weights",
+    "default_entry_status": "native_entry_static_checks_passed",
+    "full_gpu_rerun_verified_in_current_layout": false,
+    "entrypoint": "inference.py"
+  },
+  "native_entry": {
+    "runner": "restored",
+    "arguments": [],
+    "required_paths": [
+      "weights/download_receipt.json",
+      "inference/s5000/run_restored_top1_a100.py",
+      "/data/zhoujianjie/environment_setup/run_model.py",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
+      "/data/model inference for GPU adaptation/dataset/objectnet_mvt"
+    ],
+    "default_output": "result/a100_<UTC timestamp>"
+  },
+  "required_model_files": [
+    "config.json",
+    "download_receipt.json",
+    "merges.txt",
+    "preprocessor_config.json",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "vocab.json"
+  ]
+}

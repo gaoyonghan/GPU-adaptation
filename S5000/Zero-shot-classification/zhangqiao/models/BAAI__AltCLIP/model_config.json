@@ -1,0 +1,98 @@
+{
+  "model_id": "BAAI/AltCLIP",
+  "revision": "17788d7d45af0e41d0f10682fe91d655ac96435c",
+  "scope": "user_decision_all_77_top20",
+  "historical_task": "Flickr30K检索评测器",
+  "backend": "Transformers AutoModel/AutoProcessor",
+  "runtime_backend": "Transformers AutoModel/AutoProcessor",
+  "handoff_status": "native_entry_integrated",
+  "historical_acceptance": "严格官方指标对齐",
+  "official_datasets": "Flickr30K English test",
+  "native_evaluator": "evaluation_audit/evaluate_downloaded_retrieval.py",
+  "weight_reference": "weights",
+  "evidence": [
+    {
+      "source": "results/downloaded_retrieval/flickr30k/BAAI/AltCLIP/summary.json",
+      "snapshot": "history/evidence_01.json"
+    }
+  ],
+  "remaining_work": [],
+  "a100_validated": false,
+  "official_dataset": null,
+  "standard_dataset": null,
+  "primary_metrics": [
+    "top1_accuracy"
+  ],
+  "metric_unit": "fraction",
+  "classification_protocol_status": "native_protocol_and_historical_result_indexed",
+  "official_claim": null,
+  "weight_reference_before_packaging": "models/BAAI/AltCLIP",
+  "current_evaluation": {
+    "evaluations": [
+      {
+        "dataset": "ILSVRC/imagenet-1k validation",
+        "metric": "top1_accuracy",
+        "value": 0.7453,
+        "metric_unit": "fraction",
+        "sample_count": 50000,
+        "result_file": "result/a100_classification_supplement/20261127T144855/metrics.json",
+        "field": [
+          "top1_accuracy"
+        ],
+        "scale_to_fraction": 1
+      }
+    ],
+    "evaluator": "inference/s5000/imagenet_supplement.py",
+    "source_evaluator": "evaluation_audit/evaluate_downloaded_retrieval.py",
+    "weight_directory": "weights",
+    "default_entry_status": "native_entry_static_checks_passed",
+    "full_gpu_rerun_verified_in_current_layout": false,
+    "entrypoint": "inference.py"
+  },
+  "native_entry": {
+    "runner": "direct",
+    "arguments": [
+      "{model_id}",
+      "{output}"
+    ],
+    "required_paths": [
+      "weights/download_receipt.json",
+      "inference/s5000/imagenet_supplement.py",
+      "/data/zhoujianjie/environment_setup/run_model.py",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00000-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00001-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00002-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00003-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00004-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00005-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00006-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00007-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00008-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00009-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00010-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00011-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00012-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00013-of-00014.parquet",
+      "/data/zhoujianjie/environment_setup/imagenet_frozen_metadata"
+    ],
+    "default_output": "result/a100_<UTC timestamp>"
+  },
+  "required_model_files": [
+    "config.json",
+    "download_receipt.json",
+    "preprocessor_config.json",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+  ],
+  "s5000_deployment": {
+    "status": "full_gpu_inference_and_evaluation_completed",
+    "entrypoint": "inference.py",
+    "evaluator": "evaluate.py",
+    "environment": "wangxu_musa",
+    "run": "result/run_001",
+    "metrics": "result/run_001/metrics.json",
+    "a100_comparison": "result/run_001/a100_comparison.json"
+  }
+}

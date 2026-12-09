@@ -1,0 +1,16 @@
+{
+  "component": "local_classifier",
+  "architecture": "mit",
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/nvidia--mit-b1",
+    "image_dir": "/workspace/dataset/ILSVRC___imagenet-1k",
+    "benchmark": "ILSVRC___imagenet-1k",
+    "s5000": {
+      "weights_dir": "nvidia--mit-b1",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset/ILSVRC___imagenet-1k",
+      "dataset_mount": "/workspace/dataset/ILSVRC___imagenet-1k",
+      "smoke_samples": 4
+    }
+  }
+}

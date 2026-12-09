@@ -1,0 +1,23 @@
+{
+  "weights": {
+    "fastvit_ma36_reparam.pth.tar": "c5c081ac2e58d72c49e5c86d595fc23b4b58945a2565e4ba138134c5eb754924"
+  },
+  "uploaded_sources": {
+    "inference/ml-fastvit-main/export_model.py": "4fd2021585d7a2a05c02cdef16a9e1fa7d12d5afbf8cf5062dd339a4e0751d33",
+    "inference/ml-fastvit-main/misc/__init__.py": "0f09f6d62290abfb072d2d87965148050676f54b9dd5d6f068b45037ebb18c2a",
+    "inference/ml-fastvit-main/misc/cosine_annealing.py": "a7c2c73318aa5c77c67e5fc4646779ff0aabdda9f7224b29580b8b1f502772e4",
+    "inference/ml-fastvit-main/misc/distillation_loss.py": "4de09550997a236b2ca7718d8d522b1904dd1e31475ea2bfbd0129dca86f7998",
+    "inference/ml-fastvit-main/models/__init__.py": "5bad4be791a30e066fc794b04176fc15366725126eb2727589801a3984149989",
+    "inference/ml-fastvit-main/models/fastvit.py": "80f602b9ad14a8738a6b7f0915b86f64ea325ae61d9034ac59c270be28927740",
+    "inference/ml-fastvit-main/models/modules/__init__.py": "0f09f6d62290abfb072d2d87965148050676f54b9dd5d6f068b45037ebb18c2a",
+    "inference/ml-fastvit-main/models/modules/mobileone.py": "e881b6c921fddf6b44acf0230d585460c7d443931aa4984cbdf1015ac7d71b3a",
+    "inference/ml-fastvit-main/models/modules/replknet.py": "6a85668cf1c9870bac04149040f0e4198f5408b49f355cf688f4d4c7838c3da7",
+    "inference/ml-fastvit-main/train.py": "cb8b94a61b40bcca91c5bac6a7090eedfadf3e8a09adbee861dcc4b64e4f1345",
+    "inference/ml-fastvit-main/validate.py": "90fc67ba4e15db15575b6ea1f1bc3c18faf0f7d21cd51033c9ef376de71645b6"
+  },
+  "configuration_sha256": "19902adcbadac5859ae007191586b21f7750c5d0b80fe831c6568f44739d9e64",
+  "reference_script": "/home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/microsoft_swinv2-tiny-patch4-window8-256/inference.py",
+  "reference_sha256": "e88c6e0f8c9fbadf3b729f8096b58a734006b881cc5535800ec9aea536aac299",
+  "shared_evaluator_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5",
+  "current_entry_sha256": "040b38074bda8f6ec29f8feaa392c55d3bccf9dca1517a2914900d4e22fcb2ab"
+}

@@ -1,0 +1,11 @@
+{
+  "weights": {
+    "config.json": "f6eff643617dc67341d73aad02452852d959cde3e33c18e5674e1f584df763e5",
+    "model.safetensors": "2d31bb5597c720912f8ea5e4f1de73909a6911798d78ae5d1b9d63a955fed049"
+  },
+  "reference_mlu_path": "/root/Image_Classification1/zhangqiao/models/timm_vit_base_patch16_224.augreg_in21k",
+  "reference_mlu_predict_sha256": "36ce3f67cb736f293c3a53cc25333d254c2ae2f53b0aab1af5d949782286289b",
+  "shared_evaluator_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5",
+  "helper_reference": "/home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/apple_coreml-FastViT-MA36/inference.py",
+  "helper_reference_sha256": "040b38074bda8f6ec29f8feaa392c55d3bccf9dca1517a2914900d4e22fcb2ab"
+}

@@ -1,0 +1,15 @@
+{
+  "component": "portable_classifier",
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/valentinocc__dog-breed-classifier",
+    "image_dir": "/workspace/dataset",
+    "benchmark": "dataset",
+    "s5000": {
+      "weights_dir": "valentinocc__dog-breed-classifier",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset",
+      "dataset_mount": "/workspace/dataset",
+      "smoke_samples": 4
+    }
+  }
+}

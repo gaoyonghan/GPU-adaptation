@@ -1,0 +1,16 @@
+{
+  "component": "local_classifier",
+  "architecture": "mambavision",
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/nvidia--MambaVision-L-21K",
+    "image_dir": "/workspace/dataset/ILSVRC___imagenet-1k",
+    "benchmark": "ILSVRC___imagenet-1k",
+    "s5000": {
+      "weights_dir": "nvidia--MambaVision-L-21K",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset/ILSVRC___imagenet-1k",
+      "dataset_mount": "/workspace/dataset/ILSVRC___imagenet-1k",
+      "smoke_samples": 4
+    }
+  }
+}

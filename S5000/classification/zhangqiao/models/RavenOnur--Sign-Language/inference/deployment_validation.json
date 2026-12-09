@@ -1,0 +1,120 @@
+{
+  "status": "completed",
+  "test_images": 7172,
+  "classes": 24,
+  "duplicate_test_not_counted": true,
+  "alternative_dataset": "Sign Language MNIST",
+  "original_author_data_overlap_unverified": true,
+  "metrics": {
+    "accuracy": 0.11015058561070831,
+    "top1_accuracy": 0.11015058561070831,
+    "top5_accuracy": 0.28653095370886783,
+    "balanced_accuracy": 0.1253720554900948,
+    "macro_precision_over_evaluated_target_classes": 0.06326200115933256,
+    "macro_recall_over_evaluated_target_classes": 0.1253720554900948,
+    "macro_f1_over_evaluated_target_classes": 0.06862535090457485,
+    "weighted_f1": 0.06440368448484707
+  },
+  "timing": {
+    "forward_seconds": 17.190401501953602,
+    "forward_ms_per_image": 2.3968769523080873,
+    "mean_forward_ms_per_image": 2.3968769523080873,
+    "measured_batches": 225,
+    "timed_images": 7172,
+    "unit": "ms/image",
+    "averaging": "Total measured forward seconds * 1000 / evaluated image count; includes the final partial batch and first model forward; no extra warmup, matching MLU590.",
+    "forward_scope": "Wall time per model forward with MUSA synchronization immediately before the timer and after the forward; excludes input transfer, decode, preprocessing, postprocessing and result writes."
+  },
+  "execution": {
+    "hostname": "ecs-ee681bdb",
+    "pid": 2740619,
+    "python_executable": "/home/ecs-user/workspace/shared/miniconda3/envs/wangxu_musa/bin/python",
+    "backend": "musa",
+    "model_parameter_device": "musa:1",
+    "model_parameter_dtype": "torch.float32",
+    "input_device": "musa:1",
+    "output_device": "musa:1",
+    "first_input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "first_output_shape": [
+      32,
+      24
+    ]
+  },
+  "weight_loading": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "independent_csv_row_and_alphabet_label_checks": 7172,
+  "csv_pixel_hash_checks": 7172,
+  "unified_matches_native": true,
+  "cpu_musa_first_32": {
+    "samples": [
+      "test:00000000",
+      "test:00000001",
+      "test:00000002",
+      "test:00000003",
+      "test:00000004",
+      "test:00000005",
+      "test:00000006",
+      "test:00000007",
+      "test:00000008",
+      "test:00000009",
+      "test:00000010",
+      "test:00000011",
+      "test:00000012",
+      "test:00000013",
+      "test:00000014",
+      "test:00000015",
+      "test:00000016",
+      "test:00000017",
+      "test:00000018",
+      "test:00000019",
+      "test:00000020",
+      "test:00000021",
+      "test:00000022",
+      "test:00000023",
+      "test:00000024",
+      "test:00000025",
+      "test:00000026",
+      "test:00000027",
+      "test:00000028",
+      "test:00000029",
+      "test:00000030",
+      "test:00000031"
+    ],
+    "max_abs_logit_error": 1.6450881958007812e-05,
+    "top1_equal": true,
+    "top5_order_equal": true,
+    "rtol": 0.001,
+    "atol": 0.0001,
+    "output_shape": [
+      32,
+      24
+    ]
+  },
+  "mlu_comparison": {
+    "rows": 7172,
+    "top1_predictions_identical": true,
+    "top5_order_identical": false,
+    "top1_sha256": "6bd8173c519b0c28eaa89ba8cab614e6b0c3ddc576b0f2258bcac001493fdb88",
+    "top5_sha256": "5a5ee8260f3eb728a185192898ef68771a7c0d5d2c2ba770ceda3c4f327ed747",
+    "top1_accuracy_equal": true,
+    "top5_accuracy_equal": true,
+    "top5_order_different_samples": 1,
+    "top5_set_different_samples": 0,
+    "top5_gt_membership_different_samples": 0,
+    "mismatched_rows_overlap_max_logit_difference": 2.086162567138672e-06,
+    "details_file": "inference/mlu590_top5_differences.json"
+  },
+  "shared_evaluator_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5",
+  "entry_sha256": "f514eb2b3f3794733e820cef7c7ffc2d67297c319e2511a176b30cee85a85317",
+  "reference_unchanged": true,
+  "low_accuracy_note": "Low accuracy is also present on MLU590; CPU/MUSA first-batch checks support execution consistency, without establishing the root cause."
+}

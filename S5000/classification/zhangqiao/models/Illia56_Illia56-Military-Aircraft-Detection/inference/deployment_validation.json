@@ -1,0 +1,65 @@
+{
+  "status": "completed",
+  "full_images": 4300,
+  "metrics": {
+    "accuracy": 0.608139534883721,
+    "top1_accuracy": 0.608139534883721,
+    "top5_accuracy": 0.8744186046511628,
+    "balanced_accuracy": 0.6081395348837209,
+    "macro_precision_over_evaluated_target_classes": 0.6671188313984081,
+    "macro_recall_over_evaluated_target_classes": 0.6081395348837209,
+    "macro_f1_over_evaluated_target_classes": 0.5762946943959527,
+    "weighted_f1": 0.5762946943959526
+  },
+  "timing": {
+    "forward_seconds": 8.882879363372922,
+    "forward_ms_per_image": 2.065785898458819,
+    "mean_forward_ms_per_image": 2.065785898458819,
+    "measured_batches": 135,
+    "timed_images": 4300,
+    "unit": "ms/image",
+    "averaging": "Total measured forward seconds * 1000 / evaluated image count; includes the final partial batch, excludes warmup.",
+    "forward_scope": "Wall time per model forward with MUSA synchronization immediately before the timer and after the forward; excludes input transfer, decode, preprocessing, postprocessing and result writes."
+  },
+  "execution": {
+    "hostname": "ecs-ee681bdb",
+    "pid": 3768561,
+    "python_executable": "/home/ecs-user/workspace/shared/miniconda3/envs/wangxu_musa/bin/python",
+    "backend": "musa",
+    "model_parameter_device": "musa:2",
+    "model_parameter_dtype": "torch.float32",
+    "input_device": "musa:2",
+    "output_device": "musa:2",
+    "first_input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "first_output_shape": [
+      32,
+      46
+    ]
+  },
+  "weight_loading": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "unified_matches_native": true,
+  "folder_label_checks": 4300,
+  "shared_evaluator_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5",
+  "cpu_musa_comparison": {
+    "samples": [
+      "A10/01ed4d81c5d733cbaa266b6ea7821254_0.jpg",
+      "F15/0464dd1a30aaf3fcb58646d85fb3c044_0.jpg",
+      "YF23/feb13fc1ca9c77c1640d569f8f0da90e_5.jpg"
+    ],
+    "max_abs_logit_error": 1.2218952178955078e-05,
+    "rtol": 0.001,
+    "atol": 0.0001,
+    "top1_equal": true
+  },
+  "limitations": "Supplied 43-class folder scope, 46-class model. Independent test split/training overlap unverified."
+}

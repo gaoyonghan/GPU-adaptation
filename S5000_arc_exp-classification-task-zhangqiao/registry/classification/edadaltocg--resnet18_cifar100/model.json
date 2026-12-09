@@ -1,0 +1,16 @@
+{
+  "component": "local_classifier",
+  "architecture": "cifar100",
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/edadaltocg--resnet18_cifar100",
+    "image_dir": "/workspace/dataset/cifar100_set",
+    "benchmark": "cifar100_set",
+    "s5000": {
+      "weights_dir": "edadaltocg--resnet18_cifar100",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset/cifar100_set",
+      "dataset_mount": "/workspace/dataset/cifar100_set",
+      "smoke_samples": 4
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "component": "local_classifier",
+  "architecture": "mobileclip",
+  "dataset_reader": "indexed_imagenet",
+  "seed": 42,
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/apple_mobileclip_s0_timm",
+    "image_dir": "/evaluation-data",
+    "benchmark": "imagenet-1k",
+    "s5000": {
+      "weights_dir": "apple_mobileclip_s0_timm",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset/imagenet-1k",
+      "dataset_mount": "/evaluation-data",
+      "smoke_samples": 32
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "status": "completed",
+  "inferred_images": 50000,
+  "scored_images_per_bundle": 49950,
+  "excluded_images": 50,
+  "excluded_synset": "n04399382",
+  "metrics": {
+    "global-21843": {
+      "images": 49950,
+      "top1_accuracy_percent": 55.18318318318318,
+      "top5_accuracy_percent": 82.18818818818819
+    },
+    "restricted-999": {
+      "images": 49950,
+      "top1_accuracy_percent": 81.89589589589589,
+      "top5_accuracy_percent": 96.08808808808809
+    }
+  },
+  "timing": {
+    "forward_seconds": 102.88399930577725,
+    "timed_images": 50000,
+    "measured_batches": 1563,
+    "mean_forward_ms_per_image": 2.057679986115545,
+    "unit": "ms/image",
+    "scope": "Synchronized full 21843-class model forward; includes all inferred images including excluded-class images and first batch; excludes decode, preprocessing, transfers, TopK, restricted-column selection and scoring; no extra warmup."
+  },
+  "execution": {
+    "hostname": "ecs-ee681bdb",
+    "pid": 482194,
+    "python_executable": "/home/ecs-user/workspace/shared/miniconda3/envs/wangxu_musa/bin/python",
+    "backend": "musa",
+    "device": "musa:1",
+    "gpu_name": "MTT S5000",
+    "model_parameter_device": "musa:1",
+    "model_parameter_dtype": "torch.float32",
+    "input_device": "musa:1",
+    "output_device": "musa:1",
+    "first_input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "first_output_shape": [
+      32,
+      21843
+    ]
+  },
+  "weight_loading": {
+    "strict": true,
+    "missing_keys": [],
+    "unexpected_keys": []
+  },
+  "all_prediction_identities_verified": 50000,
+  "scored_labels_verified_per_bundle": 49950,
+  "unified_matches_native": true,
+  "smoke_exclusion_rule_passed": true,
+  "reference_mlu_weight_and_mapping_match": true,
+  "cpu_musa": {
+    "samples": [
+      "ILSVRC2012_val_00027555_n01824575.JPEG",
+      "ILSVRC2012_val_00017692_n02123597.JPEG",
+      "ILSVRC2012_val_00047220_n04399382.JPEG"
+    ],
+    "includes_unmapped_class_image": true,
+    "max_abs_logit_error": 6.866455078125e-05,
+    "native_top1_equal": true,
+    "restricted_top1_equal": true,
+    "rtol": 0.001,
+    "atol": 0.0001,
+    "output_shape": [
+      3,
+      21843
+    ],
+    "device": "musa:2"
+  },
+  "shared_evaluator_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5",
+  "source_hashes": {
+    "inference.py": "fb7aead16ac4c545e22c307c12c9cff3cb2d66718c0c891390e906752c3b15ab",
+    "inference/predict.py": "f412f18052785604ec366636d665ece8a9b30112229a7d1cb595506ea52d3ee3",
+    "inference/data_support.py": "1e59cb8823360fe733c8bbd76a272202616824bd643a68747d938b468c9ed708",
+    "inference/classification.py": "46b6962d28defa6bbdebf8637e165b324087a58e49f27f309eb5a0fff2d4daac"
+  }
+}

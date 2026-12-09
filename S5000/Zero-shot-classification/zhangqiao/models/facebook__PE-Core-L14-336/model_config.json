@@ -1,0 +1,88 @@
+{
+  "model_id": "facebook/PE-Core-L14-336",
+  "revision": "bafb0f76541d399057e980a25947f67acec76575",
+  "scope": "user_decision_all_77_top20",
+  "historical_task": "PE-Core官方评测器",
+  "backend": "Meta perception_models local checkpoint",
+  "runtime_backend": "Meta perception_models local checkpoint",
+  "handoff_status": "native_entry_integrated",
+  "historical_acceptance": "严格官方指标对齐",
+  "official_datasets": "ImageNet-A; SugarCrepe; Flickr30K; MSCOCO Karpathy test",
+  "native_evaluator": "evaluation_audit/evaluate_pe_core_imagenet_a.py",
+  "weight_reference": "weights",
+  "evidence": [
+    {
+      "source": "results/pe_core_imagenet_a/facebook/PE-Core-L14-336/summary.json",
+      "snapshot": "../../.maintenance/result_reorganization/originals/facebook__PE-Core-L14-336/result/history/evidence_01.json"
+    },
+    {
+      "source": "results/pe_core_sugarcrepe/facebook/PE-Core-L14-336/summary.json",
+      "snapshot": "../../.maintenance/result_reorganization/originals/facebook__PE-Core-L14-336/result/history/evidence_02.json"
+    },
+    {
+      "source": "results/pe_core_flickr30k/facebook/PE-Core-L14-336/summary.json",
+      "snapshot": "../../.maintenance/result_reorganization/originals/facebook__PE-Core-L14-336/result/history/evidence_03.json"
+    },
+    {
+      "source": "results/pe_core_mscoco_karpathy/facebook/PE-Core-L14-336/summary.json",
+      "snapshot": "../../.maintenance/result_reorganization/originals/facebook__PE-Core-L14-336/result/history/evidence_04.json"
+    }
+  ],
+  "remaining_work": [],
+  "a100_validated": false,
+  "official_dataset": null,
+  "standard_dataset": null,
+  "primary_metrics": [
+    "top1_accuracy"
+  ],
+  "metric_unit": "fraction",
+  "classification_protocol_status": "native_protocol_and_historical_result_indexed",
+  "official_claim": null,
+  "weight_reference_before_packaging": "models/facebook/PE-Core-L14-336",
+  "current_evaluation": {
+    "evaluations": [
+      {
+        "dataset": "ImageNet-A official test",
+        "metric": "top1_accuracy",
+        "value": 0.8901330000000001,
+        "metric_unit": "fraction",
+        "sample_count": 7500,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_01",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      }
+    ],
+    "evaluator": "inference/s5000/pe_native_a100.py",
+    "source_evaluator": "evaluation_audit/evaluate_pe_core_imagenet_a.py",
+    "weight_directory": "weights",
+    "default_entry_status": "native_entry_static_checks_passed",
+    "full_gpu_rerun_verified_in_current_layout": false,
+    "adapter_original_path": "/data/zhoujianjie/environment_setup/pe_native_a100.py",
+    "adapter_dependencies_status": "requires_environment_setup_and_original_runtime_path_adaptation",
+    "entrypoint": "inference.py"
+  },
+  "native_entry": {
+    "runner": "pe",
+    "arguments": [],
+    "required_paths": [
+      "weights/download_receipt.json",
+      "inference/s5000/pe_native_a100.py",
+      "/data/zhoujianjie/environment_setup/run_model.py",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
+      "/data/model inference for GPU adaptation/dataset/imagenet_a_1",
+      "/data/model inference for GPU adaptation/dataset/imagenet_a_2",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/perception_models"
+    ],
+    "default_output": "result/a100_<UTC timestamp>"
+  },
+  "required_model_files": [
+    "download_receipt.json"
+  ]
+}

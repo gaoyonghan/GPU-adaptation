@@ -1,0 +1,17 @@
+{
+  "component": "timm_classifier",
+  "model_name": "tf_efficientnetv2_m.in21k_ft_in1k",
+  "dataset_reader": "parquet",
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/timm--tf_efficientnetv2_m.in21k_ft_in1k",
+    "image_dir": "/workspace/dataset/imagenet-1k-parquet",
+    "benchmark": "imagenet-1k-parquet",
+    "s5000": {
+      "weights_dir": "timm--tf_efficientnetv2_m.in21k_ft_in1k",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset/imagenet-1k-parquet",
+      "dataset_mount": "/workspace/dataset/imagenet-1k-parquet",
+      "smoke_samples": 4
+    }
+  }
+}

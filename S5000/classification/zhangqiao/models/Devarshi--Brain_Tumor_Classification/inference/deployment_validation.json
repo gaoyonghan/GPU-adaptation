@@ -1,0 +1,122 @@
+{
+  "status": "completed",
+  "test_images": 394,
+  "classes": 4,
+  "test_split": "Testing",
+  "training_not_scored": true,
+  "original_author_split_overlap_unverified": true,
+  "metrics": {
+    "accuracy": 0.7233502538071066,
+    "top1_accuracy": 0.7233502538071066,
+    "top5_accuracy": null,
+    "balanced_accuracy": 0.7283228414750154,
+    "macro_precision_over_evaluated_target_classes": 0.7630085465443521,
+    "macro_recall_over_evaluated_target_classes": 0.7283228414750154,
+    "macro_f1_over_evaluated_target_classes": 0.7004954855400114,
+    "weighted_f1": 0.6987206661432146
+  },
+  "metric_status": {
+    "top5_accuracy": "not_applicable_fewer_than_five_classes"
+  },
+  "per_class": [
+    {
+      "category_id": 0,
+      "support": 100,
+      "precision": 0.9428571428571428,
+      "recall": 0.33,
+      "f1": 0.4888888888888889
+    },
+    {
+      "category_id": 1,
+      "support": 115,
+      "precision": 0.7310924369747899,
+      "recall": 0.7565217391304347,
+      "f1": 0.7435897435897436
+    },
+    {
+      "category_id": 2,
+      "support": 105,
+      "precision": 0.6824324324324325,
+      "recall": 0.9619047619047619,
+      "f1": 0.7984189723320159
+    },
+    {
+      "category_id": 3,
+      "support": 74,
+      "precision": 0.6956521739130435,
+      "recall": 0.8648648648648649,
+      "f1": 0.7710843373493976
+    }
+  ],
+  "timing": {
+    "forward_seconds": 3.3594199949875474,
+    "forward_ms_per_image": 8.526446687785654,
+    "mean_forward_ms_per_image": 8.526446687785654,
+    "measured_batches": 13,
+    "timed_images": 394,
+    "unit": "ms/image",
+    "averaging": "Total measured forward seconds * 1000 / evaluated image count; includes the final partial batch and first forward; no extra warmup, matching MLU590.",
+    "forward_scope": "Wall time per model forward with MUSA synchronization immediately before the timer and after the forward; excludes input transfer, decode, preprocessing, postprocessing and result writes."
+  },
+  "execution": {
+    "hostname": "ecs-ee681bdb",
+    "pid": 2831699,
+    "python_executable": "/home/ecs-user/workspace/shared/miniconda3/envs/wangxu_musa/bin/python",
+    "backend": "musa",
+    "model_parameter_device": "musa:1",
+    "model_parameter_dtype": "torch.float32",
+    "input_device": "musa:1",
+    "output_device": "musa:1",
+    "first_input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "first_output_shape": [
+      32,
+      4
+    ]
+  },
+  "weight_loading": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "test_image_label_and_hash_checks": 394,
+  "unified_matches_native": true,
+  "cpu_musa": {
+    "samples": [
+      "glioma_tumor/image(1).jpg",
+      "meningioma_tumor/image(1).jpg",
+      "no_tumor/image(1).jpg",
+      "pituitary_tumor/image(1).jpg"
+    ],
+    "ground_truth_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "max_abs_logit_error": 4.0531158447265625e-06,
+    "top1_equal": true,
+    "rtol": 0.001,
+    "atol": 0.0001,
+    "shape": [
+      4,
+      4
+    ]
+  },
+  "mlu_comparison": {
+    "images": 394,
+    "input_images_labels_and_weight_hashes_match": true,
+    "top1_predictions_identical": true,
+    "top1_accuracy_equal": true,
+    "top1_sha256": "0c1d056a05ee5e86958c9ba459225339e6b4c95dd3349e83dd390c41088fa503",
+    "mlu_mean_forward_ms_per_image": 0.7149574398843165
+  },
+  "shared_evaluator_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5",
+  "entry_sha256": "19f5ab069ca58ac86efdf57e0a044e1e89a848a6f7fafc5f2f0ec81a2e28448b",
+  "reference_unchanged": true
+}

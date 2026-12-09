@@ -1,0 +1,17 @@
+{
+  "component": "timm_classifier",
+  "model_name": "vit_small_patch16_224.augreg_in21k_ft_in1k",
+  "dataset_reader": "parquet",
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/timm--vit_small_patch16_224.augreg_in21k_ft_in1k",
+    "image_dir": "/workspace/dataset/imagenet-1k-parquet",
+    "benchmark": "imagenet-1k-parquet",
+    "s5000": {
+      "weights_dir": "timm--vit_small_patch16_224.augreg_in21k_ft_in1k",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset/imagenet-1k-parquet",
+      "dataset_mount": "/workspace/dataset/imagenet-1k-parquet",
+      "smoke_samples": 4
+    }
+  }
+}

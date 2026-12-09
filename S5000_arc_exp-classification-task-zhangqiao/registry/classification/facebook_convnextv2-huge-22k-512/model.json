@@ -1,0 +1,25 @@
+{
+  "component": "transformers_classifier",
+  "dataset_reader": "indexed_imagenet",
+  "seed": 42,
+  "processor_class": "AutoImageProcessor",
+  "processor_options": {
+    "use_fast": false
+  },
+  "model_class": "ConvNextV2ForImageClassification",
+  "model_options": {
+    "use_safetensors": true
+  },
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/facebook_convnextv2-huge-22k-512",
+    "image_dir": "/evaluation-data",
+    "benchmark": "imagenet-1k",
+    "s5000": {
+      "weights_dir": "facebook_convnextv2-huge-22k-512",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset/imagenet-1k",
+      "dataset_mount": "/evaluation-data",
+      "smoke_samples": 32
+    }
+  }
+}

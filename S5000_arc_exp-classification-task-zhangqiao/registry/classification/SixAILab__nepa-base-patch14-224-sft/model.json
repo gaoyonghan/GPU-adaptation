@@ -1,0 +1,15 @@
+{
+  "component": "portable_classifier",
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/SixAILab__nepa-base-patch14-224-sft",
+    "image_dir": "/workspace/dataset",
+    "benchmark": "dataset",
+    "s5000": {
+      "weights_dir": "SixAILab__nepa-base-patch14-224-sft",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset",
+      "dataset_mount": "/workspace/dataset",
+      "smoke_samples": 4
+    }
+  }
+}

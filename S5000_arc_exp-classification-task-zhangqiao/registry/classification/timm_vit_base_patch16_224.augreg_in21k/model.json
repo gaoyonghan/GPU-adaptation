@@ -1,0 +1,15 @@
+{
+  "component": "dual_imagenet_classifier",
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/timm_vit_base_patch16_224.augreg_in21k",
+    "image_dir": "/evaluation-data",
+    "benchmark": "imagenet-1k",
+    "s5000": {
+      "weights_dir": "timm_vit_base_patch16_224.augreg_in21k",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset/imagenet-1k",
+      "dataset_mount": "/evaluation-data",
+      "smoke_samples": 32
+    }
+  }
+}

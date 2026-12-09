@@ -1,0 +1,25 @@
+{
+  "component": "transformers_classifier",
+  "dataset_reader": "indexed_imagenet",
+  "seed": 42,
+  "processor_class": "AutoImageProcessor",
+  "processor_options": {
+    "use_fast": false
+  },
+  "model_class": "Swinv2ForImageClassification",
+  "model_options": {
+    "use_safetensors": false
+  },
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/microsoft_swinv2-tiny-patch4-window8-256",
+    "image_dir": "/evaluation-data",
+    "benchmark": "imagenet-1k",
+    "s5000": {
+      "weights_dir": "microsoft_swinv2-tiny-patch4-window8-256",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset/imagenet-1k",
+      "dataset_mount": "/evaluation-data",
+      "smoke_samples": 32
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "component": "timm_classifier",
+  "dataset_reader": "arrow_21k",
+  "model_name": "vit_tiny_patch16_224.augreg_in21k",
+  "num_classes": 21843,
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/timm--vit_tiny_patch16_224.augreg_in21k",
+    "image_dir": "/workspace/dataset/ILSVRC___imagenet-1k",
+    "benchmark": "ILSVRC___imagenet-1k",
+    "s5000": {
+      "weights_dir": "timm--vit_tiny_patch16_224.augreg_in21k",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset/ILSVRC___imagenet-1k",
+      "dataset_mount": "/workspace/dataset/ILSVRC___imagenet-1k",
+      "smoke_samples": 4
+    }
+  }
+}

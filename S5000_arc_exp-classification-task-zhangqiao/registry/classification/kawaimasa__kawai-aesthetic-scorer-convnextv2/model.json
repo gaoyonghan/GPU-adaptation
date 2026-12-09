@@ -1,0 +1,15 @@
+{
+  "component": "portable_classifier",
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/kawaimasa__kawai-aesthetic-scorer-convnextv2",
+    "image_dir": "/workspace/dataset",
+    "benchmark": "aesthetic-tier",
+    "s5000": {
+      "weights_dir": "kawaimasa__kawai-aesthetic-scorer-convnextv2",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset",
+      "dataset_mount": "/workspace/dataset",
+      "smoke_samples": 4
+    }
+  }
+}

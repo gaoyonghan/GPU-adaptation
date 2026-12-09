@@ -1,0 +1,17 @@
+{
+  "component": "timm_classifier",
+  "model_name": "convnextv2_tiny.fcmae_ft_in22k_in1k_384",
+  "dataset_reader": "arrow",
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/timm--convnextv2_tiny.fcmae_ft_in22k_in1k_384",
+    "image_dir": "/workspace/dataset/ILSVRC___imagenet-1k",
+    "benchmark": "ILSVRC___imagenet-1k",
+    "s5000": {
+      "weights_dir": "timm--convnextv2_tiny.fcmae_ft_in22k_in1k_384",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset/ILSVRC___imagenet-1k",
+      "dataset_mount": "/workspace/dataset/ILSVRC___imagenet-1k",
+      "smoke_samples": 4
+    }
+  }
+}

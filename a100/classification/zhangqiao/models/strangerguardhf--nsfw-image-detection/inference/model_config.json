@@ -1,0 +1,17 @@
+{
+  "model_id": "strangerguardhf/nsfw-image-detection",
+  "required_weights": [
+    "model.safetensors",
+    "config.json",
+    "preprocessor_config.json"
+  ],
+  "dataset_name": "NSFW-MultiDomain-Classification",
+  "dataset_required": [
+    "Nsfw_MultiDomain281%29.parquet",
+    "Nsfw_MultiDomain282%29.parquet",
+    "Nsfw_MultiDomain283%29.parquet",
+    "Nsfw_MultiDomain284%29.parquet",
+    "Nsfw_MultiDomain285%29.parquet"
+  ],
+  "task": "classification"
+}

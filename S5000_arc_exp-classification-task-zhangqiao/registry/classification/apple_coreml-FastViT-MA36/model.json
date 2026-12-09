@@ -1,0 +1,18 @@
+{
+  "component": "local_classifier",
+  "architecture": "fastvit",
+  "dataset_reader": "indexed_imagenet",
+  "seed": 42,
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/apple_coreml-FastViT-MA36",
+    "image_dir": "/evaluation-data",
+    "benchmark": "imagenet-1k",
+    "s5000": {
+      "weights_dir": "apple_coreml-FastViT-MA36",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset/imagenet-1k",
+      "dataset_mount": "/evaluation-data",
+      "smoke_samples": 32
+    }
+  }
+}

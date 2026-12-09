@@ -1,0 +1,82 @@
+{
+  "model_id": "geolocal/StreetCLIP",
+  "revision": "e3561ba2ad9bf14c9efd6b0092607b8497efbfea",
+  "scope": "user_decision_all_77_top20",
+  "historical_task": "地理定位替代评测器",
+  "backend": "Transformers AutoModel/AutoProcessor",
+  "runtime_backend": "Transformers AutoModel/AutoProcessor",
+  "handoff_status": "native_entry_integrated",
+  "historical_acceptance": "官方数据或协议不完整，记录4090替代路线结果",
+  "official_datasets": "—",
+  "native_evaluator": "evaluation_audit/evaluate_remaining7_control_comparisons.py",
+  "weight_reference": "weights",
+  "evidence": [
+    {
+      "source": "results/proxy_diagnostics/enhanced/remaining7_control_comparisons/summary.json",
+      "snapshot": "../../.maintenance/result_reorganization/originals/geolocal__StreetCLIP/result/history/evidence_01.json"
+    }
+  ],
+  "remaining_work": [],
+  "a100_validated": false,
+  "official_dataset": null,
+  "standard_dataset": null,
+  "primary_metrics": [
+    "top1_accuracy"
+  ],
+  "metric_unit": "fraction",
+  "classification_protocol_status": "native_protocol_and_historical_result_indexed",
+  "official_claim": null,
+  "weight_reference_before_packaging": "models/geolocal/StreetCLIP",
+  "current_evaluation": {
+    "evaluations": [
+      {
+        "dataset": "Country211替代诊断",
+        "metric": "top1_accuracy",
+        "value": 0.33,
+        "metric_unit": "fraction",
+        "sample_count": 1000,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_01",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      }
+    ],
+    "evaluator": "inference/s5000/three_native_a100.py",
+    "source_evaluator": "evaluation_audit/evaluate_remaining7_control_comparisons.py",
+    "weight_directory": "weights",
+    "default_entry_status": "native_entry_static_checks_passed",
+    "full_gpu_rerun_verified_in_current_layout": false,
+    "adapter_original_path": "/data/zhoujianjie/environment_setup/three_native_a100.py",
+    "adapter_dependencies_status": "requires_environment_setup_and_original_runtime_path_adaptation",
+    "entrypoint": "inference.py"
+  },
+  "native_entry": {
+    "runner": "streetclip",
+    "arguments": [],
+    "required_paths": [
+      "weights/download_receipt.json",
+      "inference/s5000/three_native_a100.py",
+      "/data/zhoujianjie/environment_setup/run_model.py",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
+      "/data/zhoujianjie/model_inference_for_GPU_adaptation/dataset/raw/mmeb_country_1/test-00000-of-00001.parquet",
+      "/data/zhoujianjie/model_inference_for_GPU_adaptation/dataset/raw/mmeb_country_2"
+    ],
+    "default_output": "result/a100_<UTC timestamp>"
+  },
+  "required_model_files": [
+    "config.json",
+    "download_receipt.json",
+    "merges.txt",
+    "preprocessor_config.json",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "vocab.json"
+  ]
+}

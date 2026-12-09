@@ -1,0 +1,13 @@
+{
+  "weight_sha256": {
+    "config.json": "a340b1197c361bee4a96b5c136d135352a7333a56413fb0e918df7023d5a5edc",
+    "preprocessor_config.json": "63ae741f85ba4dfcb1917ef808968baaad3a395dd8067e970c872d0e6ac05f3b",
+    "pytorch_model.bin": "aa057f5f4594c8baa83623ad82e194d4139d97e45f0254a73cca2fdfc1b05218"
+  },
+  "dataset_manifest_sha256": "ca2aa4be14757aed8878d5503d5b7ed8ab76290ed943c26f8ef74a70cba940f6",
+  "input_manifest_matches_mlu": true,
+  "reference_mlu_predict_sha256": "5d4a1bc40a8bf10cda594e42323b3585f6dbf9b0f4035c986de1c19eade3c847",
+  "reference_script": "/home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/nickmuchi_vit-finetuned-chest-xray-pneumonia/inference.py",
+  "reference_sha256": "4f07e1e3ae50465b5b6183650ee62444b6ee48b5901cbf8544f6191cf7be1cd2",
+  "shared_evaluator_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5"
+}

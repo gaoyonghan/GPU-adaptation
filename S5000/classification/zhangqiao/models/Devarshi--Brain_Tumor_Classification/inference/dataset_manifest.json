@@ -1,0 +1,1982 @@
+{
+  "split": "Testing",
+  "model_label_mapping": {
+    "0": "glioma_tumor",
+    "1": "meningioma_tumor",
+    "2": "no_tumor",
+    "3": "pituitary_tumor"
+  },
+  "input_manifest_sha256": "97013e2d5e775299b69aeba8b05a8e225e4b52b87eca61d2c0d86287ebd9e233",
+  "samples": [
+    {
+      "path": "glioma_tumor/image(1).jpg",
+      "label": 0,
+      "sha256": "37462cc70ce94a639e5f567e7f646471c68c66e685eb9fc000c66c3588def449"
+    },
+    {
+      "path": "glioma_tumor/image(10).jpg",
+      "label": 0,
+      "sha256": "3762d2449d141b9e5668215c4ee685d132b021faefa59e6510ed5b21d152086b"
+    },
+    {
+      "path": "glioma_tumor/image(100).jpg",
+      "label": 0,
+      "sha256": "c1ead199291d6738ea07e23b93d486aaf5f661f1c7df92f24f4c00f8b20bfb0e"
+    },
+    {
+      "path": "glioma_tumor/image(11).jpg",
+      "label": 0,
+      "sha256": "c711a606ec66e74a2bbe5721727a3deeb2fd9e4b20aa50c99afd65d7dea42541"
+    },
+    {
+      "path": "glioma_tumor/image(12).jpg",
+      "label": 0,
+      "sha256": "c711a606ec66e74a2bbe5721727a3deeb2fd9e4b20aa50c99afd65d7dea42541"
+    },
+    {
+      "path": "glioma_tumor/image(13).jpg",
+      "label": 0,
+      "sha256": "dd7991d8371b0d96016916a77ae44be7fe75e946a3696e6bc07de4a74fe3e434"
+    },
+    {
+      "path": "glioma_tumor/image(14).jpg",
+      "label": 0,
+      "sha256": "f8a2b70c9e6cf72b75be9baa787d1706dad382dc582092971fa61f0a2273267d"
+    },
+    {
+      "path": "glioma_tumor/image(15).jpg",
+      "label": 0,
+      "sha256": "588e8d3144e7003720e23b917467e961f7869ac9076794c814c25a40b6b052dc"
+    },
+    {
+      "path": "glioma_tumor/image(16).jpg",
+      "label": 0,
+      "sha256": "12968769799ec6e49fb52abfc72dfcbaedd888e8579e814235f1329383608d8d"
+    },
+    {
+      "path": "glioma_tumor/image(17).jpg",
+      "label": 0,
+      "sha256": "667a351913c72f384bad7c071dc8931922b3118a8d81a7dcb48291afe136ead7"
+    },
+    {
+      "path": "glioma_tumor/image(18).jpg",
+      "label": 0,
+      "sha256": "d5df0c8f28d04f30720ccdd77140962d0efcd2a0318cd98586087e8c1ca6b94e"
+    },
+    {
+      "path": "glioma_tumor/image(19).jpg",
+      "label": 0,
+      "sha256": "0c8aa58632f07c2523031db61db5abf9bcc373125c5acdccadad097af3c979fa"
+    },
+    {
+      "path": "glioma_tumor/image(2).jpg",
+      "label": 0,
+      "sha256": "1b2c885fd4d1c4df023f0cfde39fdf707f1e81e8d59fe716080223e0a4f5b834"
+    },
+    {
+      "path": "glioma_tumor/image(20).jpg",
+      "label": 0,
+      "sha256": "07f8475ad25f3242acda9d757c6b104d9de12f8401c90779605d10d30a11f499"
+    },
+    {
+      "path": "glioma_tumor/image(21).jpg",
+      "label": 0,
+      "sha256": "9240553fcd8fe826ed548984db69d2d0178a14adb7aba345b6e7ba539e15d71f"
+    },
+    {
+      "path": "glioma_tumor/image(22).jpg",
+      "label": 0,
+      "sha256": "7a3225fb590cf78e7e56b4595854db07dc1d73e892ee2f4d3769f8ae9224ed4b"
+    },
+    {
+      "path": "glioma_tumor/image(23).jpg",
+      "label": 0,
+      "sha256": "87d1bdfc11bba2766713e757c711cb8401e1e7d0943e29b9b0146e66ed10463b"
+    },
+    {
+      "path": "glioma_tumor/image(24).jpg",
+      "label": 0,
+      "sha256": "47ea3c97dfc5425a3d95305c48a794b7d3aafe82b4dba9f2db698d2840fa3bf2"
+    },
+    {
+      "path": "glioma_tumor/image(25).jpg",
+      "label": 0,
+      "sha256": "05d9770d85b24d6e950c49f0ece27798b336232538186efc84ac0e86f79c99b1"
+    },
+    {
+      "path": "glioma_tumor/image(26).jpg",
+      "label": 0,
+      "sha256": "36d2f03fd5b0ffd8a3ac1d2fe9f2c3cf4967f82751629676198f774e0ee21a9c"
+    },
+    {
+      "path": "glioma_tumor/image(27).jpg",
+      "label": 0,
+      "sha256": "1ce27ccb88e8779f13fe8209fe3a50d4310a1474e1c55438cd306cf2664c9de0"
+    },
+    {
+      "path": "glioma_tumor/image(28).jpg",
+      "label": 0,
+      "sha256": "cd0ed664951fcfd1ac7657a788f912f298b005d4cd99303da31c8399363c58cc"
+    },
+    {
+      "path": "glioma_tumor/image(29).jpg",
+      "label": 0,
+      "sha256": "cd0ed664951fcfd1ac7657a788f912f298b005d4cd99303da31c8399363c58cc"
+    },
+    {
+      "path": "glioma_tumor/image(3).jpg",
+      "label": 0,
+      "sha256": "9c20281ccdd53888d2ebcecc9c71521ed2431500eb4448e1b63465c050a0e59f"
+    },
+    {
+      "path": "glioma_tumor/image(30).jpg",
+      "label": 0,
+      "sha256": "917cadd5aad4a8288a4f759d4f4a261e66c3187dbace1293b76aa8434b691b37"
+    },
+    {
+      "path": "glioma_tumor/image(31).jpg",
+      "label": 0,
+      "sha256": "c3e0dfa4276ce9ec6db117fa83397c51ba751c0031b7ee044b682e34b5a82100"
+    },
+    {
+      "path": "glioma_tumor/image(32).jpg",
+      "label": 0,
+      "sha256": "8bb6bf50c21a17478fbd81c5c9f10abcb56bf38b046496b645f2f64cd77cbc06"
+    },
+    {
+      "path": "glioma_tumor/image(33).jpg",
+      "label": 0,
+      "sha256": "48c61b82e203d4e08e55b413a77dc22e54f5aa2102f892d3c7147fc8d1eb1f8e"
+    },
+    {
+      "path": "glioma_tumor/image(34).jpg",
+      "label": 0,
+      "sha256": "5ed1667becd2b8f8dee86f367cc33d7f56d13547730e3cdf9f93d09752de5b00"
+    },
+    {
+      "path": "glioma_tumor/image(35).jpg",
+      "label": 0,
+      "sha256": "70fe309c3f09b1ea602d976ccc97e15bb11165b02cc2f75adf28eeaaf9906c1c"
+    },
+    {
+      "path": "glioma_tumor/image(36).jpg",
+      "label": 0,
+      "sha256": "05582a244b78e3ffac393d7065d5c964376667edfae1a8379a80f315163b9313"
+    },
+    {
+      "path": "glioma_tumor/image(37).jpg",
+      "label": 0,
+      "sha256": "ea44445f6ad0d45fd9abeaeb8b130a544023379324db616cd75806e07868ea81"
+    },
+    {
+      "path": "glioma_tumor/image(38).jpg",
+      "label": 0,
+      "sha256": "384c80f82ea715cdd275fe76864bff3c19f602370b62fab2fec4eb10711cd417"
+    },
+    {
+      "path": "glioma_tumor/image(39).jpg",
+      "label": 0,
+      "sha256": "4813552c8ef708ff035ae325cc5c6086e3f33275677e785d7d66c6f36e94b63a"
+    },
+    {
+      "path": "glioma_tumor/image(4).jpg",
+      "label": 0,
+      "sha256": "2b8e8a4692e924d20e9ea9b8647ddfa8d436b5e8a37c21b17ad2b218d10b4749"
+    },
+    {
+      "path": "glioma_tumor/image(40).jpg",
+      "label": 0,
+      "sha256": "0e309a1995b55b6ff81ecef631e11d6c21d43fbc95606126053bde9941f49c19"
+    },
+    {
+      "path": "glioma_tumor/image(41).jpg",
+      "label": 0,
+      "sha256": "eb67b158cebce104362b542dafc3813078adb12abcae7616627a368a2ad4094b"
+    },
+    {
+      "path": "glioma_tumor/image(42).jpg",
+      "label": 0,
+      "sha256": "d2e94f32c7a3f6fdaa9ed5d6c362289eedf93e06d2683d8324cdf7732ada7351"
+    },
+    {
+      "path": "glioma_tumor/image(43).jpg",
+      "label": 0,
+      "sha256": "3d27a95ad70b6a8bc6e25391c4f49e9ad81d978d778edb87063122c9df9b33b0"
+    },
+    {
+      "path": "glioma_tumor/image(44).jpg",
+      "label": 0,
+      "sha256": "23eb04452f51e3a39ab0c2535b44ae731f8dc6c48c3d32a4988b7e5c1d4f37df"
+    },
+    {
+      "path": "glioma_tumor/image(45).jpg",
+      "label": 0,
+      "sha256": "fc76d3ff73ce4cc5e59efce516caaee396bd4b9caae6f0bf092f1e996b35123e"
+    },
+    {
+      "path": "glioma_tumor/image(46).jpg",
+      "label": 0,
+      "sha256": "c3e0dfa4276ce9ec6db117fa83397c51ba751c0031b7ee044b682e34b5a82100"
+    },
+    {
+      "path": "glioma_tumor/image(47).jpg",
+      "label": 0,
+      "sha256": "850000e1a1400b18c1988d6538c1a092b37f32e498c68d65f5b4e7b30f7c5b05"
+    },
+    {
+      "path": "glioma_tumor/image(48).jpg",
+      "label": 0,
+      "sha256": "7731e42be9ba3453360086cd91b77036dd5cacd848cb1c407887159c71222a7b"
+    },
+    {
+      "path": "glioma_tumor/image(49).jpg",
+      "label": 0,
+      "sha256": "d1edf0a4de17ef2c9acaa591a7fa8ced3f7ecc801d970c523b4dd3c5aeb16353"
+    },
+    {
+      "path": "glioma_tumor/image(5).jpg",
+      "label": 0,
+      "sha256": "b473e9fe6e1899963ce3885e3b56dc085d1b8afddedc48391fa8101c173823b8"
+    },
+    {
+      "path": "glioma_tumor/image(50).jpg",
+      "label": 0,
+      "sha256": "8854fba4d018533127553c10ffebacf8d730192cb6f07d957ea5d3fb48421eea"
+    },
+    {
+      "path": "glioma_tumor/image(51).jpg",
+      "label": 0,
+      "sha256": "6369ffc236fd7a7538ff1eda464f639e228b957b843d08bd4dea34b204828258"
+    },
+    {
+      "path": "glioma_tumor/image(52).jpg",
+      "label": 0,
+      "sha256": "a146b63360e81168b723239f8c7395404d81c5cfdddb1a85feb9df8dfb46f535"
+    },
+    {
+      "path": "glioma_tumor/image(53).jpg",
+      "label": 0,
+      "sha256": "0e7e6b10c83d515d121d485c70b399d1d9e9d6cf527d3a17b924e5346d754540"
+    },
+    {
+      "path": "glioma_tumor/image(54).jpg",
+      "label": 0,
+      "sha256": "166d8d50958b2c27dc5028afdc2439f556d278cced5e9e648e03b72553b62ec0"
+    },
+    {
+      "path": "glioma_tumor/image(55).jpg",
+      "label": 0,
+      "sha256": "8854fba4d018533127553c10ffebacf8d730192cb6f07d957ea5d3fb48421eea"
+    },
+    {
+      "path": "glioma_tumor/image(56).jpg",
+      "label": 0,
+      "sha256": "984c97dce09de4582cf1802f4c4870be49e8f2d6704b4ef8c44c8706dacd7da5"
+    },
+    {
+      "path": "glioma_tumor/image(57).jpg",
+      "label": 0,
+      "sha256": "489c95686a18e673035cd34d473d260f29006dd7995d6920535a18d88c36ee3f"
+    },
+    {
+      "path": "glioma_tumor/image(58).jpg",
+      "label": 0,
+      "sha256": "0d90fc4bf7cae560c6daf72ffe15fd547b873ac5d8a68bacad597501b4e1f72d"
+    },
+    {
+      "path": "glioma_tumor/image(59).jpg",
+      "label": 0,
+      "sha256": "f39d7632b9967a19ba2c9475f88cfa007f2bf4aa33ea6d8f8ff09d522aadc5bb"
+    },
+    {
+      "path": "glioma_tumor/image(6).jpg",
+      "label": 0,
+      "sha256": "9c20281ccdd53888d2ebcecc9c71521ed2431500eb4448e1b63465c050a0e59f"
+    },
+    {
+      "path": "glioma_tumor/image(60).jpg",
+      "label": 0,
+      "sha256": "75da6e920cf8e1f62065f9aed23c61b109e042bfbb459c665ff7ecd68a108723"
+    },
+    {
+      "path": "glioma_tumor/image(61).jpg",
+      "label": 0,
+      "sha256": "71ffcbdcccff153ac612c409e9e625336c6e1be36523ad2b1484d20ba9ff5dc9"
+    },
+    {
+      "path": "glioma_tumor/image(62).jpg",
+      "label": 0,
+      "sha256": "2afac6596bc88b3cabae7c0b66e51b100d44f40dfd270ae724d7dd2298597e2b"
+    },
+    {
+      "path": "glioma_tumor/image(63).jpg",
+      "label": 0,
+      "sha256": "213f8ac1606f7b3a09378a93ea1213fbf84f7bf2dbd3eac30777979c2c429da1"
+    },
+    {
+      "path": "glioma_tumor/image(64).jpg",
+      "label": 0,
+      "sha256": "c2bd43b2b8cdb63dc5b6d86fa972dbc4d8395278a5e7fac7f1c972f01921a206"
+    },
+    {
+      "path": "glioma_tumor/image(65).jpg",
+      "label": 0,
+      "sha256": "c2bd43b2b8cdb63dc5b6d86fa972dbc4d8395278a5e7fac7f1c972f01921a206"
+    },
+    {
+      "path": "glioma_tumor/image(66).jpg",
+      "label": 0,
+      "sha256": "b054e1575bd5254d904f86d413f93f7ede36b16f01ce8119e060b6f707c6871f"
+    },
+    {
+      "path": "glioma_tumor/image(67).jpg",
+      "label": 0,
+      "sha256": "03e15b15152fae95316997f60d41be43e56c0bfefdb52df09364f91ba45a7843"
+    },
+    {
+      "path": "glioma_tumor/image(68).jpg",
+      "label": 0,
+      "sha256": "039687b8d459da27d82239679a8b862b07f90393adc5bd0f511a38a0b7baa04f"
+    },
+    {
+      "path": "glioma_tumor/image(69).jpg",
+      "label": 0,
+      "sha256": "f99b13c4e56cbca5167f449103b92ca2d7d91c6e7bcd3edb03814ff03dec5a02"
+    },
+    {
+      "path": "glioma_tumor/image(7).jpg",
+      "label": 0,
+      "sha256": "42f3fe6596e8bed9d7726b2d2ee66763b83698707d8b7ae1d811d385d3b50148"
+    },
+    {
+      "path": "glioma_tumor/image(70).jpg",
+      "label": 0,
+      "sha256": "8872585c004347ea73fad063e407998e62786cc8d7a0938ad85792f19a55eb0a"
+    },
+    {
+      "path": "glioma_tumor/image(71).jpg",
+      "label": 0,
+      "sha256": "8872585c004347ea73fad063e407998e62786cc8d7a0938ad85792f19a55eb0a"
+    },
+    {
+      "path": "glioma_tumor/image(72).jpg",
+      "label": 0,
+      "sha256": "dfe3ba072de070d1d78c367f8facb4680032ff69735adda54f57511090770be2"
+    },
+    {
+      "path": "glioma_tumor/image(73).jpg",
+      "label": 0,
+      "sha256": "c0c254d72361be063b495da81e77f92c7c6c8a5d1ba65b724049102be9529488"
+    },
+    {
+      "path": "glioma_tumor/image(74).jpg",
+      "label": 0,
+      "sha256": "0015ffeb866e7285f86ecf216eb0040043a5bdacebc9b918e4c0707301ed9f7d"
+    },
+    {
+      "path": "glioma_tumor/image(75).jpg",
+      "label": 0,
+      "sha256": "b10e1f39bfe566a4a856d4e3f835c8018c22c4353e3e69905ec8e420be99bfff"
+    },
+    {
+      "path": "glioma_tumor/image(76).jpg",
+      "label": 0,
+      "sha256": "796bef7680705337015eacd348cb4a83c1b898ca01f14f7c6e24934e1e1e7847"
+    },
+    {
+      "path": "glioma_tumor/image(77).jpg",
+      "label": 0,
+      "sha256": "177abe5e79819aaca240e172e350d26a7b6e4d12c1c4c9f5a16c6cbb2e2a650d"
+    },
+    {
+      "path": "glioma_tumor/image(78).jpg",
+      "label": 0,
+      "sha256": "38f503c8ec310ca7861d490a609e02d4851144a5db76d37ade47c32cc1a120fd"
+    },
+    {
+      "path": "glioma_tumor/image(79).jpg",
+      "label": 0,
+      "sha256": "cd0ed664951fcfd1ac7657a788f912f298b005d4cd99303da31c8399363c58cc"
+    },
+    {
+      "path": "glioma_tumor/image(8).jpg",
+      "label": 0,
+      "sha256": "542569de692ce16c2649fe6adee05d1f92757b61835e017ae47e8ac8232f8cbf"
+    },
+    {
+      "path": "glioma_tumor/image(80).jpg",
+      "label": 0,
+      "sha256": "177abe5e79819aaca240e172e350d26a7b6e4d12c1c4c9f5a16c6cbb2e2a650d"
+    },
+    {
+      "path": "glioma_tumor/image(81).jpg",
+      "label": 0,
+      "sha256": "a629aadd24c31daa08d9e79dce6c1dfcfa77ac95775b4683ec29663c61cbf9dd"
+    },
+    {
+      "path": "glioma_tumor/image(82).jpg",
+      "label": 0,
+      "sha256": "2f794ff2dca5d08b10cc3e37d93030b505f55f55732472bb5600da6e87e49fdd"
+    },
+    {
+      "path": "glioma_tumor/image(83).jpg",
+      "label": 0,
+      "sha256": "4564fc45762cd7ce0f3d87222c5030342e6b55dc2e7166a5155f24947345cb90"
+    },
+    {
+      "path": "glioma_tumor/image(84).jpg",
+      "label": 0,
+      "sha256": "917cadd5aad4a8288a4f759d4f4a261e66c3187dbace1293b76aa8434b691b37"
+    },
+    {
+      "path": "glioma_tumor/image(85).jpg",
+      "label": 0,
+      "sha256": "68ad50d3393ec4fcea1562cb3b586a4313b88d64f7498c4a38aa3255cfe2322d"
+    },
+    {
+      "path": "glioma_tumor/image(86).jpg",
+      "label": 0,
+      "sha256": "d8481f5474b13a727f6443dd1335cd9bb7d9875b6b40d07c6690ad2587800bb4"
+    },
+    {
+      "path": "glioma_tumor/image(87).jpg",
+      "label": 0,
+      "sha256": "44616ce74efefe7cb85b52b925859a0ac00422546acc6706e6177609a5a018c0"
+    },
+    {
+      "path": "glioma_tumor/image(88).jpg",
+      "label": 0,
+      "sha256": "d52c78378cafd933985f96a0dec2f6ed04030369c84ef682500a782605fac594"
+    },
+    {
+      "path": "glioma_tumor/image(89).jpg",
+      "label": 0,
+      "sha256": "2aa52d4fe80cc67e7240c5f1efabbe1205cd26c8459becfb15dcbbffb876d0f6"
+    },
+    {
+      "path": "glioma_tumor/image(9).jpg",
+      "label": 0,
+      "sha256": "54b7260f61700a2df4e28edb56447fb7ab5bf6d30521076aca81e73e85f4fa38"
+    },
+    {
+      "path": "glioma_tumor/image(90).jpg",
+      "label": 0,
+      "sha256": "c711a606ec66e74a2bbe5721727a3deeb2fd9e4b20aa50c99afd65d7dea42541"
+    },
+    {
+      "path": "glioma_tumor/image(91).jpg",
+      "label": 0,
+      "sha256": "febc92f7a96b8aa66751a0c737d2c74ce2384058a68f3278ed926b8692b42d04"
+    },
+    {
+      "path": "glioma_tumor/image(92).jpg",
+      "label": 0,
+      "sha256": "c286938cf23a39ed9c8961a8f56611aa0b52439bf398d1dae781a1cf2671bd98"
+    },
+    {
+      "path": "glioma_tumor/image(93).jpg",
+      "label": 0,
+      "sha256": "04aa41d8514362877d7f8fd81e543bc8584e4a6ba1ac025c2f37515f32abd9b0"
+    },
+    {
+      "path": "glioma_tumor/image(94).jpg",
+      "label": 0,
+      "sha256": "04aa41d8514362877d7f8fd81e543bc8584e4a6ba1ac025c2f37515f32abd9b0"
+    },
+    {
+      "path": "glioma_tumor/image(95).jpg",
+      "label": 0,
+      "sha256": "9240553fcd8fe826ed548984db69d2d0178a14adb7aba345b6e7ba539e15d71f"
+    },
+    {
+      "path": "glioma_tumor/image(97).jpg",
+      "label": 0,
+      "sha256": "36d2f03fd5b0ffd8a3ac1d2fe9f2c3cf4967f82751629676198f774e0ee21a9c"
+    },
+    {
+      "path": "glioma_tumor/image(98).jpg",
+      "label": 0,
+      "sha256": "75a94d8802948910edc24b520257853ad379e8be91af1393bd6b5092b23e05b1"
+    },
+    {
+      "path": "glioma_tumor/image(99).jpg",
+      "label": 0,
+      "sha256": "75a94d8802948910edc24b520257853ad379e8be91af1393bd6b5092b23e05b1"
+    },
+    {
+      "path": "glioma_tumor/image.jpg",
+      "label": 0,
+      "sha256": "37462cc70ce94a639e5f567e7f646471c68c66e685eb9fc000c66c3588def449"
+    },
+    {
+      "path": "meningioma_tumor/image(1).jpg",
+      "label": 1,
+      "sha256": "32e58268a4a9d3f82caec378c1065311360f4212c2ab72a1ca6f1ef8ffcca92b"
+    },
+    {
+      "path": "meningioma_tumor/image(10).jpg",
+      "label": 1,
+      "sha256": "39cabdc25d698ca1fbb4db79efa72184c0f92d854c553ee098d74ccbcfa38fef"
+    },
+    {
+      "path": "meningioma_tumor/image(100).jpg",
+      "label": 1,
+      "sha256": "ab6340a63c76fe15809d9989b432bb6520301573452d9efed240c9e211e100f9"
+    },
+    {
+      "path": "meningioma_tumor/image(102).jpg",
+      "label": 1,
+      "sha256": "bbc7b2a45a317370ec1115cf902927adfcb71d569c1cf413fc4d1fd68fcdb763"
+    },
+    {
+      "path": "meningioma_tumor/image(106).jpg",
+      "label": 1,
+      "sha256": "287e57e51279330fe35b02999f3e99c4a8d71a2982384edeb6dc21e65e69c853"
+    },
+    {
+      "path": "meningioma_tumor/image(107).jpg",
+      "label": 1,
+      "sha256": "c0ad227c9b3d1537b9264900413e3fe0a3ffdcded65a531450f1ba895ae1f8e2"
+    },
+    {
+      "path": "meningioma_tumor/image(109).jpg",
+      "label": 1,
+      "sha256": "bd050c09c3c01a44d48094de9b613423722725e6af36246c60952b9f5c45c729"
+    },
+    {
+      "path": "meningioma_tumor/image(11).jpg",
+      "label": 1,
+      "sha256": "10349e0d5645628fe11b685fdb2396ebb7100a8257cd5d8f1e488bb8d92c131b"
+    },
+    {
+      "path": "meningioma_tumor/image(112).jpg",
+      "label": 1,
+      "sha256": "75de2e313a9570e899b592d69c150554c350699b058d3410e2eea78c6db8dc9a"
+    },
+    {
+      "path": "meningioma_tumor/image(113).jpg",
+      "label": 1,
+      "sha256": "efbb74c524ab95fae4c5ff626880c4a7f23d066111ff682ae04c32b5c422af13"
+    },
+    {
+      "path": "meningioma_tumor/image(118).jpg",
+      "label": 1,
+      "sha256": "86847c6a4729a4b19bf1b3f58905c68812c6f75ea680c0ccb1621b94e165d16f"
+    },
+    {
+      "path": "meningioma_tumor/image(12).jpg",
+      "label": 1,
+      "sha256": "0b2a2b578be6b8a5a897047a580f4c331a4ce7999585866bb41e22e46c536cd2"
+    },
+    {
+      "path": "meningioma_tumor/image(120).jpg",
+      "label": 1,
+      "sha256": "41bc0c7b4079d2fa8df7b97827a1d9fae68706e6c6457f43186d583da94c6df2"
+    },
+    {
+      "path": "meningioma_tumor/image(121).jpg",
+      "label": 1,
+      "sha256": "80954652d15d172bfeddcc5cfbfef504b221e9c5378bbb195a06b2b6c486ce3f"
+    },
+    {
+      "path": "meningioma_tumor/image(123).jpg",
+      "label": 1,
+      "sha256": "d67f68d2257405011a6a15401261406f7cbf7449bf0112491c14ceef50fcd73f"
+    },
+    {
+      "path": "meningioma_tumor/image(124).jpg",
+      "label": 1,
+      "sha256": "8af45389729b1c164ceb212484e338aa6981922aaf14c78afc1d28762b19b2c9"
+    },
+    {
+      "path": "meningioma_tumor/image(125).jpg",
+      "label": 1,
+      "sha256": "fb2b0e33367c6b46c5aee62ff7fa335a1cd7f185792e84090f8a62e722d91d8b"
+    },
+    {
+      "path": "meningioma_tumor/image(126).jpg",
+      "label": 1,
+      "sha256": "d122fa995de9d5266344d97c7e2d6973210911f4c8e549575c873b82aee3ae2a"
+    },
+    {
+      "path": "meningioma_tumor/image(127).jpg",
+      "label": 1,
+      "sha256": "5bf68ff9f2e5036539b29f1b87ef5df6f1314ab89ae7fe6d180efaec6394bd5e"
+    },
+    {
+      "path": "meningioma_tumor/image(13).jpg",
+      "label": 1,
+      "sha256": "6f41b1588a32f33ec72b5d3a277d2a84a3bbc7b030b50dd54b3733f75653e926"
+    },
+    {
+      "path": "meningioma_tumor/image(14).jpg",
+      "label": 1,
+      "sha256": "ea3bd80a786c4d44d3ed6c16fdcfd829fa7045d0227c623dc3ee1ef86f7adb39"
+    },
+    {
+      "path": "meningioma_tumor/image(15).jpg",
+      "label": 1,
+      "sha256": "065838e8c921af9cd741387fc62a1caf696e46c11fe15ac6ef95982cc9b74dee"
+    },
+    {
+      "path": "meningioma_tumor/image(16).jpg",
+      "label": 1,
+      "sha256": "790486755f0d3a02e2de284d3b28d5c238080836afad61cfbd60b8b8bf9820d8"
+    },
+    {
+      "path": "meningioma_tumor/image(17).jpg",
+      "label": 1,
+      "sha256": "3b2ba8de971d62969e17bbb638dd8ab6ae3d3aa87edacaf28918e9ce8eb95dd9"
+    },
+    {
+      "path": "meningioma_tumor/image(18).jpg",
+      "label": 1,
+      "sha256": "9dcd34c5328623dc7c0f06cbb7598017efbb3b6b59d3a70c099343922290de99"
+    },
+    {
+      "path": "meningioma_tumor/image(19).jpg",
+      "label": 1,
+      "sha256": "bb916ba7fe525b5ba8f325bdfb2941bbb9119c84f0ae3662a59bcd342679cfe8"
+    },
+    {
+      "path": "meningioma_tumor/image(2).jpg",
+      "label": 1,
+      "sha256": "b8a42737f41cb71d02cc8f6ea840c15f91ec938639d089be773149eb7cd878a6"
+    },
+    {
+      "path": "meningioma_tumor/image(20).jpg",
+      "label": 1,
+      "sha256": "49938c1a7f37ea232898c06615f57fef3e9a8a464c93a20206394a1aa2360e46"
+    },
+    {
+      "path": "meningioma_tumor/image(21).jpg",
+      "label": 1,
+      "sha256": "deb3cf8255416bd3f24f48f7159965f9e48b5b346e5b22a41b11f8a7f22edec7"
+    },
+    {
+      "path": "meningioma_tumor/image(22).jpg",
+      "label": 1,
+      "sha256": "535e5fd3284fb948f3b07147480899b2df00c0705e3ff3e5808d96bd30be2057"
+    },
+    {
+      "path": "meningioma_tumor/image(23).jpg",
+      "label": 1,
+      "sha256": "8288cd2152fc6daeaf7da557eca1d0f2e9e72367ee10b4c5e09248597637e82a"
+    },
+    {
+      "path": "meningioma_tumor/image(24).jpg",
+      "label": 1,
+      "sha256": "86847c6a4729a4b19bf1b3f58905c68812c6f75ea680c0ccb1621b94e165d16f"
+    },
+    {
+      "path": "meningioma_tumor/image(25).jpg",
+      "label": 1,
+      "sha256": "b31d723ab6491c8da12fddc8b756b398e5f35cf08f063f092b1a8c7cbc2d78c3"
+    },
+    {
+      "path": "meningioma_tumor/image(26).jpg",
+      "label": 1,
+      "sha256": "b1836f483d7ab83307c909363656cb6aa3ab4b707343d4f5bafdc5f45890935e"
+    },
+    {
+      "path": "meningioma_tumor/image(27).jpg",
+      "label": 1,
+      "sha256": "4b341616b6b9a8c0060988aa8174ee101aca4f96ae8007a2df0137ff2c33d5dd"
+    },
+    {
+      "path": "meningioma_tumor/image(28).jpg",
+      "label": 1,
+      "sha256": "4cc66638107c582da061fb013badc87dfb5dbdb94deee50550a5df8b967d9947"
+    },
+    {
+      "path": "meningioma_tumor/image(29).jpg",
+      "label": 1,
+      "sha256": "87886ae7a7ec7535a975fa0b267d5889a995699a4fd5d7672f5a7346659dff38"
+    },
+    {
+      "path": "meningioma_tumor/image(3).jpg",
+      "label": 1,
+      "sha256": "dd744532f6d754160bbcb4b1c72a140d4f63874222ef8785d22d0ac046271bc9"
+    },
+    {
+      "path": "meningioma_tumor/image(30).jpg",
+      "label": 1,
+      "sha256": "cdc4d724a668388abc3657213ea91c3e8d849b2c7e155dc4676ca38a4396b618"
+    },
+    {
+      "path": "meningioma_tumor/image(31).jpg",
+      "label": 1,
+      "sha256": "49123208b118fc9fea58265c4033396e264cbcac373ee2878076baf38aaf412b"
+    },
+    {
+      "path": "meningioma_tumor/image(32).jpg",
+      "label": 1,
+      "sha256": "935ba7f0696adb99b0bc47bd75e6ae0ae86426d1fb6922dac8b9569ddaea8a16"
+    },
+    {
+      "path": "meningioma_tumor/image(33).jpg",
+      "label": 1,
+      "sha256": "d42c2063d877d317380155375c55a3f736e1202e404cbfa0d4507bef3350f4e3"
+    },
+    {
+      "path": "meningioma_tumor/image(34).jpg",
+      "label": 1,
+      "sha256": "5c6da12069abad1ea0d958b7cbeec5b4ebed459dc9b1f2177246cc4e597b0b4b"
+    },
+    {
+      "path": "meningioma_tumor/image(35).jpg",
+      "label": 1,
+      "sha256": "64d6885599aa04ff6a12e8f961437ba39c355f66f67beac2992daedcf2f6e20e"
+    },
+    {
+      "path": "meningioma_tumor/image(36).jpg",
+      "label": 1,
+      "sha256": "2c9f7f2d80eac2f53f5a58d8a45f5e29aa942b5f9899dffa56592aeec66c3975"
+    },
+    {
+      "path": "meningioma_tumor/image(37).jpg",
+      "label": 1,
+      "sha256": "b981ea69aea30d8a852c1eed9f64a190a101c6f2b9b1d26b16d0864251d5ecb9"
+    },
+    {
+      "path": "meningioma_tumor/image(38).jpg",
+      "label": 1,
+      "sha256": "f9c7519fa1b025afb6c7dcb3e7ac3807ab36ffaa535b8dbf72ed6b418303f486"
+    },
+    {
+      "path": "meningioma_tumor/image(39).jpg",
+      "label": 1,
+      "sha256": "1940c7f8e7f72ab5b9e674953238fcb4b63ccf6d3d320661e57511070655b5aa"
+    },
+    {
+      "path": "meningioma_tumor/image(4).jpg",
+      "label": 1,
+      "sha256": "ca02d2e726540598237ff366f8a9d4078f5f045bc85b2a996c8c044228fb8cf7"
+    },
+    {
+      "path": "meningioma_tumor/image(40).jpg",
+      "label": 1,
+      "sha256": "066502884d443971d71836da239f41751eefdbb164af957947ad82fa6f584944"
+    },
+    {
+      "path": "meningioma_tumor/image(41).jpg",
+      "label": 1,
+      "sha256": "de382067b21e04f72300a7acbe0d7c1c4b2cca4a65153f9816155f0c7afb4dc2"
+    },
+    {
+      "path": "meningioma_tumor/image(42).jpg",
+      "label": 1,
+      "sha256": "6ad191b6525adf85064c08ec3ab520ca7fc28acb73bd31781d54d8e03315e139"
+    },
+    {
+      "path": "meningioma_tumor/image(43).jpg",
+      "label": 1,
+      "sha256": "0d788a5156cb295ffdd9eefb5ca7f88a68d6e5e93fbee087d879d37a088c460a"
+    },
+    {
+      "path": "meningioma_tumor/image(44).jpg",
+      "label": 1,
+      "sha256": "d2e28f585c7aec0c59898578a258d64189c62a1845bde369407e3766b648d868"
+    },
+    {
+      "path": "meningioma_tumor/image(45).jpg",
+      "label": 1,
+      "sha256": "eadc6dd552a21452ea3a1f171e62f805c6f66927d6f8670961aac7e9495ded81"
+    },
+    {
+      "path": "meningioma_tumor/image(46).jpg",
+      "label": 1,
+      "sha256": "862b1e94cca563591845710664be57fa2ce1bc18f317233d285f5b396c6cd27c"
+    },
+    {
+      "path": "meningioma_tumor/image(47).jpg",
+      "label": 1,
+      "sha256": "a8a63f4a08ad17bdb54d156f983114a023a2fbd000ec12e313d4ce0b945cef47"
+    },
+    {
+      "path": "meningioma_tumor/image(48).jpg",
+      "label": 1,
+      "sha256": "a38b676439364d3256ea573bc1900a682b3d39a3d71cd58749ef42acc8c8a7d6"
+    },
+    {
+      "path": "meningioma_tumor/image(49).jpg",
+      "label": 1,
+      "sha256": "d04c10c4f3530ea0dc96002c117a18ed2252afe362b935aec1c673eec7fa0b4b"
+    },
+    {
+      "path": "meningioma_tumor/image(5).jpg",
+      "label": 1,
+      "sha256": "2e60df06c0a37aa6f08fa9c4ab43f2cd32065992aa9f4bda90b7841837b452b2"
+    },
+    {
+      "path": "meningioma_tumor/image(50).jpg",
+      "label": 1,
+      "sha256": "a147b1910d63258713da833522f6e321bed28401314d5248fbab73df9a46bcac"
+    },
+    {
+      "path": "meningioma_tumor/image(51).jpg",
+      "label": 1,
+      "sha256": "bd86e9a929172ffcf244db8b2839d51746f0ca95fdd81c79916babd1d154a2db"
+    },
+    {
+      "path": "meningioma_tumor/image(52).jpg",
+      "label": 1,
+      "sha256": "6a86bd97e2f696c93ab917bef8d9bf7ed7d151237e3bc437aedb265b793c0697"
+    },
+    {
+      "path": "meningioma_tumor/image(53).jpg",
+      "label": 1,
+      "sha256": "56cf9f66248d14af34d23eaa420b0c509a94f19c63b1937f8bf63f92cca301f5"
+    },
+    {
+      "path": "meningioma_tumor/image(54).jpg",
+      "label": 1,
+      "sha256": "da0737aaaf93cfdef149e05839b9e2bf5b6709a5f0dd712dda2cb31e7c8f9e46"
+    },
+    {
+      "path": "meningioma_tumor/image(55).jpg",
+      "label": 1,
+      "sha256": "4061e76d26b82a92d71bd6440dad3bb875b36fc8443f6d48c1e33d16f6658729"
+    },
+    {
+      "path": "meningioma_tumor/image(56).jpg",
+      "label": 1,
+      "sha256": "125530a0b5968fe663f809962787246d3a5576167d38f493bcf82a97f4454779"
+    },
+    {
+      "path": "meningioma_tumor/image(57).jpg",
+      "label": 1,
+      "sha256": "03ce76b527d01938dde828aa4b9e3e882cee655017ea9ed27effa47790f184d2"
+    },
+    {
+      "path": "meningioma_tumor/image(58).jpg",
+      "label": 1,
+      "sha256": "ba6bb4c25be87a339ccfda7a83e3d3018a19a9f2d7d53321c9dcf7a41d7134ee"
+    },
+    {
+      "path": "meningioma_tumor/image(59).jpg",
+      "label": 1,
+      "sha256": "664c8e8cd61fc28844149e95bf4c7b75bc9012d92869446f94d4dc8f8c7bece9"
+    },
+    {
+      "path": "meningioma_tumor/image(6).jpg",
+      "label": 1,
+      "sha256": "96d13f31ce2855d42059c938bca3fbe684753e76f98c67d0d9aaae0e8d0fbd90"
+    },
+    {
+      "path": "meningioma_tumor/image(60).jpg",
+      "label": 1,
+      "sha256": "f55311fb8ccf1b86450233262bd00b176bd1c404e5849b59c0a3cd5e4440626b"
+    },
+    {
+      "path": "meningioma_tumor/image(61).jpg",
+      "label": 1,
+      "sha256": "560108cf47bf68a25d59b30642274cf8a2eef0596e6ce275e878652c3ab65f0d"
+    },
+    {
+      "path": "meningioma_tumor/image(62).jpg",
+      "label": 1,
+      "sha256": "f55311fb8ccf1b86450233262bd00b176bd1c404e5849b59c0a3cd5e4440626b"
+    },
+    {
+      "path": "meningioma_tumor/image(63).jpg",
+      "label": 1,
+      "sha256": "b576353f83cb34f2c43fc58122209388e2a12e64864e9b967d496ff79bb10927"
+    },
+    {
+      "path": "meningioma_tumor/image(64).jpg",
+      "label": 1,
+      "sha256": "c1a08f474188d182e6243e1a4655f9731307c63399e7ada68048c588dfb990ed"
+    },
+    {
+      "path": "meningioma_tumor/image(65).jpg",
+      "label": 1,
+      "sha256": "d50fe37de5cb0b6f97374864487a719fcaaca4e9ede3ef711b623314d64cdbc9"
+    },
+    {
+      "path": "meningioma_tumor/image(66).jpg",
+      "label": 1,
+      "sha256": "32aeabe5bd8a77001d06adbb24a0c1727d110692d91e6a5143251f9719696b58"
+    },
+    {
+      "path": "meningioma_tumor/image(67).jpg",
+      "label": 1,
+      "sha256": "9cae4b313ce3331190a0d872b36cd7b023737156a29c681e13ef9384828478f9"
+    },
+    {
+      "path": "meningioma_tumor/image(68).jpg",
+      "label": 1,
+      "sha256": "8e3337290795e87f60d3aae62e5dc24891c709967907fb85545364a8682a368b"
+    },
+    {
+      "path": "meningioma_tumor/image(69).jpg",
+      "label": 1,
+      "sha256": "36f571bbd7db967e68e0e0bddba8f81ee825221e166dad668c8323c557129f9b"
+    },
+    {
+      "path": "meningioma_tumor/image(7).jpg",
+      "label": 1,
+      "sha256": "85810ba8cb4b872c9b258e404db14581906135c54f678bc4ea4d8c706f8530af"
+    },
+    {
+      "path": "meningioma_tumor/image(70).jpg",
+      "label": 1,
+      "sha256": "2879fe07fda1859fa38e6b675d8fb6cb92addc19a467a5a66c4834e345734752"
+    },
+    {
+      "path": "meningioma_tumor/image(71).jpg",
+      "label": 1,
+      "sha256": "8238d1f576cd9a0d6fb599baa2dec1f08b8d9355412d1cf91db367a8729da07f"
+    },
+    {
+      "path": "meningioma_tumor/image(72).jpg",
+      "label": 1,
+      "sha256": "15a557c6c92879340272c82ea514712faecbccf15b3f08c9070040b8e685d66f"
+    },
+    {
+      "path": "meningioma_tumor/image(73).jpg",
+      "label": 1,
+      "sha256": "cf13d1ba3994cea11a9c3ff8df2934c324f15b393c6aadc20235c2eaa784ac9a"
+    },
+    {
+      "path": "meningioma_tumor/image(74).jpg",
+      "label": 1,
+      "sha256": "8aaadd0f631a11d4e11796b9afc422aea41548c3b9607b338377f3002747101e"
+    },
+    {
+      "path": "meningioma_tumor/image(75).jpg",
+      "label": 1,
+      "sha256": "ce9682cf32ab75a300537fc7170a731c536079308142e167d949634b29034aec"
+    },
+    {
+      "path": "meningioma_tumor/image(76).jpg",
+      "label": 1,
+      "sha256": "024bdc364dc642a401ddca2ba91863d0f07055ed69594942b24d5f9724e2d737"
+    },
+    {
+      "path": "meningioma_tumor/image(77).jpg",
+      "label": 1,
+      "sha256": "b328f1679bf050f684a0a1f3b33805551b2ad2858a604308dee607c4643b3571"
+    },
+    {
+      "path": "meningioma_tumor/image(78).jpg",
+      "label": 1,
+      "sha256": "49c810e7ddca052ccb178d3cdd4cec11a9f80f06e091d0672fcb522a0b7fea47"
+    },
+    {
+      "path": "meningioma_tumor/image(79).jpg",
+      "label": 1,
+      "sha256": "960bb35fb0e7a91fba080e7b48cf93de2f16cec883d25c2579c0d170dc599b20"
+    },
+    {
+      "path": "meningioma_tumor/image(8).jpg",
+      "label": 1,
+      "sha256": "52f5ab2cd9062f8345c03115db0773650ebae255d3f2c8561a9f2336cabbb5a8"
+    },
+    {
+      "path": "meningioma_tumor/image(80).jpg",
+      "label": 1,
+      "sha256": "a63f2866a725f2b4a72deebd9399962fa5fd20a0a5a7b3c571bd97ba1365c857"
+    },
+    {
+      "path": "meningioma_tumor/image(81).jpg",
+      "label": 1,
+      "sha256": "51052c8439701c2832aaa26111104f4f7e03c0c99641205ee29cea957bf44a35"
+    },
+    {
+      "path": "meningioma_tumor/image(82).jpg",
+      "label": 1,
+      "sha256": "189c6dfd75947dadad4abd3daff45ce9d5b1909c9eea812d796eca85896f39e2"
+    },
+    {
+      "path": "meningioma_tumor/image(83).jpg",
+      "label": 1,
+      "sha256": "bf179c5981986242a58d0c3b3ddb9ec1a487e89979c9b8346d2412cc792b20d7"
+    },
+    {
+      "path": "meningioma_tumor/image(84).jpg",
+      "label": 1,
+      "sha256": "0e0691ddbafbb3de52d589c410cadc2279466b3a5d085c9af34140d407062f73"
+    },
+    {
+      "path": "meningioma_tumor/image(85).jpg",
+      "label": 1,
+      "sha256": "20c540c392630d5bba27c8a6c47a1933df2a9803135b061ef80652904e810432"
+    },
+    {
+      "path": "meningioma_tumor/image(86).jpg",
+      "label": 1,
+      "sha256": "776c01ae38336a0f10e1f54fc77e2f307a60c904daaf11713015db72378c54f8"
+    },
+    {
+      "path": "meningioma_tumor/image(87).jpg",
+      "label": 1,
+      "sha256": "3f176b81b6978f4ba31f8414f7169886e0f8774ff831551d58929832c593e5cd"
+    },
+    {
+      "path": "meningioma_tumor/image(88).jpg",
+      "label": 1,
+      "sha256": "7912b475d4fe70819a6982a63f4487ade1f9ea600b1bdf99c60c1019facd9e02"
+    },
+    {
+      "path": "meningioma_tumor/image(89).jpg",
+      "label": 1,
+      "sha256": "59d5ca6397cbfb618d05b0e240b138fb61c3f3832b6a70b3f7b9a96806ef4582"
+    },
+    {
+      "path": "meningioma_tumor/image(9).jpg",
+      "label": 1,
+      "sha256": "88db6aa1c085c4ed123b0550eb95f25d13bcd1ea4d0f23a44fb469ff8ae49540"
+    },
+    {
+      "path": "meningioma_tumor/image(90).jpg",
+      "label": 1,
+      "sha256": "67783a1aeb696e36c1be2bc1af3c0a02d3f61d32248b5bfa2840b22a72b8484e"
+    },
+    {
+      "path": "meningioma_tumor/image(91).jpg",
+      "label": 1,
+      "sha256": "65a902fcdd43caafbfd32f996cda5eb70f49870ae04b457e63b4e12149168225"
+    },
+    {
+      "path": "meningioma_tumor/image(92).jpg",
+      "label": 1,
+      "sha256": "9d77e3a05ebb113dabfd559fb0840079b9fbd2d7ee52002f4dfccba75f2dbe71"
+    },
+    {
+      "path": "meningioma_tumor/image(93).jpg",
+      "label": 1,
+      "sha256": "19f85781d3642a0c0a9d3831265070195500ff2f41feb84cf72bb87b12060e7e"
+    },
+    {
+      "path": "meningioma_tumor/image(94).jpg",
+      "label": 1,
+      "sha256": "5ab5bc5e28a3587ddfd8561b8e78e74224eff95848411eb0405b39e5d516d34e"
+    },
+    {
+      "path": "meningioma_tumor/image(95).jpg",
+      "label": 1,
+      "sha256": "bb624454b04721a0bfe7e06c9bd2288c233f848603d9ae719ba2b052f530634a"
+    },
+    {
+      "path": "meningioma_tumor/image(96).jpg",
+      "label": 1,
+      "sha256": "ad1982ac07eb702eb985f1e22e322cb353e24b8313cce4e5655acd8302837e04"
+    },
+    {
+      "path": "meningioma_tumor/image(97).jpg",
+      "label": 1,
+      "sha256": "d92efa88092779d3c25197e69bdc238ff39cc37befc438b2a1a0f5cb5f1946d2"
+    },
+    {
+      "path": "meningioma_tumor/image(98).jpg",
+      "label": 1,
+      "sha256": "c5ec0715901e8f65020aeb24537aa586c2b89574687d446b6cac805cfe2f85ab"
+    },
+    {
+      "path": "meningioma_tumor/image(99).jpg",
+      "label": 1,
+      "sha256": "1b806f154eeffce24b422bbcff1082ae4a02ff743378ebb3ff3c6aa9f6020a9b"
+    },
+    {
+      "path": "meningioma_tumor/image.jpg",
+      "label": 1,
+      "sha256": "096fe04df8baf322fa3033d1c8dcc769ce2c759d8872fba5f3b88646fa88b064"
+    },
+    {
+      "path": "no_tumor/image(1).jpg",
+      "label": 2,
+      "sha256": "3a4344d358c8faf37824a990ee88b70b6af511ac1925c3d96a831dc579d620db"
+    },
+    {
+      "path": "no_tumor/image(10).jpg",
+      "label": 2,
+      "sha256": "9af05acd768793e89fc6776c3af838b0bf0747cfc3a3737e1cd3af44ea09c930"
+    },
+    {
+      "path": "no_tumor/image(100).jpg",
+      "label": 2,
+      "sha256": "039d0eb6b8493db695929536aa7476f8c472381a7c20de981bfe7e0bdd875a82"
+    },
+    {
+      "path": "no_tumor/image(101).jpg",
+      "label": 2,
+      "sha256": "f1aa73c33c56a13b8fe3b256ba2e6e3d2d84ddc6f3ed814d874bc88726ac1f9d"
+    },
+    {
+      "path": "no_tumor/image(102).jpg",
+      "label": 2,
+      "sha256": "e834d68ccf89fc7d5f8a93f0718fb614dd3591102ee4ed5c5d851ac43dbd9e1c"
+    },
+    {
+      "path": "no_tumor/image(103).jpg",
+      "label": 2,
+      "sha256": "d8ea17fdb98908199591b41310c56ae6a2b90408287403a45333653e079944b1"
+    },
+    {
+      "path": "no_tumor/image(104).jpg",
+      "label": 2,
+      "sha256": "49d44a7fd256a35903b981a4c7fbd2c3adc0f87f24ed0cf34d83a91aa13441b0"
+    },
+    {
+      "path": "no_tumor/image(11).jpg",
+      "label": 2,
+      "sha256": "41d847d03ff8e8a80fde982029492adf6c622dc7d78fad2db48b14287c552296"
+    },
+    {
+      "path": "no_tumor/image(12).jpg",
+      "label": 2,
+      "sha256": "f90baa21f7026f0f5c8595cb4c58a728618b80c679b18dbb42f4e77420262ac5"
+    },
+    {
+      "path": "no_tumor/image(13).jpg",
+      "label": 2,
+      "sha256": "71b3de7ee123124b0cf239be46cde689f527b1b56127ff7668cabca4c6384513"
+    },
+    {
+      "path": "no_tumor/image(14).jpg",
+      "label": 2,
+      "sha256": "0d68dc0d87d099ad046fac3ec1359db1561e1c5d45a43e7c91e02a9f2f393df8"
+    },
+    {
+      "path": "no_tumor/image(15).jpg",
+      "label": 2,
+      "sha256": "136e27954eca1b7b887f3700f412b2c531153938a0d721d1557a94c3362497c2"
+    },
+    {
+      "path": "no_tumor/image(16).jpg",
+      "label": 2,
+      "sha256": "d07ac7d4c62a45c3ca88e4b57cf485acd22b5d5f5e519110f769eb0cd9169d47"
+    },
+    {
+      "path": "no_tumor/image(17).jpg",
+      "label": 2,
+      "sha256": "7a3fac9104743aa9ecd56374dafb71c6b8084ace9b13e4cb7b881f198a4bb479"
+    },
+    {
+      "path": "no_tumor/image(18).jpg",
+      "label": 2,
+      "sha256": "1cc081e753d825a7a043b7968fa48c166d3518426790468025d6674794791327"
+    },
+    {
+      "path": "no_tumor/image(19).jpg",
+      "label": 2,
+      "sha256": "0ac00682257258ee21f7c81af7bc22efbbbb4385e67e4d005f2000ad3b85561b"
+    },
+    {
+      "path": "no_tumor/image(2).jpg",
+      "label": 2,
+      "sha256": "9cb0bd6ba354991ae933b55af58ca040f3b8db01add876aba09159d7badd3599"
+    },
+    {
+      "path": "no_tumor/image(20).jpg",
+      "label": 2,
+      "sha256": "39c0884fa9dfa4bf3e2464f41480e240ad7db4eded8a5b1ced54c772956746e1"
+    },
+    {
+      "path": "no_tumor/image(21).jpg",
+      "label": 2,
+      "sha256": "4f3c00ef520660295576c472a0cafc9f1bb400d736b352b736966af08bf09235"
+    },
+    {
+      "path": "no_tumor/image(22).jpg",
+      "label": 2,
+      "sha256": "7b73d6019deb1482bc5fb7027f12719bea983c8eb0b0c0f3e95feb61c90fafb3"
+    },
+    {
+      "path": "no_tumor/image(23).jpg",
+      "label": 2,
+      "sha256": "6d8670086cd3782e77ddb604d6f5803400640420236b3af98f3874ee86e7b476"
+    },
+    {
+      "path": "no_tumor/image(24).jpg",
+      "label": 2,
+      "sha256": "9d338079dd3288665657816ebeec6ada298761e0ff9f4c22a59f05c46768db14"
+    },
+    {
+      "path": "no_tumor/image(25).jpg",
+      "label": 2,
+      "sha256": "f2d9f0979df98ce2e4aab669d3c141ca02ebce9eb15775267bfd6d4eae2a7d7f"
+    },
+    {
+      "path": "no_tumor/image(26).jpg",
+      "label": 2,
+      "sha256": "c6b37dbcc8c59a18f68c4ecde7f081eb0caa8cae6edb6d438e11170f0736bf01"
+    },
+    {
+      "path": "no_tumor/image(27).jpg",
+      "label": 2,
+      "sha256": "1fe1db4adc37442001e9e054e3a990efa31b7db7cdb0a3d2711afbf346f9094b"
+    },
+    {
+      "path": "no_tumor/image(28).jpg",
+      "label": 2,
+      "sha256": "053a6036a57e58922ce011f713ddb44f78af390306aa055803e24338eb977075"
+    },
+    {
+      "path": "no_tumor/image(29).jpg",
+      "label": 2,
+      "sha256": "9c3b00e6b1f5fcb23d3ebf1a8b04f9517691cc7b7e2cfdbde375625c920b97a6"
+    },
+    {
+      "path": "no_tumor/image(3).jpg",
+      "label": 2,
+      "sha256": "0ff6650a53df2b89b4e569a7490843229227db14f5fc46fe99afdc789d058796"
+    },
+    {
+      "path": "no_tumor/image(30).jpg",
+      "label": 2,
+      "sha256": "f3bbcbc551b2533f763091b8d11957d40118b57fe937c3b940f3f8b26098030f"
+    },
+    {
+      "path": "no_tumor/image(31).jpg",
+      "label": 2,
+      "sha256": "94721a1b47a80cb0533acdbac52f92ad7614d4685284b74b2a96914b038947a9"
+    },
+    {
+      "path": "no_tumor/image(32).jpg",
+      "label": 2,
+      "sha256": "76a70a3f68103e335f080a323d763fbda5febc37e4714c2f9b54499795f13fa3"
+    },
+    {
+      "path": "no_tumor/image(33).jpg",
+      "label": 2,
+      "sha256": "9af05acd768793e89fc6776c3af838b0bf0747cfc3a3737e1cd3af44ea09c930"
+    },
+    {
+      "path": "no_tumor/image(34).jpg",
+      "label": 2,
+      "sha256": "4f2893125ab87fc6fcd6cd5388db893efeb9a1a30e59f942e7743144766c78f6"
+    },
+    {
+      "path": "no_tumor/image(35).jpg",
+      "label": 2,
+      "sha256": "06e6f334b7e990bd685265cea5af2b11410235f4a3baad476c964249310330f3"
+    },
+    {
+      "path": "no_tumor/image(36).jpg",
+      "label": 2,
+      "sha256": "08c04f3659f54e170fe84f98a8ed10a235809251d6ba7c5372f08c90421ce51e"
+    },
+    {
+      "path": "no_tumor/image(37).jpg",
+      "label": 2,
+      "sha256": "19d1e5fece32f25cffe40d78ee005f41ff3c2598c7765ed122ffb29518274326"
+    },
+    {
+      "path": "no_tumor/image(38).jpg",
+      "label": 2,
+      "sha256": "5dc458fca643f408eb0da30575e47f363f70ce78a3a14f1b8452139696512b00"
+    },
+    {
+      "path": "no_tumor/image(39).jpg",
+      "label": 2,
+      "sha256": "220816d55783431f776d10ccd11ebda7aa823602de035f0f07d0d7cd780cfa0f"
+    },
+    {
+      "path": "no_tumor/image(4).jpg",
+      "label": 2,
+      "sha256": "8a5052ac55d7ffc4175768aeda33c7178bcbf0015e9e44c901d40ac9660f6fd6"
+    },
+    {
+      "path": "no_tumor/image(40).jpg",
+      "label": 2,
+      "sha256": "df46c96890474f2ec5f08aa2c32e6bc1c6b5685f8b913501f954a515a6de02fa"
+    },
+    {
+      "path": "no_tumor/image(41).jpg",
+      "label": 2,
+      "sha256": "6e643c3263775b4637ad4e11620277c6ac65dcf63996826f76cac2dac5d8afdc"
+    },
+    {
+      "path": "no_tumor/image(42).jpg",
+      "label": 2,
+      "sha256": "6df56cc8a677bbc089ccb7f85e5f40b665a551aa28c7f2fffffcaddf521ed503"
+    },
+    {
+      "path": "no_tumor/image(43).jpg",
+      "label": 2,
+      "sha256": "7703b9670ac9265886cbf62735e2ff074c1507a654573807d0a8468a54c89dd7"
+    },
+    {
+      "path": "no_tumor/image(44).jpg",
+      "label": 2,
+      "sha256": "9251febacd510bc6ab8fdebb28ac58c8db217df4d5e8af285a99547b2d3b8584"
+    },
+    {
+      "path": "no_tumor/image(45).jpg",
+      "label": 2,
+      "sha256": "d07ac7d4c62a45c3ca88e4b57cf485acd22b5d5f5e519110f769eb0cd9169d47"
+    },
+    {
+      "path": "no_tumor/image(46).jpg",
+      "label": 2,
+      "sha256": "733e77e4b6da2d851bddbf9cf2768c02db39d5fa0f7be61fdbcb9d1e044abb76"
+    },
+    {
+      "path": "no_tumor/image(47).jpg",
+      "label": 2,
+      "sha256": "2c6470345e908770e6f61b6a2e55cc80288f8598149e3b4558a1d79dfdba6c4a"
+    },
+    {
+      "path": "no_tumor/image(48).jpg",
+      "label": 2,
+      "sha256": "c3f2d52e1a996bea716774c0051492202d3bdf76fdb53f9ade2b5c6289a6cb36"
+    },
+    {
+      "path": "no_tumor/image(49).jpg",
+      "label": 2,
+      "sha256": "136e27954eca1b7b887f3700f412b2c531153938a0d721d1557a94c3362497c2"
+    },
+    {
+      "path": "no_tumor/image(5).jpg",
+      "label": 2,
+      "sha256": "3897062aac96a4bd1b6b9c1c834eee1358a8277ff7f0f7397dd6e6ba9cbdb46c"
+    },
+    {
+      "path": "no_tumor/image(50).jpg",
+      "label": 2,
+      "sha256": "733e77e4b6da2d851bddbf9cf2768c02db39d5fa0f7be61fdbcb9d1e044abb76"
+    },
+    {
+      "path": "no_tumor/image(51).jpg",
+      "label": 2,
+      "sha256": "dfbba0fc3e25b2cc10d6fde8faf975c6f475baa770ede5ea3fd1e495995736ef"
+    },
+    {
+      "path": "no_tumor/image(52).jpg",
+      "label": 2,
+      "sha256": "6e643c3263775b4637ad4e11620277c6ac65dcf63996826f76cac2dac5d8afdc"
+    },
+    {
+      "path": "no_tumor/image(53).jpg",
+      "label": 2,
+      "sha256": "136e27954eca1b7b887f3700f412b2c531153938a0d721d1557a94c3362497c2"
+    },
+    {
+      "path": "no_tumor/image(54).jpg",
+      "label": 2,
+      "sha256": "733e77e4b6da2d851bddbf9cf2768c02db39d5fa0f7be61fdbcb9d1e044abb76"
+    },
+    {
+      "path": "no_tumor/image(55).jpg",
+      "label": 2,
+      "sha256": "d07ac7d4c62a45c3ca88e4b57cf485acd22b5d5f5e519110f769eb0cd9169d47"
+    },
+    {
+      "path": "no_tumor/image(56).jpg",
+      "label": 2,
+      "sha256": "c4c847d6e586faffcadf669ff0a9a608542741edc3a387040c059df1bb7052bb"
+    },
+    {
+      "path": "no_tumor/image(57).jpg",
+      "label": 2,
+      "sha256": "1d489fd63322dff8146dfb442c512362d2d42d5f4e44b90414202ac0abe5f97e"
+    },
+    {
+      "path": "no_tumor/image(58).jpg",
+      "label": 2,
+      "sha256": "247420d663a2af95266ddfb5c9cd2ee741d2474f300ca0d25809d37f61e9c4df"
+    },
+    {
+      "path": "no_tumor/image(59).jpg",
+      "label": 2,
+      "sha256": "e34e448b7509d16d43c6a6505995cdbb7bf6b2ad29ee09a37ec740c8494f74e3"
+    },
+    {
+      "path": "no_tumor/image(6).jpg",
+      "label": 2,
+      "sha256": "a3162569f0104e89e3950050d1d2f605cfe6bcf7c646f4bd596cb709d8b372c8"
+    },
+    {
+      "path": "no_tumor/image(60).jpg",
+      "label": 2,
+      "sha256": "d07ac7d4c62a45c3ca88e4b57cf485acd22b5d5f5e519110f769eb0cd9169d47"
+    },
+    {
+      "path": "no_tumor/image(61).jpg",
+      "label": 2,
+      "sha256": "7b73d6019deb1482bc5fb7027f12719bea983c8eb0b0c0f3e95feb61c90fafb3"
+    },
+    {
+      "path": "no_tumor/image(62).jpg",
+      "label": 2,
+      "sha256": "a8155f8b8f640f8464b58a380026d01471800d15e76cbfd9678848d669c7e3a7"
+    },
+    {
+      "path": "no_tumor/image(63).jpg",
+      "label": 2,
+      "sha256": "18cfaf6cee35ef130675d36429a4d0d9d944cef9942c203b01975b7130ff6df5"
+    },
+    {
+      "path": "no_tumor/image(64).jpg",
+      "label": 2,
+      "sha256": "76a70a3f68103e335f080a323d763fbda5febc37e4714c2f9b54499795f13fa3"
+    },
+    {
+      "path": "no_tumor/image(65).jpg",
+      "label": 2,
+      "sha256": "16bdc3ca286cca1bb4761deeca41c63f5626ac65aff85231686caf5c3897c210"
+    },
+    {
+      "path": "no_tumor/image(66).jpg",
+      "label": 2,
+      "sha256": "9af05acd768793e89fc6776c3af838b0bf0747cfc3a3737e1cd3af44ea09c930"
+    },
+    {
+      "path": "no_tumor/image(67).jpg",
+      "label": 2,
+      "sha256": "136e27954eca1b7b887f3700f412b2c531153938a0d721d1557a94c3362497c2"
+    },
+    {
+      "path": "no_tumor/image(68).jpg",
+      "label": 2,
+      "sha256": "94721a1b47a80cb0533acdbac52f92ad7614d4685284b74b2a96914b038947a9"
+    },
+    {
+      "path": "no_tumor/image(69).jpg",
+      "label": 2,
+      "sha256": "4f3c00ef520660295576c472a0cafc9f1bb400d736b352b736966af08bf09235"
+    },
+    {
+      "path": "no_tumor/image(7).jpg",
+      "label": 2,
+      "sha256": "4c557fefde640a1a8d578beff11021e893bdee3817bd99456ad60e4f1d7b6c49"
+    },
+    {
+      "path": "no_tumor/image(70).jpg",
+      "label": 2,
+      "sha256": "9d338079dd3288665657816ebeec6ada298761e0ff9f4c22a59f05c46768db14"
+    },
+    {
+      "path": "no_tumor/image(71).jpg",
+      "label": 2,
+      "sha256": "7b73d6019deb1482bc5fb7027f12719bea983c8eb0b0c0f3e95feb61c90fafb3"
+    },
+    {
+      "path": "no_tumor/image(72).jpg",
+      "label": 2,
+      "sha256": "812a2c6599255067e9752c7d0037f409d91f7336f42d7af3440fb5c2c91e8da1"
+    },
+    {
+      "path": "no_tumor/image(73).jpg",
+      "label": 2,
+      "sha256": "f2d9f0979df98ce2e4aab669d3c141ca02ebce9eb15775267bfd6d4eae2a7d7f"
+    },
+    {
+      "path": "no_tumor/image(74).jpg",
+      "label": 2,
+      "sha256": "c6d35e130bc719af5e19824979ce640e835635fc495a7383435df8b9aa16b023"
+    },
+    {
+      "path": "no_tumor/image(75).jpg",
+      "label": 2,
+      "sha256": "c3f2d52e1a996bea716774c0051492202d3bdf76fdb53f9ade2b5c6289a6cb36"
+    },
+    {
+      "path": "no_tumor/image(76).jpg",
+      "label": 2,
+      "sha256": "eed488f2e399ac4a011a52b70eff0a73837f1f2b8ef02297841792ba819420bc"
+    },
+    {
+      "path": "no_tumor/image(77).jpg",
+      "label": 2,
+      "sha256": "4c6238dc9771a99b1623932047fd64d5eb26d25cc294916c516b85e261c8ab46"
+    },
+    {
+      "path": "no_tumor/image(78).jpg",
+      "label": 2,
+      "sha256": "5b32b70fee5498a7e242f40fd975486691a248ef53c7657ac4c5831133ade0fb"
+    },
+    {
+      "path": "no_tumor/image(79).jpg",
+      "label": 2,
+      "sha256": "19d1e5fece32f25cffe40d78ee005f41ff3c2598c7765ed122ffb29518274326"
+    },
+    {
+      "path": "no_tumor/image(8).jpg",
+      "label": 2,
+      "sha256": "eaf5b3298bb7bd6f729b87c54e69eea87626d55f5853cba81ce2b7a537c4b344"
+    },
+    {
+      "path": "no_tumor/image(80).jpg",
+      "label": 2,
+      "sha256": "a8d8bd68e37588a5be079ea92de410d9097988aea40552f6fd08ca44a7dd6c74"
+    },
+    {
+      "path": "no_tumor/image(81).jpg",
+      "label": 2,
+      "sha256": "9af05acd768793e89fc6776c3af838b0bf0747cfc3a3737e1cd3af44ea09c930"
+    },
+    {
+      "path": "no_tumor/image(82).jpg",
+      "label": 2,
+      "sha256": "cae1e3ac8a29d55a9f7c0638c1d26be1d91a18c26715459dfcfa56a26317c11b"
+    },
+    {
+      "path": "no_tumor/image(83).jpg",
+      "label": 2,
+      "sha256": "ff1df5849a35548de3ed553bc8c927511045cce13c42a2159c62f546c52230c9"
+    },
+    {
+      "path": "no_tumor/image(84).jpg",
+      "label": 2,
+      "sha256": "136e27954eca1b7b887f3700f412b2c531153938a0d721d1557a94c3362497c2"
+    },
+    {
+      "path": "no_tumor/image(85).jpg",
+      "label": 2,
+      "sha256": "41d847d03ff8e8a80fde982029492adf6c622dc7d78fad2db48b14287c552296"
+    },
+    {
+      "path": "no_tumor/image(86).jpg",
+      "label": 2,
+      "sha256": "d08b052913eb262dfd31fdd6d7ca904c5343087cdc458ca928c9e85bf41bf388"
+    },
+    {
+      "path": "no_tumor/image(87).jpg",
+      "label": 2,
+      "sha256": "2c0036409ce103a8668735db595e18d01fbd821ca66e8ef43c77d6a4add544de"
+    },
+    {
+      "path": "no_tumor/image(88).jpg",
+      "label": 2,
+      "sha256": "77d1374baf9988fd4f9272886783a65820b3afbbbaa773777ed01a4b04ff9d80"
+    },
+    {
+      "path": "no_tumor/image(89).jpg",
+      "label": 2,
+      "sha256": "f0f59157eff868aa8dc74d5a6b5d384421c8587b5f15d90ca8414f4650276436"
+    },
+    {
+      "path": "no_tumor/image(9).jpg",
+      "label": 2,
+      "sha256": "a8d8bd68e37588a5be079ea92de410d9097988aea40552f6fd08ca44a7dd6c74"
+    },
+    {
+      "path": "no_tumor/image(90).jpg",
+      "label": 2,
+      "sha256": "d9f0d5ef8784abb3ac7cadb3e31a9b1ef4879de8edb20a637d66c49f6c8eb60f"
+    },
+    {
+      "path": "no_tumor/image(91).jpg",
+      "label": 2,
+      "sha256": "6d94cb16b0e532e10913e0f7e82bc9f0e2ddc3ff08601f8f7b118b88a137e111"
+    },
+    {
+      "path": "no_tumor/image(92).jpg",
+      "label": 2,
+      "sha256": "ad26946bf8b6ba5be922f24ab271337964fc35675fa4d0398719e33665337ece"
+    },
+    {
+      "path": "no_tumor/image(93).jpg",
+      "label": 2,
+      "sha256": "bf590df79c3f0a0ee28f4c1238720e89f40e4437c827273e3a168708f6fe8476"
+    },
+    {
+      "path": "no_tumor/image(94).jpg",
+      "label": 2,
+      "sha256": "b577189346bc4cc74942150e5875bead25153aa474db97d1882ebf72244de3ec"
+    },
+    {
+      "path": "no_tumor/image(95).jpg",
+      "label": 2,
+      "sha256": "b23fe6dad4ff5e7e0fe80d1d315399658298647951c5f5e148e8c0d6ff6e3b5e"
+    },
+    {
+      "path": "no_tumor/image(96).jpg",
+      "label": 2,
+      "sha256": "c50e621a36b08a9c2f28e239dc00b27ce321bd8ed715a48ced97515e965473d2"
+    },
+    {
+      "path": "no_tumor/image(97).jpg",
+      "label": 2,
+      "sha256": "53765f8fc313f7684b0df4547a89e27ecae20ae66c60ee26318fc9f1a301de8d"
+    },
+    {
+      "path": "no_tumor/image(98).jpg",
+      "label": 2,
+      "sha256": "c515996f4519dbd88019480d9e6442c71bc2513a7e2cb35a776b56af27b1021a"
+    },
+    {
+      "path": "no_tumor/image(99).jpg",
+      "label": 2,
+      "sha256": "affc1b4d529e3c1f06052e6fe5d27ef659071f0c1b14b4197c6d2c4f30ae93bb"
+    },
+    {
+      "path": "no_tumor/image.jpg",
+      "label": 2,
+      "sha256": "82a16900fbf15df713cae2a5d2c941f846c62322cc04ed7d01c313aada509c0f"
+    },
+    {
+      "path": "pituitary_tumor/image(1).jpg",
+      "label": 3,
+      "sha256": "f9d0258b9e93c970f46574f7f76ac449b80479c91603e7398690689bc63e73b8"
+    },
+    {
+      "path": "pituitary_tumor/image(10).jpg",
+      "label": 3,
+      "sha256": "6a73e6f4251e3cd88d5af71216fbddf9e8b44037ede1eb7ae70d3a9c42fba9b9"
+    },
+    {
+      "path": "pituitary_tumor/image(11).jpg",
+      "label": 3,
+      "sha256": "0b0edf9ee562c538a57e4396fe4ac94b286572b7346c85c2e879a2cb03a29841"
+    },
+    {
+      "path": "pituitary_tumor/image(13).jpg",
+      "label": 3,
+      "sha256": "12bbd4c54a8518e34b91604423e7c65778009ebc8d1850218b3f6b230e82fc95"
+    },
+    {
+      "path": "pituitary_tumor/image(15).jpg",
+      "label": 3,
+      "sha256": "240018b563272236c0016d5fc2c324c1842b1d64d4a1f47464275feaa0210858"
+    },
+    {
+      "path": "pituitary_tumor/image(18).jpg",
+      "label": 3,
+      "sha256": "0d950cadc77a37196b9bf8f401525b45fe37009642020d42ca12af38db4f34d2"
+    },
+    {
+      "path": "pituitary_tumor/image(19).jpg",
+      "label": 3,
+      "sha256": "ad94e2ae69c36712cf7ee4f8829c2f5edd598699ee2863985fe6f700817a98ea"
+    },
+    {
+      "path": "pituitary_tumor/image(2).jpg",
+      "label": 3,
+      "sha256": "f9d0258b9e93c970f46574f7f76ac449b80479c91603e7398690689bc63e73b8"
+    },
+    {
+      "path": "pituitary_tumor/image(20).jpg",
+      "label": 3,
+      "sha256": "ad94e2ae69c36712cf7ee4f8829c2f5edd598699ee2863985fe6f700817a98ea"
+    },
+    {
+      "path": "pituitary_tumor/image(21).jpg",
+      "label": 3,
+      "sha256": "ad94e2ae69c36712cf7ee4f8829c2f5edd598699ee2863985fe6f700817a98ea"
+    },
+    {
+      "path": "pituitary_tumor/image(22).jpg",
+      "label": 3,
+      "sha256": "d74ec60be128f9c0af8f0df4288169d205d4bb1930892f8d34d8495e89b3ffad"
+    },
+    {
+      "path": "pituitary_tumor/image(23).jpg",
+      "label": 3,
+      "sha256": "d74ec60be128f9c0af8f0df4288169d205d4bb1930892f8d34d8495e89b3ffad"
+    },
+    {
+      "path": "pituitary_tumor/image(27).jpg",
+      "label": 3,
+      "sha256": "038cb56df6089d058966e13005993a7a900c70ee13f617c7f4d8dad0ea8e14c4"
+    },
+    {
+      "path": "pituitary_tumor/image(28).jpg",
+      "label": 3,
+      "sha256": "038cb56df6089d058966e13005993a7a900c70ee13f617c7f4d8dad0ea8e14c4"
+    },
+    {
+      "path": "pituitary_tumor/image(3).jpg",
+      "label": 3,
+      "sha256": "f9d0258b9e93c970f46574f7f76ac449b80479c91603e7398690689bc63e73b8"
+    },
+    {
+      "path": "pituitary_tumor/image(30).jpg",
+      "label": 3,
+      "sha256": "a0d170020ce8aa3392d878639740ce1eb2bbc2130714fd42dbecf1d9f1fb68f9"
+    },
+    {
+      "path": "pituitary_tumor/image(31).jpg",
+      "label": 3,
+      "sha256": "aac494c28680918479234d6e90fec114d28be108a8099f88f23019afcc8fd881"
+    },
+    {
+      "path": "pituitary_tumor/image(34).jpg",
+      "label": 3,
+      "sha256": "927a887c5e78c013f0a305a14ae5f3f2ba23c461d8f3ceb509117eeeeb0f0afc"
+    },
+    {
+      "path": "pituitary_tumor/image(35).jpg",
+      "label": 3,
+      "sha256": "6e4a32b7a73554a9a26b0e594f63d76920f7caeea52be19c323f8ad755d17f8b"
+    },
+    {
+      "path": "pituitary_tumor/image(36).jpg",
+      "label": 3,
+      "sha256": "6e4a32b7a73554a9a26b0e594f63d76920f7caeea52be19c323f8ad755d17f8b"
+    },
+    {
+      "path": "pituitary_tumor/image(37).jpg",
+      "label": 3,
+      "sha256": "6e4a32b7a73554a9a26b0e594f63d76920f7caeea52be19c323f8ad755d17f8b"
+    },
+    {
+      "path": "pituitary_tumor/image(38).jpg",
+      "label": 3,
+      "sha256": "6c8c2a11f01b532a75a01f052e3f536e10bcdca633e77ef3001d8ed852e83ee7"
+    },
+    {
+      "path": "pituitary_tumor/image(41).jpg",
+      "label": 3,
+      "sha256": "dc8ef910fb6a27abfe1862e83beeacb91864e160cd6919e5f0b2ebc039b865c4"
+    },
+    {
+      "path": "pituitary_tumor/image(42).jpg",
+      "label": 3,
+      "sha256": "dc8ef910fb6a27abfe1862e83beeacb91864e160cd6919e5f0b2ebc039b865c4"
+    },
+    {
+      "path": "pituitary_tumor/image(43).jpg",
+      "label": 3,
+      "sha256": "dc8ef910fb6a27abfe1862e83beeacb91864e160cd6919e5f0b2ebc039b865c4"
+    },
+    {
+      "path": "pituitary_tumor/image(44).jpg",
+      "label": 3,
+      "sha256": "aff49c4e9fbe859bc0608338e96e8e4eab4743e7100c05f81b48e68a799d38d4"
+    },
+    {
+      "path": "pituitary_tumor/image(45).jpg",
+      "label": 3,
+      "sha256": "aff49c4e9fbe859bc0608338e96e8e4eab4743e7100c05f81b48e68a799d38d4"
+    },
+    {
+      "path": "pituitary_tumor/image(46).jpg",
+      "label": 3,
+      "sha256": "aff49c4e9fbe859bc0608338e96e8e4eab4743e7100c05f81b48e68a799d38d4"
+    },
+    {
+      "path": "pituitary_tumor/image(47).jpg",
+      "label": 3,
+      "sha256": "14a873e8998c4a88896fd7be1155eeaf656b88209c8e9fcf7db731de3478484c"
+    },
+    {
+      "path": "pituitary_tumor/image(48).jpg",
+      "label": 3,
+      "sha256": "14a873e8998c4a88896fd7be1155eeaf656b88209c8e9fcf7db731de3478484c"
+    },
+    {
+      "path": "pituitary_tumor/image(49).jpg",
+      "label": 3,
+      "sha256": "14a873e8998c4a88896fd7be1155eeaf656b88209c8e9fcf7db731de3478484c"
+    },
+    {
+      "path": "pituitary_tumor/image(5).jpg",
+      "label": 3,
+      "sha256": "ed53cb5d51e0db7d64d607abe881e84bee22f648bf6b22fbc9b627db896b9524"
+    },
+    {
+      "path": "pituitary_tumor/image(51).jpg",
+      "label": 3,
+      "sha256": "6c8c2a11f01b532a75a01f052e3f536e10bcdca633e77ef3001d8ed852e83ee7"
+    },
+    {
+      "path": "pituitary_tumor/image(52).jpg",
+      "label": 3,
+      "sha256": "6c8c2a11f01b532a75a01f052e3f536e10bcdca633e77ef3001d8ed852e83ee7"
+    },
+    {
+      "path": "pituitary_tumor/image(53).jpg",
+      "label": 3,
+      "sha256": "ac081dc77c62c1902feb757aa652c2af19c67d31ec646fd3f2a50249729f570c"
+    },
+    {
+      "path": "pituitary_tumor/image(54).jpg",
+      "label": 3,
+      "sha256": "ac081dc77c62c1902feb757aa652c2af19c67d31ec646fd3f2a50249729f570c"
+    },
+    {
+      "path": "pituitary_tumor/image(55).jpg",
+      "label": 3,
+      "sha256": "ac081dc77c62c1902feb757aa652c2af19c67d31ec646fd3f2a50249729f570c"
+    },
+    {
+      "path": "pituitary_tumor/image(56).jpg",
+      "label": 3,
+      "sha256": "4f6314d65c3d703caa7b94440365f4c89fa68a7069a0a10054e6604956f60f28"
+    },
+    {
+      "path": "pituitary_tumor/image(57).jpg",
+      "label": 3,
+      "sha256": "4f6314d65c3d703caa7b94440365f4c89fa68a7069a0a10054e6604956f60f28"
+    },
+    {
+      "path": "pituitary_tumor/image(6).jpg",
+      "label": 3,
+      "sha256": "ed53cb5d51e0db7d64d607abe881e84bee22f648bf6b22fbc9b627db896b9524"
+    },
+    {
+      "path": "pituitary_tumor/image(60).jpg",
+      "label": 3,
+      "sha256": "59b7545faed7fe8962c1853d6dd379ab5e5ddfe6970a42a0017a4114fb1a95ad"
+    },
+    {
+      "path": "pituitary_tumor/image(61).jpg",
+      "label": 3,
+      "sha256": "59b7545faed7fe8962c1853d6dd379ab5e5ddfe6970a42a0017a4114fb1a95ad"
+    },
+    {
+      "path": "pituitary_tumor/image(63).jpg",
+      "label": 3,
+      "sha256": "53446ebefbb558643e11fe7ecf3059737e2814172797c680e50463dd03656fdf"
+    },
+    {
+      "path": "pituitary_tumor/image(64).jpg",
+      "label": 3,
+      "sha256": "53446ebefbb558643e11fe7ecf3059737e2814172797c680e50463dd03656fdf"
+    },
+    {
+      "path": "pituitary_tumor/image(65).jpg",
+      "label": 3,
+      "sha256": "e99074ab025d65cc916b786675d37496c0f045c8267c222bfbc29c04dab42ffd"
+    },
+    {
+      "path": "pituitary_tumor/image(66).jpg",
+      "label": 3,
+      "sha256": "e99074ab025d65cc916b786675d37496c0f045c8267c222bfbc29c04dab42ffd"
+    },
+    {
+      "path": "pituitary_tumor/image(67).jpg",
+      "label": 3,
+      "sha256": "f764c8846c7fe11dce4e99b2bfa153347eb2976ae53857392f31f82b127b2270"
+    },
+    {
+      "path": "pituitary_tumor/image(68).jpg",
+      "label": 3,
+      "sha256": "f764c8846c7fe11dce4e99b2bfa153347eb2976ae53857392f31f82b127b2270"
+    },
+    {
+      "path": "pituitary_tumor/image(69).jpg",
+      "label": 3,
+      "sha256": "2ff387b9c84bad104f2f095f9832781f634931e584e02a1afab513037079eea5"
+    },
+    {
+      "path": "pituitary_tumor/image(7).jpg",
+      "label": 3,
+      "sha256": "dcd95c0c2665cd7680ba5d36c4f46df84c24faec7bb5b4bd31d164a04703d9a5"
+    },
+    {
+      "path": "pituitary_tumor/image(70).jpg",
+      "label": 3,
+      "sha256": "2ff387b9c84bad104f2f095f9832781f634931e584e02a1afab513037079eea5"
+    },
+    {
+      "path": "pituitary_tumor/image(73).jpg",
+      "label": 3,
+      "sha256": "2040c161f3fc7f7e7202c8b6f6ab502fe7e6e8cceb10cd4a6a8d02fa2216f8e8"
+    },
+    {
+      "path": "pituitary_tumor/image(76).jpg",
+      "label": 3,
+      "sha256": "b204aa522460d1a772549e65023ac4f67b3ad1f57a1be54c59ece19fcd2d0081"
+    },
+    {
+      "path": "pituitary_tumor/image(77).jpg",
+      "label": 3,
+      "sha256": "b204aa522460d1a772549e65023ac4f67b3ad1f57a1be54c59ece19fcd2d0081"
+    },
+    {
+      "path": "pituitary_tumor/image(78).jpg",
+      "label": 3,
+      "sha256": "b204aa522460d1a772549e65023ac4f67b3ad1f57a1be54c59ece19fcd2d0081"
+    },
+    {
+      "path": "pituitary_tumor/image(79).jpg",
+      "label": 3,
+      "sha256": "f2fe8ebc2148bb06343f550108f6ef8589a218c3e272a04779681f83f34e864c"
+    },
+    {
+      "path": "pituitary_tumor/image(8).jpg",
+      "label": 3,
+      "sha256": "dcd95c0c2665cd7680ba5d36c4f46df84c24faec7bb5b4bd31d164a04703d9a5"
+    },
+    {
+      "path": "pituitary_tumor/image(81).jpg",
+      "label": 3,
+      "sha256": "1bbe995f377f1eb224e2a963238bbfacf7bf49a3d7219bbc3dd781b5c34e4fb8"
+    },
+    {
+      "path": "pituitary_tumor/image(82).jpg",
+      "label": 3,
+      "sha256": "1bbe995f377f1eb224e2a963238bbfacf7bf49a3d7219bbc3dd781b5c34e4fb8"
+    },
+    {
+      "path": "pituitary_tumor/image(85).jpg",
+      "label": 3,
+      "sha256": "93ea61a9b554ed27c76d767221bba1d6c8b24a03521aee53f4b822b89efa41b2"
+    },
+    {
+      "path": "pituitary_tumor/image(86).jpg",
+      "label": 3,
+      "sha256": "93ea61a9b554ed27c76d767221bba1d6c8b24a03521aee53f4b822b89efa41b2"
+    },
+    {
+      "path": "pituitary_tumor/image(87).jpg",
+      "label": 3,
+      "sha256": "f2152513bd2804ec1ef7e8b188ab72a991417708a0b98e3dac3131578d1aa794"
+    },
+    {
+      "path": "pituitary_tumor/image(88).jpg",
+      "label": 3,
+      "sha256": "f2152513bd2804ec1ef7e8b188ab72a991417708a0b98e3dac3131578d1aa794"
+    },
+    {
+      "path": "pituitary_tumor/image(89).jpg",
+      "label": 3,
+      "sha256": "8d463bf588c1bc9e685df1729434a541f187054456fe244024966078fe1aef61"
+    },
+    {
+      "path": "pituitary_tumor/image(90).jpg",
+      "label": 3,
+      "sha256": "8d463bf588c1bc9e685df1729434a541f187054456fe244024966078fe1aef61"
+    },
+    {
+      "path": "pituitary_tumor/image(91).jpg",
+      "label": 3,
+      "sha256": "8d463bf588c1bc9e685df1729434a541f187054456fe244024966078fe1aef61"
+    },
+    {
+      "path": "pituitary_tumor/image(92).jpg",
+      "label": 3,
+      "sha256": "de35915b30be9cb513305bb03b1fcf263dadf7259aa666e02f09215118f7f65a"
+    },
+    {
+      "path": "pituitary_tumor/image(93).jpg",
+      "label": 3,
+      "sha256": "de35915b30be9cb513305bb03b1fcf263dadf7259aa666e02f09215118f7f65a"
+    },
+    {
+      "path": "pituitary_tumor/image(94).jpg",
+      "label": 3,
+      "sha256": "ac76926d9f73fd42c57092e3f991abe3036320552092ebf8d69d60d736a93622"
+    },
+    {
+      "path": "pituitary_tumor/image(95).jpg",
+      "label": 3,
+      "sha256": "ac76926d9f73fd42c57092e3f991abe3036320552092ebf8d69d60d736a93622"
+    },
+    {
+      "path": "pituitary_tumor/image(96).jpg",
+      "label": 3,
+      "sha256": "de35915b30be9cb513305bb03b1fcf263dadf7259aa666e02f09215118f7f65a"
+    },
+    {
+      "path": "pituitary_tumor/image(97).jpg",
+      "label": 3,
+      "sha256": "de35915b30be9cb513305bb03b1fcf263dadf7259aa666e02f09215118f7f65a"
+    },
+    {
+      "path": "pituitary_tumor/image(98).jpg",
+      "label": 3,
+      "sha256": "0489b766cec142559599eebca9ddd5fb27390a6140dc3d15887f03563cc6e034"
+    },
+    {
+      "path": "pituitary_tumor/image.jpg",
+      "label": 3,
+      "sha256": "93ea61a9b554ed27c76d767221bba1d6c8b24a03521aee53f4b822b89efa41b2"
+    }
+  ]
+}

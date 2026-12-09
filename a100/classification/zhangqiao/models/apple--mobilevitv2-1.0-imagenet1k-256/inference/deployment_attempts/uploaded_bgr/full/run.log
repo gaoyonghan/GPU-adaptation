@@ -1,0 +1,22 @@
+[2026-11-17T10:50:07.006226+08:00] Output directory: /home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/apple_mobilevitv2-1.0-imagenet1k-256/result/run_001
+[2026-11-17T10:50:11.642222+08:00] Validated 50000 labeled images; selected 50000; mapping and model hashes verified.
+[2026-11-17T10:50:16.119146+08:00] Host: ecs-ee681bdb; PID: 2655688; Python: /home/ecs-user/workspace/shared/miniconda3/envs/wangxu_musa/bin/python
+[2026-11-17T10:50:16.119201+08:00] GPU: MTT S5000 (musa:2); FP32, eager, batch size 32
+[2026-11-17T10:50:37.386208+08:00] Progress 3200/50000; top1_so_far=67.094%; top5_so_far=87.594%; elapsed=17.6s; ETA=257.0s
+[2026-11-17T10:50:41.845514+08:00] Progress 6400/50000; top1_so_far=67.281%; top5_so_far=88.203%; elapsed=22.0s; ETA=150.1s
+[2026-11-17T10:50:46.181830+08:00] Progress 9600/50000; top1_so_far=67.073%; top5_so_far=88.354%; elapsed=26.4s; ETA=111.0s
+[2026-11-17T10:50:50.332821+08:00] Progress 12800/50000; top1_so_far=66.938%; top5_so_far=88.125%; elapsed=30.5s; ETA=88.7s
+[2026-11-17T10:50:54.624534+08:00] Progress 16000/50000; top1_so_far=66.688%; top5_so_far=88.069%; elapsed=34.8s; ETA=74.0s
+[2026-11-17T10:50:58.822142+08:00] Progress 19200/50000; top1_so_far=66.547%; top5_so_far=87.911%; elapsed=39.0s; ETA=62.6s
+[2026-11-17T10:51:03.254871+08:00] Progress 22400/50000; top1_so_far=66.496%; top5_so_far=87.875%; elapsed=43.4s; ETA=53.5s
+[2026-11-17T10:51:07.474437+08:00] Progress 25600/50000; top1_so_far=66.340%; top5_so_far=87.742%; elapsed=47.7s; ETA=45.4s
+[2026-11-17T10:51:11.937723+08:00] Progress 28800/50000; top1_so_far=66.253%; top5_so_far=87.715%; elapsed=52.1s; ETA=38.4s
+[2026-11-17T10:51:16.284347+08:00] Progress 32000/50000; top1_so_far=66.325%; top5_so_far=87.694%; elapsed=56.5s; ETA=31.8s
+[2026-11-17T10:51:20.585535+08:00] Progress 35200/50000; top1_so_far=66.310%; top5_so_far=87.685%; elapsed=60.8s; ETA=25.6s
+[2026-11-17T10:51:24.749197+08:00] Progress 38400/50000; top1_so_far=66.318%; top5_so_far=87.734%; elapsed=64.9s; ETA=19.6s
+[2026-11-17T10:51:28.920624+08:00] Progress 41600/50000; top1_so_far=66.413%; top5_so_far=87.728%; elapsed=69.1s; ETA=14.0s
+[2026-11-17T10:51:33.383888+08:00] Progress 44800/50000; top1_so_far=66.431%; top5_so_far=87.788%; elapsed=73.6s; ETA=8.5s
+[2026-11-17T10:51:37.766921+08:00] Progress 48000/50000; top1_so_far=66.362%; top5_so_far=87.758%; elapsed=78.0s; ETA=3.2s
+[2026-11-17T10:51:40.327026+08:00] Progress 50000/50000; top1_so_far=66.352%; top5_so_far=87.786%; elapsed=80.5s; ETA=0.0s
+[2026-11-17T10:51:42.659799+08:00] Completed: Top-1=66.3520%; Top-5=87.7860%; mean_forward=0.7154 ms/image
+[2026-11-17T10:51:42.666353+08:00] Summary: /home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/apple_mobilevitv2-1.0-imagenet1k-256/result/run_001/summary.json

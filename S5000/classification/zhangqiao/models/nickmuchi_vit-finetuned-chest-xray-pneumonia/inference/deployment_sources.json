@@ -1,0 +1,17 @@
+{
+  "weight_sha256": {
+    "config.json": "1424d3f0def8132736efb1074a522d407eabff69fec1a95f400019ee4a10f1b7",
+    "preprocessor_config.json": "af4eb4d79cf61b47010fc0bc9352ee967579c417423b4917188d809b7e048948",
+    "model.safetensors": "b6c3fa1eabe4b2952c276b244199c4ad3cf845466b299aa870758eea80024de5"
+  },
+  "dataset_manifest_sha256": "660787cdaed79657a34ce71cf16c1ea5bb28ef7dcf9935690bdd5ceb6feeee19",
+  "dataset_split": "test",
+  "images": 624,
+  "class_support": {
+    "0": 234,
+    "1": 390
+  },
+  "reference_script": "/home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/dima806_mushrooms_image_detection/inference.py",
+  "reference_sha256": "0d81c8db34a571c96ab1fc20d20a26a0b8fc7c6c2bf13eaa5aae5dc75ec623cc",
+  "shared_evaluator_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5"
+}

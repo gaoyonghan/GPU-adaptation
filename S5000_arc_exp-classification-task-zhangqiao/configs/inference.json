@@ -1,0 +1,13 @@
+{
+  "model_id": "microsoft/resnet-34",
+  "input": {
+    "recursive": false
+  },
+  "runtime": {
+    "backend": "torch",
+    "device": "musa:0",
+    "batch_size": 32,
+    "top_k": 1,
+    "measure_forward": true
+  }
+}

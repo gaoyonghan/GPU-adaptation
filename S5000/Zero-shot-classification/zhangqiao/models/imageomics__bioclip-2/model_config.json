@@ -1,0 +1,196 @@
+{
+  "model_id": "imageomics/bioclip-2",
+  "revision": "2957b322090f9cb17ae72c71981c7218a28d81e0",
+  "scope": "user_decision_all_77_top20",
+  "historical_task": "BioCLIP官方评测器",
+  "backend": "OpenCLIP local config/checkpoint",
+  "runtime_backend": "OpenCLIP",
+  "handoff_status": "native_entry_integrated",
+  "historical_acceptance": "严格官方指标对齐",
+  "official_datasets": "Meta-Album/Insects; Meta-Album/Insects 2; Meta-Album/Medicinal Leaf; Meta-Album/Plankton; Meta-Album/PlantNet; Meta-Album/PlantVillage; IDLE-OO/island; IDLE-OO/ohio-small-animals; IDLE-OO/orinoquia; Rare Species; Meta-Album/Fungi; IDLE-OO/ENA24; IDLE-OO/desert-lion",
+  "native_evaluator": "evaluation_audit/evaluate_bioclip_meta_album_official.py",
+  "weight_reference": "weights",
+  "evidence": [
+    {
+      "source": "evaluation_audit/results/bioclip_meta_album_official/imageomics__bioclip-2/summary.json",
+      "snapshot": "../../.maintenance/result_reorganization/originals/imageomics__bioclip-2/result/history/evidence_01.json"
+    },
+    {
+      "source": "evaluation_audit/results/bioclip2_idle_oo_official/imageomics__bioclip-2/summary.json",
+      "snapshot": "../../.maintenance/result_reorganization/originals/imageomics__bioclip-2/result/history/evidence_02.json"
+    }
+  ],
+  "remaining_work": [],
+  "a100_validated": false,
+  "official_dataset": null,
+  "standard_dataset": null,
+  "primary_metrics": [
+    "top1_accuracy"
+  ],
+  "metric_unit": "fraction",
+  "classification_protocol_status": "native_protocol_and_historical_result_indexed",
+  "official_claim": null,
+  "weight_reference_before_packaging": "models/imageomics/bioclip-2",
+  "current_evaluation": {
+    "evaluations": [
+      {
+        "dataset": "Meta-Album/fungi",
+        "metric": "top1_accuracy",
+        "value": 0.839,
+        "metric_unit": "fraction",
+        "sample_count": null,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_01",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      },
+      {
+        "dataset": "Meta-Album/insects",
+        "metric": "top1_accuracy",
+        "value": 0.553125,
+        "metric_unit": "fraction",
+        "sample_count": null,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_02",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      },
+      {
+        "dataset": "Meta-Album/insects_2",
+        "metric": "top1_accuracy",
+        "value": 0.2769607843137255,
+        "metric_unit": "fraction",
+        "sample_count": null,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_03",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      },
+      {
+        "dataset": "Meta-Album/medicinal_leaf",
+        "metric": "top1_accuracy",
+        "value": 0.579,
+        "metric_unit": "fraction",
+        "sample_count": null,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_04",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      },
+      {
+        "dataset": "Meta-Album/plankton",
+        "metric": "top1_accuracy",
+        "value": 0.03837209302325582,
+        "metric_unit": "fraction",
+        "sample_count": null,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_05",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      },
+      {
+        "dataset": "Meta-Album/plantnet",
+        "metric": "top1_accuracy",
+        "value": 0.969,
+        "metric_unit": "fraction",
+        "sample_count": null,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_06",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      },
+      {
+        "dataset": "Meta-Album/plantvillage",
+        "metric": "top1_accuracy",
+        "value": 0.2519736842105263,
+        "metric_unit": "fraction",
+        "sample_count": null,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_07",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      }
+    ],
+    "evaluator": "inference/s5000/bioclip_native_a100.py",
+    "source_evaluator": "evaluation_audit/evaluate_bioclip_meta_album_official.py",
+    "weight_directory": "weights",
+    "default_entry_status": "native_entry_static_checks_passed",
+    "full_gpu_rerun_verified_in_current_layout": false,
+    "adapter_original_path": "/data/zhoujianjie/environment_setup/bioclip_native_a100.py",
+    "adapter_dependencies_status": "requires_environment_setup_and_original_runtime_path_adaptation",
+    "entrypoint": "inference.py"
+  },
+  "native_entry": {
+    "runner": "bioclip",
+    "arguments": [],
+    "required_paths": [
+      "weights/download_receipt.json",
+      "inference/s5000/bioclip_native_a100.py",
+      "/data/zhoujianjie/environment_setup/run_model.py",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
+      "/data/model inference for GPU adaptation/dataset/bioclip_PLK_Mini",
+      "/data/model inference for GPU adaptation/dataset/bioclip_INS_Mini",
+      "/data/model inference for GPU adaptation/dataset/bioclip_INS_2_Mini",
+      "/data/model inference for GPU adaptation/dataset/bioclip_PLT_NET_Mini",
+      "/data/model inference for GPU adaptation/dataset/bioclip_FNG_Mini",
+      "/data/model inference for GPU adaptation/dataset/bioclip_PLT_VIL_Mini",
+      "/data/model inference for GPU adaptation/dataset/bioclip_MED_LF_Mini",
+      "/data/zhoujianjie/environment_setup/bioclip_spec_fixed.json",
+      "/data/zhoujianjie/environment_setup/original_metadata/bioclip_meta_album_eval_manifest.json",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/bioclip-2",
+      "/data/zhoujianjie/environment_setup/native_python.py"
+    ],
+    "default_output": "result/a100_<UTC timestamp>"
+  },
+  "required_model_files": [
+    "download_receipt.json",
+    "merges.txt",
+    "open_clip_config.json",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "vocab.json"
+  ]
+}

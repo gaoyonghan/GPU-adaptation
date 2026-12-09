@@ -1,0 +1,94 @@
+{
+  "model_id": "kakaobrain/align-base",
+  "revision": "e96a37facc7b1f59090ece82293226b817afd6ba",
+  "scope": "user_decision_all_77_top20",
+  "historical_task": "ALIGN官方评测器",
+  "backend": "Transformers AutoModel/AutoProcessor",
+  "runtime_backend": "Transformers AutoModel/AutoProcessor",
+  "handoff_status": "native_entry_integrated",
+  "historical_acceptance": "严格官方指标对齐",
+  "official_datasets": "Flickr30K Karpathy test",
+  "native_evaluator": "evaluation_audit/evaluate_kakao_align_flickr30k_official.py",
+  "weight_reference": "weights",
+  "evidence": [
+    {
+      "source": "results/flickr30k_official/kakaobrain/align-base/summary.json",
+      "snapshot": "../../.maintenance/result_reorganization/originals/kakaobrain__align-base/result/history/evidence_01.json"
+    }
+  ],
+  "remaining_work": [],
+  "a100_validated": false,
+  "official_dataset": null,
+  "standard_dataset": null,
+  "primary_metrics": [
+    "top1_accuracy"
+  ],
+  "metric_unit": "fraction",
+  "classification_protocol_status": "native_protocol_and_historical_result_indexed",
+  "official_claim": null,
+  "weight_reference_before_packaging": "models/kakaobrain/align-base",
+  "current_evaluation": {
+    "evaluations": [
+      {
+        "dataset": "ILSVRC/imagenet-1k validation",
+        "metric": "top1_accuracy",
+        "value": 0.6591,
+        "metric_unit": "fraction",
+        "sample_count": 50000,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_01",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      }
+    ],
+    "evaluator": "inference/s5000/imagenet_supplement.py",
+    "source_evaluator": "evaluation_audit/evaluate_kakao_align_flickr30k_official.py",
+    "weight_directory": "weights",
+    "default_entry_status": "native_entry_static_checks_passed",
+    "full_gpu_rerun_verified_in_current_layout": false,
+    "entrypoint": "inference.py"
+  },
+  "native_entry": {
+    "runner": "direct",
+    "arguments": [
+      "{model_id}",
+      "{output}"
+    ],
+    "required_paths": [
+      "weights/download_receipt.json",
+      "inference/s5000/imagenet_supplement.py",
+      "/data/zhoujianjie/environment_setup/run_model.py",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00000-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00001-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00002-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00003-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00004-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00005-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00006-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00007-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00008-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00009-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00010-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00011-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00012-of-00014.parquet",
+      "/data/model inference for GPU adaptation/dataset/imagenet-1k/data/validation-00013-of-00014.parquet",
+      "/data/zhoujianjie/environment_setup/imagenet_frozen_metadata"
+    ],
+    "default_output": "result/a100_<UTC timestamp>"
+  },
+  "required_model_files": [
+    "config.json",
+    "download_receipt.json",
+    "preprocessor_config.json",
+    "special_tokens_map.json",
+    "tokenizer_config.json",
+    "vocab.txt"
+  ]
+}

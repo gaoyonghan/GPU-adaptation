@@ -1,0 +1,10 @@
+[2026-11-17T10:45:58.091058+08:00] Output directory: /home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/apple_mobilevitv2-1.0-imagenet1k-256/result/integration_check
+[2026-11-17T10:46:02.654234+08:00] Validated 50000 labeled images; selected 64; mapping and model hashes verified.
+[2026-11-17T10:46:06.997101+08:00] Traceback (most recent call last):
+  File "/home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/apple_mobilevitv2-1.0-imagenet1k-256/inference.py", line 494, in main
+    evaluate(args, result, log, output)
+  File "/home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/apple_mobilevitv2-1.0-imagenet1k-256/inference.py", line 327, in evaluate
+    from transformers import AutoImageProcessor, MobileViTv2ForImageClassification
+ImportError: cannot import name 'MobileViTv2ForImageClassification' from 'transformers' (/home/ecs-user/workspace/shared/miniconda3/envs/wangxu_musa/lib/python3.10/site-packages/transformers/__init__.py)
+
+[2026-11-17T10:46:07.007124+08:00] Summary: /home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/apple_mobilevitv2-1.0-imagenet1k-256/result/integration_check/summary.json

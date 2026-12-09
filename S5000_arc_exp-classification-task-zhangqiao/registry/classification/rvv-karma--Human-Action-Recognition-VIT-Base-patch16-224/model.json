@@ -1,0 +1,27 @@
+{
+  "component": "transformers_classifier",
+  "dataset_reader": "indexed_directory",
+  "seed": 42,
+  "processor_class": "AutoImageProcessor",
+  "processor_options": {
+    "use_fast": false
+  },
+  "model_class": "ViTForImageClassification",
+  "model_options": {
+    "use_safetensors": true,
+    "attn_implementation": "eager"
+  },
+  "dataset_function": "load_fixed_actions",
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/rvv-karma--Human-Action-Recognition-VIT-Base-patch16-224",
+    "image_dir": "/evaluation-data",
+    "benchmark": "Human_Action_Recognition",
+    "s5000": {
+      "weights_dir": "rvv-karma--Human-Action-Recognition-VIT-Base-patch16-224",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset/Human_Action_Recognition",
+      "dataset_mount": "/evaluation-data",
+      "smoke_samples": 32
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "component": "transformers_classifier",
+  "dataset_reader": "indexed_directory",
+  "seed": 42,
+  "processor_class": "ViTImageProcessor",
+  "processor_options": {
+    "use_fast": false
+  },
+  "model_class": "SwinForImageClassification",
+  "model_options": {
+    "use_safetensors": false,
+    "attn_implementation": "eager"
+  },
+  "dataset_function": "load_brain_test",
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/Devarshi--Brain_Tumor_Classification",
+    "image_dir": "/evaluation-data",
+    "benchmark": "Testing",
+    "s5000": {
+      "weights_dir": "Devarshi--Brain_Tumor_Classification",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset/Brain-Tumor-Classification/Testing",
+      "dataset_mount": "/evaluation-data",
+      "smoke_samples": 32
+    }
+  }
+}

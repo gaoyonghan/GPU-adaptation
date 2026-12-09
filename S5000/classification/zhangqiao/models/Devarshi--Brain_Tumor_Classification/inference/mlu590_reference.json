@@ -1,0 +1,32 @@
+{
+  "path": "/root/Image_Classification1/zhangqiao/models/Devarshi_Brain_Tumor_Classification",
+  "weights": {
+    "config.json": "a340b1197c361bee4a96b5c136d135352a7333a56413fb0e918df7023d5a5edc",
+    "preprocessor_config.json": "63ae741f85ba4dfcb1917ef808968baaad3a395dd8067e970c872d0e6ac05f3b",
+    "pytorch_model.bin": "aa057f5f4594c8baa83623ad82e194d4139d97e45f0254a73cca2fdfc1b05218"
+  },
+  "images": 394,
+  "input_manifest_sha256": "97013e2d5e775299b69aeba8b05a8e225e4b52b87eca61d2c0d86287ebd9e233",
+  "predict_sha256": "5d4a1bc40a8bf10cda594e42323b3585f6dbf9b0f4035c986de1c19eade3c847",
+  "top1_sha256": "0c1d056a05ee5e86958c9ba459225339e6b4c95dd3349e83dd390c41088fa503",
+  "metrics": {
+    "accuracy": 0.7233502538071066,
+    "top1_accuracy": 0.7233502538071066,
+    "top5_accuracy": null,
+    "balanced_accuracy": 0.7283228414750154,
+    "macro_precision_over_evaluated_target_classes": 0.7630085465443521,
+    "macro_recall_over_evaluated_target_classes": 0.7283228414750154,
+    "macro_f1_over_evaluated_target_classes": 0.7004954855400114,
+    "weighted_f1": 0.6987206661432146
+  },
+  "timing": {
+    "definition": "synchronized model forward total / actual timed images * 1000; excludes preprocessing, copies and scoring; includes first forward; no excluded warmup",
+    "phase": "full",
+    "device": "MLU590-M9D",
+    "dtype": "torch.float32",
+    "batch_size": 32,
+    "forward_seconds": 0.2816932313144207,
+    "timed_images": 394,
+    "mean_forward_ms_per_image": 0.7149574398843165
+  }
+}

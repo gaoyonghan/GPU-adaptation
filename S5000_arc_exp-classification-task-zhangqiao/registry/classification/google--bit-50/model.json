@@ -1,0 +1,16 @@
+{
+  "component": "transformers_classifier",
+  "dataset_reader": "parquet",
+  "deployment": {
+    "model_path": "/workspace/classification/zhangqiao/models/google--bit-50",
+    "image_dir": "/workspace/dataset/imagenet-1k-parquet",
+    "benchmark": "imagenet-1k-parquet",
+    "s5000": {
+      "weights_dir": "google--bit-50",
+      "dataset_layout": "native_dataset",
+      "dataset": "dataset/imagenet-1k-parquet",
+      "dataset_mount": "/workspace/dataset/imagenet-1k-parquet",
+      "smoke_samples": 4
+    }
+  }
+}
