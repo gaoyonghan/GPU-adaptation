@@ -1,0 +1,63 @@
+{
+  "model": "timm/eva02_large_patch14_448.mim_m38m_ft_in1k",
+  "checkpoint_revision": "ea94e94e83f0cd7b85ea088645765f3009627e6f",
+  "dataset": "ILSVRC/imagenet-1k",
+  "split": "validation",
+  "image_dir": "/mnt/data/model inference for GPU adaptation/dataset/imagenet-1k/val",
+  "manifest_images": 50000,
+  "device": "musa:0",
+  "device_name": "MTT S5000",
+  "musa_visible_devices": "5",
+  "visible_gpu_count": 1,
+  "precision": "float32",
+  "batch_size": 4,
+  "num_workers": 4,
+  "torch_version": "2.11.0.post2+musa5.2.0",
+  "torch_musa_version": "2.11.0.post2+musa5.2.0",
+  "timm_version": "1.0.24",
+  "attention_implementation": "eager; timm fused_attn disabled",
+  "input_size": [
+    3,
+    448,
+    448
+  ],
+  "images": 50000,
+  "top1_correct": 44782,
+  "top5_correct": 49461,
+  "top1_accuracy_pct": 89.564,
+  "top5_accuracy_pct": 98.922,
+  "warmup_batches": 2,
+  "preprocessing": {
+    "input_size": [
+      3,
+      448,
+      448
+    ],
+    "interpolation": "bicubic",
+    "mean": [
+      0.48145466,
+      0.4578275,
+      0.40821073
+    ],
+    "std": [
+      0.26862954,
+      0.26130258,
+      0.27577711
+    ],
+    "crop_pct": 1.0,
+    "crop_mode": "center"
+  },
+  "elapsed_seconds": 2697.2493632547557,
+  "images_per_second": 18.53740357905406,
+  "forward_total_seconds": 2632.9101814338937,
+  "mean_forward_ms_per_image": 52.658203628677875,
+  "timing_note": "GPU-synchronized forward timing excludes warmup; elapsed time includes warmup, data loading and output.",
+  "peak_allocated_gib": 1.7252702713012695,
+  "predictions": "predictions.jsonl",
+  "scoring_seconds": 2.799523285590112,
+  "metrics": "standardized_classification/metrics.json",
+  "evaluation_summary": "evaluation_summary.json",
+  "log": "run.log",
+  "status": "status.json",
+  "run_record": "run_record.json"
+}

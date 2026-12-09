@@ -1,0 +1,137 @@
+{
+  "state": "completed",
+  "task": "classification",
+  "results": [
+    {
+      "bundle": "/home/ecs-user/model inference for GPU adaptation/classification/wk/models/real-estate-image-classification/result/indoor_test_4sa0wbrf/standardized_classification",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "image_classification",
+        "protocol": "model-eval/score-classification/v1",
+        "model": "andupets/real-estate-image-classification",
+        "dataset": {
+          "id": "MIT Indoor67",
+          "split": "official test, five indoor classes",
+          "sources": [
+            {
+              "manifest": "/home/ecs-user/model inference for GPU adaptation/dataset/MIT-Indoor67/test_labels.csv",
+              "sha256": "9886683277361447d232faa844853b598c3ea1151f535a722e6fae12aa13caaa",
+              "bytes": 9917,
+              "mtime_ns": 1795842448327472245,
+              "rows": 98,
+              "selected_rows": 98
+            }
+          ],
+          "label_mapping": {
+            "bathroom": 0,
+            "bedroom": 1,
+            "dining_room": 2,
+            "kitchen": 4,
+            "livingroom": 5
+          }
+        },
+        "metric_unit": "fraction",
+        "metrics": {
+          "accuracy": 0.9081632653061225,
+          "top1_accuracy": 0.9081632653061225,
+          "top5_accuracy": 1.0,
+          "balanced_accuracy": 0.9085714285714286,
+          "macro_precision_over_evaluated_target_classes": 0.9103759398496241,
+          "macro_recall_over_evaluated_target_classes": 0.9085714285714286,
+          "macro_f1_over_evaluated_target_classes": 0.9083165230148541,
+          "weighted_f1": 0.9087202513501274
+        },
+        "metric_status": {
+          "top5_accuracy": "computed"
+        },
+        "per_class": [
+          {
+            "category_id": 0,
+            "support": 18,
+            "precision": 1.0,
+            "recall": 0.9444444444444444,
+            "f1": 0.9714285714285714
+          },
+          {
+            "category_id": 1,
+            "support": 21,
+            "precision": 0.8947368421052632,
+            "recall": 0.8095238095238095,
+            "f1": 0.85
+          },
+          {
+            "category_id": 2,
+            "support": 18,
+            "precision": 0.8,
+            "recall": 0.8888888888888888,
+            "f1": 0.8421052631578947
+          },
+          {
+            "category_id": 4,
+            "support": 21,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 5,
+            "support": 20,
+            "precision": 0.8571428571428571,
+            "recall": 0.9,
+            "f1": 0.8780487804878049
+          }
+        ],
+        "scope": {
+          "images": 98,
+          "completed_images": 98,
+          "categories": 7
+        },
+        "evaluation": {
+          "task": "single_label_classification",
+          "top_k": [
+            1,
+            5
+          ],
+          "top5_when_classes_below_five": "not_applicable",
+          "top5_when_ranking_missing": "unavailable",
+          "ranking": "preserve_native_order_no_new_tie_break",
+          "macro_labels": "observed_ground_truth_classes",
+          "zero_division": 0,
+          "unit": "fraction",
+          "sample_weight": "uniform"
+        },
+        "qualification": "Five indoor categories; all seven model outputs retained.",
+        "native_execution": [
+          {
+            "entry_point": "/home/ecs-user/model inference for GPU adaptation/classification/wk/models/real-estate-image-classification/inference.py",
+            "device": "musa:0",
+            "precision": "float32",
+            "visible_gpu_count": 1,
+            "checkpoint_revision": "ae8cbb24f5c7f864d1d9615b2bc4b6945601218e"
+          }
+        ],
+        "limitations": [
+          "The two facade classes have no ground-truth examples.",
+          "Overlap with model training images has not been audited."
+        ],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.7.2",
+          "functions": [
+            "accuracy_score",
+            "precision_recall_fscore_support"
+          ],
+          "top5": "accuracy_score of GT membership in native ordered top5",
+          "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+          "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        },
+        "input_sha256": {
+          "annotations.json": "f6daa53f7231aea873413605531d26681e1dcd32acc428f83802795624b01170",
+          "predictions.json": "3e6095d05361713e3e24b071c6300b8ce846e6db11b5f27b7860b18b8ad00db3"
+        },
+        "protocol_sha256": "50e65b1224254d34cdbf3e1b88c5d62016ec685f1bb5b217d8135c9144d73ddf",
+        "inference_executed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "_id": "621ffdc136468d709f17e964",
+  "id": "nvidia/mit-b5",
+  "private": false,
+  "pipeline_tag": "image-classification",
+  "library_name": "transformers",
+  "tags": [
+    "transformers",
+    "pytorch",
+    "tf",
+    "segformer",
+    "image-classification",
+    "vision",
+    "dataset:imagenet_1k",
+    "arxiv:2105.15203",
+    "license:other",
+    "endpoints_compatible",
+    "deploy:azure",
+    "region:us"
+  ],
+  "downloads": 13088,
+  "likes": 17,
+  "modelId": "nvidia/mit-b5",
+  "author": "nvidia",
+  "sha": "40357155205b036cf11b61f132d53d2f8861f170",
+  "lastModified": "2022-08-06T10:25:24.000Z",
+  "gated": false,
+  "disabled": false,
+  "widgetData": [
+    {
+      "src": "https://huggingface.co/datasets/hf-internal-testing/fixtures_ade20k/resolve/main/ADE_val_00000001.jpg",
+      "example_title": "House"
+    },
+    {
+      "src": "https://huggingface.co/datasets/hf-internal-testing/fixtures_ade20k/resolve/main/ADE_val_00000002.jpg",
+      "example_title": "Castle"
+    }
+  ],
+  "model-index": null,
+  "config": {
+    "architectures": [
+      "SegformerForImageClassification"
+    ],
+    "model_type": "segformer"
+  },
+  "cardData": {
+    "license": "other",
+    "tags": [
+      "vision"
+    ],
+    "datasets": [
+      "imagenet_1k"
+    ],
+    "widget": [
+      {
+        "src": "https://huggingface.co/datasets/hf-internal-testing/fixtures_ade20k/resolve/main/ADE_val_00000001.jpg",
+        "example_title": "House"
+      },
+      {
+        "src": "https://huggingface.co/datasets/hf-internal-testing/fixtures_ade20k/resolve/main/ADE_val_00000002.jpg",
+        "example_title": "Castle"
+      }
+    ]
+  },
+  "transformersInfo": {
+    "auto_model": "AutoModelForImageClassification",
+    "pipeline_tag": "image-classification",
+    "processor": "AutoImageProcessor"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "6d34772f5ca361021038b404fb913ec8dc0b1a5a",
+      "size": 1175
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "54b218fc88f0224a5f8ad051da9244dc399d4d69",
+      "size": 3354
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "520931ae4b43d6a995647d6766290dcd1202567a",
+      "size": 70045
+    },
+    {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "b454cd05f17438fae28f9f201e2b4f7ef7fc5dda",
+      "size": 272
+    },
+    {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "c2a8f5fe8ecef8fd2767318e2dfb159f9d3cf3a8",
+      "size": 328277459,
+      "lfs": {
+        "sha256": "a389c0a604458fa205446fd08a2c01b74e6591a5da3e77de668c6ca5cbf75356",
+        "size": 328277459,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "tf_model.h5",
+      "blobId": "741ad6479eb130578ac64a6fb835a0d1f24c4287",
+      "size": 329337544,
+      "lfs": {
+        "sha256": "2e7c5bd05493d9a067335d16606959bce699154c3f628c8805dfaf2bc0080dbb",
+        "size": 329337544,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "spaces": [
+    "sankhyikii/segmentation_models",
+    "ZZZdream95/bachelor-project",
+    "multimodalglaucoma/multimodal-glaucoma-classifier",
+    "ZZZdream95/bachelor",
+    "evanlyhf/RememberMe",
+    "Saranga7/segment-monograms"
+  ],
+  "createdAt": "2022-03-02T23:29:05.000Z",
+  "usedStorage": 985580095
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "wk/fer2013-label-mapping/v1",
+  "source_labels": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "sad",
+    "surprise",
+    "neutral"
+  ],
+  "model_labels": [
+    "anger",
+    "contempt",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sadness",
+    "surprise"
+  ],
+  "source_to_model": {
+    "0": 0,
+    "1": 2,
+    "2": 3,
+    "3": 4,
+    "4": 6,
+    "5": 7,
+    "6": 5
+  },
+  "unobserved_model_classes": [
+    {
+      "id": 1,
+      "name": "contempt"
+    }
+  ],
+  "qualification": "FER2013 ground truth is mapped by expression semantics into the checkpoint's eight-class label space. All eight prediction classes are retained."
+}

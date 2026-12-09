@@ -1,0 +1,182 @@
+{
+  "state": "completed",
+  "task": "classification",
+  "results": [
+    {
+      "bundle": "/mnt/data/model inference for GPU adaptation/classification/wk/models/age-gender-prediction/result/utkface_train_g255rm6r/standardized_classification",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "image_classification",
+        "protocol": "model-eval/score-classification/v1",
+        "model": "abhilash88/age-gender-prediction",
+        "dataset": {
+          "id": "vtsouval/utkface-cropped",
+          "split": "train (evaluation use; training overlap unverified)",
+          "source": "/mnt/data/model inference for GPU adaptation/dataset/utkface/data-00000-of-00001.arrow",
+          "source_sha256": "08c997dc9d42ab621cb350ac6948aca2bec786b2a71318e201829334b182f436"
+        },
+        "metric_unit": "fraction",
+        "metrics": {
+          "accuracy": 0.9343148835639554,
+          "top1_accuracy": 0.9343148835639554,
+          "top5_accuracy": null,
+          "balanced_accuracy": 0.9351675190679214,
+          "macro_precision_over_evaluated_target_classes": 0.9342724739823183,
+          "macro_recall_over_evaluated_target_classes": 0.9351675190679214,
+          "macro_f1_over_evaluated_target_classes": 0.9342780712815035,
+          "weighted_f1": 0.9343486773704844
+        },
+        "metric_status": {
+          "top5_accuracy": "not_applicable_fewer_than_five_classes"
+        },
+        "per_class": [
+          {
+            "category_id": 0,
+            "support": 12390,
+            "precision": 0.9561263157894737,
+            "recall": 0.9163841807909604,
+            "f1": 0.9358335050484237
+          },
+          {
+            "category_id": 1,
+            "support": 11314,
+            "precision": 0.9124186321751627,
+            "recall": 0.9539508573448825,
+            "f1": 0.9327226375145833
+          }
+        ],
+        "scope": {
+          "images": 23704,
+          "completed_images": 23704,
+          "categories": 2
+        },
+        "evaluation": {
+          "task": "single_label_classification",
+          "top_k": [
+            1,
+            5
+          ],
+          "top5_when_classes_below_five": "not_applicable",
+          "top5_when_ranking_missing": "unavailable",
+          "ranking": "preserve_native_order_no_new_tie_break",
+          "macro_labels": "observed_ground_truth_classes",
+          "zero_division": 0,
+          "unit": "fraction",
+          "sample_weight": "uniform"
+        },
+        "qualification": "Gender head sigmoid; Female if p>=0.5; Male otherwise.",
+        "native_execution": [
+          {
+            "entry_point": "/mnt/data/model inference for GPU adaptation/classification/wk/models/age-gender-prediction/inference.py",
+            "device": "musa:0",
+            "precision": "float32",
+            "visible_gpu_count": 1,
+            "checkpoint_revision": "197eea7efe525284e55f82d51368c43d18a7f5b2",
+            "native_logits_shape": [
+              null,
+              2
+            ]
+          }
+        ],
+        "limitations": [
+          "Local dataset is published train split; model trained on UTKFace; overlap unknown. Metrics not independent test performance."
+        ],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.7.2",
+          "functions": [
+            "accuracy_score",
+            "precision_recall_fscore_support"
+          ],
+          "top5": "accuracy_score of GT membership in native ordered top5",
+          "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+          "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        },
+        "input_sha256": {
+          "annotations.json": "a1ff5b3d2f3c7b6235671b837ffe63bd2510070e31763fa6f8fa796a78b62a44",
+          "predictions.json": "1121a77429da2a9bc52426c2104e062150037f93a8c180a81dbcf4162b8dd2c5"
+        },
+        "protocol_sha256": "eb0bb0d769b1918bcb4a43696615ea1934c830a183ba762ca7e73b444d20efa4",
+        "inference_executed": false
+      }
+    },
+    {
+      "bundle": "/mnt/data/model inference for GPU adaptation/classification/wk/models/age-gender-prediction/result/utkface_train_g255rm6r/age_raw",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "regression",
+        "protocol": "model-eval/score-regression/v1",
+        "model": "abhilash88/age-gender-prediction",
+        "dataset": {
+          "id": "vtsouval/utkface-cropped",
+          "split": "train (evaluation use; training overlap unverified)",
+          "source": "/mnt/data/model inference for GPU adaptation/dataset/utkface/data-00000-of-00001.arrow",
+          "source_sha256": "08c997dc9d42ab621cb350ac6948aca2bec786b2a71318e201829334b182f436"
+        },
+        "metrics": {
+          "mae": 3.3650493163777653,
+          "rmse": 4.782714542495818
+        },
+        "metric_unit": "years",
+        "scope": {
+          "images": 23704
+        },
+        "evaluation": {
+          "output": "age_raw",
+          "postprocessing": "unmodified regression output"
+        },
+        "limitations": [
+          "Local dataset is published train split; model trained on UTKFace; overlap unknown. Metrics not independent test performance."
+        ],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.7.2"
+        },
+        "input_sha256": {
+          "annotations.json": "cb9cadf6f98a0879a5ea32e5683103eff61952a1a08e8cca1f6d73e5fdcdff6a",
+          "predictions.json": "dbee7d0e3fcece1b22496eb65fb93cd50356b4f76e3ed2512cba6f1fc0564910"
+        },
+        "inference_executed": false
+      }
+    },
+    {
+      "bundle": "/mnt/data/model inference for GPU adaptation/classification/wk/models/age-gender-prediction/result/utkface_train_g255rm6r/age_reported",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "regression",
+        "protocol": "model-eval/score-regression/v1",
+        "model": "abhilash88/age-gender-prediction",
+        "dataset": {
+          "id": "vtsouval/utkface-cropped",
+          "split": "train (evaluation use; training overlap unverified)",
+          "source": "/mnt/data/model inference for GPU adaptation/dataset/utkface/data-00000-of-00001.arrow",
+          "source_sha256": "08c997dc9d42ab621cb350ac6948aca2bec786b2a71318e201829334b182f436"
+        },
+        "metrics": {
+          "mae": 3.3522612217347283,
+          "rmse": 4.790973343922947
+        },
+        "metric_unit": "years",
+        "scope": {
+          "images": 23704
+        },
+        "evaluation": {
+          "output": "age_reported",
+          "postprocessing": "Python round to integer, clamp [0,100], as upstream helper"
+        },
+        "limitations": [
+          "Local dataset is published train split; model trained on UTKFace; overlap unknown. Metrics not independent test performance."
+        ],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.7.2"
+        },
+        "input_sha256": {
+          "annotations.json": "cb9cadf6f98a0879a5ea32e5683103eff61952a1a08e8cca1f6d73e5fdcdff6a",
+          "predictions.json": "f1e8b9b3e686cf96137086de0424ba73dfba51ced684d7940abf894d69689757"
+        },
+        "inference_executed": false
+      }
+    }
+  ]
+}

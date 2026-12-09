@@ -1,0 +1,19 @@
+{
+  "state": "preparation_passed",
+  "gpu_experiment_started": false,
+  "checkpoint_loading_strict": true,
+  "model_classes": {
+    "0": "Bathroom",
+    "1": "Bedroom",
+    "2": "DinningRoom",
+    "3": "Kitchen",
+    "4": "Laundry room",
+    "5": "Livingroom"
+  },
+  "full_dataset_images": 5250,
+  "cpu_images": 5,
+  "finite_logits": true,
+  "shared_evaluator_passed": true,
+  "scoring_matches_native": true,
+  "training_overlap": "unknown"
+}

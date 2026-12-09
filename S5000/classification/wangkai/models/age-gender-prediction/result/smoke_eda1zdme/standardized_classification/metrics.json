@@ -1,0 +1,95 @@
+{
+  "schema": "model-eval/metrics/v1",
+  "task": "image_classification",
+  "protocol": "model-eval/score-classification/v1",
+  "model": "abhilash88/age-gender-prediction",
+  "dataset": {
+    "id": "vtsouval/utkface-cropped",
+    "split": "train (evaluation use; training overlap unverified)",
+    "source": "/mnt/data/model inference for GPU adaptation/dataset/utkface/data-00000-of-00001.arrow",
+    "source_sha256": "08c997dc9d42ab621cb350ac6948aca2bec786b2a71318e201829334b182f436"
+  },
+  "metric_unit": "fraction",
+  "metrics": {
+    "accuracy": 0.9696969696969697,
+    "top1_accuracy": 0.9696969696969697,
+    "top5_accuracy": null,
+    "balanced_accuracy": 0.96875,
+    "macro_precision_over_evaluated_target_classes": 0.9722222222222222,
+    "macro_recall_over_evaluated_target_classes": 0.96875,
+    "macro_f1_over_evaluated_target_classes": 0.9695852534562213,
+    "weighted_f1": 0.9696411115765954
+  },
+  "metric_status": {
+    "top5_accuracy": "not_applicable_fewer_than_five_classes"
+  },
+  "per_class": [
+    {
+      "category_id": 0,
+      "support": 16,
+      "precision": 1.0,
+      "recall": 0.9375,
+      "f1": 0.967741935483871
+    },
+    {
+      "category_id": 1,
+      "support": 17,
+      "precision": 0.9444444444444444,
+      "recall": 1.0,
+      "f1": 0.9714285714285714
+    }
+  ],
+  "scope": {
+    "images": 33,
+    "completed_images": 33,
+    "categories": 2
+  },
+  "evaluation": {
+    "task": "single_label_classification",
+    "top_k": [
+      1,
+      5
+    ],
+    "top5_when_classes_below_five": "not_applicable",
+    "top5_when_ranking_missing": "unavailable",
+    "ranking": "preserve_native_order_no_new_tie_break",
+    "macro_labels": "observed_ground_truth_classes",
+    "zero_division": 0,
+    "unit": "fraction",
+    "sample_weight": "uniform"
+  },
+  "qualification": "Gender head sigmoid; Female if p>=0.5; Male otherwise.",
+  "native_execution": [
+    {
+      "entry_point": "/mnt/data/model inference for GPU adaptation/classification/wk/models/age-gender-prediction/inference.py",
+      "device": "musa:0",
+      "precision": "float32",
+      "visible_gpu_count": 1,
+      "checkpoint_revision": "197eea7efe525284e55f82d51368c43d18a7f5b2",
+      "native_logits_shape": [
+        null,
+        2
+      ]
+    }
+  ],
+  "limitations": [
+    "Local dataset is published train split; model trained on UTKFace; overlap unknown. Metrics not independent test performance."
+  ],
+  "evaluator": {
+    "name": "scikit-learn.metrics",
+    "version": "1.7.2",
+    "functions": [
+      "accuracy_score",
+      "precision_recall_fscore_support"
+    ],
+    "top5": "accuracy_score of GT membership in native ordered top5",
+    "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+    "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+  },
+  "input_sha256": {
+    "annotations.json": "66a24b0d9f31e579da621cd95eb1e76f95ca536fd5dd9e77d363fa3e2089d3f1",
+    "predictions.json": "a7117a80eaa88d49624987a7f3be0bc8c7f78563e67562712185d454efa2f869"
+  },
+  "protocol_sha256": "303cd7ddb63719dff56d67c35bb1fc2a1fbad564ff824623e79317fe475a59e2",
+  "inference_executed": false
+}

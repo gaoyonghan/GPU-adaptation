@@ -1,0 +1,14 @@
+{
+  "model": "shi-labs/oneformer_ade20k_swin_large",
+  "dataset": "ADE20K validation",
+  "images": 32,
+  "mask_ap": 0.27754846448491716,
+  "mask_ap_percent": 27.754846448491715,
+  "ap50": 0.3946384530693793,
+  "ap75": 0.3010566450646262,
+  "mean_forward_ms_per_image": 143.77801681985147,
+  "timing_note": "synchronized forward only; excludes warmup, transfers, postprocessing and metric calculation",
+  "gpu_visible_devices": "0",
+  "evaluation_definition": "derived_class_region_mask_ap",
+  "score_policy": "constant 1.0"
+}

@@ -1,0 +1,180 @@
+{
+  "state": "completed",
+  "task": "classification",
+  "results": [
+    {
+      "bundle": "/mnt/data/model inference for GPU adaptation/classification/wk/models/yolov8m-scene-classification/result/preparation/cpu_interface_check/standardized_classification",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "image_classification",
+        "protocol": "model-eval/score-classification/v1",
+        "model": "keremberke/yolov8m-scene-classification",
+        "dataset": {
+          "id": "keremberke/indoor-scene-classification",
+          "split": "test; local Arrow snapshot",
+          "sources": [
+            {
+              "file": "data-00000-of-00001.arrow",
+              "sha256": "9d3d822729d3233b1d9cae342adbfa6a063fdc7d2f2768ea852128a342cb9580",
+              "rows": 1558,
+              "selected_rows": 4
+            }
+          ],
+          "label_mapping": {
+            "0": 42,
+            "1": 11,
+            "2": 54,
+            "3": 51,
+            "4": 28,
+            "5": 8,
+            "6": 19,
+            "7": 39,
+            "8": 44,
+            "9": 36,
+            "10": 14,
+            "11": 26,
+            "12": 29,
+            "13": 6,
+            "14": 46,
+            "15": 62,
+            "16": 24,
+            "17": 4,
+            "18": 22,
+            "19": 40,
+            "20": 30,
+            "21": 56,
+            "22": 21,
+            "23": 2,
+            "24": 55,
+            "25": 0,
+            "26": 48,
+            "27": 52,
+            "28": 7,
+            "29": 43,
+            "30": 34,
+            "31": 61,
+            "32": 1,
+            "33": 57,
+            "34": 33,
+            "35": 58,
+            "36": null,
+            "37": 41,
+            "38": 16,
+            "39": null,
+            "40": 10,
+            "41": 53,
+            "42": 18,
+            "43": 60,
+            "44": 35,
+            "45": 59,
+            "46": 9,
+            "47": 47,
+            "48": 32,
+            "49": null,
+            "50": 13,
+            "51": 12,
+            "52": 63,
+            "53": 38,
+            "54": 45,
+            "55": 23,
+            "56": 31,
+            "57": 17,
+            "58": 3,
+            "59": 37,
+            "60": 50,
+            "61": 27,
+            "62": 15,
+            "63": 25,
+            "64": 20,
+            "65": 49,
+            "66": 5
+          }
+        },
+        "metric_unit": "fraction",
+        "metrics": {
+          "accuracy": 0.0,
+          "top1_accuracy": 0.0,
+          "top5_accuracy": 0.25,
+          "balanced_accuracy": 0.0,
+          "macro_precision_over_evaluated_target_classes": 0.0,
+          "macro_recall_over_evaluated_target_classes": 0.0,
+          "macro_f1_over_evaluated_target_classes": 0.0,
+          "weighted_f1": 0.0
+        },
+        "metric_status": {
+          "top5_accuracy": "computed"
+        },
+        "per_class": [
+          {
+            "category_id": 11,
+            "support": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "category_id": 27,
+            "support": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "category_id": 38,
+            "support": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        ],
+        "scope": {
+          "images": 4,
+          "completed_images": 4,
+          "categories": 64
+        },
+        "evaluation": {
+          "task": "single_label_classification",
+          "top_k": [
+            1,
+            5
+          ],
+          "top5_when_classes_below_five": "not_applicable",
+          "top5_when_ranking_missing": "unavailable",
+          "ranking": "preserve_native_order_no_new_tie_break",
+          "macro_labels": "observed_ground_truth_classes",
+          "zero_division": 0,
+          "unit": "fraction",
+          "sample_weight": "uniform"
+        },
+        "qualification": "Local test set contains 51 ground-truth classes; all 64 model outputs retained.",
+        "native_execution": [
+          {
+            "device": "cpu",
+            "purpose": "preparation only, not GPU experiment"
+          }
+        ],
+        "limitations": [
+          "13 of the 64 model classes have no examples in the local test split.",
+          "Overlap with model training images has not been audited."
+        ],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.7.2",
+          "functions": [
+            "accuracy_score",
+            "precision_recall_fscore_support"
+          ],
+          "top5": "accuracy_score of GT membership in native ordered top5",
+          "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+          "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        },
+        "input_sha256": {
+          "annotations.json": "33bff0997b5c1404f2e21add2168b3d377b6a5ceb912e2796849b55c9f430fa1",
+          "predictions.json": "abbe5a6bd3fceb2c00171fc5ce45130a15a52dc2752d164550204465aa196eb7"
+        },
+        "protocol_sha256": "2d7ff50bd356b32bd210440d8ffe740a7cf892982528e2de85a9e8e40b9e961e",
+        "inference_executed": false
+      }
+    }
+  ]
+}

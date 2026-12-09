@@ -1,0 +1,92 @@
+{
+  "schema": "model-eval/metrics/v1",
+  "task": "image_classification",
+  "protocol": "model-eval/score-classification/v1",
+  "model": "HPAI-BSC/SuSy",
+  "dataset": {
+    "id": "Synthbuster",
+    "revision": "local_sha256_snapshot",
+    "split": "synthetic_only",
+    "ground_truth_manifest": "/workspace/classification/wk/models/SuSy/result/smoke_l60w6sga/ground_truth_manifest.json",
+    "manifest_sha256": "22c10a02a444797caf4ae2ea54399bfc5494d2788d75f908f901568c5bf2e0b1"
+  },
+  "metric_unit": "fraction",
+  "metrics": {
+    "accuracy": 0.6875,
+    "top1_accuracy": 0.6875,
+    "top5_accuracy": null,
+    "balanced_accuracy": 0.6875,
+    "macro_precision_over_evaluated_target_classes": 1.0,
+    "macro_recall_over_evaluated_target_classes": 0.6875,
+    "macro_f1_over_evaluated_target_classes": 0.8148148148148148,
+    "weighted_f1": 0.8148148148148148
+  },
+  "metric_status": {
+    "top5_accuracy": "not_applicable_fewer_than_five_classes"
+  },
+  "per_class": [
+    {
+      "category_id": 1,
+      "support": 32,
+      "precision": 1.0,
+      "recall": 0.6875,
+      "f1": 0.8148148148148148
+    }
+  ],
+  "scope": {
+    "images": 32,
+    "completed_images": 32,
+    "categories": 2
+  },
+  "evaluation": {
+    "task": "single_label_classification",
+    "top_k": [
+      1,
+      5
+    ],
+    "top5_when_classes_below_five": "not_applicable",
+    "top5_when_ranking_missing": "unavailable",
+    "ranking": "preserve_native_order_no_new_tie_break",
+    "macro_labels": "observed_ground_truth_classes",
+    "zero_division": 0,
+    "unit": "fraction",
+    "sample_weight": "uniform"
+  },
+  "qualification": "Synthbuster synthetic-only detection: no authentic samples. Report synthetic recall overall and by generator; false-positive rate, specificity, ROC-AUC and full binary performance unavailable. Native six-class probabilities preserved. Image policy: mean probabilities across up to 5 contrast-ranked native 224 patches; synthetic probability=sum of classes 1..5; threshold >0.5, ties authentic. This aggregation is explicitly chosen for this experiment, not claimed to reproduce model-card scores. No six-way attribution ground truth assumed.",
+  "native_execution": [
+    {
+      "entry_point": "/workspace/classification/wk/models/SuSy/inference.py",
+      "visible_gpu_count": 1,
+      "device": "musa:0",
+      "precision": "float32",
+      "checkpoint_revision": "78b4dabc543efb84384aa5605f93063c2d1b45fe",
+      "native_output_classes": [
+        "authentic",
+        "dalle-3-images",
+        "diffusiondb",
+        "midjourney-images",
+        "midjourney_tti",
+        "realisticSDXL"
+      ],
+      "image_aggregation": "mean across up to 5 contrast patches, synthetic=sum classes 1..5"
+    }
+  ],
+  "limitations": [],
+  "evaluator": {
+    "name": "scikit-learn.metrics",
+    "version": "1.6.1",
+    "functions": [
+      "accuracy_score",
+      "precision_recall_fscore_support"
+    ],
+    "top5": "accuracy_score of GT membership in native ordered top5",
+    "source_sha256": "b3c7a8397c0726ea38a361f7fd827c352fc6ea6d22a6f84e27ef12c993bdc4a5",
+    "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+  },
+  "input_sha256": {
+    "annotations.json": "0f9d6fe919647a29e68661707e99ee7ee9bae290cd59f7f36587c21857f2adc2",
+    "predictions.json": "b14f35f9488bcd5f78c8885a9916450bdd553eb9000800063a4b904201c0f027"
+  },
+  "protocol_sha256": "a19f90affe0290eafb3221bcd341b71c3f36066915ae7b657a063e08103f61a1",
+  "inference_executed": false
+}

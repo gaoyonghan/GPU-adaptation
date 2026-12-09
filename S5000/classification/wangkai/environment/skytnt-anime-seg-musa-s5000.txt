@@ -1,0 +1,10 @@
+# Runtime record (reuses the existing S5000 MUSA venv; not a pip lockfile)
+# Python: 3.10.12
+# torch: 2.11.0.post2+musa5.2.0
+# torch_musa: 2.11.0.post2+musa5.2.0
+# torchvision: 0.26.0.post2+musa5.2.0
+# numpy: 1.26.4
+# Pillow: 12.3.0
+# pycocotools: vendored under this model's inference/vendor/pycocotools (binary extension for CPython 3.10 x86_64)
+# Shared interpreter: /home/ecs-user/.venvs/wk-musa-s5000/bin/python
+# Runtime libraries: /home/ecs-user/.venvs/wk-musa-s5000/lib:/usr/local/musa/lib

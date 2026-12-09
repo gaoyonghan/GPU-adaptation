@@ -1,0 +1,113 @@
+{
+  "model": "Rajaram1996/FacialEmoRecog",
+  "checkpoint_revision": "ee1c67a8a4f7d02dd5fe8e0b514009513a4d5b68",
+  "dataset": "FER2013",
+  "qualification": "FER2013 ground truth is mapped by expression semantics into the checkpoint's eight-class label space. All eight prediction classes are retained.",
+  "label_mapping": {
+    "schema": "wk/fer2013-label-mapping/v1",
+    "source_labels": [
+      "angry",
+      "disgust",
+      "fear",
+      "happy",
+      "sad",
+      "surprise",
+      "neutral"
+    ],
+    "model_labels": [
+      "anger",
+      "contempt",
+      "disgust",
+      "fear",
+      "happy",
+      "neutral",
+      "sadness",
+      "surprise"
+    ],
+    "source_to_model": {
+      "0": 0,
+      "1": 2,
+      "2": 3,
+      "3": 4,
+      "4": 6,
+      "5": 7,
+      "6": 5
+    },
+    "unobserved_model_classes": [
+      {
+        "id": 1,
+        "name": "contempt"
+      }
+    ],
+    "qualification": "FER2013 ground truth is mapped by expression semantics into the checkpoint's eight-class label space. All eight prediction classes are retained."
+  },
+  "device": "musa:0",
+  "device_name": "MTT S5000",
+  "musa_visible_devices": "4",
+  "visible_gpu_count": 1,
+  "precision": "float32",
+  "batch_size": 16,
+  "num_workers": 4,
+  "versions": {
+    "torch": "2.11.0.post2+musa5.2.0",
+    "torch-musa": "2.11.0.post2+musa5.2.0",
+    "transformers": "4.51.3",
+    "pillow": "12.3.0",
+    "scikit-learn": "1.7.2"
+  },
+  "images": 3589,
+  "available_rows": 35887,
+  "split": "PrivateTest",
+  "split_available_rows": 3589,
+  "source_label_counts": {
+    "0": 491,
+    "5": 416,
+    "6": 626,
+    "4": 594,
+    "2": 528,
+    "3": 879,
+    "1": 55
+  },
+  "mapped_label_counts": {
+    "0": 491,
+    "7": 416,
+    "5": 626,
+    "6": 594,
+    "3": 528,
+    "4": 879,
+    "2": 55
+  },
+  "top1_accuracy_pct": 33.658400668709945,
+  "top5_accuracy_pct": 76.26079687935358,
+  "macro_f1": 0.2629476105124412,
+  "metrics": {
+    "accuracy": 0.3365840066870995,
+    "top1_accuracy": 0.3365840066870995,
+    "top5_accuracy": 0.7626079687935358,
+    "balanced_accuracy": 0.365222556418148,
+    "macro_precision_over_evaluated_target_classes": 0.34841671459915313,
+    "macro_recall_over_evaluated_target_classes": 0.365222556418148,
+    "macro_f1_over_evaluated_target_classes": 0.2629476105124412,
+    "weighted_f1": 0.32629307475109914
+  },
+  "metric_status": {
+    "top5_accuracy": "computed"
+  },
+  "preparation_seconds": 2.6362955551594496,
+  "model_load_seconds": 0.2324594920501113,
+  "warmup_batches": 2,
+  "elapsed_seconds": 26.607363695278764,
+  "images_per_second": 134.88747104384623,
+  "forward_total_seconds": 7.486935881897807,
+  "mean_forward_ms_per_image": 2.0860785405120668,
+  "mean_forward_ms_per_batch": 33.27527058621248,
+  "scoring_seconds": 0.6339028719812632,
+  "timing_note": "Forward timing synchronizes MUSA and excludes warmup. Loop elapsed time includes warmup, data loading and prediction writes.",
+  "peak_allocated_gib": 0.44585371017456055,
+  "metrics_file": "standardized_classification/metrics.json",
+  "predictions": "predictions.jsonl",
+  "evaluation_summary": "evaluation_summary.json",
+  "log": "run.log",
+  "status": "status.json",
+  "run_record": "run_record.json"
+}

@@ -1,0 +1,80 @@
+{
+  "_id": "66312567145afbd3f0a68f6e",
+  "id": "Qdrant/clip-ViT-B-32-vision",
+  "private": false,
+  "pipeline_tag": "image-classification",
+  "library_name": "transformers",
+  "tags": [
+    "transformers",
+    "onnx",
+    "clip_vision_model",
+    "image-classification",
+    "license:mit",
+    "endpoints_compatible",
+    "region:us"
+  ],
+  "downloads": 23112,
+  "likes": 16,
+  "modelId": "Qdrant/clip-ViT-B-32-vision",
+  "author": "Qdrant",
+  "sha": "e0c24ed0fa57fa3e4f97f30de74c51d944036ace",
+  "lastModified": "2024-10-16T09:40:57.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {
+    "model_type": "clip_vision_model"
+  },
+  "cardData": {
+    "license": "mit",
+    "pipeline_tag": "image-classification"
+  },
+  "transformersInfo": {
+    "auto_model": "AutoModel"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "3a943bc9ab85bfe558ee04e80d3fddc09c31c796",
+      "size": 747
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "51e784459031491dbeff674ef789242c0f393355",
+      "size": 482
+    },
+    {
+      "rfilename": "model.onnx",
+      "blobId": "1526b98709641df08b4eed77cb7db202571bfe25",
+      "size": 351686194,
+      "lfs": {
+        "sha256": "c68d3d9a200ddd2a8c8a5510b576d4c94d1ae383bf8b36dd8c084f94e1fb4d63",
+        "size": 351686194,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "c7f2d86b29c96c6db8ae37b12cc51af1b9c7d195",
+      "size": 780
+    }
+  ],
+  "spaces": [
+    "build-small-hackathon/puck",
+    "KryptosK/afterimage",
+    "victor34593993/flexigo-support-bot",
+    "summedup/creator_vision_demo",
+    "usman0794/imagelens-clip",
+    "MiKaustubh007/corpora",
+    "Uyen-Pham/ulife-clip",
+    "Gautham98/giva-discovery",
+    "truongkiet545787/planetar-backend"
+  ],
+  "createdAt": "2024-04-30T17:07:51.000Z",
+  "usedStorage": 351686194
+}

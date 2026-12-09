@@ -1,0 +1,312 @@
+{
+  "_id": "6810ac2037e4e418084473e7",
+  "id": "prithivMLmods/siglip2-x256-explicit-content",
+  "private": false,
+  "pipeline_tag": "image-classification",
+  "library_name": "transformers",
+  "tags": [
+    "transformers",
+    "safetensors",
+    "siglip",
+    "image-classification",
+    "siglip2",
+    "256",
+    "patch16",
+    "adult-content-detection",
+    "explicit-content-detection",
+    "en",
+    "arxiv:2502.14786",
+    "base_model:google/siglip2-base-patch16-256",
+    "base_model:finetune:google/siglip2-base-patch16-256",
+    "doi:10.57967/hf/5307",
+    "license:apache-2.0",
+    "endpoints_compatible",
+    "region:us"
+  ],
+  "downloads": 6671,
+  "likes": 23,
+  "modelId": "prithivMLmods/siglip2-x256-explicit-content",
+  "author": "prithivMLmods",
+  "sha": "143a4508c50d75299159a410d4649afe5b7e38fb",
+  "lastModified": "2025-04-30T08:34:30.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {
+    "architectures": [
+      "SiglipForImageClassification"
+    ],
+    "model_type": "siglip"
+  },
+  "cardData": {
+    "license": "apache-2.0",
+    "language": [
+      "en"
+    ],
+    "base_model": [
+      "google/siglip2-base-patch16-256"
+    ],
+    "pipeline_tag": "image-classification",
+    "library_name": "transformers",
+    "tags": [
+      "siglip2",
+      "256",
+      "patch16",
+      "adult-content-detection",
+      "explicit-content-detection"
+    ]
+  },
+  "transformersInfo": {
+    "auto_model": "AutoModelForImageClassification",
+    "pipeline_tag": "image-classification",
+    "processor": "AutoProcessor"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "45dc4fc2cfc73873797df3ded2b2e78167c6fcf1",
+      "size": 3797
+    },
+    {
+      "rfilename": "checkpoint-1656/config.json",
+      "blobId": "3c74260581f8c2bbf8d7320c48b2570574fb991f",
+      "size": 1273
+    },
+    {
+      "rfilename": "checkpoint-1656/model.safetensors",
+      "blobId": "345e760e217cb8da6f2eaf111c41097dae408c2f",
+      "size": 371761540,
+      "lfs": {
+        "sha256": "886acfda2690b596999644a82bfeaa03a5a7f93a9de06099c072cf58cd185ea5",
+        "size": 371761540,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "checkpoint-1656/optimizer.pt",
+      "blobId": "7281abdd33f6a18046e12ee852a05ab87073d632",
+      "size": 686942842,
+      "lfs": {
+        "sha256": "9a80622a0edf902b3cdd69148220a59ca11afa4322b2e87a344ff3d608cced90",
+        "size": 686942842,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "checkpoint-1656/preprocessor_config.json",
+      "blobId": "130986149eee6a6fd9a2eb53da12fbc1a415c0e6",
+      "size": 394
+    },
+    {
+      "rfilename": "checkpoint-1656/rng_state.pth",
+      "blobId": "1aefccfa8eacf733912ecb2ed365233037685ab2",
+      "size": 14244,
+      "lfs": {
+        "sha256": "66b395f57c7ddce57e9ef1719606f78ac267efd46ac9e0cacd7f473229ff44b2",
+        "size": 14244,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "checkpoint-1656/scheduler.pt",
+      "blobId": "09a05f0d204cd68a5ed5a4e2ea894daa9f7a3f60",
+      "size": 1064,
+      "lfs": {
+        "sha256": "d36413dbf261f7cb777a54f63f9ab46bddc0a62cf577b96d1b5ecb63ca861f54",
+        "size": 1064,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "checkpoint-1656/trainer_state.json",
+      "blobId": "0538de9d87f3b4422eb6b915c2fe0c39857b924b",
+      "size": 1923
+    },
+    {
+      "rfilename": "checkpoint-1656/training_args.bin",
+      "blobId": "2a211f30362f92197b808165439c16be89fe4de5",
+      "size": 5304,
+      "lfs": {
+        "sha256": "77f0ca87b3994c04b4f018469a0d2842d64d1c9897f79e494161c2d4afdb6510",
+        "size": 5304,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "checkpoint-2484/config.json",
+      "blobId": "3c74260581f8c2bbf8d7320c48b2570574fb991f",
+      "size": 1273
+    },
+    {
+      "rfilename": "checkpoint-2484/model.safetensors",
+      "blobId": "d78e3328d4a39a1f19a626b829cf6216741b4250",
+      "size": 371761540,
+      "lfs": {
+        "sha256": "846e9b76948a5c2e2cd44f91698a79b18850db6ba57d840233aa92a792b3a28f",
+        "size": 371761540,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "checkpoint-2484/optimizer.pt",
+      "blobId": "3ffe2b4fb7275d61e11d72871190961fea2d245c",
+      "size": 686942842,
+      "lfs": {
+        "sha256": "754fddb5628dd310f122651f3e2f559df4a99306d22b7275c3a6f95c3d8fa5d7",
+        "size": 686942842,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "checkpoint-2484/preprocessor_config.json",
+      "blobId": "130986149eee6a6fd9a2eb53da12fbc1a415c0e6",
+      "size": 394
+    },
+    {
+      "rfilename": "checkpoint-2484/rng_state.pth",
+      "blobId": "cf09e56dc7acc98c823772ec699e17d03986ffe5",
+      "size": 14244,
+      "lfs": {
+        "sha256": "bb29b7c6a866f78a6e6f730e82046110f1d35524684caefafa3a275ca50bfa2f",
+        "size": 14244,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "checkpoint-2484/scheduler.pt",
+      "blobId": "be045477851fb90adfc9556982127996f0539410",
+      "size": 1064,
+      "lfs": {
+        "sha256": "a31cd561974c7aead3f0b38102c4adb619c7f4068c4fa44e62eeeec961a0e2cd",
+        "size": 1064,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "checkpoint-2484/trainer_state.json",
+      "blobId": "fe30a2afbeb3c24a62f4b57b6cca80030cea6c7c",
+      "size": 2386
+    },
+    {
+      "rfilename": "checkpoint-2484/training_args.bin",
+      "blobId": "2a211f30362f92197b808165439c16be89fe4de5",
+      "size": 5304,
+      "lfs": {
+        "sha256": "77f0ca87b3994c04b4f018469a0d2842d64d1c9897f79e494161c2d4afdb6510",
+        "size": 5304,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "checkpoint-828/config.json",
+      "blobId": "3c74260581f8c2bbf8d7320c48b2570574fb991f",
+      "size": 1273
+    },
+    {
+      "rfilename": "checkpoint-828/model.safetensors",
+      "blobId": "2cc4c27da4840590471cdce576b0dbac65f0cb50",
+      "size": 371761540,
+      "lfs": {
+        "sha256": "c82837ce983cffe99ac47b3cc28a48b78f25fd666c80ff82409a53be20a0cbb3",
+        "size": 371761540,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "checkpoint-828/optimizer.pt",
+      "blobId": "8c4cc228fc696dc3ae3e255b0a92b12fc9e3918a",
+      "size": 686942842,
+      "lfs": {
+        "sha256": "04edb7400da1ee94bd376265d80d614a10ed4c270c43f394fb9a313c8c18bbac",
+        "size": 686942842,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "checkpoint-828/preprocessor_config.json",
+      "blobId": "130986149eee6a6fd9a2eb53da12fbc1a415c0e6",
+      "size": 394
+    },
+    {
+      "rfilename": "checkpoint-828/rng_state.pth",
+      "blobId": "07f1163526f78ca3e3c57fb70071cfc192acc2e5",
+      "size": 14244,
+      "lfs": {
+        "sha256": "8ef17702a0725d2ce6b58c8dbb73765893aabc8ef91b4de533167fc5ea45b4b6",
+        "size": 14244,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "checkpoint-828/scheduler.pt",
+      "blobId": "e4370a14a771ac645193a3dc8922b9b4a62a9476",
+      "size": 1064,
+      "lfs": {
+        "sha256": "317a7aa06c6e669f9e2dcd3ffc6ff2b053874bb84dbf7a55f9477d2d7ca80f1d",
+        "size": 1064,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "checkpoint-828/trainer_state.json",
+      "blobId": "3ccc14ede4cbc76045f4ac9c7d3d65c3fa59f710",
+      "size": 1282
+    },
+    {
+      "rfilename": "checkpoint-828/training_args.bin",
+      "blobId": "2a211f30362f92197b808165439c16be89fe4de5",
+      "size": 5304,
+      "lfs": {
+        "sha256": "77f0ca87b3994c04b4f018469a0d2842d64d1c9897f79e494161c2d4afdb6510",
+        "size": 5304,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "3c74260581f8c2bbf8d7320c48b2570574fb991f",
+      "size": 1273
+    },
+    {
+      "rfilename": "model.safetensors",
+      "blobId": "d78e3328d4a39a1f19a626b829cf6216741b4250",
+      "size": 371761540,
+      "lfs": {
+        "sha256": "846e9b76948a5c2e2cd44f91698a79b18850db6ba57d840233aa92a792b3a28f",
+        "size": 371761540,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "130986149eee6a6fd9a2eb53da12fbc1a415c0e6",
+      "size": 394
+    },
+    {
+      "rfilename": "training_args.bin",
+      "blobId": "2a211f30362f92197b808165439c16be89fe4de5",
+      "size": 5304,
+      "lfs": {
+        "sha256": "77f0ca87b3994c04b4f018469a0d2842d64d1c9897f79e494161c2d4afdb6510",
+        "size": 5304,
+        "pointerSize": 129
+      }
+    }
+  ],
+  "spaces": [
+    "bhomik7/Video-NSFW_content_moderation"
+  ],
+  "createdAt": "2025-04-29T10:38:24.000Z",
+  "safetensors": {
+    "parameters": {
+      "F32": 92934149
+    },
+    "total": 92934149
+  },
+  "usedStorage": 3176164374
+}

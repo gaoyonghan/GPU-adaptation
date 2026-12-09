@@ -1,0 +1,195 @@
+{
+  "schema": "model-eval/metrics/v1",
+  "task": "image_classification",
+  "protocol": "model-eval/score-classification/v1",
+  "model": "nvidia/MambaVision-L2-1K",
+  "dataset": {
+    "id": "ILSVRC/imagenet-1k",
+    "split": "validation",
+    "ground_truth_manifest": "/mnt/data/model inference for GPU adaptation/dataset/imagenet-1k/hf_labels.csv"
+  },
+  "metric_unit": "fraction",
+  "metrics": {
+    "accuracy": 0.8823529411764706,
+    "top1_accuracy": 0.8823529411764706,
+    "top5_accuracy": 1.0,
+    "balanced_accuracy": 0.8823529411764706,
+    "macro_precision_over_evaluated_target_classes": 0.8823529411764706,
+    "macro_recall_over_evaluated_target_classes": 0.8823529411764706,
+    "macro_f1_over_evaluated_target_classes": 0.8823529411764706,
+    "weighted_f1": 0.8823529411764706
+  },
+  "metric_status": {
+    "top5_accuracy": "computed"
+  },
+  "per_class": [
+    {
+      "category_id": 19,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "category_id": 89,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "category_id": 91,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "category_id": 171,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "category_id": 218,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "category_id": 305,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "category_id": 332,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "category_id": 416,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "category_id": 505,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "category_id": 549,
+      "support": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "category_id": 575,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "category_id": 658,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "category_id": 712,
+      "support": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "category_id": 793,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "category_id": 808,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "category_id": 980,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "category_id": 986,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  ],
+  "scope": {
+    "images": 17,
+    "completed_images": 17,
+    "categories": 1000
+  },
+  "evaluation": {
+    "task": "single_label_classification",
+    "top_k": [
+      1,
+      5
+    ],
+    "top5_when_classes_below_five": "not_applicable",
+    "top5_when_ranking_missing": "unavailable",
+    "ranking": "preserve_native_order_no_new_tie_break",
+    "macro_labels": "observed_ground_truth_classes",
+    "zero_division": 0,
+    "unit": "fraction",
+    "sample_weight": "uniform"
+  },
+  "qualification": "Pretrained ImageNet-1K classifier; native Top-5 ranking preserved.",
+  "native_execution": [
+    {
+      "entry_point": "/mnt/data/model inference for GPU adaptation/classification/wk/models/MambaVision-L2-1K/inference.py",
+      "device": "musa:0",
+      "precision": "float32",
+      "visible_gpu_count": 1,
+      "scan_backend": "FP32 PyTorch affine prefix scan",
+      "tf32_enabled": false,
+      "checkpoint_revision": "b6667624e1d7454247613993aff4c196faae258c"
+    }
+  ],
+  "limitations": [],
+  "evaluator": {
+    "name": "scikit-learn.metrics",
+    "version": "1.7.2",
+    "functions": [
+      "accuracy_score",
+      "precision_recall_fscore_support"
+    ],
+    "top5": "accuracy_score of GT membership in native ordered top5",
+    "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+    "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+  },
+  "input_sha256": {
+    "annotations.json": "f05755fb035e4a730e338e968e1c054f5d2f485879cf4403f8fbf5936c68b459",
+    "predictions.json": "9bc7c38c36f8a6a930a8122352ffc177f0c5466b028b8630eb170f3cf837d682"
+  },
+  "protocol_sha256": "711142033762249bfcc8e77b449bcb45c396a0f2e31ba4cfad65b3876717dcd0",
+  "inference_executed": false
+}

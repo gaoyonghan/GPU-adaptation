@@ -1,0 +1,103 @@
+{
+  "state": "completed",
+  "task": "classification",
+  "results": [
+    {
+      "bundle": "/home/ecs-user/model inference for GPU adaptation/classification/wk/models/pedestrian_gender_recognition/result/fairface_validation_82_s0fwf/standardized_classification",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "image_classification",
+        "protocol": "model-eval/score-classification/v1",
+        "model": "NTQAI/pedestrian_gender_recognition",
+        "dataset": {
+          "id": "nateraw/fairface",
+          "revision": "1b19d5ff144c0f77eed8860583d1bad21a645559",
+          "split": "validation",
+          "ground_truth_manifest": "/home/ecs-user/model inference for GPU adaptation/dataset/FairFace/val.pt",
+          "manifest_sha256": "84872ed6677728e503cef760ae012a49a7c643144313fce2d03fe660a0ebc437"
+        },
+        "metric_unit": "fraction",
+        "metrics": {
+          "accuracy": 0.8444403870732152,
+          "top1_accuracy": 0.8444403870732152,
+          "top5_accuracy": null,
+          "balanced_accuracy": 0.844714302189181,
+          "macro_precision_over_evaluated_target_classes": 0.843886168121618,
+          "macro_recall_over_evaluated_target_classes": 0.844714302189181,
+          "macro_f1_over_evaluated_target_classes": 0.8441411133606896,
+          "weighted_f1": 0.8445339101083796
+        },
+        "metric_status": {
+          "top5_accuracy": "not_applicable_fewer_than_five_classes"
+        },
+        "per_class": [
+          {
+            "category_id": 0,
+            "support": 5162,
+            "precision": 0.8254894578313253,
+            "recall": 0.8494769469197986,
+            "f1": 0.8373114378460951
+          },
+          {
+            "category_id": 1,
+            "support": 5792,
+            "precision": 0.8622828784119106,
+            "recall": 0.8399516574585635,
+            "f1": 0.8509707888752842
+          }
+        ],
+        "scope": {
+          "images": 10954,
+          "completed_images": 10954,
+          "categories": 2
+        },
+        "evaluation": {
+          "task": "single_label_classification",
+          "top_k": [
+            1,
+            5
+          ],
+          "top5_when_classes_below_five": "not_applicable",
+          "top5_when_ranking_missing": "unavailable",
+          "ranking": "preserve_native_order_no_new_tie_break",
+          "macro_labels": "observed_ground_truth_classes",
+          "zero_division": 0,
+          "unit": "fraction",
+          "sample_weight": "uniform"
+        },
+        "qualification": "FairFace validation face images; Female=0 and Male=1 mapped by source label; native ranking preserved; not a PETA pedestrian benchmark.",
+        "native_execution": [
+          {
+            "entry_point": "/home/ecs-user/model inference for GPU adaptation/classification/wk/models/pedestrian_gender_recognition/inference.py",
+            "device": "musa:0",
+            "precision": "float32",
+            "visible_gpu_count": 1,
+            "checkpoint_revision": "5bbae752fe1c7793c43f727b94198f385e53e2a6",
+            "native_logits_shape": [
+              null,
+              2
+            ]
+          }
+        ],
+        "limitations": [],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.7.2",
+          "functions": [
+            "accuracy_score",
+            "precision_recall_fscore_support"
+          ],
+          "top5": "accuracy_score of GT membership in native ordered top5",
+          "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+          "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        },
+        "input_sha256": {
+          "annotations.json": "465ca8d6d265f7717ba53003522fdaa2b8339a8a2d6f435f6acd1ed8fa80703f",
+          "predictions.json": "9ca5350d4ddc27e338ed5b082246d2194e9f59b21c9976b978d57715ca4997d5"
+        },
+        "protocol_sha256": "40e1b4f3e65496d75f41df09192dd92d3a298cc4e614df0c2d99a96f8db12270",
+        "inference_executed": false
+      }
+    }
+  ]
+}

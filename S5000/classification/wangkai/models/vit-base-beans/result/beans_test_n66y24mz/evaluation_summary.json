@@ -1,0 +1,110 @@
+{
+  "state": "completed",
+  "task": "classification",
+  "results": [
+    {
+      "bundle": "/home/ecs-user/model inference for GPU adaptation/classification/wk/models/vit-base-beans/result/beans_test_n66y24mz/standardized_classification",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "image_classification",
+        "protocol": "model-eval/score-classification/v1",
+        "model": "nateraw/vit-base-beans",
+        "dataset": {
+          "id": "AI-Lab-Makerere/beans",
+          "revision": "27aa014ce09b193e1a6f58112d4a66e0eddb69c5",
+          "split": "test",
+          "ground_truth_manifest": "/home/ecs-user/model inference for GPU adaptation/dataset/beans/test_labels.csv",
+          "manifest_sha256": "525897358766a916783e5b8f4d3bf78457ad01d2f9d0e91aae9d7d60a6520eaa"
+        },
+        "metric_unit": "fraction",
+        "metrics": {
+          "accuracy": 0.96875,
+          "top1_accuracy": 0.96875,
+          "top5_accuracy": null,
+          "balanced_accuracy": 0.9688076781100037,
+          "macro_precision_over_evaluated_target_classes": 0.9716312056737588,
+          "macro_recall_over_evaluated_target_classes": 0.9688076781100037,
+          "macro_f1_over_evaluated_target_classes": 0.9691209281570727,
+          "weighted_f1": 0.9689738119143239
+        },
+        "metric_status": {
+          "top5_accuracy": "not_applicable_fewer_than_five_classes"
+        },
+        "per_class": [
+          {
+            "category_id": 0,
+            "support": 43,
+            "precision": 1.0,
+            "recall": 0.9302325581395349,
+            "f1": 0.963855421686747
+          },
+          {
+            "category_id": 1,
+            "support": 43,
+            "precision": 0.9148936170212766,
+            "recall": 1.0,
+            "f1": 0.9555555555555556
+          },
+          {
+            "category_id": 2,
+            "support": 42,
+            "precision": 1.0,
+            "recall": 0.9761904761904762,
+            "f1": 0.9879518072289156
+          }
+        ],
+        "scope": {
+          "images": 128,
+          "completed_images": 128,
+          "categories": 3
+        },
+        "evaluation": {
+          "task": "single_label_classification",
+          "top_k": [
+            1,
+            5
+          ],
+          "top5_when_classes_below_five": "not_applicable",
+          "top5_when_ranking_missing": "unavailable",
+          "ranking": "preserve_native_order_no_new_tie_break",
+          "macro_labels": "observed_ground_truth_classes",
+          "zero_division": 0,
+          "unit": "fraction",
+          "sample_weight": "uniform"
+        },
+        "qualification": "Three-class Beans ViT, ground truth from independent test manifest; native ranking preserved; top-5 not applicable.",
+        "native_execution": [
+          {
+            "entry_point": "/home/ecs-user/model inference for GPU adaptation/classification/wk/models/vit-base-beans/inference.py",
+            "device": "musa:0",
+            "precision": "float32",
+            "visible_gpu_count": 1,
+            "checkpoint_revision": "41f85ace09a4613c2c65495b3b8465c4ceee1d00",
+            "native_logits_shape": [
+              null,
+              3
+            ]
+          }
+        ],
+        "limitations": [],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.7.2",
+          "functions": [
+            "accuracy_score",
+            "precision_recall_fscore_support"
+          ],
+          "top5": "accuracy_score of GT membership in native ordered top5",
+          "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+          "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        },
+        "input_sha256": {
+          "annotations.json": "a0b995ba99e1ec1c7b53c000e4a5cae3b0438b3ee8b61ff396033c1f46cfb902",
+          "predictions.json": "976b53a4a5c17c45837e732d6f54456928d4068b3c7572fba69a0bc8f5ccce50"
+        },
+        "protocol_sha256": "a2fb06a813658e93a686d56693ed9fdceaef51e35ae76e8d505334b02f2c9872",
+        "inference_executed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "model": "dima806/ai_vs_real_image_detection",
+  "checkpoint_revision": "5d647683672ffd0080441f4e8b4345934c44cc61",
+  "dataset": "CIFAKE",
+  "qualification": "CIFAKE test labels mapped by class name into the model's binary label order.",
+  "label_mapping": {
+    "schema": "wk/cifake-label-mapping/v1",
+    "source_labels": [
+      "FAKE",
+      "REAL"
+    ],
+    "model_labels": [
+      "REAL",
+      "FAKE"
+    ],
+    "source_to_model": {
+      "0": 1,
+      "1": 0
+    },
+    "qualification": "CIFAKE test labels mapped by class name into the model's binary label order."
+  },
+  "device": "musa:0",
+  "device_name": "MTT S5000",
+  "musa_visible_devices": "0",
+  "visible_gpu_count": 1,
+  "precision": "float32",
+  "batch_size": 4,
+  "num_workers": 0,
+  "versions": {
+    "torch": "2.11.0.post2+musa5.2.0",
+    "torch-musa": "2.11.0.post2+musa5.2.0",
+    "transformers": "4.57.6",
+    "pillow": "12.3.0",
+    "pyarrow": "25.0.1",
+    "scikit-learn": "1.6.1"
+  },
+  "images": 32,
+  "available_rows": 20000,
+  "source_label_counts": {
+    "0": 32
+  },
+  "mapped_label_counts": {
+    "1": 32
+  },
+  "top1_accuracy_pct": 100.0,
+  "macro_f1": 1.0,
+  "metrics": {
+    "accuracy": 1.0,
+    "top1_accuracy": 1.0,
+    "top5_accuracy": null,
+    "balanced_accuracy": 1.0,
+    "macro_precision_over_evaluated_target_classes": 1.0,
+    "macro_recall_over_evaluated_target_classes": 1.0,
+    "macro_f1_over_evaluated_target_classes": 1.0,
+    "weighted_f1": 1.0
+  },
+  "metric_status": {
+    "top5_accuracy": "not_applicable_fewer_than_five_classes"
+  },
+  "preparation_seconds": 0.04639075044542551,
+  "model_load_seconds": 0.2705456390976906,
+  "warmup_batches": 2,
+  "elapsed_seconds": 7.383405787870288,
+  "images_per_second": 4.334043247706999,
+  "forward_total_seconds": 0.10639903414994478,
+  "mean_forward_ms_per_image": 3.3249698171857744,
+  "mean_forward_ms_per_batch": 13.299879268743098,
+  "scoring_seconds": 1.7806866513565183,
+  "timing_note": "Forward timing synchronizes MUSA and excludes warmup. Loop elapsed time includes warmup, data loading and prediction writes.",
+  "peak_allocated_gib": 0.3534369468688965,
+  "metrics_file": "standardized_classification/metrics.json",
+  "predictions": "predictions.jsonl",
+  "evaluation_summary": "evaluation_summary.json",
+  "log": "run.log",
+  "status": "status.json",
+  "run_record": "run_record.json"
+}

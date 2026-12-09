@@ -1,0 +1,103 @@
+{
+  "state": "completed",
+  "task": "classification",
+  "results": [
+    {
+      "bundle": "/home/ecs-user/model inference for GPU adaptation/classification/wk/models/ai-image-detector-deploy/result/smoke_uvhid5i_/standardized_classification",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "image_classification",
+        "protocol": "model-eval/score-classification/v1",
+        "model": "haywoodsloan/ai-image-detector-deploy",
+        "dataset": {
+          "id": "dragonintelligence/CIFAKE-image-dataset",
+          "revision": "6eebd6090fe3c0d9d44f899a25f0a34e3c2dad31",
+          "split": "test",
+          "ground_truth_manifest": "/home/ecs-user/model inference for GPU adaptation/dataset/CIFAKE/test-00000-of-00001.parquet",
+          "manifest_sha256": "7767d5285d009471175ac7985c60367d82a34088f29c67185da7af2c53b7975d"
+        },
+        "metric_unit": "fraction",
+        "metrics": {
+          "accuracy": 0.5151515151515151,
+          "top1_accuracy": 0.5151515151515151,
+          "top5_accuracy": null,
+          "balanced_accuracy": 0.5275735294117647,
+          "macro_precision_over_evaluated_target_classes": 0.5833333333333333,
+          "macro_recall_over_evaluated_target_classes": 0.5275735294117647,
+          "macro_f1_over_evaluated_target_classes": 0.4260869565217391,
+          "weighted_f1": 0.419235836627141
+        },
+        "metric_status": {
+          "top5_accuracy": "not_applicable_fewer_than_five_classes"
+        },
+        "per_class": [
+          {
+            "category_id": 0,
+            "support": 17,
+            "precision": 0.6666666666666666,
+            "recall": 0.11764705882352941,
+            "f1": 0.2
+          },
+          {
+            "category_id": 1,
+            "support": 16,
+            "precision": 0.5,
+            "recall": 0.9375,
+            "f1": 0.6521739130434783
+          }
+        ],
+        "scope": {
+          "images": 33,
+          "completed_images": 33,
+          "categories": 2
+        },
+        "evaluation": {
+          "task": "single_label_classification",
+          "top_k": [
+            1,
+            5
+          ],
+          "top5_when_classes_below_five": "not_applicable",
+          "top5_when_ranking_missing": "unavailable",
+          "ranking": "preserve_native_order_no_new_tie_break",
+          "macro_labels": "observed_ground_truth_classes",
+          "zero_division": 0,
+          "unit": "fraction",
+          "sample_weight": "uniform"
+        },
+        "qualification": "CIFAKE FAKE=0 maps to artificial, REAL=1 maps to real. Native ranking preserved; top-5 not applicable.",
+        "native_execution": [
+          {
+            "entry_point": "/home/ecs-user/model inference for GPU adaptation/classification/wk/models/ai-image-detector-deploy/inference.py",
+            "device": "musa:0",
+            "precision": "float32",
+            "visible_gpu_count": 1,
+            "checkpoint_revision": "4ae1822603cb1ec980c217cfde1ef1b8e0477a16",
+            "native_logits_shape": [
+              null,
+              2
+            ]
+          }
+        ],
+        "limitations": [],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.7.2",
+          "functions": [
+            "accuracy_score",
+            "precision_recall_fscore_support"
+          ],
+          "top5": "accuracy_score of GT membership in native ordered top5",
+          "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+          "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        },
+        "input_sha256": {
+          "annotations.json": "56716867e37feb4ae19f02338a6ef9118040c3661510eead0221f46b350ca797",
+          "predictions.json": "18f9e82371a11de5d1b4478bf8773d686a571ab066d8aedd3d683c08f6a05be5"
+        },
+        "protocol_sha256": "d1ff6c79e108880359ee7f43af839f58272fb7ad9eb1c1b16320b8c5656951c2",
+        "inference_executed": false
+      }
+    }
+  ]
+}

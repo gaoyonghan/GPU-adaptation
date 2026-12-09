@@ -1,0 +1,83 @@
+{
+  "model": "timm/eva02_large_patch14_clip_336.merged2b_ft_inat21",
+  "checkpoint_revision": "e3840d8ba7d93092d9c23dfb02b5df5d30917f79",
+  "dataset": "bioclip_meta_album/plantnet",
+  "dataset_revision": "local_sha256_snapshot",
+  "split": "local_plantnet_22_species_overlap",
+  "image_dir": "/mnt/data/model inference for GPU adaptation/dataset/bioclip_meta_album/plantnet",
+  "ground_truth_manifest": "/mnt/data/model inference for GPU adaptation/classification/wk/models/eva02_large_patch14_clip_336.merged2b_ft_inat21/result/plantnet_overlap_efpsirbr/ground_truth_manifest.json",
+  "manifest_sha256": "12a9c0ba10a5c233633f39264c13b554b6e55a7caf7de2e840db56de921d7062",
+  "manifest_images": 880,
+  "class_count": 10000,
+  "is_full_subset": true,
+  "qualification": "PlantNet Meta-Album exact-scientific-name overlap subset: 22 species, 880 images, not the official iNaturalist 2021 validation split. Original 10000-class logits and ranking preserved. Predictions outside the 22 ground-truth species remain eligible and count as errors. Three unmatched source classes excluded; no synonym guessing. Source images are 128x128. Training-data overlap is unknown; not comparable to model-card iNaturalist validation scores.",
+  "tf32_enabled": false,
+  "attention_implementation": "eager",
+  "device": "musa:0",
+  "device_name": "MTT S5000",
+  "musa_visible_devices": "5",
+  "visible_gpu_count": 1,
+  "precision": "float32",
+  "batch_size": 4,
+  "num_workers": 0,
+  "torch_version": "2.11.0.post2+musa5.2.0",
+  "torch_musa_version": "2.11.0.post2+musa5.2.0",
+  "transformers_version": "4.51.3",
+  "timm_version": "1.0.24",
+  "safetensors_version": "0.8.0",
+  "input_size": [
+    3,
+    336,
+    336
+  ],
+  "preprocessing": {
+    "input_size": [
+      3,
+      336,
+      336
+    ],
+    "interpolation": "bicubic",
+    "mean": [
+      0.48145466,
+      0.4578275,
+      0.40821073
+    ],
+    "std": [
+      0.26862954,
+      0.26130258,
+      0.27577711
+    ],
+    "crop_pct": 1.0,
+    "crop_mode": "center"
+  },
+  "images": 880,
+  "top1_correct": 698,
+  "top1_accuracy_pct": 79.31818181818183,
+  "public_metrics": {
+    "accuracy": 0.7931818181818182,
+    "top1_accuracy": 0.7931818181818182,
+    "top5_accuracy": 0.928409090909091,
+    "balanced_accuracy": 0.7931818181818183,
+    "macro_precision_over_evaluated_target_classes": 0.9926647249809015,
+    "macro_recall_over_evaluated_target_classes": 0.7931818181818183,
+    "macro_f1_over_evaluated_target_classes": 0.877591606225818,
+    "weighted_f1": 0.8775916062258179
+  },
+  "top5_accuracy_pct": 92.8409090909091,
+  "top5_correct": 817,
+  "warmup_batches": 1,
+  "elapsed_seconds": 29.754760614596307,
+  "images_per_second": 29.57509930590108,
+  "forward_total_seconds": 24.947894723154604,
+  "mean_forward_ms_per_image": 28.349880367221143,
+  "timing_note": "GPU-synchronized forward timing excludes warmup; elapsed time includes warmup, batch preparation and prediction output; dataset loading, image and source CSV checksum verification occur before timing; scoring time is separate.",
+  "peak_allocated_gib": 1.3803629875183105,
+  "predictions": "predictions.jsonl",
+  "scoring_seconds": 0.5451731588691473,
+  "dataset_preparation_seconds": 0.05883812066167593,
+  "metrics": "standardized_classification/metrics.json",
+  "evaluation_summary": "evaluation_summary.json",
+  "log": "run.log",
+  "status": "status.json",
+  "run_record": "run_record.json"
+}

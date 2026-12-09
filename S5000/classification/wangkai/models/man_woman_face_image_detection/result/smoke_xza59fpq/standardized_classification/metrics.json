@@ -1,0 +1,96 @@
+{
+  "schema": "model-eval/metrics/v1",
+  "task": "image_classification",
+  "protocol": "model-eval/score-classification/v1",
+  "model": "dima806/man_woman_face_image_detection",
+  "dataset": {
+    "id": "FairFace",
+    "revision": "local_sha256_snapshot",
+    "split": "validation",
+    "ground_truth_manifest": "/mnt/data/model inference for GPU adaptation/classification/wk/models/man_woman_face_image_detection/result/smoke_xza59fpq/ground_truth_manifest.json",
+    "manifest_sha256": "8116e830a96dc95178d81c85fc9fcd85fd3f14f705c87f0cf702beaf0d5bee1c"
+  },
+  "metric_unit": "fraction",
+  "metrics": {
+    "accuracy": 0.8484848484848485,
+    "top1_accuracy": 0.8484848484848485,
+    "top5_accuracy": null,
+    "balanced_accuracy": 0.8455882352941176,
+    "macro_precision_over_evaluated_target_classes": 0.8615384615384616,
+    "macro_recall_over_evaluated_target_classes": 0.8455882352941176,
+    "macro_f1_over_evaluated_target_classes": 0.8462255358807083,
+    "weighted_f1": 0.8467903640317433
+  },
+  "metric_status": {
+    "top5_accuracy": "not_applicable_fewer_than_five_classes"
+  },
+  "per_class": [
+    {
+      "category_id": 0,
+      "support": 17,
+      "precision": 0.8,
+      "recall": 0.9411764705882353,
+      "f1": 0.8648648648648649
+    },
+    {
+      "category_id": 1,
+      "support": 16,
+      "precision": 0.9230769230769231,
+      "recall": 0.75,
+      "f1": 0.8275862068965517
+    }
+  ],
+  "scope": {
+    "images": 33,
+    "completed_images": 33,
+    "categories": 2
+  },
+  "evaluation": {
+    "task": "single_label_classification",
+    "top_k": [
+      1,
+      5
+    ],
+    "top5_when_classes_below_five": "not_applicable",
+    "top5_when_ranking_missing": "unavailable",
+    "ranking": "preserve_native_order_no_new_tie_break",
+    "macro_labels": "observed_ground_truth_classes",
+    "zero_division": 0,
+    "unit": "fraction",
+    "sample_weight": "uniform"
+  },
+  "qualification": "FairFace validation gender annotations: Male=0 to man=0, Female=1 to woman=1. Measures agreement with dataset binary annotations; training overlap unknown. Root parquet only; identical 0.25 copy excluded. Top-5 not applicable.",
+  "native_execution": [
+    {
+      "entry_point": "/mnt/data/model inference for GPU adaptation/classification/wk/models/man_woman_face_image_detection/inference.py",
+      "device": "musa:0",
+      "precision": "float32",
+      "visible_gpu_count": 1,
+      "tf32_enabled": false,
+      "attention_implementation": "eager",
+      "checkpoint_revision": "ecab7935ec1df4243f7832b87df94b4cd1530502",
+      "native_logits_shape": [
+        null,
+        2
+      ]
+    }
+  ],
+  "limitations": [],
+  "evaluator": {
+    "name": "scikit-learn.metrics",
+    "version": "1.7.2",
+    "functions": [
+      "accuracy_score",
+      "precision_recall_fscore_support"
+    ],
+    "top5": "accuracy_score of GT membership in native ordered top5",
+    "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+    "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+  },
+  "input_sha256": {
+    "annotations.json": "a20eeb952f859d8d8a18d57b670aa34180051a8dce06cfa17e9fac2cc0ffdb13",
+    "predictions.json": "1568b09e3a49ddd0fcf3c4b612abd263d5e0f40201d0138c82354078424260e8"
+  },
+  "protocol_sha256": "8aaaa9646066320f0e18106abb2df93b43abeae4136f31dfbf7411dcbc62632c",
+  "inference_executed": false
+}

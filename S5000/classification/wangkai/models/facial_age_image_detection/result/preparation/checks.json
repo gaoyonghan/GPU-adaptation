@@ -1,0 +1,37 @@
+{
+  "state": "preparation_passed",
+  "gpu_experiment_started": false,
+  "strict_checkpoint_load": true,
+  "source_rows": 23704,
+  "model_bins": 23,
+  "age_range": [
+    1,
+    116
+  ],
+  "author_boundary_verified": true,
+  "age90_target": "81-90",
+  "age91_plus_target": "90+",
+  "excluded_rows": 0,
+  "cpu_images": 5,
+  "cpu_boundary_ages": [
+    1,
+    20,
+    90,
+    91,
+    116
+  ],
+  "spawn_loader_passed": true,
+  "public_evaluator_passed": true,
+  "native_top1_top5_match": true,
+  "sources": [
+    {
+      "file": "data-00000-of-00001.arrow",
+      "bytes": 121817064,
+      "mtime_ns": 1796384419326459043,
+      "sha256": "08c997dc9d42ab621cb350ac6948aca2bec786b2a71318e201829334b182f436",
+      "rows": 23704,
+      "selected_rows": 23704,
+      "split": "train as stored locally; not an independent holdout claim"
+    }
+  ]
+}

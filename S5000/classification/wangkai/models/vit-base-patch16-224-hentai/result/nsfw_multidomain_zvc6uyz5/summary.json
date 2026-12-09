@@ -1,0 +1,90 @@
+{
+  "model": "carbon225/vit-base-patch16-224-hentai",
+  "checkpoint_revision": "d072322cba55fb43164cb6c5621c0356337917cc",
+  "dataset": "local/NSFW-MultiDomain-Classification",
+  "qualification": "External content-safety evaluation with an approximate five-to-three label projection.",
+  "label_mapping": {
+    "schema": "wk/nsfw-label-projection/v1",
+    "source_labels": [
+      "anime drawing",
+      "hentai",
+      "neutral",
+      "porn",
+      "sexy"
+    ],
+    "model_labels": [
+      "safe",
+      "suggestive",
+      "explicit"
+    ],
+    "source_to_model": {
+      "0": 0,
+      "1": 2,
+      "2": 0,
+      "3": 2,
+      "4": 1
+    },
+    "qualification": "External content-safety evaluation with an approximate five-to-three label projection."
+  },
+  "device": "musa:0",
+  "device_name": "MTT S5000",
+  "musa_visible_devices": "4",
+  "visible_gpu_count": 1,
+  "precision": "float32",
+  "batch_size": 16,
+  "num_workers": 4,
+  "versions": {
+    "torch": "2.11.0.post2+musa5.2.0",
+    "torch-musa": "2.11.0.post2+musa5.2.0",
+    "transformers": "4.51.3",
+    "pillow": "12.3.0",
+    "pyarrow": "25.0.1",
+    "scikit-learn": "1.7.2"
+  },
+  "images": 26483,
+  "available_rows": 26483,
+  "source_label_counts": {
+    "0": 5600,
+    "1": 4180,
+    "2": 5503,
+    "3": 5600,
+    "4": 5600
+  },
+  "mapped_label_counts": {
+    "0": 11103,
+    "2": 9780,
+    "1": 5600
+  },
+  "top1_accuracy_pct": 78.83547936412037,
+  "macro_f1": 0.7440834850658494,
+  "metrics": {
+    "accuracy": 0.7883547936412038,
+    "top1_accuracy": 0.7883547936412038,
+    "top5_accuracy": null,
+    "balanced_accuracy": 0.7395706073694095,
+    "macro_precision_over_evaluated_target_classes": 0.7588706147796689,
+    "macro_recall_over_evaluated_target_classes": 0.7395706073694095,
+    "macro_f1_over_evaluated_target_classes": 0.7440834850658494,
+    "weighted_f1": 0.7804986273457043
+  },
+  "metric_status": {
+    "top5_accuracy": "not_applicable_fewer_than_five_classes"
+  },
+  "preparation_seconds": 2.1311117755249143,
+  "model_load_seconds": 0.2081105625256896,
+  "warmup_batches": 2,
+  "elapsed_seconds": 123.69716198835522,
+  "images_per_second": 214.09545356014792,
+  "forward_total_seconds": 55.460787932388484,
+  "mean_forward_ms_per_image": 2.0942033731974656,
+  "mean_forward_ms_per_batch": 33.47060225249758,
+  "scoring_seconds": 1.4357644217088819,
+  "timing_note": "Forward timing synchronizes MUSA and excludes warmup. Loop elapsed time includes warmup, data loading and prediction writes.",
+  "peak_allocated_gib": 0.44583940505981445,
+  "metrics_file": "standardized_classification/metrics.json",
+  "predictions": "predictions.jsonl",
+  "evaluation_summary": "evaluation_summary.json",
+  "log": "run.log",
+  "status": "status.json",
+  "run_record": "run_record.json"
+}

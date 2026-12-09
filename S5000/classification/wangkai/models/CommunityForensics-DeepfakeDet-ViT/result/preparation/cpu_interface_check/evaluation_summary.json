@@ -1,0 +1,123 @@
+{
+  "state": "completed",
+  "task": "classification",
+  "results": [
+    {
+      "bundle": "/mnt/data/model inference for GPU adaptation/classification/wk/models/CommunityForensics-DeepfakeDet-ViT/result/preparation/cpu_interface_check/standardized_classification",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "image_classification",
+        "protocol": "model-eval/score-classification/v1",
+        "model": "buildborderless/CommunityForensics-DeepfakeDet-ViT",
+        "dataset": {
+          "id": "CIFAKE",
+          "scope": "selected rows from CIFAKE test parquet",
+          "sources": [
+            {
+              "file": "test-00000-of-00001.parquet",
+              "bytes": 8406974,
+              "mtime_ns": 1795668502641882762,
+              "sha256": "7767d5285d009471175ac7985c60367d82a34088f29c67185da7af2c53b7975d",
+              "rows": 20000,
+              "selected_rows": 4
+            }
+          ],
+          "label_mapping": {
+            "schema": "wk/communityforensics-cifake/v1",
+            "source_labels": [
+              "FAKE",
+              "REAL"
+            ],
+            "model_labels": [
+              "REAL",
+              "FAKE"
+            ],
+            "source_to_model": {
+              "0": 1,
+              "1": 0
+            },
+            "qualification": "CIFAKE test binary evaluation. Original single logit z converted to P(FAKE)=sigmoid(z), P(REAL)=1-P(FAKE); fake iff z>0. CIFAKE 32x32 images are upscaled to the model input; training overlap unknown."
+          }
+        },
+        "metric_unit": "fraction",
+        "metrics": {
+          "accuracy": 0.75,
+          "top1_accuracy": 0.75,
+          "top5_accuracy": null,
+          "balanced_accuracy": 0.75,
+          "macro_precision_over_evaluated_target_classes": 0.8333333333333333,
+          "macro_recall_over_evaluated_target_classes": 0.75,
+          "macro_f1_over_evaluated_target_classes": 0.7333333333333334,
+          "weighted_f1": 0.7333333333333334
+        },
+        "metric_status": {
+          "top5_accuracy": "not_applicable_fewer_than_five_classes"
+        },
+        "per_class": [
+          {
+            "category_id": 0,
+            "support": 2,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8
+          },
+          {
+            "category_id": 1,
+            "support": 2,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          }
+        ],
+        "scope": {
+          "images": 4,
+          "completed_images": 4,
+          "categories": 2
+        },
+        "evaluation": {
+          "task": "single_label_classification",
+          "top_k": [
+            1,
+            5
+          ],
+          "top5_when_classes_below_five": "not_applicable",
+          "top5_when_ranking_missing": "unavailable",
+          "ranking": "preserve_native_order_no_new_tie_break",
+          "macro_labels": "observed_ground_truth_classes",
+          "zero_division": 0,
+          "unit": "fraction",
+          "sample_weight": "uniform"
+        },
+        "qualification": "CIFAKE test binary evaluation. Original single logit z converted to P(FAKE)=sigmoid(z), P(REAL)=1-P(FAKE); fake iff z>0. CIFAKE 32x32 images are upscaled to the model input; training overlap unknown.",
+        "native_execution": [
+          {
+            "device": "cpu",
+            "purpose": "preparation only; not GPU experiment"
+          }
+        ],
+        "limitations": [
+          "Dataset labels mapped by class name to the model binary label order.",
+          "CIFAKE images are 32x32 and do not represent every generator or image domain.",
+          "Overlap between the model training data and this CIFAKE test split has not been audited."
+        ],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.7.2",
+          "functions": [
+            "accuracy_score",
+            "precision_recall_fscore_support"
+          ],
+          "top5": "accuracy_score of GT membership in native ordered top5",
+          "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+          "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        },
+        "input_sha256": {
+          "annotations.json": "2bba85cd5520b5b5463be6d894ac7bcdeb51b7fb44c2e6ad5a64eb8fc0edd7f9",
+          "predictions.json": "3a0a63583b3a81f875593969280cdef414b5686acde2e75eb682e976de78537b"
+        },
+        "protocol_sha256": "3db7785bd9c75cbd9da5718b3ff33446fc58a23c91da542033d6c6012268c5a6",
+        "inference_executed": false
+      }
+    }
+  ]
+}

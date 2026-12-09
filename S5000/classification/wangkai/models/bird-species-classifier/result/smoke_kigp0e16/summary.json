@@ -1,0 +1,77 @@
+{
+  "model": "chriamue/bird-species-classifier",
+  "checkpoint_revision": "c8b211833491b1032250462c2b7e53e02f4de336",
+  "dataset": "chriamue/bird-species-dataset",
+  "dataset_revision": "c0144eee206ba31f965df45948898c9afba85933",
+  "split": "test",
+  "image_dir": "/home/ecs-user/model inference for GPU adaptation/dataset/bird-species-dataset/test",
+  "ground_truth_manifest": "/home/ecs-user/model inference for GPU adaptation/dataset/bird-species-dataset/test_labels.csv",
+  "manifest_sha256": "4411bf6639142da5c5f31de55f7487ff66cf7b7156963d9e987abb9927856021",
+  "manifest_images": 2625,
+  "class_count": 525,
+  "is_full_split": false,
+  "device": "musa:0",
+  "device_name": "MTT S5000",
+  "musa_visible_devices": "4",
+  "visible_gpu_count": 1,
+  "precision": "float32",
+  "batch_size": 32,
+  "num_workers": 8,
+  "torch_version": "2.11.0.post2+musa5.2.0",
+  "torch_musa_version": "2.11.0.post2+musa5.2.0",
+  "transformers_version": "4.51.3",
+  "input_size": [
+    3,
+    260,
+    260
+  ],
+  "preprocessing": {
+    "_processor_class": null,
+    "image_processor_type": "EfficientNetImageProcessor",
+    "do_resize": true,
+    "size": {
+      "height": 260,
+      "width": 260
+    },
+    "resample": 0,
+    "do_center_crop": false,
+    "crop_size": {
+      "height": 289,
+      "width": 289
+    },
+    "do_rescale": true,
+    "rescale_factor": 0.00392156862745098,
+    "rescale_offset": false,
+    "do_normalize": true,
+    "image_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "image_std": [
+      0.47853944,
+      0.4732864,
+      0.47434163
+    ],
+    "include_top": true
+  },
+  "images": 33,
+  "top1_correct": 32,
+  "top5_correct": 33,
+  "top1_accuracy_pct": 96.96969696969697,
+  "top5_accuracy_pct": 100.0,
+  "warmup_batches": 1,
+  "elapsed_seconds": 34.15020618773997,
+  "images_per_second": 0.9663192022497101,
+  "forward_total_seconds": 0.04326562024652958,
+  "mean_forward_ms_per_image": 1.3110794014099874,
+  "timing_note": "GPU-synchronized forward timing excludes warmup; elapsed time includes warmup, data loading, image hash checks and prediction output. Scoring time is separate.",
+  "peak_allocated_gib": 0.7660279273986816,
+  "predictions": "predictions.jsonl",
+  "scoring_seconds": 0.46383358258754015,
+  "metrics": "standardized_classification/metrics.json",
+  "evaluation_summary": "evaluation_summary.json",
+  "log": "run.log",
+  "status": "status.json",
+  "run_record": "run_record.json"
+}

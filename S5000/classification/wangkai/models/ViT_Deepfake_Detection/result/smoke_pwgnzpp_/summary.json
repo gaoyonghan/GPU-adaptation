@@ -1,0 +1,158 @@
+{
+  "model": "Wvolf/ViT_Deepfake_Detection",
+  "checkpoint_revision": "f7f34ca885b39dfa712057fa3cc34c9372003003",
+  "dataset": "140k-real-and-fake-faces",
+  "qualification": "20,000-image test split of local 140k-real-and-fake-faces, Real=0 Fake=1. Source generator metadata distinguishes Real and StyleGAN. This tests real versus GAN-generated faces, not all deepfake methods. Model training overlap has not been audited.",
+  "label_mapping": {
+    "schema": "wk/wvolf-real-fake-mapping/v1",
+    "source_labels": [
+      "real",
+      "fake"
+    ],
+    "model_labels": [
+      "Real",
+      "Fake"
+    ],
+    "source_to_model": {
+      "0": 0,
+      "1": 1
+    },
+    "qualification": "20,000-image test split of local 140k-real-and-fake-faces, Real=0 Fake=1. Source generator metadata distinguishes Real and StyleGAN. This tests real versus GAN-generated faces, not all deepfake methods. Model training overlap has not been audited."
+  },
+  "device": "musa:0",
+  "device_name": "MTT S5000",
+  "musa_visible_devices": "5",
+  "visible_gpu_count": 1,
+  "precision": "float32",
+  "batch_size": 16,
+  "num_workers": 4,
+  "versions": {
+    "torch": "2.11.0.post2+musa5.2.0",
+    "torch-musa": "2.11.0.post2+musa5.2.0",
+    "transformers": "4.51.3",
+    "pillow": "12.3.0",
+    "pyarrow": "25.0.1",
+    "scikit-learn": "1.7.2"
+  },
+  "images": 32,
+  "available_rows": 20000,
+  "source_label_counts": {
+    "0": 16,
+    "1": 16
+  },
+  "mapped_label_counts": {
+    "0": 16,
+    "1": 16
+  },
+  "top1_accuracy_pct": 62.5,
+  "macro_f1": 0.611336032388664,
+  "metrics": {
+    "accuracy": 0.625,
+    "top1_accuracy": 0.625,
+    "top5_accuracy": null,
+    "balanced_accuracy": 0.625,
+    "macro_precision_over_evaluated_target_classes": 0.6454545454545455,
+    "macro_recall_over_evaluated_target_classes": 0.625,
+    "macro_f1_over_evaluated_target_classes": 0.611336032388664,
+    "weighted_f1": 0.611336032388664
+  },
+  "metric_status": {
+    "top5_accuracy": "not_applicable_fewer_than_five_classes"
+  },
+  "binary_metrics": {
+    "positive_class": "Fake",
+    "positive_id": 1,
+    "threshold": "two-class softmax argmax; ties follow class ID order (Real first)",
+    "roc_auc": 0.6015625,
+    "average_precision_fake": 0.5797673553405945,
+    "ranking_metric_status": "computed",
+    "confusion_matrix_order": [
+      "Real",
+      "Fake"
+    ],
+    "confusion_matrix": [
+      [
+        7,
+        9
+      ],
+      [
+        3,
+        13
+      ]
+    ],
+    "classification_report": {
+      "Real": {
+        "precision": 0.7,
+        "recall": 0.4375,
+        "f1-score": 0.5384615384615384,
+        "support": 16.0
+      },
+      "Fake": {
+        "precision": 0.5909090909090909,
+        "recall": 0.8125,
+        "f1-score": 0.6842105263157895,
+        "support": 16.0
+      },
+      "accuracy": 0.625,
+      "macro avg": {
+        "precision": 0.6454545454545455,
+        "recall": 0.625,
+        "f1-score": 0.611336032388664,
+        "support": 32.0
+      },
+      "weighted avg": {
+        "precision": 0.6454545454545455,
+        "recall": 0.625,
+        "f1-score": 0.611336032388664,
+        "support": 32.0
+      }
+    }
+  },
+  "split": "test",
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "image_processor": {
+    "_processor_class": null,
+    "image_processor_type": "ViTImageProcessor",
+    "do_resize": true,
+    "do_rescale": true,
+    "do_normalize": true,
+    "size": {
+      "height": 224,
+      "width": 224
+    },
+    "resample": 2,
+    "rescale_factor": 0.00392156862745098,
+    "image_mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "do_convert_rgb": null
+  },
+  "preparation_seconds": 0.5054506091400981,
+  "model_load_seconds": 0.3672747565433383,
+  "warmup_batches": 2,
+  "elapsed_seconds": 7.276915737427771,
+  "images_per_second": 4.397467437394196,
+  "forward_total_seconds": 0.06519847456365824,
+  "mean_forward_ms_per_image": 2.03745233011432,
+  "mean_forward_ms_per_batch": 32.59923728182912,
+  "scoring_seconds": 0.4701970126479864,
+  "timing_note": "Forward timing synchronizes MUSA and excludes warmup. Loop elapsed time includes warmup, data loading and prediction writes.",
+  "peak_allocated_gib": 0.44583654403686523,
+  "metrics_file": "standardized_classification/metrics.json",
+  "predictions": "predictions.jsonl",
+  "evaluation_summary": "evaluation_summary.json",
+  "log": "run.log",
+  "status": "status.json",
+  "run_record": "run_record.json"
+}

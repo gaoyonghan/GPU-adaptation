@@ -1,0 +1,112 @@
+{
+  "_id": "659716633c9af06cbe16be86",
+  "id": "Wvolf/ViT_Deepfake_Detection",
+  "private": false,
+  "pipeline_tag": "image-classification",
+  "library_name": "transformers",
+  "tags": [
+    "transformers",
+    "pytorch",
+    "vit",
+    "image-classification",
+    "en",
+    "endpoints_compatible",
+    "region:us"
+  ],
+  "downloads": 944,
+  "likes": 16,
+  "modelId": "Wvolf/ViT_Deepfake_Detection",
+  "author": "Wvolf",
+  "sha": "f7f34ca885b39dfa712057fa3cc34c9372003003",
+  "lastModified": "2024-01-08T14:43:57.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {
+    "architectures": [
+      "ViTForImageClassification"
+    ],
+    "model_type": "vit"
+  },
+  "cardData": {
+    "language": [
+      "en"
+    ],
+    "metrics": [
+      "accuracy",
+      "f1",
+      "mape",
+      "confusion_matrix",
+      "roc_auc",
+      "recall"
+    ],
+    "library_name": "transformers",
+    "pipeline_tag": "image-classification"
+  },
+  "transformersInfo": {
+    "auto_model": "AutoModelForImageClassification",
+    "pipeline_tag": "image-classification",
+    "processor": "AutoImageProcessor"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "20caf2ec3227dff76b5fa33911d672c2f5a76f9b",
+      "size": 245
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "661684d91e8419df04c1c41766ef67f155dee466",
+      "size": 554
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "ce9c80e6cac96ba769b4018c1fa342407940a56a",
+      "size": 719
+    },
+    {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "273d24924a8bd10227b532d603484f165dcb0b5d",
+      "size": 325
+    },
+    {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "8a84d46b93f99732477e801f2dcdc0ee302de6cf",
+      "size": 343268717,
+      "lfs": {
+        "sha256": "7a653ae69f0c39545941da9b7d6ea309aa81c7d69946cdf06f4ea10b6a24eb0d",
+        "size": 343268717,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "training_args.bin",
+      "blobId": "ee2c6bcaedd3a02fe7c0a6da163349a95d7c6784",
+      "size": 4027
+    }
+  ],
+  "spaces": [
+    "star092304/ai-real-image-detector",
+    "HarshitaSuri/DeepFake_Confidence_Score",
+    "rachitrk/DeepGuard-Backend",
+    "aminul11/Deepfake_Detection",
+    "criticalDanger/Deepfake_Detection",
+    "hudaakram/deepfake-detector",
+    "JakubM9805/detection-deepfake-flask",
+    "cy4nide/deepfake-image-detector",
+    "saradubey6/ai-image-detector",
+    "mohamed9679/gradio_version",
+    "Meshyboi/KES-Hack",
+    "sakshat193/wingineers-backend",
+    "koala1335/verifyai",
+    "workklic/deepfake-video-detector",
+    "daksh15/truthlens-backend",
+    "adidtiya/deepfake-shield-api",
+    "Divyasri-18/DeepFake_detector",
+    "krishnashahu214/Deepfake-Video-Detection",
+    "stifmesisteru/deepfake-detector-v2",
+    "AuthentiScan/AuthentiScan"
+  ],
+  "createdAt": "2024-01-04T20:34:43.000Z",
+  "usedStorage": 1716289133
+}

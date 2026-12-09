@@ -1,0 +1,109 @@
+{
+  "state": "preparation_passed",
+  "gpu_experiment_started": false,
+  "checkpoint_strict_load": true,
+  "cpu_images": 5,
+  "all_five_labels_checked": true,
+  "finite_logits": true,
+  "public_evaluator_passed": true,
+  "native_scoring_matches": true,
+  "source_rows": 26483,
+  "source_label_counts": {
+    "0": 5600,
+    "1": 4180,
+    "2": 5503,
+    "3": 5600,
+    "4": 5600
+  },
+  "sources": [
+    {
+      "file": "Nsfw_MultiDomain281%29.parquet",
+      "bytes": 503607308,
+      "mtime_ns": 1794929213850822789,
+      "sha256": "7fcc113a8230af4a69380549cfa8ad198474b2a6bd3b963ca185a1246a1dc259",
+      "rows": 7100,
+      "selected_rows": 2
+    },
+    {
+      "file": "Nsfw_MultiDomain282%29.parquet",
+      "bytes": 504315272,
+      "mtime_ns": 1794929216118738294,
+      "sha256": "1e20f2550f15de5a7f270e80e984e09fff278bfbc1bc84e2afc8d60602c25d00",
+      "rows": 6600,
+      "selected_rows": 1
+    },
+    {
+      "file": "Nsfw_MultiDomain283%29.parquet",
+      "bytes": 526556563,
+      "mtime_ns": 1794929218362654694,
+      "sha256": "44fc56c1937d75c9678d2074f88840fe77bfb4d2f851c9092fe986b615bc5eee",
+      "rows": 1300,
+      "selected_rows": 0
+    },
+    {
+      "file": "Nsfw_MultiDomain284%29.parquet",
+      "bytes": 500369989,
+      "mtime_ns": 1794929220426577800,
+      "sha256": "bf7aaa19b30419ce6a4fb96626aed75c6dcfa9b8ae63e0dc057b8bc178ce77d5",
+      "rows": 6400,
+      "selected_rows": 2
+    },
+    {
+      "file": "Nsfw_MultiDomain285%29.parquet",
+      "bytes": 302013016,
+      "mtime_ns": 1794929221650532200,
+      "sha256": "eba770c9579d247e627e12b313e167c64b5b365885af4211c139292e6dadd365",
+      "rows": 5083,
+      "selected_rows": 0
+    }
+  ],
+  "mapping": {
+    "schema": "wk/siglip-explicit-label-aliases/v1",
+    "source_labels": [
+      "anime drawing",
+      "hentai",
+      "neutral",
+      "porn",
+      "sexy"
+    ],
+    "model_labels": [
+      "Anime Picture",
+      "Hentai",
+      "Normal",
+      "Pornography",
+      "Enticing or Sensual"
+    ],
+    "source_to_model": {
+      "0": 0,
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 4
+    },
+    "qualification": "Five source categories mapped by name to all five model outputs. Model-card class counts match the local data; independence from the published evaluation and training overlap are unverified."
+  },
+  "image_processor": {
+    "_processor_class": "SiglipProcessor",
+    "image_processor_type": "SiglipImageProcessor",
+    "do_resize": true,
+    "size": {
+      "height": 256,
+      "width": 256
+    },
+    "resample": 2,
+    "do_rescale": true,
+    "rescale_factor": 0.00392156862745098,
+    "do_normalize": true,
+    "image_mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "do_convert_rgb": null
+  }
+}

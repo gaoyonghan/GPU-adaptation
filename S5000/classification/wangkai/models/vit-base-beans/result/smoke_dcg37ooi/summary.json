@@ -1,0 +1,70 @@
+{
+  "model": "nateraw/vit-base-beans",
+  "checkpoint_revision": "41f85ace09a4613c2c65495b3b8465c4ceee1d00",
+  "dataset": "AI-Lab-Makerere/beans",
+  "dataset_revision": "27aa014ce09b193e1a6f58112d4a66e0eddb69c5",
+  "split": "test",
+  "image_dir": "/home/ecs-user/model inference for GPU adaptation/dataset/beans",
+  "ground_truth_manifest": "/home/ecs-user/model inference for GPU adaptation/dataset/beans/test_labels.csv",
+  "manifest_sha256": "525897358766a916783e5b8f4d3bf78457ad01d2f9d0e91aae9d7d60a6520eaa",
+  "manifest_images": 128,
+  "class_count": 3,
+  "is_full_split": false,
+  "device": "musa:0",
+  "device_name": "MTT S5000",
+  "musa_visible_devices": "4",
+  "visible_gpu_count": 1,
+  "precision": "float32",
+  "batch_size": 32,
+  "num_workers": 0,
+  "torch_version": "2.11.0.post2+musa5.2.0",
+  "torch_musa_version": "2.11.0.post2+musa5.2.0",
+  "transformers_version": "4.51.3",
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "preprocessing": {
+    "_processor_class": null,
+    "do_resize": true,
+    "do_rescale": true,
+    "do_normalize": true,
+    "size": {
+      "height": 224,
+      "width": 224
+    },
+    "resample": 2,
+    "rescale_factor": 0.00392156862745098,
+    "image_mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "do_convert_rgb": null,
+    "image_processor_type": "ViTImageProcessor"
+  },
+  "images": 33,
+  "top1_correct": 31,
+  "top1_accuracy_pct": 93.93939393939394,
+  "top5_accuracy_pct": null,
+  "warmup_batches": 1,
+  "elapsed_seconds": 2.6954259052872658,
+  "images_per_second": 12.242963138132716,
+  "forward_total_seconds": 0.07648144010454416,
+  "mean_forward_ms_per_image": 2.317619397107399,
+  "timing_note": "GPU-synchronized forward timing excludes warmup; elapsed time includes warmup, batch preparation and prediction output; dataset loading and image hash checks occur before timing; scoring time is separate.",
+  "peak_allocated_gib": 0.5734543800354004,
+  "predictions": "predictions.jsonl",
+  "scoring_seconds": 0.46166758332401514,
+  "metrics": "standardized_classification/metrics.json",
+  "evaluation_summary": "evaluation_summary.json",
+  "log": "run.log",
+  "status": "status.json",
+  "run_record": "run_record.json"
+}

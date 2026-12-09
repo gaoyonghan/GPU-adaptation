@@ -1,0 +1,138 @@
+{
+  "state": "completed",
+  "task": "classification",
+  "results": [
+    {
+      "bundle": "/home/ecs-user/model inference for GPU adaptation/classification/wk/models/bird-species-classifier/result/smoke_kigp0e16/standardized_classification",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "image_classification",
+        "protocol": "model-eval/score-classification/v1",
+        "model": "chriamue/bird-species-classifier",
+        "dataset": {
+          "id": "chriamue/bird-species-dataset",
+          "revision": "c0144eee206ba31f965df45948898c9afba85933",
+          "split": "test",
+          "ground_truth_manifest": "/home/ecs-user/model inference for GPU adaptation/dataset/bird-species-dataset/test_labels.csv",
+          "manifest_sha256": "4411bf6639142da5c5f31de55f7487ff66cf7b7156963d9e987abb9927856021"
+        },
+        "metric_unit": "fraction",
+        "metrics": {
+          "accuracy": 0.9696969696969697,
+          "top1_accuracy": 0.9696969696969697,
+          "top5_accuracy": 1.0,
+          "balanced_accuracy": 0.9714285714285714,
+          "macro_precision_over_evaluated_target_classes": 1.0,
+          "macro_recall_over_evaluated_target_classes": 0.9714285714285714,
+          "macro_f1_over_evaluated_target_classes": 0.9841269841269842,
+          "weighted_f1": 0.9831649831649831
+        },
+        "metric_status": {
+          "top5_accuracy": "computed"
+        },
+        "per_class": [
+          {
+            "category_id": 0,
+            "support": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 1,
+            "support": 5,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.8888888888888888
+          },
+          {
+            "category_id": 2,
+            "support": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 3,
+            "support": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 4,
+            "support": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 5,
+            "support": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 6,
+            "support": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        ],
+        "scope": {
+          "images": 33,
+          "completed_images": 33,
+          "categories": 525
+        },
+        "evaluation": {
+          "task": "single_label_classification",
+          "top_k": [
+            1,
+            5
+          ],
+          "top5_when_classes_below_five": "not_applicable",
+          "top5_when_ranking_missing": "unavailable",
+          "ranking": "preserve_native_order_no_new_tie_break",
+          "macro_labels": "observed_ground_truth_classes",
+          "zero_division": 0,
+          "unit": "fraction",
+          "sample_weight": "uniform"
+        },
+        "qualification": "Native 525-class bird classifier; prepared ground truth mapped by species name to the complete checkpoint label space; native Top-5 order preserved.",
+        "native_execution": [
+          {
+            "entry_point": "/home/ecs-user/model inference for GPU adaptation/classification/wk/models/bird-species-classifier/inference.py",
+            "device": "musa:0",
+            "precision": "float32",
+            "visible_gpu_count": 1,
+            "checkpoint_revision": "c8b211833491b1032250462c2b7e53e02f4de336",
+            "native_logits_shape": [
+              null,
+              525
+            ]
+          }
+        ],
+        "limitations": [],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.7.2",
+          "functions": [
+            "accuracy_score",
+            "precision_recall_fscore_support"
+          ],
+          "top5": "accuracy_score of GT membership in native ordered top5",
+          "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+          "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        },
+        "input_sha256": {
+          "annotations.json": "eba8cb0bdda3020aa2a4a363c642c64b3ef689427b1f6ece4e6842eeede9de7b",
+          "predictions.json": "2830b444e5cf228bed5ea15b15fcf0b407d306f76fd3c49b852e737aa9aa0111"
+        },
+        "protocol_sha256": "267ac5e22486301360724d164bcb4fc24971984a2d57248e97b40ab1bfaa537b",
+        "inference_executed": false
+      }
+    }
+  ]
+}

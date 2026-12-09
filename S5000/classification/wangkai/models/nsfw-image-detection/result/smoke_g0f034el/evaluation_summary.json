@@ -1,0 +1,105 @@
+{
+  "state": "completed",
+  "task": "classification",
+  "results": [
+    {
+      "bundle": "/mnt/data/model inference for GPU adaptation/classification/wk/models/nsfw-image-detection/result/smoke_g0f034el/standardized_classification",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "image_classification",
+        "protocol": "model-eval/score-classification/v1",
+        "model": "Ateeqq/nsfw-image-detection",
+        "dataset": {
+          "id": "NSFW-MultiDomain-Classification",
+          "revision": "local_sha256_snapshot",
+          "split": "local_porn_neutral_subset",
+          "ground_truth_manifest": "/mnt/data/model inference for GPU adaptation/classification/wk/models/nsfw-image-detection/result/smoke_g0f034el/ground_truth_manifest.json",
+          "manifest_sha256": "e5ac0f6f4222aa4f3bb8f235f293de2f582c5a30d92e4468a3a737b4dd19e28e"
+        },
+        "metric_unit": "fraction",
+        "metrics": {
+          "accuracy": 0.9090909090909091,
+          "top1_accuracy": 0.9090909090909091,
+          "top5_accuracy": null,
+          "balanced_accuracy": 0.9080882352941176,
+          "macro_precision_over_evaluated_target_classes": 0.9111111111111111,
+          "macro_recall_over_evaluated_target_classes": 0.9080882352941176,
+          "macro_f1_over_evaluated_target_classes": 0.9087557603686636,
+          "weighted_f1": 0.9089233347297864
+        },
+        "metric_status": {
+          "top5_accuracy": "not_applicable_fewer_than_five_classes"
+        },
+        "per_class": [
+          {
+            "category_id": 1,
+            "support": 17,
+            "precision": 0.8888888888888888,
+            "recall": 0.9411764705882353,
+            "f1": 0.9142857142857143
+          },
+          {
+            "category_id": 2,
+            "support": 16,
+            "precision": 0.9333333333333333,
+            "recall": 0.875,
+            "f1": 0.9032258064516129
+          }
+        ],
+        "scope": {
+          "images": 33,
+          "completed_images": 33,
+          "categories": 3
+        },
+        "evaluation": {
+          "task": "single_label_classification",
+          "top_k": [
+            1,
+            5
+          ],
+          "top5_when_classes_below_five": "not_applicable",
+          "top5_when_ranking_missing": "unavailable",
+          "ranking": "preserve_native_order_no_new_tie_break",
+          "macro_labels": "observed_ground_truth_classes",
+          "zero_division": 0,
+          "unit": "fraction",
+          "sample_weight": "uniform"
+        },
+        "qualification": "Local porn+neutral subset only, not an official held-out test split. Source porn=3 maps to model nudity_pornography=1; neutral=2 maps to safe_normal=2. Original three-class outputs preserved: gore predictions count as errors. No gore ground truth; its recall cannot be evaluated. Anime drawing, hentai and sexy excluded. Top-5 not applicable; public macro metrics use ground-truth-observed labels.",
+        "native_execution": [
+          {
+            "entry_point": "/mnt/data/model inference for GPU adaptation/classification/wk/models/nsfw-image-detection/inference.py",
+            "device": "musa:0",
+            "precision": "float32",
+            "visible_gpu_count": 1,
+            "tf32_enabled": false,
+            "attention_implementation": "eager",
+            "checkpoint_revision": "f85a76807532efa48a94d61a6055df556226ab0d",
+            "native_logits_shape": [
+              null,
+              3
+            ]
+          }
+        ],
+        "limitations": [],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.7.2",
+          "functions": [
+            "accuracy_score",
+            "precision_recall_fscore_support"
+          ],
+          "top5": "accuracy_score of GT membership in native ordered top5",
+          "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+          "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        },
+        "input_sha256": {
+          "annotations.json": "f17d88986eb228fbbb27319928a7c0016026235c1e72d0ae8fd829dc86c65871",
+          "predictions.json": "24610d7bb805278da1528218aa2aba104223331c6dca71ec78fb9db83b4d5985"
+        },
+        "protocol_sha256": "8f0a1afde10bafae0fbf970bad8783daf25403298b1e2d9a71b1ba232af628fd",
+        "inference_executed": false
+      }
+    }
+  ]
+}

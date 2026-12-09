@@ -1,0 +1,50 @@
+{
+  "state": "preparation_passed",
+  "gpu_experiment_started": false,
+  "strict_checkpoint_load": true,
+  "model_classes": 1000,
+  "class_labels_match_reference": true,
+  "manifest_images": 50000,
+  "images_per_class": 50,
+  "all_image_paths_exist": true,
+  "cpu_images": 2,
+  "pixel_shape": [
+    3,
+    512,
+    512
+  ],
+  "finite_logits": true,
+  "public_evaluator_passed": true,
+  "scoring_matches_native": true,
+  "manifest_sha256": "f7736117da2825dc0c721dcd41b28d8ea0dccd045acf7b9eb85c0c510748d0b5",
+  "synsets_sha256": "70002b0ff5de60a3a17a82dbfcff291931f96225ddf941ad2e182fc39e183d15",
+  "processor": {
+    "_processor_class": null,
+    "do_resize": true,
+    "size": {
+      "height": 512,
+      "width": 512
+    },
+    "resample": 2,
+    "do_center_crop": false,
+    "crop_size": {
+      "height": 224,
+      "width": 224
+    },
+    "do_rescale": true,
+    "rescale_factor": 0.00392156862745098,
+    "do_normalize": true,
+    "image_mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "do_reduce_labels": false,
+    "image_processor_type": "BeitImageProcessor"
+  }
+}

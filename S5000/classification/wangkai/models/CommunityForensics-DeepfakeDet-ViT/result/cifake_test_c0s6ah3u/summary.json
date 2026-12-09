@@ -1,0 +1,162 @@
+{
+  "model": "buildborderless/CommunityForensics-DeepfakeDet-ViT",
+  "checkpoint_revision": "ac6ee457bea904a373065754107451793b56db00",
+  "dataset": "CIFAKE",
+  "qualification": "CIFAKE test binary evaluation. Original single logit z converted to P(FAKE)=sigmoid(z), P(REAL)=1-P(FAKE); fake iff z>0. CIFAKE 32x32 images are upscaled to the model input; training overlap unknown.",
+  "label_mapping": {
+    "schema": "wk/communityforensics-cifake/v1",
+    "source_labels": [
+      "FAKE",
+      "REAL"
+    ],
+    "model_labels": [
+      "REAL",
+      "FAKE"
+    ],
+    "source_to_model": {
+      "0": 1,
+      "1": 0
+    },
+    "qualification": "CIFAKE test binary evaluation. Original single logit z converted to P(FAKE)=sigmoid(z), P(REAL)=1-P(FAKE); fake iff z>0. CIFAKE 32x32 images are upscaled to the model input; training overlap unknown."
+  },
+  "device": "musa:0",
+  "device_name": "MTT S5000",
+  "musa_visible_devices": "5",
+  "visible_gpu_count": 1,
+  "precision": "float32",
+  "batch_size": 16,
+  "num_workers": 4,
+  "versions": {
+    "torch": "2.11.0.post2+musa5.2.0",
+    "torch-musa": "2.11.0.post2+musa5.2.0",
+    "transformers": "4.51.3",
+    "pillow": "12.3.0",
+    "pyarrow": "25.0.1",
+    "scikit-learn": "1.7.2"
+  },
+  "images": 20000,
+  "available_rows": 20000,
+  "source_label_counts": {
+    "0": 10000,
+    "1": 10000
+  },
+  "mapped_label_counts": {
+    "1": 10000,
+    "0": 10000
+  },
+  "top1_accuracy_pct": 59.875,
+  "macro_f1": 0.5630464262682049,
+  "metrics": {
+    "accuracy": 0.59875,
+    "top1_accuracy": 0.59875,
+    "top5_accuracy": null,
+    "balanced_accuracy": 0.59875,
+    "macro_precision_over_evaluated_target_classes": 0.6466963731650308,
+    "macro_recall_over_evaluated_target_classes": 0.59875,
+    "macro_f1_over_evaluated_target_classes": 0.5630464262682049,
+    "weighted_f1": 0.5630464262682049
+  },
+  "metric_status": {
+    "top5_accuracy": "not_applicable_fewer_than_five_classes"
+  },
+  "binary_metrics": {
+    "positive_class": "FAKE",
+    "positive_id": 1,
+    "threshold": "sigmoid(logit)>0.5; tie is REAL",
+    "roc_auc": 0.6525322,
+    "average_precision_fake": 0.6724936532875595,
+    "ranking_metric_status": "computed",
+    "confusion_matrix_order": [
+      "REAL",
+      "FAKE"
+    ],
+    "confusion_matrix": [
+      [
+        8846,
+        1154
+      ],
+      [
+        6871,
+        3129
+      ]
+    ],
+    "classification_report": {
+      "REAL": {
+        "precision": 0.5628300566265827,
+        "recall": 0.8846,
+        "f1-score": 0.6879496053194385,
+        "support": 10000.0
+      },
+      "FAKE": {
+        "precision": 0.7305626897034788,
+        "recall": 0.3129,
+        "f1-score": 0.43814324721697123,
+        "support": 10000.0
+      },
+      "accuracy": 0.59875,
+      "macro avg": {
+        "precision": 0.6466963731650308,
+        "recall": 0.59875,
+        "f1-score": 0.5630464262682049,
+        "support": 20000.0
+      },
+      "weighted avg": {
+        "precision": 0.6466963731650308,
+        "recall": 0.59875,
+        "f1-score": 0.5630464262682049,
+        "support": 20000.0
+      }
+    }
+  },
+  "input_size": [
+    3,
+    384,
+    384
+  ],
+  "image_processor": {
+    "_processor_class": null,
+    "image_processor_type": "CLIPImageProcessor",
+    "do_resize": true,
+    "size": {
+      "shortest_edge": 440
+    },
+    "resample": 3,
+    "do_center_crop": true,
+    "crop_size": {
+      "height": 384,
+      "width": 384
+    },
+    "do_rescale": true,
+    "rescale_factor": 0.00392156862745098,
+    "do_normalize": true,
+    "image_mean": [
+      0.48145466,
+      0.4578275,
+      0.40821073
+    ],
+    "image_std": [
+      0.26862954,
+      0.26130258,
+      0.27577711
+    ],
+    "do_convert_rgb": true
+  },
+  "decision_rule": "P(FAKE)=sigmoid(single logit); FAKE iff P>0.5",
+  "preparation_seconds": 0.11081841960549355,
+  "model_load_seconds": 0.11173645779490471,
+  "warmup_batches": 2,
+  "elapsed_seconds": 126.75806410517544,
+  "images_per_second": 157.78088866523967,
+  "forward_total_seconds": 47.68893730547279,
+  "mean_forward_ms_per_image": 2.3844468652736395,
+  "mean_forward_ms_per_batch": 38.15114984437823,
+  "scoring_seconds": 1.3201160933822393,
+  "timing_note": "Forward timing synchronizes MUSA and excludes warmup. Loop elapsed time includes warmup, data loading and prediction writes.",
+  "peak_allocated_gib": 0.42837095260620117,
+  "metrics_file": "standardized_classification/metrics.json",
+  "predictions": "predictions.jsonl",
+  "evaluation_summary": "evaluation_summary.json",
+  "log": "run.log",
+  "status": "status.json",
+  "run_record": "run_record.json"
+}

@@ -1,0 +1,100 @@
+{
+  "_id": "621ffdc136468d709f17ded7",
+  "id": "microsoft/beit-large-patch16-512",
+  "private": false,
+  "pipeline_tag": "image-classification",
+  "library_name": "transformers",
+  "tags": [
+    "transformers",
+    "pytorch",
+    "jax",
+    "beit",
+    "image-classification",
+    "vision",
+    "dataset:imagenet",
+    "dataset:imagenet-21k",
+    "arxiv:2106.08254",
+    "license:apache-2.0",
+    "endpoints_compatible",
+    "deploy:azure",
+    "region:us"
+  ],
+  "downloads": 348,
+  "likes": 13,
+  "modelId": "microsoft/beit-large-patch16-512",
+  "author": "microsoft",
+  "sha": "f03bc4a94ad012c74bdd32d80ec7169a751034f9",
+  "lastModified": "2022-01-28T10:20:07.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {
+    "architectures": [
+      "BeitForImageClassification"
+    ],
+    "model_type": "beit"
+  },
+  "cardData": {
+    "license": "apache-2.0",
+    "tags": [
+      "image-classification",
+      "vision"
+    ],
+    "datasets": [
+      "imagenet",
+      "imagenet-21k"
+    ]
+  },
+  "transformersInfo": {
+    "auto_model": "AutoModelForImageClassification",
+    "pipeline_tag": "image-classification",
+    "processor": "AutoImageProcessor"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "43103968406ce83b97b71b193aa438932cd1dc45",
+      "size": 783
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "e467070247423759c7de83af1025efd67021cf9b",
+      "size": 5581
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "39efe28fc542acb62293be351e8a4ba83bbfb71e",
+      "size": 69890
+    },
+    {
+      "rfilename": "flax_model.msgpack",
+      "blobId": "9a6428b1212d660fab770fedb93379b6393d32ef",
+      "size": 1222715953,
+      "lfs": {
+        "sha256": "b145fcda929549efe78aa2fddefcd6c29ce34f99bce6f1c886163626fc4ac65f",
+        "size": 1222715953,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "8634281fadf325e0e9683f4ebcfd57d08fba70e9",
+      "size": 276
+    },
+    {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "736b4a90e26f7f927748641c0a7e5fbfac3eecab",
+      "size": 1424598243,
+      "lfs": {
+        "sha256": "7ddcb054b3520e99ba69fc0388e2efed760ce258fa15c1f1dde911dcaee9f5f5",
+        "size": 1424598243,
+        "pointerSize": 135
+      }
+    }
+  ],
+  "spaces": [
+    "WangQvQ/BEiT_Gradio"
+  ],
+  "createdAt": "2022-03-02T23:29:05.000Z",
+  "usedStorage": 4071790060
+}

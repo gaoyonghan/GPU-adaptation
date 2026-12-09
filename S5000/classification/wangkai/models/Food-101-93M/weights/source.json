@@ -1,0 +1,257 @@
+{
+  "_id": "67f036f97e047594cd7aadf4",
+  "id": "prithivMLmods/Food-101-93M",
+  "private": false,
+  "pipeline_tag": "image-classification",
+  "library_name": "transformers",
+  "tags": [
+    "transformers",
+    "safetensors",
+    "siglip",
+    "image-classification",
+    "Food",
+    "101",
+    "siglip2",
+    "vit",
+    "biology",
+    "en",
+    "dataset:ethz/food101",
+    "base_model:google/siglip2-base-patch16-224",
+    "base_model:finetune:google/siglip2-base-patch16-224",
+    "doi:10.57967/hf/5277",
+    "license:apache-2.0",
+    "endpoints_compatible",
+    "region:us"
+  ],
+  "downloads": 185,
+  "likes": 16,
+  "modelId": "prithivMLmods/Food-101-93M",
+  "author": "prithivMLmods",
+  "sha": "addcbf20006b2ec0eb1bdff313ef732cd8634f11",
+  "lastModified": "2025-04-05T14:17:13.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {
+    "architectures": [
+      "SiglipForImageClassification"
+    ],
+    "model_type": "siglip"
+  },
+  "cardData": {
+    "license": "apache-2.0",
+    "datasets": [
+      "ethz/food101"
+    ],
+    "language": [
+      "en"
+    ],
+    "base_model": [
+      "google/siglip2-base-patch16-224"
+    ],
+    "pipeline_tag": "image-classification",
+    "library_name": "transformers",
+    "tags": [
+      "Food",
+      "101",
+      "siglip2",
+      "vit",
+      "biology"
+    ]
+  },
+  "transformersInfo": {
+    "auto_model": "AutoModelForImageClassification",
+    "pipeline_tag": "image-classification",
+    "processor": "AutoProcessor"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "9b76033e11563f06b137e36743de90649021bdfd",
+      "size": 11820
+    },
+    {
+      "rfilename": "checkpoint-2368/config.json",
+      "blobId": "388df72f2d9741ad4846f689ac665f03af706d50",
+      "size": 5817
+    },
+    {
+      "rfilename": "checkpoint-2368/model.safetensors",
+      "blobId": "b901fccf09d3ae47f0f1decf59e13ce29e775325",
+      "size": 371872532,
+      "lfs": {
+        "sha256": "0aa447b4489d9c1f5db717d82008966d6f8103c1098852ef985ae2d3995653fa",
+        "size": 371872532,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "checkpoint-2368/optimizer.pt",
+      "blobId": "44b9d8b109f4cb6a58212b740b1876ab0c8f5381",
+      "size": 687164794,
+      "lfs": {
+        "sha256": "91affd3f043cd403cf52afe66a0afd6be8b09eb9feac83095f20dbf2c32c5bd8",
+        "size": 687164794,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "checkpoint-2368/preprocessor_config.json",
+      "blobId": "2e52d8e8492b5c496ae04c37bfa09760469fb18b",
+      "size": 394
+    },
+    {
+      "rfilename": "checkpoint-2368/rng_state.pth",
+      "blobId": "bccd805e498d3e6bad4a2faf437ea3ac7e571df0",
+      "size": 14244,
+      "lfs": {
+        "sha256": "41595153e4598922797ba88b62b653b9c566192aef59376b74d303b0be7696ae",
+        "size": 14244,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "checkpoint-2368/scheduler.pt",
+      "blobId": "aed2b8790a98a913863fe408ff3278a15c72b077",
+      "size": 1064,
+      "lfs": {
+        "sha256": "824b0c8fb395e6145e807444cf700c691550207341c3bc69b04845ec42ea5a6b",
+        "size": 1064,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "checkpoint-2368/trainer_state.json",
+      "blobId": "6e1abdebd74d01a17a904d67325b4443c0f552e5",
+      "size": 1809
+    },
+    {
+      "rfilename": "checkpoint-2368/training_args.bin",
+      "blobId": "77089c5f1726af9ed431064bbfbafa708e2a25c9",
+      "size": 5304,
+      "lfs": {
+        "sha256": "1bff73d072beca8c44b79880bc2556032f2ac7f5431580d9d5e02d1c742b4426",
+        "size": 5304,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "checkpoint-4736/config.json",
+      "blobId": "388df72f2d9741ad4846f689ac665f03af706d50",
+      "size": 5817
+    },
+    {
+      "rfilename": "checkpoint-4736/model.safetensors",
+      "blobId": "c3b02539012d7b7b60ebdd84fe2f1f73420429ce",
+      "size": 371872532,
+      "lfs": {
+        "sha256": "d7fae1d0598461e45f85f8f3b2f69cdfc51fec5536eb8f676c097dfb80520766",
+        "size": 371872532,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "checkpoint-4736/optimizer.pt",
+      "blobId": "69e31cd5ae822ee68cb4f35a22796f21372881ed",
+      "size": 687164794,
+      "lfs": {
+        "sha256": "f50d64f683e80f4dfa9d89e21f69dd6ac8f708560bb690b5c062e765199595ef",
+        "size": 687164794,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "checkpoint-4736/preprocessor_config.json",
+      "blobId": "2e52d8e8492b5c496ae04c37bfa09760469fb18b",
+      "size": 394
+    },
+    {
+      "rfilename": "checkpoint-4736/rng_state.pth",
+      "blobId": "9c8976841255c99652a1b1f14b357ce3d08558a2",
+      "size": 14244,
+      "lfs": {
+        "sha256": "dbd23a562df66feb0bd0116acbaf40f545a693f33ad9a6e4bfad4ee97debb9a7",
+        "size": 14244,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "checkpoint-4736/scheduler.pt",
+      "blobId": "67e7af0a3525d6dc01e04974afc15e5daa74d6bd",
+      "size": 1064,
+      "lfs": {
+        "sha256": "2513ae2483818d0c5b5f28cb36018285f158e6678951dd0a9dfe7c8ce1ee8fa6",
+        "size": 1064,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "checkpoint-4736/trainer_state.json",
+      "blobId": "b3b22b76a286206fd753e3b51c1cfa3a7bb286d2",
+      "size": 2967
+    },
+    {
+      "rfilename": "checkpoint-4736/training_args.bin",
+      "blobId": "77089c5f1726af9ed431064bbfbafa708e2a25c9",
+      "size": 5304,
+      "lfs": {
+        "sha256": "1bff73d072beca8c44b79880bc2556032f2ac7f5431580d9d5e02d1c742b4426",
+        "size": 5304,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "388df72f2d9741ad4846f689ac665f03af706d50",
+      "size": 5817
+    },
+    {
+      "rfilename": "model.safetensors",
+      "blobId": "c3b02539012d7b7b60ebdd84fe2f1f73420429ce",
+      "size": 371872532,
+      "lfs": {
+        "sha256": "d7fae1d0598461e45f85f8f3b2f69cdfc51fec5536eb8f676c097dfb80520766",
+        "size": 371872532,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "2e52d8e8492b5c496ae04c37bfa09760469fb18b",
+      "size": 394
+    },
+    {
+      "rfilename": "training_args.bin",
+      "blobId": "77089c5f1726af9ed431064bbfbafa708e2a25c9",
+      "size": 5304,
+      "lfs": {
+        "sha256": "1bff73d072beca8c44b79880bc2556032f2ac7f5431580d9d5e02d1c742b4426",
+        "size": 5304,
+        "pointerSize": 129
+      }
+    }
+  ],
+  "spaces": [
+    "jatin1233232/food_detection",
+    "Shotocris/Shoto_Calories",
+    "lilynhuynh/foodkapture-fastapi",
+    "omer3290/image",
+    "AdrianHagen/Food101-Streamlit",
+    "Trainera/foodrecognitionapi",
+    "workcha/calcal",
+    "pt14u/dietya-food-backend"
+  ],
+  "createdAt": "2025-04-04T19:46:01.000Z",
+  "safetensors": {
+    "parameters": {
+      "F32": 92961893
+    },
+    "total": 92961893
+  },
+  "usedStorage": 2118110572
+}

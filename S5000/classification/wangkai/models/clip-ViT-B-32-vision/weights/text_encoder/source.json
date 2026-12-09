@@ -1,0 +1,166 @@
+{
+  "_id": "621ffdc136468d709f1802a8",
+  "id": "sentence-transformers/clip-ViT-B-32",
+  "private": false,
+  "pipeline_tag": "sentence-similarity",
+  "library_name": "sentence-transformers",
+  "tags": [
+    "sentence-transformers",
+    "safetensors",
+    "feature-extraction",
+    "sentence-similarity",
+    "arxiv:2103.00020",
+    "endpoints_compatible",
+    "deploy:azure",
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 165,
+  "modelId": "sentence-transformers/clip-ViT-B-32",
+  "author": "sentence-transformers",
+  "sha": "327ab6726d33c0e22f920c83f2ff9e4bd38ca37f",
+  "lastModified": "2025-07-17T12:13:56.000Z",
+  "gated": false,
+  "disabled": false,
+  "widgetData": [
+    {
+      "source_sentence": "That is a happy person",
+      "sentences": [
+        "That is a happy dog",
+        "That is a very happy person",
+        "Today is a sunny day"
+      ]
+    }
+  ],
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "library_name": "sentence-transformers",
+    "tags": [
+      "sentence-transformers",
+      "feature-extraction",
+      "sentence-similarity"
+    ],
+    "pipeline_tag": "sentence-similarity"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "97e528e687aed541119fbd79233dc2471316a414",
+      "size": 756
+    },
+    {
+      "rfilename": "0_CLIPModel/config.json",
+      "blobId": "1b988bbb808a94f5913b7175234bb3ebc3b4ec08",
+      "size": 4025
+    },
+    {
+      "rfilename": "0_CLIPModel/merges.txt",
+      "blobId": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+      "size": 524619
+    },
+    {
+      "rfilename": "0_CLIPModel/model.safetensors",
+      "blobId": "a43027a48aecd6167aa3550c118cb4cac39ff68c",
+      "size": 605157884,
+      "lfs": {
+        "sha256": "99d28a652e6ec46629ab7047a0ac82c69b1fe11e0ce672c43af65d3a9a3fc05d",
+        "size": 605157884,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "0_CLIPModel/preprocessor_config.json",
+      "blobId": "5a12a1eb250987a4eee0e3e7d7338c4b22724be1",
+      "size": 316
+    },
+    {
+      "rfilename": "0_CLIPModel/pytorch_model.bin",
+      "blobId": "c96b88f02b95ec0801f3028cec76dfd2e99bc474",
+      "size": 605266175,
+      "lfs": {
+        "sha256": "a62934cf6216e42859223aed2df08b4f1bd0042cb31be80d2db5cd54f71c0d16",
+        "size": 605266175,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "0_CLIPModel/special_tokens_map.json",
+      "blobId": "9bfb42aa97dcd61e89f279ccaee988bccb4fabae",
+      "size": 389
+    },
+    {
+      "rfilename": "0_CLIPModel/tokenizer_config.json",
+      "blobId": "d9ce3e8b9bcd9c71d6c6bd77183db59a35578337",
+      "size": 604
+    },
+    {
+      "rfilename": "0_CLIPModel/vocab.json",
+      "blobId": "4297ea6a8d2bae1fea8f48b45e257814dcb11f69",
+      "size": 961143
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "4f88b61af88e307a31095b60a6f4ebb740ead065",
+      "size": 1911
+    },
+    {
+      "rfilename": "config_sentence_transformers.json",
+      "blobId": "61b8eaf90b0e0af22aec20ef23b893ae4a5c4981",
+      "size": 116
+    },
+    {
+      "rfilename": "modules.json",
+      "blobId": "f1be01c3c3a2f8e54f7071e72eaae8820edc586c",
+      "size": 122
+    }
+  ],
+  "spaces": [
+    "Tuana/find-the-animal",
+    "simonza/Product_Search_v0",
+    "build-small-hackathon/wardrobe-ai",
+    "vsrinivas/Fashion_Item_Recommender",
+    "anusha1840/FashionGPT",
+    "hackerloi45/lostfound-hack",
+    "Meteor21/item-search",
+    "Cyanido/Fashion_Vectron",
+    "Bahadirhan/sentence-transformers-clip-ViT-B-32",
+    "Lalit1997/Recommendation-engine",
+    "anusha806/fashion-hybrid-search",
+    "shreyas-raj/FashionGPT",
+    "Yashashvibhardwaj/Visual_product_matcher",
+    "manisharma494/Virtual-Search-System",
+    "Samarthsinghadhikari/backend",
+    "saloniss/product-recommender",
+    "aj718890/Multimodal_embedding_demo",
+    "dnj0/project",
+    "CatNebulaaa/XMULostAndFound",
+    "aj718890/Ensemble_embedding_movies_demo",
+    "renpley2/Jomi",
+    "RockyBai/rise",
+    "Alexxx3000000/price-bot-backend",
+    "maigurski/indoor-outdoor-recsys",
+    "elortahor12/readme",
+    "elortahor12/readme1",
+    "ujjuanku/astra-mini-rag-live",
+    "ujjuanku/astra-mini-rag",
+    "coder1208/visual-product-matcher",
+    "alphaedge-ai/zero-shot-image-classification-trimming",
+    "wangihong/k-curator",
+    "Bhumish26/frameseek-api",
+    "idoyaaran/fashion-gift-concierge",
+    "John33331/sales-manager-image-ai",
+    "Yoel125/Assignment_3",
+    "MichaelGelshtein/who-do-you-look-like-emoji",
+    "Nasro31/IMAGE_EMBED",
+    "s1ngledoge/Image-Retrieval-System",
+    "svc-n8n/clip-embed",
+    "spx-mikey/AI-screenshot-analyzer",
+    "soychick/aitag-backend",
+    "Chronoptryx/perfectfit-api",
+    "meta-artem/fashion-ranking-clip-baseline",
+    "Hussam07/souqlens"
+  ],
+  "createdAt": "2022-03-02T23:29:05.000Z",
+  "usedStorage": 2420865023
+}

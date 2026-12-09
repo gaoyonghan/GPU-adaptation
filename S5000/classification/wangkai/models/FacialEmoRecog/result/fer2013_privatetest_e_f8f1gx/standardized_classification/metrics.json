@@ -1,0 +1,183 @@
+{
+  "schema": "model-eval/metrics/v1",
+  "task": "image_classification",
+  "protocol": "model-eval/score-classification/v1",
+  "model": "Rajaram1996/FacialEmoRecog",
+  "dataset": {
+    "id": "FER2013",
+    "split": "PrivateTest",
+    "scope": "selected original CSV rows from the declared Usage split",
+    "sources": [
+      {
+        "file": "fer2013.csv",
+        "bytes": 301072766,
+        "mtime_ns": 1795657861676790799,
+        "sha256": "3b8d9617d1017f34733c8f2474d7784c563ce86c40a86ac12c2d37cc968f871b",
+        "rows": 35887,
+        "usage_counts": {
+          "Training": 28709,
+          "PublicTest": 3589,
+          "PrivateTest": 3589
+        },
+        "selected_split": "PrivateTest",
+        "split_rows": 3589,
+        "selected_rows": 3589,
+        "row_index_basis": "zero-based data row excluding the CSV header"
+      }
+    ],
+    "label_mapping": {
+      "schema": "wk/fer2013-label-mapping/v1",
+      "source_labels": [
+        "angry",
+        "disgust",
+        "fear",
+        "happy",
+        "sad",
+        "surprise",
+        "neutral"
+      ],
+      "model_labels": [
+        "anger",
+        "contempt",
+        "disgust",
+        "fear",
+        "happy",
+        "neutral",
+        "sadness",
+        "surprise"
+      ],
+      "source_to_model": {
+        "0": 0,
+        "1": 2,
+        "2": 3,
+        "3": 4,
+        "4": 6,
+        "5": 7,
+        "6": 5
+      },
+      "unobserved_model_classes": [
+        {
+          "id": 1,
+          "name": "contempt"
+        }
+      ],
+      "qualification": "FER2013 ground truth is mapped by expression semantics into the checkpoint's eight-class label space. All eight prediction classes are retained."
+    }
+  },
+  "metric_unit": "fraction",
+  "metrics": {
+    "accuracy": 0.3365840066870995,
+    "top1_accuracy": 0.3365840066870995,
+    "top5_accuracy": 0.7626079687935358,
+    "balanced_accuracy": 0.365222556418148,
+    "macro_precision_over_evaluated_target_classes": 0.34841671459915313,
+    "macro_recall_over_evaluated_target_classes": 0.365222556418148,
+    "macro_f1_over_evaluated_target_classes": 0.2629476105124412,
+    "weighted_f1": 0.32629307475109914
+  },
+  "metric_status": {
+    "top5_accuracy": "computed"
+  },
+  "per_class": [
+    {
+      "category_id": 0,
+      "support": 491,
+      "precision": 0.224,
+      "recall": 0.11405295315682282,
+      "f1": 0.15114709851551958
+    },
+    {
+      "category_id": 2,
+      "support": 55,
+      "precision": 0.04463208685162847,
+      "recall": 0.6727272727272727,
+      "f1": 0.083710407239819
+    },
+    {
+      "category_id": 3,
+      "support": 528,
+      "precision": 0.2345679012345679,
+      "recall": 0.03598484848484849,
+      "f1": 0.06239737274220033
+    },
+    {
+      "category_id": 4,
+      "support": 879,
+      "precision": 0.7921419518377694,
+      "recall": 0.7110352673492605,
+      "f1": 0.749400479616307
+    },
+    {
+      "category_id": 5,
+      "support": 626,
+      "precision": 0.4672897196261682,
+      "recall": 0.1597444089456869,
+      "f1": 0.23809523809523808
+    },
+    {
+      "category_id": 6,
+      "support": 594,
+      "precision": 0.37037037037037035,
+      "recall": 0.06734006734006734,
+      "f1": 0.11396011396011396
+    },
+    {
+      "category_id": 7,
+      "support": 416,
+      "precision": 0.30591497227356745,
+      "recall": 0.7956730769230769,
+      "f1": 0.44192256341789055
+    }
+  ],
+  "scope": {
+    "images": 3589,
+    "completed_images": 3589,
+    "categories": 8
+  },
+  "evaluation": {
+    "task": "single_label_classification",
+    "top_k": [
+      1,
+      5
+    ],
+    "top5_when_classes_below_five": "not_applicable",
+    "top5_when_ranking_missing": "unavailable",
+    "ranking": "preserve_native_order_no_new_tie_break",
+    "macro_labels": "observed_ground_truth_classes",
+    "zero_division": 0,
+    "unit": "fraction",
+    "sample_weight": "uniform"
+  },
+  "qualification": "FER2013 ground truth is mapped by expression semantics into the checkpoint's eight-class label space. All eight prediction classes are retained.",
+  "native_execution": [
+    {
+      "entry_point": "/home/ecs-user/model inference for GPU adaptation/classification/wk/models/FacialEmoRecog/inference.py",
+      "device": "musa:0",
+      "precision": "float32",
+      "visible_gpu_count": 1,
+      "checkpoint_revision": "ee1c67a8a4f7d02dd5fe8e0b514009513a4d5b68"
+    }
+  ],
+  "limitations": [
+    "FER2013 has no contempt ground truth; predictions retain the complete eight-class head.",
+    "Macro metrics follow the public evaluator over the seven observed ground-truth classes.",
+    "The author has not established whether checkpoint training overlaps this FER2013 split."
+  ],
+  "evaluator": {
+    "name": "scikit-learn.metrics",
+    "version": "1.7.2",
+    "functions": [
+      "accuracy_score",
+      "precision_recall_fscore_support"
+    ],
+    "top5": "accuracy_score of GT membership in native ordered top5",
+    "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+    "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+  },
+  "input_sha256": {
+    "annotations.json": "6367c9a51add5b5eeda514a10288f47122c3398bc81c706a18ab198aa847d6c8",
+    "predictions.json": "4f7d2185194f74014061cbb9b5551bd3cdb8e07907d2b753d502cbd3eaf581e6"
+  },
+  "protocol_sha256": "2e726dd99bc217c7fa62bda32018e02faa34469113c3d174ad05610d78363351",
+  "inference_executed": false
+}

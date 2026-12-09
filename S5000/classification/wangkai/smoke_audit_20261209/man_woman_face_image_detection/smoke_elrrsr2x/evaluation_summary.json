@@ -1,0 +1,105 @@
+{
+  "state": "completed",
+  "task": "classification",
+  "results": [
+    {
+      "bundle": "/workspace/classification/wk/models/man_woman_face_image_detection/result/smoke_elrrsr2x/standardized_classification",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "image_classification",
+        "protocol": "model-eval/score-classification/v1",
+        "model": "dima806/man_woman_face_image_detection",
+        "dataset": {
+          "id": "FairFace",
+          "revision": "local_sha256_snapshot",
+          "split": "validation",
+          "ground_truth_manifest": "/workspace/classification/wk/models/man_woman_face_image_detection/result/smoke_elrrsr2x/ground_truth_manifest.json",
+          "manifest_sha256": "e9bf5d3f7e9035bf0c5d2fc2d4173107b225b534ca7535e5e6233c5480274386"
+        },
+        "metric_unit": "fraction",
+        "metrics": {
+          "accuracy": 0.84375,
+          "top1_accuracy": 0.84375,
+          "top5_accuracy": null,
+          "balanced_accuracy": 0.84375,
+          "macro_precision_over_evaluated_target_classes": 0.8562753036437247,
+          "macro_recall_over_evaluated_target_classes": 0.84375,
+          "macro_f1_over_evaluated_target_classes": 0.8423645320197044,
+          "weighted_f1": 0.8423645320197044
+        },
+        "metric_status": {
+          "top5_accuracy": "not_applicable_fewer_than_five_classes"
+        },
+        "per_class": [
+          {
+            "category_id": 0,
+            "support": 16,
+            "precision": 0.7894736842105263,
+            "recall": 0.9375,
+            "f1": 0.8571428571428571
+          },
+          {
+            "category_id": 1,
+            "support": 16,
+            "precision": 0.9230769230769231,
+            "recall": 0.75,
+            "f1": 0.8275862068965517
+          }
+        ],
+        "scope": {
+          "images": 32,
+          "completed_images": 32,
+          "categories": 2
+        },
+        "evaluation": {
+          "task": "single_label_classification",
+          "top_k": [
+            1,
+            5
+          ],
+          "top5_when_classes_below_five": "not_applicable",
+          "top5_when_ranking_missing": "unavailable",
+          "ranking": "preserve_native_order_no_new_tie_break",
+          "macro_labels": "observed_ground_truth_classes",
+          "zero_division": 0,
+          "unit": "fraction",
+          "sample_weight": "uniform"
+        },
+        "qualification": "FairFace validation gender annotations: Male=0 to man=0, Female=1 to woman=1. Measures agreement with dataset binary annotations; training overlap unknown. Root parquet only; identical 0.25 copy excluded. Top-5 not applicable.",
+        "native_execution": [
+          {
+            "entry_point": "/workspace/classification/wk/models/man_woman_face_image_detection/inference.py",
+            "device": "musa:0",
+            "precision": "float32",
+            "visible_gpu_count": 1,
+            "tf32_enabled": false,
+            "attention_implementation": "eager",
+            "checkpoint_revision": "ecab7935ec1df4243f7832b87df94b4cd1530502",
+            "native_logits_shape": [
+              null,
+              2
+            ]
+          }
+        ],
+        "limitations": [],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.6.1",
+          "functions": [
+            "accuracy_score",
+            "precision_recall_fscore_support"
+          ],
+          "top5": "accuracy_score of GT membership in native ordered top5",
+          "source_sha256": "b3c7a8397c0726ea38a361f7fd827c352fc6ea6d22a6f84e27ef12c993bdc4a5",
+          "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        },
+        "input_sha256": {
+          "annotations.json": "0b2698712918b7c64215bf2918a163e6508e5f70b1eee00074172167e23c4d60",
+          "predictions.json": "7678898059f55fa7df460fcc64d84d4a84687024b96e3632aa97317af65ecc78"
+        },
+        "protocol_sha256": "143b8e7c0c721c83448b048971c5dcfed3387c8ca9c425640e2272c69f69ed68",
+        "inference_executed": false
+      }
+    }
+  ]
+}

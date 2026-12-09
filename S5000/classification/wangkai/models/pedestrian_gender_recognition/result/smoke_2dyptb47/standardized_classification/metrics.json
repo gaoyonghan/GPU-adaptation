@@ -1,0 +1,94 @@
+{
+  "schema": "model-eval/metrics/v1",
+  "task": "image_classification",
+  "protocol": "model-eval/score-classification/v1",
+  "model": "NTQAI/pedestrian_gender_recognition",
+  "dataset": {
+    "id": "nateraw/fairface",
+    "revision": "1b19d5ff144c0f77eed8860583d1bad21a645559",
+    "split": "validation",
+    "ground_truth_manifest": "/home/ecs-user/model inference for GPU adaptation/dataset/FairFace/val.pt",
+    "manifest_sha256": "84872ed6677728e503cef760ae012a49a7c643144313fce2d03fe660a0ebc437"
+  },
+  "metric_unit": "fraction",
+  "metrics": {
+    "accuracy": 0.9090909090909091,
+    "top1_accuracy": 0.9090909090909091,
+    "top5_accuracy": null,
+    "balanced_accuracy": 0.9080882352941176,
+    "macro_precision_over_evaluated_target_classes": 0.9111111111111111,
+    "macro_recall_over_evaluated_target_classes": 0.9080882352941176,
+    "macro_f1_over_evaluated_target_classes": 0.9087557603686636,
+    "weighted_f1": 0.9089233347297864
+  },
+  "metric_status": {
+    "top5_accuracy": "not_applicable_fewer_than_five_classes"
+  },
+  "per_class": [
+    {
+      "category_id": 0,
+      "support": 17,
+      "precision": 0.8888888888888888,
+      "recall": 0.9411764705882353,
+      "f1": 0.9142857142857143
+    },
+    {
+      "category_id": 1,
+      "support": 16,
+      "precision": 0.9333333333333333,
+      "recall": 0.875,
+      "f1": 0.9032258064516129
+    }
+  ],
+  "scope": {
+    "images": 33,
+    "completed_images": 33,
+    "categories": 2
+  },
+  "evaluation": {
+    "task": "single_label_classification",
+    "top_k": [
+      1,
+      5
+    ],
+    "top5_when_classes_below_five": "not_applicable",
+    "top5_when_ranking_missing": "unavailable",
+    "ranking": "preserve_native_order_no_new_tie_break",
+    "macro_labels": "observed_ground_truth_classes",
+    "zero_division": 0,
+    "unit": "fraction",
+    "sample_weight": "uniform"
+  },
+  "qualification": "FairFace validation face images; Female=0 and Male=1 mapped by source label; native ranking preserved; not a PETA pedestrian benchmark.",
+  "native_execution": [
+    {
+      "entry_point": "/home/ecs-user/model inference for GPU adaptation/classification/wk/models/pedestrian_gender_recognition/inference.py",
+      "device": "musa:0",
+      "precision": "float32",
+      "visible_gpu_count": 1,
+      "checkpoint_revision": "5bbae752fe1c7793c43f727b94198f385e53e2a6",
+      "native_logits_shape": [
+        null,
+        2
+      ]
+    }
+  ],
+  "limitations": [],
+  "evaluator": {
+    "name": "scikit-learn.metrics",
+    "version": "1.7.2",
+    "functions": [
+      "accuracy_score",
+      "precision_recall_fscore_support"
+    ],
+    "top5": "accuracy_score of GT membership in native ordered top5",
+    "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+    "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+  },
+  "input_sha256": {
+    "annotations.json": "5136d25a28d097f2ae61f44ca79f12826e5fe026bc20a146ee16c4c10ecb741d",
+    "predictions.json": "166ddd7223dbeacf8cda531eab1229d57f445f10d20d456a4335c8467cc1a214"
+  },
+  "protocol_sha256": "d624e7d1a231eac693dc99d5c8fab77a339a834e143db6a040153329cce3e7cf",
+  "inference_executed": false
+}

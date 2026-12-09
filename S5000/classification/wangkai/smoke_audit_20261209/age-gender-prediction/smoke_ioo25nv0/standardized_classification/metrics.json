@@ -1,0 +1,95 @@
+{
+  "schema": "model-eval/metrics/v1",
+  "task": "image_classification",
+  "protocol": "model-eval/score-classification/v1",
+  "model": "abhilash88/age-gender-prediction",
+  "dataset": {
+    "id": "vtsouval/utkface-cropped",
+    "split": "train (evaluation use; training overlap unverified)",
+    "source": "/workspace/dataset/utkface/data-00000-of-00001.arrow",
+    "source_sha256": "08c997dc9d42ab621cb350ac6948aca2bec786b2a71318e201829334b182f436"
+  },
+  "metric_unit": "fraction",
+  "metrics": {
+    "accuracy": 0.96875,
+    "top1_accuracy": 0.96875,
+    "top5_accuracy": null,
+    "balanced_accuracy": 0.96875,
+    "macro_precision_over_evaluated_target_classes": 0.9705882352941176,
+    "macro_recall_over_evaluated_target_classes": 0.96875,
+    "macro_f1_over_evaluated_target_classes": 0.9687194525904204,
+    "weighted_f1": 0.9687194525904204
+  },
+  "metric_status": {
+    "top5_accuracy": "not_applicable_fewer_than_five_classes"
+  },
+  "per_class": [
+    {
+      "category_id": 0,
+      "support": 16,
+      "precision": 1.0,
+      "recall": 0.9375,
+      "f1": 0.967741935483871
+    },
+    {
+      "category_id": 1,
+      "support": 16,
+      "precision": 0.9411764705882353,
+      "recall": 1.0,
+      "f1": 0.9696969696969697
+    }
+  ],
+  "scope": {
+    "images": 32,
+    "completed_images": 32,
+    "categories": 2
+  },
+  "evaluation": {
+    "task": "single_label_classification",
+    "top_k": [
+      1,
+      5
+    ],
+    "top5_when_classes_below_five": "not_applicable",
+    "top5_when_ranking_missing": "unavailable",
+    "ranking": "preserve_native_order_no_new_tie_break",
+    "macro_labels": "observed_ground_truth_classes",
+    "zero_division": 0,
+    "unit": "fraction",
+    "sample_weight": "uniform"
+  },
+  "qualification": "Gender head sigmoid; Female if p>=0.5; Male otherwise.",
+  "native_execution": [
+    {
+      "entry_point": "/workspace/classification/wk/models/age-gender-prediction/inference.py",
+      "device": "musa:0",
+      "precision": "float32",
+      "visible_gpu_count": 1,
+      "checkpoint_revision": "197eea7efe525284e55f82d51368c43d18a7f5b2",
+      "native_logits_shape": [
+        null,
+        2
+      ]
+    }
+  ],
+  "limitations": [
+    "Local dataset is published train split; model trained on UTKFace; overlap unknown. Metrics not independent test performance."
+  ],
+  "evaluator": {
+    "name": "scikit-learn.metrics",
+    "version": "1.6.1",
+    "functions": [
+      "accuracy_score",
+      "precision_recall_fscore_support"
+    ],
+    "top5": "accuracy_score of GT membership in native ordered top5",
+    "source_sha256": "b3c7a8397c0726ea38a361f7fd827c352fc6ea6d22a6f84e27ef12c993bdc4a5",
+    "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+  },
+  "input_sha256": {
+    "annotations.json": "06db73f93e67e1175954fe98de62889cff7e26e59e218aae6bb0244dbdc91003",
+    "predictions.json": "47a1dba2d705c5d4e76260fdfdf0e38679adf2b599d089133b4df5c41e88d204"
+  },
+  "protocol_sha256": "6611d4c17ab7c727b3191f8bacbe36b1969ff98bb92839da23662573b230832c",
+  "inference_executed": false
+}

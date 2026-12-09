@@ -1,0 +1,82 @@
+{
+  "_id": "6666a772fe3f9a63dd847e07",
+  "id": "apple/coreml-FastViT-T8",
+  "private": false,
+  "pipeline_tag": "image-classification",
+  "library_name": "coreml",
+  "tags": [
+    "coreml",
+    "image-classification",
+    "dataset:imagenet-1k",
+    "arxiv:2303.14189",
+    "license:other",
+    "region:us"
+  ],
+  "downloads": 50,
+  "likes": 18,
+  "modelId": "apple/coreml-FastViT-T8",
+  "author": "apple",
+  "sha": "b42811edaa9f7ca6d79eeada204227704484c881",
+  "lastModified": "2024-06-13T22:42:10.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "tags": [
+      "image-classification"
+    ],
+    "library_name": "coreml",
+    "license": "other",
+    "license_name": "apple-ascl",
+    "license_link": "LICENSE",
+    "datasets": [
+      "imagenet-1k"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "edcdc72315a8d2b3bddf830cccdb3cc8866ce8a8",
+      "size": 1561
+    },
+    {
+      "rfilename": "FastViTT8F16.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+      "blobId": "8b5cc1a12a7653343d3c7de695267f35a533a407",
+      "size": 133790,
+      "lfs": {
+        "sha256": "485b6f8e9a7412337879a2691f7d7dccd1cfc2174d57a37ae4c5c104eaa0c1f4",
+        "size": 133790,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "FastViTT8F16.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+      "blobId": "b1cdc3dfc26ed4b97051be5d3f221f7eaafed962",
+      "size": 7992208,
+      "lfs": {
+        "sha256": "409fd89fff8c96223bc26f95a390f8d7f9bc026f9e6ca0cd2b795148a1a41660",
+        "size": 7992208,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "FastViTT8F16.mlpackage/Manifest.json",
+      "blobId": "c7676d9f646ca003f5d5b8eb7db175242ae21974",
+      "size": 617
+    },
+    {
+      "rfilename": "LICENSE",
+      "blobId": "725efae3774114e62e600a29fd2e2bc63b3deedf",
+      "size": 2671
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "c3b245509382b02c2c6de105076322b79de94042",
+      "size": 2947
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2024-06-10T07:12:50.000Z",
+  "usedStorage": 9793773
+}

@@ -1,0 +1,75 @@
+{
+  "model": "NTQAI/pedestrian_gender_recognition",
+  "checkpoint_revision": "5bbae752fe1c7793c43f727b94198f385e53e2a6",
+  "dataset": "nateraw/fairface",
+  "dataset_revision": "1b19d5ff144c0f77eed8860583d1bad21a645559",
+  "split": "validation",
+  "image_dir": "/workspace/dataset/FairFace",
+  "ground_truth_manifest": "/workspace/dataset/FairFace/val.pt",
+  "manifest_sha256": "84872ed6677728e503cef760ae012a49a7c643144313fce2d03fe660a0ebc437",
+  "manifest_images": 10954,
+  "class_count": 2,
+  "is_full_split": false,
+  "device": "musa:0",
+  "device_name": "MTT S5000",
+  "musa_visible_devices": "0",
+  "visible_gpu_count": 1,
+  "precision": "float32",
+  "batch_size": 4,
+  "num_workers": 0,
+  "torch_version": "2.11.0.post2+musa5.2.0",
+  "torch_musa_version": "2.11.0.post2+musa5.2.0",
+  "transformers_version": "4.57.6",
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "preprocessing": {
+    "_processor_class": null,
+    "do_resize": true,
+    "size": {
+      "height": 224,
+      "width": 224
+    },
+    "resample": 2,
+    "do_center_crop": false,
+    "crop_size": {
+      "height": 224,
+      "width": 224
+    },
+    "do_rescale": true,
+    "rescale_factor": 0.00392156862745098,
+    "do_normalize": true,
+    "image_mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "do_reduce_labels": false,
+    "image_processor_type": "BeitImageProcessor"
+  },
+  "images": 32,
+  "top1_correct": 29,
+  "top1_accuracy_pct": 90.625,
+  "top5_accuracy_pct": null,
+  "warmup_batches": 1,
+  "elapsed_seconds": 11.589225217700005,
+  "images_per_second": 2.76118544586803,
+  "forward_total_seconds": 0.13398803398013115,
+  "mean_forward_ms_per_image": 4.187126061879098,
+  "timing_note": "GPU-synchronized forward timing excludes warmup; elapsed time includes warmup, batch preparation and prediction output; dataset loading and source-file checksum verification occur before timing; scoring time is separate.",
+  "peak_allocated_gib": 0.3533024787902832,
+  "predictions": "predictions.jsonl",
+  "scoring_seconds": 1.7817759532481432,
+  "metrics": "standardized_classification/metrics.json",
+  "evaluation_summary": "evaluation_summary.json",
+  "log": "run.log",
+  "status": "status.json",
+  "run_record": "run_record.json"
+}

@@ -1,0 +1,172 @@
+{
+  "state": "completed",
+  "task": "classification",
+  "results": [
+    {
+      "bundle": "/home/ecs-user/model inference for GPU adaptation/classification/wk/models/nsfwfilter/result/nsfw_multidomain_6tcoc474/standardized_classification",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "image_classification",
+        "protocol": "model-eval/score-classification/v1",
+        "model": "sanali209/nsfwfilter",
+        "dataset": {
+          "id": "local/NSFW-MultiDomain-Classification",
+          "scope": "selected rows from the available local Parquet shards",
+          "sources": [
+            {
+              "file": "Nsfw_MultiDomain281%29.parquet",
+              "bytes": 503607308,
+              "mtime_ns": 1794929213850822789,
+              "sha256": "7fcc113a8230af4a69380549cfa8ad198474b2a6bd3b963ca185a1246a1dc259",
+              "rows": 7100,
+              "selected_rows": 7100
+            },
+            {
+              "file": "Nsfw_MultiDomain282%29.parquet",
+              "bytes": 504315272,
+              "mtime_ns": 1794929216118738294,
+              "sha256": "1e20f2550f15de5a7f270e80e984e09fff278bfbc1bc84e2afc8d60602c25d00",
+              "rows": 6600,
+              "selected_rows": 6600
+            },
+            {
+              "file": "Nsfw_MultiDomain283%29.parquet",
+              "bytes": 526556563,
+              "mtime_ns": 1794929218362654694,
+              "sha256": "44fc56c1937d75c9678d2074f88840fe77bfb4d2f851c9092fe986b615bc5eee",
+              "rows": 1300,
+              "selected_rows": 1300
+            },
+            {
+              "file": "Nsfw_MultiDomain284%29.parquet",
+              "bytes": 500369989,
+              "mtime_ns": 1794929220426577800,
+              "sha256": "bf7aaa19b30419ce6a4fb96626aed75c6dcfa9b8ae63e0dc057b8bc178ce77d5",
+              "rows": 6400,
+              "selected_rows": 6400
+            },
+            {
+              "file": "Nsfw_MultiDomain285%29.parquet",
+              "bytes": 302013016,
+              "mtime_ns": 1794929221650532200,
+              "sha256": "eba770c9579d247e627e12b313e167c64b5b365885af4211c139292e6dadd365",
+              "rows": 5083,
+              "selected_rows": 5083
+            }
+          ],
+          "label_mapping": {
+            "schema": "wk/nsfwfilter-label-projection/v1",
+            "source_labels": [
+              "anime drawing",
+              "hentai",
+              "neutral",
+              "porn",
+              "sexy"
+            ],
+            "model_labels": [
+              "explicit",
+              "general",
+              "sensitive"
+            ],
+            "source_to_model": {
+              "0": 1,
+              "1": 0,
+              "2": 1,
+              "3": 0,
+              "4": 2
+            },
+            "qualification": "External NSFW evaluation with an approximate five-to-three label projection."
+          }
+        },
+        "metric_unit": "fraction",
+        "metrics": {
+          "accuracy": 0.7757051693539252,
+          "top1_accuracy": 0.7757051693539252,
+          "top5_accuracy": null,
+          "balanced_accuracy": 0.7411299825230876,
+          "macro_precision_over_evaluated_target_classes": 0.7426016532946881,
+          "macro_recall_over_evaluated_target_classes": 0.7411299825230876,
+          "macro_f1_over_evaluated_target_classes": 0.7418022642242575,
+          "weighted_f1": 0.7748314568392924
+        },
+        "metric_status": {
+          "top5_accuracy": "not_applicable_fewer_than_five_classes"
+        },
+        "per_class": [
+          {
+            "category_id": 0,
+            "support": 9780,
+            "precision": 0.7916245195225572,
+            "recall": 0.8002044989775051,
+            "f1": 0.795891386148683
+          },
+          {
+            "category_id": 1,
+            "support": 11103,
+            "precision": 0.8567084078711986,
+            "recall": 0.8626497343060434,
+            "f1": 0.859668805816093
+          },
+          {
+            "category_id": 2,
+            "support": 5600,
+            "precision": 0.5794720324903083,
+            "recall": 0.5605357142857142,
+            "f1": 0.5698466007079968
+          }
+        ],
+        "scope": {
+          "images": 26483,
+          "completed_images": 26483,
+          "categories": 3
+        },
+        "evaluation": {
+          "task": "single_label_classification",
+          "top_k": [
+            1,
+            5
+          ],
+          "top5_when_classes_below_five": "not_applicable",
+          "top5_when_ranking_missing": "unavailable",
+          "ranking": "preserve_native_order_no_new_tie_break",
+          "macro_labels": "observed_ground_truth_classes",
+          "zero_division": 0,
+          "unit": "fraction",
+          "sample_weight": "uniform"
+        },
+        "qualification": "External NSFW evaluation with an approximate five-to-three label projection.",
+        "native_execution": [
+          {
+            "entry_point": "/home/ecs-user/model inference for GPU adaptation/classification/wk/models/nsfwfilter/inference.py",
+            "device": "musa:0",
+            "precision": "float32",
+            "visible_gpu_count": 1,
+            "checkpoint_revision": "64a6c48f57721d3a9f28021fe24a9c0af7b9ce2b"
+          }
+        ],
+        "limitations": [
+          "Five source labels are approximately mapped to explicit, general and sensitive.",
+          "The external dataset mixes anime drawings and photographic images.",
+          "Overlap with the checkpoint training data has not been independently audited."
+        ],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.7.2",
+          "functions": [
+            "accuracy_score",
+            "precision_recall_fscore_support"
+          ],
+          "top5": "accuracy_score of GT membership in native ordered top5",
+          "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+          "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        },
+        "input_sha256": {
+          "annotations.json": "f8bcd71387be5d9efcb204f9927c2052402e66028369f70e243b6160b648dc07",
+          "predictions.json": "2dc68fc969b8eb8ef24ec37d6cb125723f902b94bd891c19b8871c584948576a"
+        },
+        "protocol_sha256": "cee5b8116ca6edcd3ca12c7a1adbc1aa9ea28504c19ab89f40989f4b35351a69",
+        "inference_executed": false
+      }
+    }
+  ]
+}

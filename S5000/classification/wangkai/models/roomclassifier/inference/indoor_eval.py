@@ -1,0 +1,58 @@
+import json
+from time import perf_counter
+import torch
+
+
+@torch.inference_mode()
+def evaluate(model, loader, device, dtype, warmup, output, progress):
+    samples = len(loader.dataset)
+    processed = correct1 = correct5 = 0
+    forward_seconds = 0.0
+    next_report = 1000
+    started = perf_counter()
+    for batch_index, (pixels, targets, names) in enumerate(loader):
+        pixels = pixels.to(device=device, dtype=dtype)
+        if batch_index == 0:
+            for _ in range(warmup):
+                model(pixel_values=pixels).logits
+
+        torch.musa.synchronize(device)
+        forward_start = perf_counter()
+        logits = model(pixel_values=pixels).logits
+        torch.musa.synchronize(device)
+        forward_seconds += perf_counter() - forward_start
+
+        logits = logits.float().cpu()
+        if logits.shape != (len(names), model.config.num_labels) or not logits.isfinite().all().item():
+            raise RuntimeError(f"Unexpected or non-finite logits after {processed} images.")
+        scores, indices = logits.softmax(dim=1).topk(5, dim=1)
+        for name, target, ids, values in zip(names, targets.tolist(), indices.tolist(), scores.tolist()):
+            correct1 += ids[0] == target
+            correct5 += target in ids
+            row = {
+                "image": name,
+                "ground_truth_id": target,
+                "top5": [
+                    {"id": idx, "label": model.config.id2label[idx], "score": score}
+                    for idx, score in zip(ids, values)
+                ],
+            }
+            output.write(json.dumps(row, ensure_ascii=False) + "\n")
+        processed += len(names)
+        if processed >= next_report or processed == samples:
+            elapsed = perf_counter() - started
+            print(f"Processed {processed:,}/{samples:,} images ({processed / elapsed:.1f} img/s).", flush=True)
+            output.flush()
+            progress(processed)
+            next_report = (processed // 1000 + 1) * 1000
+
+    if processed != samples:
+        raise RuntimeError(f"Evaluated {processed} / {samples} validation images.")
+    return {
+        "images": processed,
+        "top1_correct": correct1,
+        "top5_correct": correct5,
+        "forward_seconds": forward_seconds,
+        "elapsed_seconds": perf_counter() - started,
+    }
+

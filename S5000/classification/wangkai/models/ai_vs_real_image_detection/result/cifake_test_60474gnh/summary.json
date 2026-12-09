@@ -1,0 +1,79 @@
+{
+  "model": "dima806/ai_vs_real_image_detection",
+  "checkpoint_revision": "5d647683672ffd0080441f4e8b4345934c44cc61",
+  "dataset": "CIFAKE",
+  "qualification": "CIFAKE test labels mapped by class name into the model's binary label order.",
+  "label_mapping": {
+    "schema": "wk/cifake-label-mapping/v1",
+    "source_labels": [
+      "FAKE",
+      "REAL"
+    ],
+    "model_labels": [
+      "REAL",
+      "FAKE"
+    ],
+    "source_to_model": {
+      "0": 1,
+      "1": 0
+    },
+    "qualification": "CIFAKE test labels mapped by class name into the model's binary label order."
+  },
+  "device": "musa:0",
+  "device_name": "MTT S5000",
+  "musa_visible_devices": "4",
+  "visible_gpu_count": 1,
+  "precision": "float32",
+  "batch_size": 16,
+  "num_workers": 4,
+  "versions": {
+    "torch": "2.11.0.post2+musa5.2.0",
+    "torch-musa": "2.11.0.post2+musa5.2.0",
+    "transformers": "4.51.3",
+    "pillow": "12.3.0",
+    "pyarrow": "25.0.1",
+    "scikit-learn": "1.7.2"
+  },
+  "images": 20000,
+  "available_rows": 20000,
+  "source_label_counts": {
+    "0": 10000,
+    "1": 10000
+  },
+  "mapped_label_counts": {
+    "1": 10000,
+    "0": 10000
+  },
+  "top1_accuracy_pct": 98.41,
+  "macro_f1": 0.9840996921700405,
+  "metrics": {
+    "accuracy": 0.9841,
+    "top1_accuracy": 0.9841,
+    "top5_accuracy": null,
+    "balanced_accuracy": 0.9841,
+    "macro_precision_over_evaluated_target_classes": 0.98413749160735,
+    "macro_recall_over_evaluated_target_classes": 0.9841,
+    "macro_f1_over_evaluated_target_classes": 0.9840996921700405,
+    "weighted_f1": 0.9840996921700403
+  },
+  "metric_status": {
+    "top5_accuracy": "not_applicable_fewer_than_five_classes"
+  },
+  "preparation_seconds": 0.1549414824694395,
+  "model_load_seconds": 0.20029489696025848,
+  "warmup_batches": 2,
+  "elapsed_seconds": 64.41026483569294,
+  "images_per_second": 310.5095135227111,
+  "forward_total_seconds": 41.74079808499664,
+  "mean_forward_ms_per_image": 2.087039904249832,
+  "mean_forward_ms_per_batch": 33.392638467997315,
+  "scoring_seconds": 1.0115486904978752,
+  "timing_note": "Forward timing synchronizes MUSA and excludes warmup. Loop elapsed time includes warmup, data loading and prediction writes.",
+  "peak_allocated_gib": 0.44583654403686523,
+  "metrics_file": "standardized_classification/metrics.json",
+  "predictions": "predictions.jsonl",
+  "evaluation_summary": "evaluation_summary.json",
+  "log": "run.log",
+  "status": "status.json",
+  "run_record": "run_record.json"
+}

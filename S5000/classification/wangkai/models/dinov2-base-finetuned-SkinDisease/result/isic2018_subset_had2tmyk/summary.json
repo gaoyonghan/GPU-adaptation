@@ -1,0 +1,87 @@
+{
+  "model": "Jayanth2002/dinov2-base-finetuned-SkinDisease",
+  "checkpoint_revision": "96253b3322eb2ef178270bb22bf7bfb71354e312",
+  "dataset": "ISIC2018 Task3 five-class subset",
+  "split": "official test subset",
+  "image_dir": "/mnt/data/model inference for GPU adaptation/dataset/ISIC2018",
+  "manifest_images": 1252,
+  "metrics_detail": {
+    "accuracy": 0.23961661341853036,
+    "top1_accuracy": 0.23961661341853036,
+    "top5_accuracy": 0.7899361022364217,
+    "balanced_accuracy": 0.398211662543892,
+    "macro_precision_over_evaluated_target_classes": 0.7867598513668336,
+    "macro_recall_over_evaluated_target_classes": 0.398211662543892,
+    "macro_f1_over_evaluated_target_classes": 0.3376856422518629,
+    "weighted_f1": 0.33041383019409715
+  },
+  "qualification": "1252 ISIC2018 test images from MEL/NV/BCC/DF/VASC; all 31 model outputs retained; AKIEC/BKL excluded; training overlap unknown.",
+  "device": "musa:0",
+  "device_name": "MTT S5000",
+  "musa_visible_devices": "7",
+  "visible_gpu_count": 1,
+  "precision": "float32",
+  "batch_size": 16,
+  "num_workers": 4,
+  "torch_version": "2.11.0.post2+musa5.2.0",
+  "torch_musa_version": "2.11.0.post2+musa5.2.0",
+  "transformers_version": "4.51.3",
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "image_processor": {
+    "_processor_class": null,
+    "image_processor_type": "BitImageProcessor",
+    "do_resize": true,
+    "size": {
+      "shortest_edge": 256
+    },
+    "resample": 3,
+    "do_center_crop": true,
+    "crop_size": {
+      "height": 224,
+      "width": 224
+    },
+    "do_rescale": true,
+    "rescale_factor": 0.00392156862745098,
+    "do_normalize": true,
+    "image_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "image_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "do_convert_rgb": true
+  },
+  "attention_implementation": "eager",
+  "source_rows": 1512,
+  "excluded_counts": {
+    "AKIEC": 43,
+    "BKL": 217
+  },
+  "images": 1252,
+  "top1_correct": 300,
+  "top5_correct": 989,
+  "top1_accuracy_pct": 23.961661341853034,
+  "top5_accuracy_pct": 78.99361022364218,
+  "warmup_batches": 2,
+  "elapsed_seconds": 22.966646818444133,
+  "images_per_second": 54.5138352105689,
+  "forward_total_seconds": 3.5489667830988765,
+  "mean_forward_ms_per_image": 2.8346380056700293,
+  "timing_note": "GPU-synchronized forward timing excludes warmup; elapsed time includes warmup, data loading and output.",
+  "peak_allocated_gib": 0.49750471115112305,
+  "predictions": "predictions.jsonl",
+  "scoring_seconds": 0.5092079155147076,
+  "metrics": "standardized_classification/metrics.json",
+  "evaluation_summary": "evaluation_summary.json",
+  "log": "run.log",
+  "status": "status.json",
+  "run_record": "run_record.json"
+}

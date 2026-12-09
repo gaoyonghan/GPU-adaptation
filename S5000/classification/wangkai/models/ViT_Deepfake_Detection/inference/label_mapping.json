@@ -1,0 +1,16 @@
+{
+  "schema": "wk/wvolf-real-fake-mapping/v1",
+  "source_labels": [
+    "real",
+    "fake"
+  ],
+  "model_labels": [
+    "Real",
+    "Fake"
+  ],
+  "source_to_model": {
+    "0": 0,
+    "1": 1
+  },
+  "qualification": "20,000-image test split of local 140k-real-and-fake-faces, Real=0 Fake=1. Source generator metadata distinguishes Real and StyleGAN. This tests real versus GAN-generated faces, not all deepfake methods. Model training overlap has not been audited."
+}

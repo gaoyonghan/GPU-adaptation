@@ -1,0 +1,43 @@
+{
+  "model": "p1atdev/wd-swinv2-tagger-v3-hf",
+  "revision": "b09fdef86a3f9d4bf974ccaa5c87dcf846d3a2fd",
+  "dataset": "animelover/danbooru2022",
+  "dataset_revision": "1b0f7054c795b945a77ce0246d43c9597f602c59",
+  "images": 9,
+  "manifest_images": 5000,
+  "is_full_split": false,
+  "visible_gpu_count": 1,
+  "musa_visible_devices": "4",
+  "device": "musa:0",
+  "device_name": "MTT S5000",
+  "precision": "float32",
+  "threshold": 0.35,
+  "batch_size": 8,
+  "num_workers": 0,
+  "torch_version": "2.11.0.post2+musa5.2.0",
+  "torch_musa_version": "2.11.0.post2+musa5.2.0",
+  "transformers_version": "4.51.3",
+  "metrics": {
+    "mean_average_precision": 0.9300528522908437,
+    "micro_f1": 0.6256077795786061,
+    "macro_f1": 0.508844479150156
+  },
+  "metric_scope": {
+    "images": 9,
+    "model_categories": 10861,
+    "evaluated_categories": 10857,
+    "categories_with_ground_truth_positives": 229
+  },
+  "metric_unit": "fraction",
+  "forward_seconds": 0.1477331630885601,
+  "mean_forward_ms_per_image": 16.4147958987289,
+  "elapsed_seconds": 4.394706879742444,
+  "scoring_seconds": 0.8887438233941793,
+  "timing_note": "Synchronized forward excludes warmup; elapsed includes input preprocessing and probability storage, excludes dataset scan and scoring.",
+  "peak_allocated_gib": 1.4723992347717285,
+  "predictions": "standardized_multilabel/scores.npy",
+  "evaluation": "standardized_multilabel/metrics.json",
+  "mapping": "tag_mapping_report.json",
+  "log": "run.log",
+  "status": "status.json"
+}

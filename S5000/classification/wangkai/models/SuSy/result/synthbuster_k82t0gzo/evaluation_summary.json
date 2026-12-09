@@ -1,0 +1,101 @@
+{
+  "state": "completed",
+  "task": "classification",
+  "results": [
+    {
+      "bundle": "/mnt/data/model inference for GPU adaptation/classification/wk/models/SuSy/result/synthbuster_k82t0gzo/standardized_classification",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "image_classification",
+        "protocol": "model-eval/score-classification/v1",
+        "model": "HPAI-BSC/SuSy",
+        "dataset": {
+          "id": "Synthbuster",
+          "revision": "local_sha256_snapshot",
+          "split": "synthetic_only",
+          "ground_truth_manifest": "/mnt/data/model inference for GPU adaptation/classification/wk/models/SuSy/result/synthbuster_k82t0gzo/ground_truth_manifest.json",
+          "manifest_sha256": "27db87401efda4ede4768ced5a4724a5336a62642131676ff7621f1075f0e779"
+        },
+        "metric_unit": "fraction",
+        "metrics": {
+          "accuracy": 0.7197777777777777,
+          "top1_accuracy": 0.7197777777777777,
+          "top5_accuracy": null,
+          "balanced_accuracy": 0.7197777777777777,
+          "macro_precision_over_evaluated_target_classes": 1.0,
+          "macro_recall_over_evaluated_target_classes": 0.7197777777777777,
+          "macro_f1_over_evaluated_target_classes": 0.8370590515570487,
+          "weighted_f1": 0.8370590515570487
+        },
+        "metric_status": {
+          "top5_accuracy": "not_applicable_fewer_than_five_classes"
+        },
+        "per_class": [
+          {
+            "category_id": 1,
+            "support": 9000,
+            "precision": 1.0,
+            "recall": 0.7197777777777777,
+            "f1": 0.8370590515570487
+          }
+        ],
+        "scope": {
+          "images": 9000,
+          "completed_images": 9000,
+          "categories": 2
+        },
+        "evaluation": {
+          "task": "single_label_classification",
+          "top_k": [
+            1,
+            5
+          ],
+          "top5_when_classes_below_five": "not_applicable",
+          "top5_when_ranking_missing": "unavailable",
+          "ranking": "preserve_native_order_no_new_tie_break",
+          "macro_labels": "observed_ground_truth_classes",
+          "zero_division": 0,
+          "unit": "fraction",
+          "sample_weight": "uniform"
+        },
+        "qualification": "Synthbuster synthetic-only detection: no authentic samples. Report synthetic recall overall and by generator; false-positive rate, specificity, ROC-AUC and full binary performance unavailable. Native six-class probabilities preserved. Image policy: mean probabilities across up to 5 contrast-ranked native 224 patches; synthetic probability=sum of classes 1..5; threshold >0.5, ties authentic. This aggregation is explicitly chosen for this experiment, not claimed to reproduce model-card scores. No six-way attribution ground truth assumed.",
+        "native_execution": [
+          {
+            "entry_point": "/mnt/data/model inference for GPU adaptation/classification/wk/models/SuSy/inference.py",
+            "visible_gpu_count": 1,
+            "device": "musa:0",
+            "precision": "float32",
+            "checkpoint_revision": "78b4dabc543efb84384aa5605f93063c2d1b45fe",
+            "native_output_classes": [
+              "authentic",
+              "dalle-3-images",
+              "diffusiondb",
+              "midjourney-images",
+              "midjourney_tti",
+              "realisticSDXL"
+            ],
+            "image_aggregation": "mean across up to 5 contrast patches, synthetic=sum classes 1..5"
+          }
+        ],
+        "limitations": [],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.7.2",
+          "functions": [
+            "accuracy_score",
+            "precision_recall_fscore_support"
+          ],
+          "top5": "accuracy_score of GT membership in native ordered top5",
+          "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+          "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        },
+        "input_sha256": {
+          "annotations.json": "e7ea46ed0cf36684624ec6c5239ba83b1e8e22c939e568c0073e0a86fb4cb073",
+          "predictions.json": "efe786cc4740e67c18812a56b1b66a3c6bd3a188e2608db008966640ef6a3ee2"
+        },
+        "protocol_sha256": "4883c1946b295182e55960db0238e2742eb4f8a9cb8a76c3894aaf7e0db1a3df",
+        "inference_executed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "schema": "model-eval/metrics/v1",
+  "task": "image_classification",
+  "protocol": "model-eval/score-classification/v1",
+  "model": "Wvolf/ViT_Deepfake_Detection",
+  "dataset": {
+    "id": "140k-real-and-fake-faces",
+    "scope": "test split; two Parquet shards",
+    "sources": [
+      {
+        "file": "test-00000-of-00002.parquet",
+        "bytes": 287361642,
+        "mtime_ns": 1796199880170525954,
+        "sha256": "0a967c715aad66a5d46cea3f498e0ffd8e2d7ba6316e774b19815556dba76537",
+        "rows": 10000,
+        "selected_rows": 4
+      },
+      {
+        "file": "test-00001-of-00002.parquet",
+        "bytes": 286681104,
+        "mtime_ns": 1796199906101571788,
+        "sha256": "919716bbf3ad227edc5231f22521154495785ebf573fc259ff2d6188b258f8c3",
+        "rows": 10000,
+        "selected_rows": 0
+      }
+    ],
+    "label_mapping": {
+      "schema": "wk/wvolf-real-fake-mapping/v1",
+      "source_labels": [
+        "real",
+        "fake"
+      ],
+      "model_labels": [
+        "Real",
+        "Fake"
+      ],
+      "source_to_model": {
+        "0": 0,
+        "1": 1
+      },
+      "qualification": "20,000-image test split of local 140k-real-and-fake-faces, Real=0 Fake=1. Source generator metadata distinguishes Real and StyleGAN. This tests real versus GAN-generated faces, not all deepfake methods. Model training overlap has not been audited."
+    }
+  },
+  "metric_unit": "fraction",
+  "metrics": {
+    "accuracy": 0.75,
+    "top1_accuracy": 0.75,
+    "top5_accuracy": null,
+    "balanced_accuracy": 0.75,
+    "macro_precision_over_evaluated_target_classes": 0.8333333333333333,
+    "macro_recall_over_evaluated_target_classes": 0.75,
+    "macro_f1_over_evaluated_target_classes": 0.7333333333333334,
+    "weighted_f1": 0.7333333333333334
+  },
+  "metric_status": {
+    "top5_accuracy": "not_applicable_fewer_than_five_classes"
+  },
+  "per_class": [
+    {
+      "category_id": 0,
+      "support": 2,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    },
+    {
+      "category_id": 1,
+      "support": 2,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8
+    }
+  ],
+  "scope": {
+    "images": 4,
+    "completed_images": 4,
+    "categories": 2
+  },
+  "evaluation": {
+    "task": "single_label_classification",
+    "top_k": [
+      1,
+      5
+    ],
+    "top5_when_classes_below_five": "not_applicable",
+    "top5_when_ranking_missing": "unavailable",
+    "ranking": "preserve_native_order_no_new_tie_break",
+    "macro_labels": "observed_ground_truth_classes",
+    "zero_division": 0,
+    "unit": "fraction",
+    "sample_weight": "uniform"
+  },
+  "qualification": "20,000-image test split of local 140k-real-and-fake-faces, Real=0 Fake=1. Source generator metadata distinguishes Real and StyleGAN. This tests real versus GAN-generated faces, not all deepfake methods. Model training overlap has not been audited.",
+  "native_execution": [
+    {
+      "device": "cpu",
+      "purpose": "preparation only; not GPU experiment"
+    }
+  ],
+  "limitations": [
+    "Dataset labels mapped by class name to the model binary label order.",
+    "The source generator metadata covers Real and StyleGAN; it does not represent all deepfake methods.",
+    "Overlap between the model training data and this 140k-real-and-fake-faces test split has not been audited."
+  ],
+  "evaluator": {
+    "name": "scikit-learn.metrics",
+    "version": "1.7.2",
+    "functions": [
+      "accuracy_score",
+      "precision_recall_fscore_support"
+    ],
+    "top5": "accuracy_score of GT membership in native ordered top5",
+    "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+    "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+  },
+  "input_sha256": {
+    "annotations.json": "5c5012f71980c544e63de588b127e2245a6a53ad9d8951a275ecea46e51ec654",
+    "predictions.json": "882ec09e8252817faf69ad0ee6b9fd5f92977fb424d7ee03a19fd9a7efac2a4a"
+  },
+  "protocol_sha256": "4c13666203ee34e95875dec4874a6b325284a0b06318fc4e17c4cdac21924355",
+  "inference_executed": false
+}

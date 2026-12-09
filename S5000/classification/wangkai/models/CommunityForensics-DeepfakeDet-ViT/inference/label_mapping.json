@@ -1,0 +1,16 @@
+{
+  "schema": "wk/communityforensics-cifake/v1",
+  "source_labels": [
+    "FAKE",
+    "REAL"
+  ],
+  "model_labels": [
+    "REAL",
+    "FAKE"
+  ],
+  "source_to_model": {
+    "0": 1,
+    "1": 0
+  },
+  "qualification": "CIFAKE test binary evaluation. Original single logit z converted to P(FAKE)=sigmoid(z), P(REAL)=1-P(FAKE); fake iff z>0. CIFAKE 32x32 images are upscaled to the model input; training overlap unknown."
+}
