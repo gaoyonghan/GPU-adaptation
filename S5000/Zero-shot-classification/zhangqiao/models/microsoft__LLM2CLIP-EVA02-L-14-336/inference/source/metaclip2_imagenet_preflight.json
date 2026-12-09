@@ -1,0 +1,29 @@
+{
+  "model_id": "facebook/metaclip-2-worldwide-huge-quickgelu",
+  "checkpoint_revision": "c139061af7b10fdb2e754b60d2b1182a3d5526c2",
+  "published_name": "Meta CLIP 2 H/14(224) Worldwide 29B",
+  "dataset": "ILSVRC/imagenet-1k",
+  "revision": "49e2ee26f3810fb5a7536bbf732a7b07389a47b5",
+  "split": "validation",
+  "test_images": 50000,
+  "metric": "zero-shot single-label Top-1 accuracy",
+  "reference_percent": 81.3,
+  "reference": "Meta CLIP 2 (NeurIPS 2025), Table 1, IN val",
+  "reference_url": "https://papers.neurips.cc/paper_files/paper/2025/file/449fb670956a93b3d4d95167f72093e1-Paper-Conference.pdf",
+  "protocol": "Original MetaCLIP ImageNet class names, 80 templates and 224px validation transform; normalized text ensemble and cosine argmax",
+  "code_revision": "f47f7841f6a91cc5676729a3d125519393d87d1e",
+  "adapter": "Published Hugging Face conversion using the existing bfloat16 SDPA runtime",
+  "checkpoint_files": {
+    ".gitattributes": "52373fe24473b1aa44333d318f578ae6bf04b49b",
+    "README.md": "6d4e0a0624489059efcca9117b8ac80125909852",
+    "config.json": "6367ff0fddb6efde80716f087df767dcc105dd30",
+    "model-00001-of-00002.safetensors": "613cf23d7b12306a69ce77ece08379275af188c6cb46d5502a8e0e307c2dfcfb",
+    "model-00002-of-00002.safetensors": "41a5a3fe8de6fa1c1157b729a8263870182cb7625e7af3a25ba6a60d616d6a83",
+    "model.safetensors.index.json": "fc4c68b049959b528cf4c205aa35a5ede27147cd",
+    "preprocessor_config.json": "6b87f9bc7511073f32189607eaf7d534529b025d",
+    "sentencepiece.bpe.model": "dbee9f6b1c2cba29b335e70d6088eea943c7d5ae55ac7dd17174760bf758e309",
+    "special_tokens_map.json": "d5698132694f4f1bcff08fa7d937b1701812598e",
+    "tokenizer.json": "f9b777521f1113c9a64cdbd2bccbc890c17d7b4d451777cd67839cd45760da83",
+    "tokenizer_config.json": "8ab9eb4e4d69c32c4ae7acda0435694e028cb131"
+  }
+}

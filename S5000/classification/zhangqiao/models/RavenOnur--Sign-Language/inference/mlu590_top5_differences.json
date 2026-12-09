@@ -1,0 +1,50 @@
+{
+  "summary": {
+    "rows": 7172,
+    "top1_predictions_identical": true,
+    "top5_order_identical": false,
+    "top1_sha256": "6bd8173c519b0c28eaa89ba8cab614e6b0c3ddc576b0f2258bcac001493fdb88",
+    "top5_sha256": "5a5ee8260f3eb728a185192898ef68771a7c0d5d2c2ba770ceda3c4f327ed747",
+    "top1_accuracy_equal": true,
+    "top5_accuracy_equal": true,
+    "top5_order_different_samples": 1,
+    "top5_set_different_samples": 0,
+    "top5_gt_membership_different_samples": 0,
+    "mismatched_rows_overlap_max_logit_difference": 2.086162567138672e-06,
+    "details_file": "inference/mlu590_top5_differences.json"
+  },
+  "differences": [
+    {
+      "sample_id": "test:00003127",
+      "mlu_ids": [
+        9,
+        23,
+        21,
+        10,
+        17
+      ],
+      "musa_ids": [
+        9,
+        23,
+        10,
+        21,
+        17
+      ],
+      "mlu_scores": [
+        0.5536597967147827,
+        0.5389058589935303,
+        0.45177602767944336,
+        0.4517739713191986,
+        0.4408321976661682
+      ],
+      "musa_scores": [
+        0.5536596775054932,
+        0.5389079451560974,
+        0.4517752528190613,
+        0.4517751932144165,
+        0.44083330035209656
+      ],
+      "max_overlap_logit_difference": 2.086162567138672e-06
+    }
+  ]
+}

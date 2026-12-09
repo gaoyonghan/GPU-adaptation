@@ -1,0 +1,112 @@
+{
+  "model": "ETH-CVG/lightglue_superpoint",
+  "weights_sha256": {
+    "config.json": "adea6db482a567b4f01c342b5771f18a0cdcdef047a44974f22e3bf490714471",
+    "preprocessor_config.json": "481e9a7a4b07cf0230870bf7f5cec1eda3303248e13e2a56bee94825448ff8e0",
+    "model.safetensors": "320864fabf972cd00ce314e889cf89039e44c238e08d74d2b42d9cf2e80fc867"
+  },
+  "evaluator_sha256": "94b2a584a8d54af5f67a862c0feb795c638be79196939519a0581c4aefe45b20",
+  "pair_manifest_sha256": "e1f40c4e3ace2c0e97d8df79f7f64a2c2f84af3d85cf917dcd1aad21f490dfbf",
+  "protocol": {
+    "schema": "hpatches-matching-v1",
+    "model": "ETH-CVG/lightglue_superpoint",
+    "device": "mlu:0",
+    "dtype": "float32",
+    "matmul_tf32": false,
+    "convolution_tf32": false,
+    "batch_size_pairs": 1,
+    "max_keypoints_per_image": 1024,
+    "resize_long_edge_max": 1024,
+    "upsample": false,
+    "resize_interpolation": "PIL bilinear",
+    "resize_coordinate_mapping": "(resized_xy+0.5)/actual_scale-0.5",
+    "color": "PIL grayscale replicated to RGB after resize; float32 [0,1]",
+    "nms_radius": 4,
+    "detection_threshold": 0.005,
+    "border_removal_distance": 4,
+    "filter_threshold": 0.1,
+    "depth_confidence": -1,
+    "width_confidence": -1,
+    "attention": "eager",
+    "warmup_pairs": 5,
+    "all_sequences": false,
+    "excluded_sequences": [
+      "i_contruction",
+      "i_crownnight",
+      "i_dc",
+      "i_pencils",
+      "i_whitebuilding",
+      "v_artisans",
+      "v_astronautis",
+      "v_talent"
+    ],
+    "limit_pairs": 0,
+    "num_sequences": 108,
+    "num_pairs": 540,
+    "feature_caching": false,
+    "timing_definition": "synchronized wall time of SuperPoint(image0)+SuperPoint(image1)+LightGlue; excludes load, CPU resize, H2D, D2H, disk I/O, CPU homography estimation",
+    "weights_sha256": "320864fabf972cd00ce314e889cf89039e44c238e08d74d2b42d9cf2e80fc867",
+    "config_sha256": "adea6db482a567b4f01c342b5771f18a0cdcdef047a44974f22e3bf490714471",
+    "preprocessor_config_sha256": "481e9a7a4b07cf0230870bf7f5cec1eda3303248e13e2a56bee94825448ff8e0",
+    "weight_loading": {
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "mismatched_keys": [],
+      "error_msgs": []
+    },
+    "versions": {
+      "python": "3.12.3",
+      "torch": "2.11.0+cpu",
+      "device_runtime": {
+        "backend": "mlu",
+        "torch_mlu": "1.33.1+torch2.11.0",
+        "cnnl_tf32": false,
+        "matmul_tf32": false
+      },
+      "transformers": "4.57.1"
+    },
+    "implementation_sha256": {
+      "adapter.py": "d838cdd3f156b93e9b6040ec01e0080a902a5585b367b739a749c85f64879ceb",
+      "predict.py": "efff7c9414d915c7f513d670dbb86a6c9142cedeecbf0fc23d4cd8c4e12f2487",
+      "common.py": "41c576d0a5b67cff0d662ad4e5b9a7a51437be88cbbe2385d19bd0a7fcc1c7c9",
+      "device_runtime.py": "2f1065763102d87d77bb20d1bddb0245c332852eb01e941cc64861d39fbb862c"
+    }
+  },
+  "timing": {
+    "timed_pairs": 540,
+    "timed_images": 1080,
+    "feature_extraction_total_seconds": 13.342848066240549,
+    "matching_total_seconds": 10.747419157996774,
+    "forward_total_seconds": 24.090267224237323,
+    "mean_forward_ms_per_pair": 44.611605970809855,
+    "mean_forward_ms_per_image_equivalent": 22.305802985404927,
+    "run_wall_seconds_including_warmup_and_io": 40.87606858834624
+  },
+  "metrics": {
+    "num_pairs": 540,
+    "zero_match_pairs": 5,
+    "homography_estimation_failures": 6,
+    "mean_matches_per_pair": 501.1592592592593,
+    "matching_precision_macro": {
+      "1": 0.39013497958140003,
+      "3": 0.8432242420446587,
+      "5": 0.9378505371747256
+    },
+    "matching_precision_micro": {
+      "1": 0.40792089451863456,
+      "3": 0.8709584444953552,
+      "5": 0.9638320043159194
+    },
+    "homography_success_rate": {
+      "1": 0.3888888888888889,
+      "3": 0.7592592592592593,
+      "5": 0.8759259259259259
+    },
+    "homography_auc": {
+      "1": 0.17438214697838195,
+      "3": 0.4653939764875587,
+      "5": 0.612643293626608
+    }
+  },
+  "cuda_hardware_tested": false
+}

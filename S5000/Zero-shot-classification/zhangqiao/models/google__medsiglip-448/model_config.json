@@ -1,0 +1,86 @@
+{
+  "model_id": "google/medsiglip-448",
+  "revision": "9cea28a1a1195f665105faa6e8544c112fd960a4",
+  "scope": "user_decision_all_77_top20",
+  "historical_task": "PCam工程评测器",
+  "backend": "Transformers AutoModel/AutoProcessor",
+  "runtime_backend": "Transformers AutoModel/AutoProcessor",
+  "handoff_status": "native_entry_integrated",
+  "historical_acceptance": "无同checkpoint官方指标，冻结4090实测值",
+  "official_datasets": "—",
+  "native_evaluator": "evaluation_audit/evaluate_medsiglip_pcam_engineering.py",
+  "weight_reference": "weights",
+  "evidence": [
+    {
+      "source": "evaluation_audit/self_defined_baseline_registry.json",
+      "snapshot": "../../.maintenance/result_reorganization/originals/google__medsiglip-448/result/history/evidence_01.json"
+    }
+  ],
+  "remaining_work": [],
+  "a100_validated": false,
+  "official_dataset": null,
+  "standard_dataset": null,
+  "primary_metrics": [
+    "top1_accuracy"
+  ],
+  "metric_unit": "fraction",
+  "classification_protocol_status": "native_protocol_and_historical_result_indexed",
+  "official_claim": null,
+  "weight_reference_before_packaging": "models/google/medsiglip-448",
+  "current_evaluation": {
+    "evaluations": [
+      {
+        "dataset": "PatchCamelyon test",
+        "metric": "top1_accuracy",
+        "value": 0.524322509765625,
+        "metric_unit": "fraction",
+        "sample_count": 32768,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_01",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1,
+        "prediction_file": "result/native_20261124T043155/predictions.npz",
+        "protocol": "Choose class 1 iff its original cosine score exceeds class 0; scores stores score_1 - score_0; ties choose class 0."
+      }
+    ],
+    "evaluator": "inference/s5000/score_classification_top1.py",
+    "source_evaluator": "evaluation_audit/evaluate_medsiglip_pcam_engineering.py",
+    "weight_directory": "weights",
+    "default_entry_status": "native_entry_static_checks_passed",
+    "full_gpu_rerun_verified_in_current_layout": false,
+    "adapter_original_path": "/data/zhoujianjie/environment_setup/medsiglip_native_a100.py",
+    "adapter_dependencies_status": "requires_environment_setup_and_original_runtime_path_adaptation",
+    "inference_evaluator": "inference/s5000/medsiglip_native_a100.py",
+    "evaluator_role": "score_existing_predictions",
+    "entrypoint": "inference.py"
+  },
+  "native_entry": {
+    "runner": "medsiglip",
+    "arguments": [],
+    "required_paths": [
+      "weights/download_receipt.json",
+      "inference/s5000/score_classification_top1.py",
+      "/data/zhoujianjie/environment_setup/run_model.py",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
+      "/data/zhoujianjie/model_inference_for_GPU_adaptation/dataset/raw/pcam_test",
+      "inference/s5000/medsiglip_native_a100.py",
+      "/data/zhoujianjie/environment_setup/medsiglip_4090_frozen.json",
+      "/data/zhoujianjie/environment_setup/original_metadata/medsiglip_pcam_engineering_preflight.json"
+    ],
+    "default_output": "result/a100_<UTC timestamp>"
+  },
+  "required_model_files": [
+    "config.json",
+    "download_receipt.json",
+    "preprocessor_config.json",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+  ]
+}

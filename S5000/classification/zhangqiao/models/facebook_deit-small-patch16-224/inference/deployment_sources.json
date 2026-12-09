@@ -1,0 +1,23 @@
+{
+  "model_id": "facebook/deit-small-patch16-224",
+  "expected_config": {
+    "model_type": "vit",
+    "hidden_size": 384,
+    "num_attention_heads": 6,
+    "num_hidden_layers": 12,
+    "num_channels": 3,
+    "patch_size": 16
+  },
+  "weight_hashes": {
+    "config.json": "c1a9b0aa133d5bb35a118f55310c5a0bd4e0c8d478dbef2bd01532b900d4790c",
+    "preprocessor_config.json": "90d1ae427c27d2b9dcb01f6a62ba96aa67aac2de1697c59cd212055b5035c4a2",
+    "pytorch_model.bin": "7eadf70de01e439569e1bbba8b5ef233b4bf70f25a98d9b33460095672bce38c"
+  },
+  "reference_model": "microsoft_swinv2-tiny-patch4-window8-256",
+  "reference_inference_sha256": "e88c6e0f8c9fbadf3b729f8096b58a734006b881cc5535800ec9aea536aac299",
+  "scorer_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5",
+  "imagenet_class_order_verified": true,
+  "declared_architecture": [
+    "ViTForImageClassification"
+  ]
+}

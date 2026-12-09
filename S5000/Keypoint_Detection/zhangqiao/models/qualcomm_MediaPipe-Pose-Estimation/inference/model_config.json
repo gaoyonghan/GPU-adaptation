@@ -1,0 +1,14 @@
+{
+  "model_id": "qualcomm_MediaPipe-Pose-Estimation",
+  "task": "pose",
+  "required_weights": [
+    "blazepose.pth",
+    "blazepose_landmark.pth"
+  ],
+  "dataset_name": "coco2017",
+  "dataset_required": [
+    "val2017",
+    "annotations/person_keypoints_val2017.json"
+  ],
+  "default_batch_size": 32
+}

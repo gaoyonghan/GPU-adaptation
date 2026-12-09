@@ -1,0 +1,83 @@
+{
+  "model_id": "q-future/one-align",
+  "revision": "dcc603b95aa0ebd82afa696d4a1e20d11fc80ddb",
+  "scope": "user_decision_all_77_top20",
+  "historical_task": "OneAlign官方评测器",
+  "backend": "Transformers One-Align scorer + audited local code",
+  "runtime_backend": "Transformers One-Align scorer + audited local code",
+  "handoff_status": "native_entry_integrated",
+  "historical_acceptance": "严格官方指标对齐",
+  "official_datasets": "AGIQA-3K; CSIQ; LIVE; LIVE-Challenge official unseen tests",
+  "native_evaluator": "evaluation_audit/evaluate_onealign_unseen_official.py",
+  "weight_reference": "weights",
+  "evidence": [
+    {
+      "source": "evaluation_audit/results/onealign_unseen_official/summary.json",
+      "snapshot": "../../.maintenance/result_reorganization/originals/q-future__one-align/result/history/evidence_01.json"
+    }
+  ],
+  "remaining_work": [],
+  "a100_validated": false,
+  "official_dataset": null,
+  "standard_dataset": null,
+  "primary_metrics": [
+    "top1_accuracy"
+  ],
+  "metric_unit": "fraction",
+  "classification_protocol_status": "native_protocol_and_historical_result_indexed",
+  "official_claim": null,
+  "weight_reference_before_packaging": "models/q-future/one-align",
+  "current_evaluation": {
+    "evaluations": [
+      {
+        "dataset": "LIVE-C",
+        "metric": "top1_accuracy",
+        "value": 0.6253207869974337,
+        "metric_unit": "fraction",
+        "sample_count": 1169,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_01",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      }
+    ],
+    "evaluator": "inference/s5000/run_onealign_livec_five_class.py",
+    "source_evaluator": "evaluation_audit/evaluate_onealign_unseen_official.py",
+    "weight_directory": "weights",
+    "default_entry_status": "native_entry_static_checks_passed",
+    "full_gpu_rerun_verified_in_current_layout": false,
+    "entrypoint": "inference.py"
+  },
+  "native_entry": {
+    "runner": "direct",
+    "arguments": [
+      "{output}"
+    ],
+    "required_paths": [
+      "weights/download_receipt.json",
+      "inference/s5000/run_onealign_livec_five_class.py",
+      "/data/zhoujianjie/environment_setup/run_model.py",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
+      "/data/model inference for GPU adaptation/dataset/onealign/test_jsons/livec.json",
+      "/data/zhoujianjie/environment_setup/original_metadata/onealign_unseen_official_spec.json",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/Q-Align"
+    ],
+    "default_output": "result/a100_<UTC timestamp>"
+  },
+  "required_model_files": [
+    "config.json",
+    "download_receipt.json",
+    "generation_config.json",
+    "preprocessor_config.json",
+    "pytorch_model.bin.index.json",
+    "special_tokens_map.json",
+    "tokenizer_config.json",
+    "trainer_state.json"
+  ]
+}

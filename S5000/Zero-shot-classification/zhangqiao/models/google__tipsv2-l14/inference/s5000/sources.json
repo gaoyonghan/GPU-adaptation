@@ -1,0 +1,41 @@
+{
+  "model_id": "google/tipsv2-l14",
+  "baseline_commit": "147bd8985184ad8db8ca19052e20587baf78c409",
+  "runs": [
+    {
+      "task": "ImageNet-1K 20-NN 与异常特征修复",
+      "script": "inference/s5000/repair_imagenet_features.py",
+      "result_path": "../../.maintenance/result_reorganization/originals/google__tipsv2-l14/result/a100_final_six/summary.json",
+      "run_status": "passed",
+      "summary_path": "result/results.json"
+    }
+  ],
+  "sources": [
+    {
+      "file": "inference/source/evaluate_imagenet_knn_official.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/evaluate_imagenet_knn_official.py"
+    },
+    {
+      "file": "inference/s5000/run_model.py",
+      "original_a100_path": "/data/zhoujianjie/environment_setup/run_model.py",
+      "integration_changes": "模型目录内路径适配，结果归属当前模型；保留原始运行证据。"
+    },
+    {
+      "file": "inference/s5000/run_restored_top1_a100.py",
+      "original_a100_path": "/data/zhoujianjie/final_six/retrieval.Tdu0Fk8K/run_restored_top1_a100.py",
+      "changes": "A100 evaluation retained. Local SSH launcher omitted.",
+      "integration_changes": "模型目录内路径适配，结果归属当前模型；保留原始运行证据。"
+    },
+    {
+      "file": "inference/s5000/run_tipsv2_restored_a100.py",
+      "original_a100_path": "/data/zhoujianjie/final_six/tipsv2.Su90wpN6/run_tipsv2_restored_a100.py",
+      "integration_changes": "模型目录内路径适配，结果归属当前模型；保留原始运行证据。"
+    },
+    {
+      "file": "inference/s5000/repair_imagenet_features.py",
+      "original_a100_path": "/data/zhoujianjie/final_six/tipsv2_cache_repair.hByWOg4u/repair.py",
+      "integration_changes": "模型目录内路径适配，结果归属当前模型；保留原始运行证据。"
+    }
+  ],
+  "path_base": "model_directory"
+}

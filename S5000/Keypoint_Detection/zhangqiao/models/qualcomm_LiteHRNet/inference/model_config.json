@@ -1,0 +1,14 @@
+{
+  "model_id": "qualcomm_LiteHRNet",
+  "task": "pose",
+  "required_weights": [
+    "litehrnet_18_coco_256x192.pth",
+    "litehrnet_18_coco_256x192.py"
+  ],
+  "dataset_name": "coco2017",
+  "dataset_required": [
+    "val2017",
+    "annotations/person_keypoints_val2017.json"
+  ],
+  "default_batch_size": 32
+}

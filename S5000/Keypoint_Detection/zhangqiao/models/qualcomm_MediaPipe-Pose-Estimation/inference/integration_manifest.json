@@ -1,0 +1,26 @@
+{
+  "platform": "S5000",
+  "source": "MLU590 verified model-local implementation with MUSA adaptation",
+  "source_files_sha256": {
+    "inference.py": "57941838d6c58b759a44dbb2874ced994c6e39f1a7156e33a0f0cbbab2630e9d",
+    "inference/qualcomm_adapters.py": "ec6d6b5215261a8ef44f7eb11d9ed9bb6a334b32e3fbd7d6366b218215a7b566",
+    "inference/device_runtime.py": "3c3751c5a3bec6476cb0b15256c7eaa6fad793fd21404c2b0ed84bbaa90600b0",
+    "inference/predict.py": "c23f34cc3bbbe8d2f98ae37d9dc3df06bd92097e7212d50b3e7e95a4fcd13caa",
+    "inference/output_format.py": "6c65546ba681dab3b1c8494aa8867f622e0ca713b6af782e02682790331d924f",
+    "inference/run_pipeline.py": "3ab10578556bf4d8e1d3e3c10c88d5a88a34aa1296f76742ed02265575ced7d9",
+    "inference/common.py": "6cd6ad698a2c95a2aa0f1a47cede486a8f3373bb95988c6892a93594d3a57976",
+    "inference/MediaPipePyTorch-master/demo1.py": "8ecfd2dc18e495e4c46826da98ae74455f5e676a44edd22fa0cddd04fee36139",
+    "inference/MediaPipePyTorch-master/blazepose_landmark.py": "fc6f9482f2cf570862d6a829b747281c7b2149ff5f6a4bde6e6db5ef0e642c57",
+    "inference/MediaPipePyTorch-master/blazepose.py": "a9b9aec3b86181aa736d5aa4067f332c29caab9d92dd28c76d9e1b4e54f17d40",
+    "inference/MediaPipePyTorch-master/blazehand_landmark.py": "3ce83779ce91f53bef53960d3cade6a894cd0fefeaca4eab1ccdb9c48ea66ee8",
+    "inference/MediaPipePyTorch-master/visualization.py": "dd9097c3cb75f1ae600015536798422721daa9c4a74d559f63d46c4ec144feb8",
+    "inference/MediaPipePyTorch-master/demo.py": "b8fcbd6fbe85a92e471f176263f630dec7ad08047503d9150bf277c85ccae5fd",
+    "inference/MediaPipePyTorch-master/blazeface_landmark.py": "26a686335913d12a7b3d023b6c9910fb386301138b5efa17d508c0b6c5ed4ad7",
+    "inference/MediaPipePyTorch-master/blazeface.py": "39f6675df7f58b3ab4467d6c2d5715c2a4e0bc8c8b9f05b94040e58e57c3b600",
+    "inference/MediaPipePyTorch-master/blazepalm.py": "8387c8d6af68727225d2e61dd1d09fb4b16998cbf2367c09e012381903095768",
+    "inference/MediaPipePyTorch-master/blazebase.py": "281c588741743d52e85157841662c21768f76ce02eaedba876eb4991179492de"
+  },
+  "weights_match_mlu": true,
+  "smoke_output": "result/smoke_s5000_20261116",
+  "full_output": "result/run_001"
+}

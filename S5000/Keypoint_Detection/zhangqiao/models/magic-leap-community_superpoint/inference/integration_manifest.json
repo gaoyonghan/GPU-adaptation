@@ -1,0 +1,18 @@
+{
+  "platform": "S5000",
+  "source": "MLU590 model-local inference with MUSA shape/stride adaptation",
+  "source_files_sha256": {
+    "inference.py": "57941838d6c58b759a44dbb2874ced994c6e39f1a7156e33a0f0cbbab2630e9d",
+    "inference/adapter.py": "f2e27785a1d73f820321629ed68b116a119bbc451f8ff6e170a01193e0f55518",
+    "inference/test_matcher.py": "d74014879950c26c04aa17297aa763a830a16926eebbb2a62da05be545e54c8a",
+    "inference/device_runtime.py": "3c3751c5a3bec6476cb0b15256c7eaa6fad793fd21404c2b0ed84bbaa90600b0",
+    "inference/predict.py": "a39fc80a151afc1039cd6c688f575a5de56ffefa0161ed5cb4ebef6951ca0f04",
+    "inference/output_format.py": "6c65546ba681dab3b1c8494aa8867f622e0ca713b6af782e02682790331d924f",
+    "inference/run_pipeline.py": "3ab10578556bf4d8e1d3e3c10c88d5a88a34aa1296f76742ed02265575ced7d9",
+    "inference/common.py": "41c576d0a5b67cff0d662ad4e5b9a7a51437be88cbbe2385d19bd0a7fcc1c7c9"
+  },
+  "weights_match_mlu": true,
+  "dataset_manifest_matches_mlu": true,
+  "smoke_output": "result/integration_check",
+  "full_output": "result/run_001"
+}

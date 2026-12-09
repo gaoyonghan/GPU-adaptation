@@ -1,0 +1,79 @@
+{
+  "model_id": "vinid/plip",
+  "revision": "67ade53ddd32195868f422585f72698ef5d15094",
+  "scope": "user_decision_all_77_top20",
+  "historical_task": "PLIP官方评测器",
+  "backend": "Transformers AutoModel/AutoProcessor",
+  "runtime_backend": "Transformers AutoModel/AutoProcessor",
+  "handoff_status": "native_entry_integrated",
+  "historical_acceptance": "严格官方指标对齐",
+  "official_datasets": "Kather CRC validation set",
+  "native_evaluator": "evaluation_audit/evaluate_plip_kather_official.py",
+  "weight_reference": "weights",
+  "evidence": [
+    {
+      "source": "results/plip_kather_official/vinid/plip/summary.json",
+      "snapshot": "../../.maintenance/result_reorganization/originals/vinid__plip/result/history/evidence_01.json"
+    }
+  ],
+  "remaining_work": [],
+  "a100_validated": false,
+  "official_dataset": null,
+  "standard_dataset": null,
+  "primary_metrics": [
+    "top1_accuracy"
+  ],
+  "metric_unit": "fraction",
+  "classification_protocol_status": "native_protocol_and_historical_result_indexed",
+  "official_claim": null,
+  "weight_reference_before_packaging": "models/vinid/plip",
+  "current_evaluation": {
+    "evaluations": [
+      {
+        "dataset": "CRC-VAL-HE-7K",
+        "metric": "top1_accuracy",
+        "value": 0.5649025069637883,
+        "metric_unit": "fraction",
+        "sample_count": 7180,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_01",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      }
+    ],
+    "evaluator": "inference/s5000/run_plip_paired.py",
+    "source_evaluator": "evaluation_audit/evaluate_plip_kather_official.py",
+    "weight_directory": "weights",
+    "default_entry_status": "native_entry_static_checks_passed",
+    "full_gpu_rerun_verified_in_current_layout": false,
+    "adapter_original_path": "/data/zhoujianjie/environment_setup/run_plip_paired.py",
+    "adapter_dependencies_status": "requires_environment_setup_and_original_runtime_path_adaptation",
+    "entrypoint": "inference.py"
+  },
+  "native_entry": {
+    "runner": "direct",
+    "arguments": [],
+    "required_paths": [
+      "weights/download_receipt.json",
+      "inference/s5000/run_plip_paired.py",
+      "/data/zhoujianjie/environment_setup/run_model.py",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
+      "inference/dataset_index"
+    ],
+    "default_output": "result/a100_<UTC timestamp>"
+  },
+  "required_model_files": [
+    "config.json",
+    "download_receipt.json",
+    "preprocessor_config.json",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+  ]
+}

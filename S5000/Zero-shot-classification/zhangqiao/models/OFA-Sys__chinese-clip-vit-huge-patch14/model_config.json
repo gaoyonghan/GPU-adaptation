@@ -1,0 +1,168 @@
+{
+  "model_id": "OFA-Sys/chinese-clip-vit-huge-patch14",
+  "revision": "503e16b560aff94c1922f13a86a7693d36957a4f",
+  "scope": "user_decision_all_77_top20",
+  "historical_task": "Chinese-CLIP官方评测器",
+  "backend": "Transformers AutoModel/AutoProcessor",
+  "runtime_backend": "Transformers AutoModel/AutoProcessor",
+  "handoff_status": "native_entry_integrated",
+  "historical_acceptance": "严格官方指标对齐",
+  "official_datasets": "FER2013; FGVC Aircraft; MNIST; PatchCamelyon; KITTI; VOC2007",
+  "native_evaluator": "evaluation_audit/evaluate_chinese_clip_original_official.py",
+  "weight_reference": "weights",
+  "evidence": [
+    {
+      "source": "results/chinese_clip_original_official/summary.json",
+      "snapshot": "../../.maintenance/result_reorganization/originals/OFA-Sys__chinese-clip-vit-huge-patch14/result/history/evidence_01.json"
+    }
+  ],
+  "remaining_work": [],
+  "a100_validated": false,
+  "official_dataset": null,
+  "standard_dataset": null,
+  "primary_metrics": [
+    "top1_accuracy"
+  ],
+  "metric_unit": "fraction",
+  "classification_protocol_status": "native_protocol_and_historical_result_indexed",
+  "official_claim": null,
+  "weight_reference_before_packaging": "models/OFA-Sys/chinese-clip-vit-huge-patch14",
+  "current_evaluation": {
+    "evaluations": [
+      {
+        "dataset": "fer-2013",
+        "metric": "top1_accuracy",
+        "value": 0.491502,
+        "metric_unit": "fraction",
+        "sample_count": 3589,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_01",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      },
+      {
+        "dataset": "fgvc-aircraft-2013b-variants102",
+        "metric": "top1_accuracy",
+        "value": 0.261026,
+        "metric_unit": "fraction",
+        "sample_count": 3333,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_02",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      },
+      {
+        "dataset": "kitti-distance",
+        "metric": "top1_accuracy",
+        "value": 0.164557,
+        "metric_unit": "fraction",
+        "sample_count": 711,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_03",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      },
+      {
+        "dataset": "mnist",
+        "metric": "top1_accuracy",
+        "value": 0.7941,
+        "metric_unit": "fraction",
+        "sample_count": 10000,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_04",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      },
+      {
+        "dataset": "patch-camelyon",
+        "metric": "top1_accuracy",
+        "value": 0.501251,
+        "metric_unit": "fraction",
+        "sample_count": 32768,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_05",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      },
+      {
+        "dataset": "voc-2007-classification",
+        "metric": "top1_accuracy",
+        "value": 0.7877630000000001,
+        "metric_unit": "fraction",
+        "sample_count": 4952,
+        "result_file": "result/results.json",
+        "field": [
+          "a100_result",
+          "experiments",
+          "evaluation_06",
+          "metrics",
+          "top1_accuracy",
+          "value"
+        ],
+        "scale_to_fraction": 1
+      }
+    ],
+    "evaluator": "inference/s5000/chinese_native_a100.py",
+    "source_evaluator": "evaluation_audit/evaluate_chinese_clip_original_official.py",
+    "weight_directory": "weights",
+    "default_entry_status": "native_entry_static_checks_passed",
+    "full_gpu_rerun_verified_in_current_layout": false,
+    "adapter_original_path": "/data/zhoujianjie/environment_setup/chinese_native_a100.py",
+    "adapter_dependencies_status": "requires_environment_setup_and_original_runtime_path_adaptation",
+    "entrypoint": "inference.py"
+  },
+  "native_entry": {
+    "runner": "chinese",
+    "arguments": [],
+    "required_paths": [
+      "weights/download_receipt.json",
+      "inference/s5000/chinese_native_a100.py",
+      "/data/zhoujianjie/environment_setup/run_model.py",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit",
+      "/data/model inference for GPU adaptation/dataset/chinese_clip_fer-2013",
+      "/data/model inference for GPU adaptation/dataset/chinese_clip_fgvc-aircraft-2013b-variants102",
+      "/data/model inference for GPU adaptation/dataset/chinese_clip_kitti-distance",
+      "/data/model inference for GPU adaptation/dataset/chinese_clip_mnist",
+      "/data/model inference for GPU adaptation/dataset/chinese_clip_patch-camelyon",
+      "/data/model inference for GPU adaptation/dataset/voc2007",
+      "/data/zhoujianjie/environment_setup/native_sources/evaluation_audit/reference_code/Chinese-CLIP"
+    ],
+    "default_output": "result/a100_<UTC timestamp>"
+  },
+  "required_model_files": [
+    "config.json",
+    "download_receipt.json",
+    "preprocessor_config.json",
+    "vocab.txt"
+  ]
+}

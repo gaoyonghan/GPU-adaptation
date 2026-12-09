@@ -1,0 +1,18 @@
+{
+  "weight_sha256": {
+    "config.json": "9c44eb1f315e34c731df248b2307801346921c0f738ba553d5bfe55febd4178f",
+    "model.safetensors": "ae9bdf69cd5f4d9950252d2942b09faef0673d80529bcdc09236b50c5882ccda",
+    "preprocessor_config.json": "a34861a24e781942424ad790b82bc99348404a2e64ea882de88c40905851698d"
+  },
+  "manifest_sha256": "6274b92dc527e1dcb8369a74282081f1e7b09b85ab532f233340cd58856f790d",
+  "reference": "/home/ecs-user/model inference for GPU adaptation/classification/zhangqiao/models/nateraw--vit-base-patch16-224-cifar10",
+  "reference_script_sha256": "432e65120e7223737ac7dc68c1b12954b770d1a13d4956da33b131347c1e1229",
+  "shared_evaluator_sha256": "3e4b17e041feb839793069c83db7256b738b3931d10a6d049932d41dbafe57d5",
+  "dataset_classes": 43,
+  "model_classes": 46,
+  "missing_dataset_classes": [
+    "J10",
+    "KC135",
+    "Su25"
+  ]
+}
