@@ -1,86 +1,138 @@
-# prithivMLmods--Fire-Detection-Siglip2 · 昇腾 910B
+# prithivMLmods--Fire-Detection-Siglip2 昇腾 910B 推理适配
 
-模型执行图像分类；数据范围、标签协议和指标口径见下文及模型内的适配记录。
+模型来源为 `prithivMLmods/Fire-Detection-Siglip2`。本目录提供昇腾 910B 图像分类推理入口，并使用分类任务的公共评分器。
 
-[模型索引](../../README.md) · [环境说明](../../environment/README.md) · [分类任务](../../../README.md)
+## 复用 AFS 资产
 
-## 1. 填写路径
+环境按[环境映射表](../../environment/model_environment.csv)选择，当前映射为 `npu-m07-classification`、Python `3.10.22`；环境激活与迁移见[环境说明](../../environment/README.md)。
 
-将 `PROJECT_ROOT` 改为当前容器中包含 `classification/`、`dataset/` 和 `env/` 的项目根目录。项目整体换挂载位置时，只需修改这一项。数据或环境单独挂载时，再修改对应变量。请在同一个 Bash 会话执行各步骤。
+从模型目录运行：
 
 ```bash
-PROJECT_ROOT="/your/mount/lijianxu"
-DATA_ROOT="$PROJECT_ROOT/dataset"
-ENV_ROOT="$PROJECT_ROOT/env"
+cd /data/lijianxu/classification/zehong/models/prithivMLmods--Fire-Detection-Siglip2
+```
+
+权重目录为 `weights`。数据资产路径为 `../../../../dataset/SmokeFire/test-00000-of-00001-42d26e110d541931.parquet`，服务器项目根下对应 `dataset/SmokeFire/test-00000-of-00001-42d26e110d541931.parquet`.
+
+```bash
+PROJECT_ROOT="/data/lijianxu"
 MODEL="prithivMLmods--Fire-Detection-Siglip2"
-MODEL_DIR="$PROJECT_ROOT/classification/zehong/models/$MODEL"
-ENV_DIR="$ENV_ROOT/shared/npu-m07-classification"
+MODEL_DIR="$PROJECT_ROOT/classification/zehong/models/prithivMLmods--Fire-Detection-Siglip2"
+ENV_DIR="$PROJECT_ROOT/env/shared/npu-m07-classification/bin"
 CANN_ENV="/usr/local/Ascend/cann-8.5.0/set_env.sh"
-RESULT_ROOT="$MODEL_DIR/result"
 WEIGHTS="$MODEL_DIR/weights"
-DATASET_PATH="$DATA_ROOT/SmokeFire/test-00000-of-00001-42d26e110d541931.parquet"
+DATASET_PATH="$MODEL_DIR/../../../../dataset/SmokeFire/test-00000-of-00001-42d26e110d541931.parquet"
+RUN_TAG="$(date +%Y%m%d_%H%M%S)_$RANDOM"
+SMOKE_DIR="$MODEL_DIR/result/smoke_$RUN_TAG"
+RUN_DIR="$MODEL_DIR/result/full_$RUN_TAG"
+
+source "$CANN_ENV"
+source "$ENV_DIR/bin/activate"
+python -m pip check
+python -c 'import torch, torch_npu; assert torch.npu.is_available(); print(torch.__version__, torch_npu.__version__)'
+npu-smi info
 ```
 
-`CANN_ENV` 指向当前容器的 CANN 初始化脚本；已有环境直接复用，不需要解包或重新安装。环境及其共享基础环境须保留项目内的相对布局，详见环境说明。
-
-## 2. 加载并激活环境
+运行冒烟检查（若入口支持）和全量推理，每次使用新的结果目录：
 
 ```bash
-source "$CANN_ENV" &&
-  source "$ENV_DIR/bin/activate" &&
-  python -c 'import torch, torch_npu; assert torch.npu.is_available(); print("NPU devices:", torch.npu.device_count())'
-```
-
-## 模型资产与数据协议
-
-模型来源为 https://huggingface.co/prithivMLmods/Fire-Detection-Siglip2
-
-在本模型目录准备权重与配置。必要文件包括 `weights/config.json`, `weights/model.safetensors`, `weights/preprocessor_config.json`
-权重、数据与运行结果单独准备，完整资产信息见 [assets.json](assets.json)。
-
-| 输入参数 | 本页命令使用的位置 |
-| --- | --- |
-| `--weights` | `$WEIGHTS` |
-| `--dataset` | `$DATASET_PATH` |
-
-
-
-## 3. 推理
-
-数据放在其他挂载位置时，在推理命令中使用 `--dataset "/path/to/data"` 指向实际数据位置。 此参数对应资产表中列出的输入文件或数据目录。 权重位于其他位置时可用 `--weights` 指定实际路径。
-
-激活对应环境后，从本模型目录运行。
-
-```bash
-mkdir -p "$RESULT_ROOT"
-RUN_BASE="$(mktemp -d "$RESULT_ROOT/run_XXXXXX")"
-RUN_DIR="$RUN_BASE/inference"
 cd "$MODEL_DIR"
+export PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=4
+
+python -B inference.py --weights "$WEIGHTS" --dataset "$DATASET_PATH" --max-samples 1 --output-root "$SMOKE_DIR"
+python -B ../../../evaluate.py --run-dir "$SMOKE_DIR"
+
 python -B inference.py --weights "$WEIGHTS" --dataset "$DATASET_PATH" --output-root "$RUN_DIR"
+python -B ../../../evaluate.py --run-dir "$RUN_DIR"
 ```
 
-示例在模型 result/ 下创建独立运行目录。需要保留结果时，把 `$RUN_DIR` 设置为任意可写位置下尚未创建的目录。完整参数见 `python inference.py --help`。
+入口拒绝覆盖已有输出目录。全量评测省略 `--max-samples`。可用参数见 `python -B inference.py --help`。
 
-完整数据推理省略 --max-samples，功能检查可加 --max-samples 1。
+## 无 AFS 的 Ascend 910B 推理复现
 
-## 4. 评分
-
-在本模型目录执行，使用分类任务已有的公共评分器。
+以下准备从 GitHub 检出的 `910b/` 目录执行。运行容器需提供 Linux x86_64、Ascend 910B、兼容驱动及 CANN 8.5.0。
 
 ```bash
-python "$PROJECT_ROOT/classification/evaluate.py" --run-dir "$RUN_DIR"
+git clone --branch xu-group-910b-models --depth 1 \
+  https://github.com/gaoyonghan/GPU-adaptation.git
+cd GPU-adaptation/910b
+
+PROJECT_ROOT="$PWD"
+MODEL="prithivMLmods--Fire-Detection-Siglip2"
+MODEL_DIR="$PROJECT_ROOT/classification/zehong/models/prithivMLmods--Fire-Detection-Siglip2"
+ENV_DIR="$PROJECT_ROOT/env/shared/npu-m07-classification/bin"
+CANN_ENV="/usr/local/Ascend/cann-8.5.0/set_env.sh"
+WEIGHTS="$MODEL_DIR/weights"
+DATASET_PATH="$MODEL_DIR/../../../../dataset/SmokeFire/test-00000-of-00001-42d26e110d541931.parquet"
 ```
 
-推理输出包含 inference_output.json 和 scoring_bundle。评分结果见 evaluation_summary.json 与评分包内的 metrics.json。
-数据划分和标签映射保留模型实现中的协议，具体限制见 assets.json 与 inference/ 内的实现。
+### 1. 准备数据集
 
+按资产清单将数据放到 `../../../../dataset/SmokeFire/test-00000-of-00001-42d26e110d541931.parquet` 对应位置；迁移挂载后设置 `DATASET_PATH` 指向实际数据。具体 split 与标签逻辑由模型入口定义。
 
-## Timing and evaluation dataset scope
+```bash
+test -e "$DATASET_PATH"
+```
 
-Uses EdBianchi/SmokeFire test, 759 images, fire/normal/smoke. This is an external task-matched evaluation, not a verified reproduction of the model-card 3030-image evaluation. The model card does not identify that exact evaluation split. Source: https://huggingface.co/datasets/EdBianchi/SmokeFire .
+### 2. 准备模型权重
 
-Actual model batch size is 1, workers=0; Parquet read batches are not model batches. --warmup-steps defaults to 3. Device events measure original model forward only, excluding preprocessing, transfers, warmup and scoring. Results: inference_summary.json and batch_timings.csv. Existing full scores have no timing; rerun into a fresh directory to obtain full-set timing.
+把模型资产放在 `weights`。来源、版本和文件清单见 [assets.json](assets.json)。
 
-## 5. 验收
+```text
+weights/config.json
+weights/model.safetensors
+weights/preprocessor_config.json
+```
 
-检查 `inference_output.json` 与 `evaluation_summary.json` 的完成状态，并核对评测样本数符合本次运行范围。评分包的 `metrics.json` 记录Top-1 准确率 `metrics.top1_accuracy`。平均前向耗时取本次推理的 `inference_summary.json` 中 `forward_ms_per_image`，单位为 ms/图。较早的结果目录若只有评分包，需使用带计时代码的新推理结果登记延时。
+```bash
+test -s "$MODEL_DIR/weights/config.json"
+test -s "$MODEL_DIR/weights/model.safetensors"
+test -s "$MODEL_DIR/weights/preprocessor_config.json"
+```
+
+### 3. 创建或复用 Python 环境
+
+优先复用环境映射中的 `npu-m07-classification`。映射记录 Python `3.10.22`。
+新环境可参考映射依赖清单。它记录现有环境配置，目标容器仍需执行依赖检查和 NPU 自检。
+
+```bash
+mkdir -p "$(dirname "$ENV_DIR")"
+python3 -m venv "$ENV_DIR"
+source "$CANN_ENV"
+source "$ENV_DIR/bin/activate"
+python -m pip install -r "$PROJECT_ROOT/classification/zehong/environment/shared/npu-m07-classification/requirements.txt"
+python -m pip check
+python -c 'import torch, torch_npu; assert torch.npu.is_available(); print(torch.__version__, torch_npu.__version__)'
+```
+
+### 4. 运行推理和评测
+
+在激活环境的 Bash 会话中执行，使用新的结果目录。
+
+```bash
+RUN_TAG="$(date +%Y%m%d_%H%M%S)_$RANDOM"
+SMOKE_DIR="$MODEL_DIR/result/smoke_$RUN_TAG"
+RUN_DIR="$MODEL_DIR/result/full_$RUN_TAG"
+cd "$MODEL_DIR"
+export PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=4
+
+python -B inference.py --weights "$WEIGHTS" --dataset "$DATASET_PATH" --max-samples 1 --output-root "$SMOKE_DIR"
+python -B ../../../evaluate.py --run-dir "$SMOKE_DIR"
+
+python -B inference.py --weights "$WEIGHTS" --dataset "$DATASET_PATH" --output-root "$RUN_DIR"
+python -B ../../../evaluate.py --run-dir "$RUN_DIR"
+```
+
+## 文件改动和问题处理
+
+- `inference.py` 负责模型推理和标准化分类输出，评分由任务目录 `evaluate.py` 独立完成。
+- 数据、权重及模型来源见 `assets.json`；依赖见 `requirements.txt`，环境选择见环境映射表。
+- 当前环境映射验证说明：`single_sample_inference_and_public_score_passed_full_retest_required`。
+- 已有完成记录 `result/verify_20261121`，范围 `debug_subset`；该记录不代表全量验收。
+
+## 推理入口
+
+- 支持参数：`--dataset`, `--device`, `--max-samples`, `--output-dir`, `--output-root`, `--warmup-steps`, `--weights`。
+- `--max-samples` 可用于小样本检查，省略时运行完整入口定义的数据范围。
+- `--output-root` 指定输出目录，`--output-dir` 为兼容别名。目录存在时拒绝覆盖。
+- 检查 `inference_output.json`、`evaluation_summary.json` 和评分包中的 `metrics.json`。

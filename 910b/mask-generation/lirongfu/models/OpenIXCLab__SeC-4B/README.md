@@ -8,12 +8,15 @@
 | --- | --- | --- |
 | `SeCVOS` | 已有固定验证视频清单，逐对象视频分组。 | 历史评分单元 31,514；前向帧计数 28,189 |
 
-## 1. 填写路径
+## 复用 AFS 资产
 
-将 `PROJECT_ROOT` 改为当前容器中包含 `mask-generation/`、`dataset/` 和 `env/` 的项目根目录。整体换挂载点时只需修改这一项。数据或环境单独挂载时，再修改对应变量。各步骤在同一个 Bash 会话执行。
+### 1. 填写路径
+
+以下命令从本模型目录执行。各步骤在同一个 Bash 会话执行。
 
 ```bash
-PROJECT_ROOT="/your/mount/lijianxu"
+cd /data/lijianxu/mask-generation/lirongfu/models/OpenIXCLab__SeC-4B
+PROJECT_ROOT="/data/lijianxu"
 ENV_ROOT="$PROJECT_ROOT/env"
 MODEL="OpenIXCLab__SeC-4B"
 MODEL_DIR="$PROJECT_ROOT/mask-generation/lirongfu/models/$MODEL"
@@ -25,7 +28,7 @@ RESULT_ROOT="$MODEL_DIR/result"
 
 权重默认读取 `$MODEL_DIR/weights/best_model.pth`，其中包含原生权重及配置，不能当作普通 state_dict 单独加载。数据位于 `$MASK_DATASET_ROOT/SeCVOS/`，保留既有清单、标注和目录布局。具体协议见[数据说明](../../docs/datasets-910b.md)。
 
-## 2. 加载并激活环境
+### 2. 加载并激活环境
 
 复用 `mask-pytorch-npu`；整体迁移时保留 `env/shared/npu-m05-feature4` 基础环境及相对布局。推理和独立 CPU 评分使用同一环境。
 
@@ -39,7 +42,7 @@ python -B -c 'import torch, torch_npu; print(torch.__version__, torch_npu.__vers
 
 没有现成环境时，参见[可选安装步骤](../../environment/README.md#可选新建环境)。
 
-## 3. 小样本推理
+### 3. 小样本推理
 
 以下处理 **1 个完整视频**。`--max-samples` 的单位由模型协议决定，不能统一理解为图片数。
 
@@ -51,8 +54,7 @@ MODEL_RESULT="$MASK_RESULT_ROOT/$MODEL"
 unset BUNDLE
 WORK_DIR="$(mktemp -d /tmp/mask-npu.XXXXXX)"
 INFER_LOG="$RUN_ROOT/inference.log"
-cd "$PROJECT_ROOT" &&
-  set -o pipefail &&
+set -o pipefail &&
   python -B -u "$MODEL_DIR/inference.py" --device npu:0 --work-dir "$WORK_DIR" --max-samples 1 | tee "$INFER_LOG" &&
 BUNDLE="$(python -B - "$MODEL_RESULT" <<'PY'
 import json, sys
@@ -71,7 +73,7 @@ PY
 
 该命令只推理并导出评测包，需继续执行下一节完成评分。
 
-## 4. 独立评分本轮结果
+### 4. 独立评分本轮结果
 
 从本轮唯一的 `evaluation_bundle.json` 读取实际包路径，避免把小样本误指向历史全量包。保持 `MASK_RESULT_ROOT` 与推理时一致。
 
@@ -93,7 +95,7 @@ PY
 
 独立评分不加载模型或重新推理，会写入包内 `metrics.json` 和同编号运行的评分文件。`--output` 仅改变汇总 JSON 位置，不是只读选项。
 
-## 5. 全量运行
+### 5. 全量运行
 
 全量命令不带样本上限，使用另一独立结果根目录。保留模型默认的提示批次、精度和数据协议，不统一传入 `--batch-size`。
 
@@ -105,8 +107,7 @@ MODEL_RESULT="$MASK_RESULT_ROOT/$MODEL"
 unset BUNDLE
 WORK_DIR="$(mktemp -d /tmp/mask-npu.XXXXXX)"
 INFER_LOG="$RUN_ROOT/inference.log"
-cd "$PROJECT_ROOT" &&
-  set -o pipefail &&
+set -o pipefail &&
   python -B -u "$MODEL_DIR/inference.py" --device npu:0 --work-dir "$WORK_DIR" | tee "$INFER_LOG" &&
 BUNDLE="$(python -B - "$MODEL_RESULT" <<'PY'
 import json, sys
@@ -123,7 +124,7 @@ PY
 
 导出完成后执行第 4 节独立评分；未执行评分前，`inferred` 仅表示推理和导出完成。
 
-## 6. 验收结果
+### 6. 验收结果
 
 以同一轮的完成状态、样本范围和 mIoU 为主要验收依据。
 
@@ -137,3 +138,120 @@ PY
 小样本不能替代全量精度。mIoU 的提示、匹配和聚合策略以[数据协议](../../docs/datasets-910b.md)为准；它不是 COCO Mask AP。运行日志位于同编号的 `stdout.log`。前向计时文件仅作为辅助记录，具体口径见适配记录。
 
 重新打开会话后，填写路径、激活环境，并将 `MASK_RESULT_ROOT` 设为原 `RUN_ROOT`，`MODEL_RESULT` 设为其下本模型目录，再执行第 4 节；不要使用另一次运行的包。
+
+## 无 AFS 的 Ascend 910B 掩码生成复现
+
+从 GitHub 检出的仓库根目录进入 `910b/`，以下命令均从该目录执行，并在同一个 Bash 会话中使用变量和已激活环境。
+
+```bash
+cd 910b
+ROOT="$PWD"
+MODEL="OpenIXCLab__SeC-4B"
+MODEL_DIR="$ROOT/mask-generation/lirongfu/models/$MODEL"
+export MASK_DATASET_ROOT="$ROOT/dataset"
+```
+
+### 数据
+
+固定视频清单 `video_id.txt`、`meta_expressions.json`，以及 `JPEGImages/<视频>/<帧>.jpg`、`Annotations/<视频>/<对象>/<帧>.png`。冒烟取清单首个完整视频，使用初始化标注并传播至后续帧。历史前向 28,189 帧，评分 31,514 单元。数据集标注使用 CC BY-NC-SA 4.0。 [数据来源](https://huggingface.co/datasets/OpenIXCLab/SeCVOS)
+
+预期数据根目录为 `dataset/SeCVOS/`。先检查已有文件。仅当引用的全部媒体和标注均存在、数量符合上述范围时复用；下面的命令列出清单和文件数量，不能代替逐引用完整性检查。
+
+```bash
+test -d "$MASK_DATASET_ROOT/SeCVOS"
+find "$MASK_DATASET_ROOT/SeCVOS" -type f | wc -l
+```
+
+可在安装 `huggingface_hub` 后下载发布快照到临时目录，核对目录与清单后再使用。快照下载的版本是数据源记录中的已检查版本。
+
+```bash
+python -m pip install 'huggingface_hub==0.36.2'
+python -c 'from huggingface_hub import snapshot_download; snapshot_download(repo_id="OpenIXCLab/SeCVOS", repo_type="dataset", revision="e9d5cd463fca0905b19ca5f3f05a88737b22b858", local_dir="dataset/SeCVOS.download")'
+```
+
+检查快照中的媒体和标注后，将其整理为上述目录；若目标目录已有数据，先保留原目录。
+
+### 环境与源码
+
+目标分支提交 `9fff9e6db1b50c50e8420c174a8c3ee7ee658f30` 的 `mask-generation/lirongfu/` 缺少入口导入的 `mask_runtime/`，也缺少源码映射可能引用的 `sources/` 和 `maintained_sources/`。先由仓库维护者补齐这些文件，再继续推理。可执行以下检查定位缺失项。
+
+```bash
+test -f "$ROOT/mask-generation/lirongfu/mask_runtime/launcher.py"
+python - "$MODEL_DIR" "$ROOT/mask-generation/lirongfu" <<'PYCODE'
+import json, sys
+from pathlib import Path
+model, owner = map(Path, sys.argv[1:])
+manifest = json.loads((model / 'inference/sources.json').read_text())
+missing = sorted({str(owner / v) for v in manifest.values() if not (owner / v).is_file()})
+print('missing sources:', len(missing))
+print('\n'.join(missing[:20]))
+if missing:
+    raise SystemExit(1)
+PYCODE
+```
+
+环境映射为 `mask-pytorch-npu`，与映射表中的 13 个模型共享 `env/mask-generation/mask-pytorch-npu`。现场记录使用 Python 3.11.16、CANN 8.5.0、PyTorch 2.7.1+cpu、torch-npu 2.7.1.post2 和 Transformers 4.51.3，后端为 PyTorch NPU。CPU 架构以目标机器 `uname -m` 为准。
+
+```bash
+uname -m
+source /usr/local/Ascend/cann-8.5.0/set_env.sh
+source "$ROOT/env/mask-generation/mask-pytorch-npu/bin/activate"
+python --version
+python -m pip check
+python -c 'import torch, torch_npu, transformers; print(torch.__version__, torch_npu.__version__, transformers.__version__); print(torch.ones(1, device="npu:0"))'
+```
+
+仓库中的 `mask-generation/lirongfu/environment/requirements-910b.txt` 是现场版本清单。公开源上针对目标 CPU、Python 和 CANN 的全部 wheel 及其组合尚未验证，现有环境记录亦有 `pip check` 缺项。获取适配 wheel 并解决依赖后才能建立通过上述检查的环境。
+
+### 权重
+
+入口读取 `mask-generation/lirongfu/models/OpenIXCLab__SeC-4B/weights/best_model.pth`。这是包含元数据、原始文件和逐文件 SHA-256 的 `mask-bundle-v1`，加载器在解包时检查模型键与哈希。配置列出的原始文件为 `model-00001-of-00004.safetensors, model-00002-of-00004.safetensors, model-00003-of-00004.safetensors, model-00004-of-00004.safetensors`。上游模型文件不能直接改名为这个包。目标分支已检查的模型目录没有 `weights/`，公开包下载地址和可重建该封装的工具尚未确认，需取得该模型对应的包才能执行。
+
+```bash
+test -s "$MODEL_DIR/weights/best_model.pth"
+sha256sum "$MODEL_DIR/weights/best_model.pth"
+```
+
+### 推理和评分
+
+在运行器、模型源码、有效权重包、数据及环境均准备完成后执行。每次使用独立结果根目录，程序在其下追加模型目录名。`--max-samples` 在此模型中以视频计数，冒烟只验证链路。
+
+```bash
+mkdir -p "$ROOT/results/mask-generation"
+RUN_ROOT="$(mktemp -d "$ROOT/results/mask-generation/OpenIXCLab__SeC-4B_smoke_XXXXXX")"
+export MASK_RESULT_ROOT="$RUN_ROOT"
+MODEL_RESULT="$RUN_ROOT/$MODEL"
+set -o pipefail
+python -B -u "$MODEL_DIR/inference.py" --device npu:0 --max-samples 1 --evaluate | tee "$RUN_ROOT/inference.log"
+```
+
+全量使用新目录并移除样本上限。
+
+```bash
+RUN_ROOT="$(mktemp -d "$ROOT/results/mask-generation/OpenIXCLab__SeC-4B_full_XXXXXX")"
+export MASK_RESULT_ROOT="$RUN_ROOT"
+MODEL_RESULT="$RUN_ROOT/$MODEL"
+python -B -u "$MODEL_DIR/inference.py" --device npu:0 --evaluate | tee "$RUN_ROOT/inference.log"
+```
+
+重新评分当前运行，从唯一标记读取评测包路径。
+
+```bash
+BUNDLE="$(python - "$MODEL_RESULT" <<'PYCODE'
+import json, sys
+from pathlib import Path
+markers = list((Path(sys.argv[1]) / 'runs').glob('*/evaluation_bundle.json'))
+if len(markers) != 1:
+    raise SystemExit('需要唯一的本轮 evaluation_bundle.json')
+marker = markers[0]
+print((marker.parent / json.loads(marker.read_text())['bundle']).resolve())
+PYCODE
+)" &&
+python -B "$ROOT/mask-generation/evaluate.py" --run-dir "$BUNDLE"
+cat "$BUNDLE/protocol.json"
+cat "$BUNDLE/metrics.json"
+```
+
+评分输入为完整评测包，包含 `protocol.json`、清单引用的 `annotations/` 与 `predictions/` 分片。迁移评分时保留整个包及其运行标记和元数据。核对 `protocol.json` 的 `complete`、模型、数据集、样本数和 `evaluation.sample_limit`，全量上限为 0。提示方式对照本页协议及同轮 `execution_config.json`，同时检查同轮 `runs/` 下的 `status.json`、日志及评分文件。评分成功后登记指标。
+
+公共评分器按对应提示配对预测和真值，使用 RLE 或二值掩码计算交并比。实例集合按最大 IoU 一对一匹配，未匹配实例记 0，双方均为空记 1。视频先对对象的帧求均值，再对对象求均值。需要对齐图像网格时使用最近邻，长宽比例不符会报错。`miou` 范围为 0–1，登记百分比时乘以 100。

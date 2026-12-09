@@ -14,23 +14,31 @@
 
 [模型索引](../../README.md) · [环境说明](../../environment/README.md) · [分割任务](../../../README.md)
 
-## 1. 填写路径
+## 复用 AFS 资产
 
-将 `PROJECT_ROOT` 改为当前容器中包含 `segmentation/`、`dataset/` 和 `env/` 的项目根目录。三者一起挂载时，只需修改这一项；数据或环境单独挂载时，再修改对应变量。`CANN_ENV` 指向容器实际的 CANN 初始化脚本。以下步骤在同一个 Bash 会话执行。
+以下步骤在同一个 Bash 会话中执行。先进入本模型目录。
 
 ```bash
-PROJECT_ROOT="/your/mount/lijianxu"
+cd /data/lijianxu/segmentation/qiuchuangxin/Model/keras-io__semantic-segmentation
+```
+
+### 1. 设置路径
+
+使用现有数据、权重和共享环境。数据或环境单独挂载时调整对应变量。
+
+```bash
+PROJECT_ROOT="/data/lijianxu"
 DATA_ROOT="$PROJECT_ROOT/dataset"
 ENV_ROOT="$PROJECT_ROOT/env"
 MODEL="keras-io__semantic-segmentation"
-MODEL_DIR="$PROJECT_ROOT/segmentation/qiuchuangxin/Model/$MODEL"
+MODEL_DIR="/data/lijianxu/segmentation/qiuchuangxin/Model/keras-io__semantic-segmentation"
 SEG_DATA_ROOT="${SEG_DATA_ROOT:-$DATA_ROOT/segmentation}"
 ENV_DIR="$ENV_ROOT/qiuchuangxin/seg-keras-cpu"
 CANN_ENV="/usr/local/Ascend/cann-8.5.0/set_env.sh"
 RESULT_ROOT="$MODEL_DIR/result"
 ```
 
-## 2. 加载并激活环境
+### 2. 加载并激活环境
 
 复用已挂载的 `seg-keras-cpu`，推理和评分使用同一个环境。整体迁移时保留 `env/` 内的共享基础环境与相对布局，详见环境说明。
 
@@ -67,7 +75,7 @@ PATH="/usr/bin:$PATH" PYTHONPATH="$ATC_SITE${PYTHONPATH:+:$PYTHONPATH}" atc \
 cp "$BUILD_DIR/keras-pets.om" weights/weights/
 ```
 
-## 3. 单样本推理与评分
+### 3. 单样本推理与评分
 
 在模型目录运行。输出包括 `results.json`、`timing.json` 和 `coco_bundle/`。
 
@@ -93,7 +101,7 @@ cd "$MODEL_DIR" &&
 
 使用 `--device cpu` 可运行原始 HDF5 权重作为基线。NPU 前向耗时统计同步执行的 `acl.mdl.execute`，输入输出拷贝单独发生在计时区间外。
 
-## 4. 全量推理与评分
+### 4. 全量推理与评分
 
 激活上文指定的环境后，在本模型目录运行。每条命令处理指定评测划分的全部样本，依次执行推理、评测包导出和评分。每次运行都会创建独立的 `result/run_full_910b.*` 目录。
 
@@ -117,7 +125,7 @@ cd "$MODEL_DIR" &&
   --output "$RUN_DIR/evaluated_results.json" --stop-on-error
 ```
 
-## 5. 验收结果
+### 5. 验收结果
 
 | 文件 | 核对内容 |
 | --- | --- |
@@ -132,30 +140,221 @@ cd "$MODEL_DIR" &&
 
 独立评分读取已有评测包，不重新执行模型前向；`--output` 指定的 `evaluated_results.json` 保存重算结果，验收重算指标时读取该文件。
 
-## 6. 可选：新建环境
+## 无 AFS 的 Ascend 910B 推理复现
 
-没有可复用环境时，可按以下依赖安装步骤准备新环境。wheel 需要匹配容器架构、Python、框架与 CANN，并包含传递依赖。已有环境的运行记录不代表已经验证了干净容器中的完整安装流程。
-
-新建环境时准备 Python 3.11 和与目标架构匹配的 wheel，将 WHEELHOUSE 指向 wheel 目录。在模型目录执行。
+先进入本地检出的 `910b/` 根目录。以下命令均从该目录执行，变量和激活环境需要在同一个 Bash 会话中使用。
 
 ```bash
-cd "$MODEL_DIR"
-: "${WHEELHOUSE:?请设置 wheelhouse 的绝对路径}"
-SEG_ENV="${SEG_ENV:-$HOME/.venvs/seg-keras-cpu}"
-python3.11 -m venv "$SEG_ENV"
-source "$SEG_ENV/bin/activate"
-python -m pip install --no-index --find-links "$WHEELHOUSE" -r requirements-npu.txt
-python -m pip install --no-index --find-links "$WHEELHOUSE" --no-deps tf-keras==2.21.0
-python -c "import tensorflow, tf_keras; print(tensorflow.__version__, tf_keras.__version__)"
+cd /path/to/GPU-adaptation/910b
+MODEL_DIR="$PWD/segmentation/qiuchuangxin/Model/keras-io__semantic-segmentation"
+SEG_DATA_ROOT="$PWD/dataset/segmentation"
+ENV_DIR="$PWD/env/qiuchuangxin/seg-keras-cpu"
+RESULT_ROOT="$MODEL_DIR/result"
 ```
 
-`tf-keras` 声明依赖 `tensorflow` 包名。这里使用经过验证的 `tensorflow-cpu` 提供运行时，单独安装 `tf-keras` 避免引入第二套 TensorFlow。
+### 1. 下载数据集
 
-通过本节新建环境时，NPU 推理前还需在当前会话加载 CANN 初始化脚本。CANN 安装在其他位置时，使用实际路径。
+本模型使用 `Oxford-IIIT-Pet` 的 `test`，清单中共 3669 条样本。所需目录如下，同一数据集由使用它的模型共享。样本清单及其引用文件必须与评测协议一致。
+
+`Oxford-IIIT-Pet/`
+
+```text
+Oxford-IIIT-Pet/
+  dataset_manifest.json
+  evaluation_samples.jsonl
+  annotations/trimaps/
+  images/
+```
+
+Oxford-IIIT Pet 使用官方 `test.txt` 划分。以下命令下载官方图像与标注，校验 3,669 个测试样本并生成运行入口所需索引。生成索引的文件摘要与 AFS 原始清单不同。
 
 ```bash
-cd "$MODEL_DIR"
-source "$CANN_ENV"
+mkdir -p "$SEG_DATA_ROOT"
+PET_STAGE="$(mktemp -d "$SEG_DATA_ROOT/.oxford-pet.XXXXXX")"
+curl --fail --location --retry 3 https://thor.robots.ox.ac.uk/pets/images.tar.gz --output "$PET_STAGE/images.tar.gz" &&
+  curl --fail --location --retry 3 https://thor.robots.ox.ac.uk/pets/annotations.tar.gz --output "$PET_STAGE/annotations.tar.gz" &&
+  mkdir "$PET_STAGE/data" &&
+  tar -xzf "$PET_STAGE/images.tar.gz" -C "$PET_STAGE/data" &&
+  tar -xzf "$PET_STAGE/annotations.tar.gz" -C "$PET_STAGE/data" &&
+  PET_STAGE="$PET_STAGE" python3 - <<'PYPET'
+import hashlib
+import json
+import os
+from pathlib import Path
+
+root = Path(os.environ['PET_STAGE']) / 'data'
+ids = [line.split()[0] for line in (root / 'annotations/test.txt').read_text().splitlines()
+       if line.strip() and not line.startswith('#')]
+assert len(ids) == len(set(ids)) == 3669
+rows = []
+digest = hashlib.sha256()
+for name in sorted(ids):
+    assets = [{'path': f'images/{name}.jpg', 'role': 'image'},
+              {'path': f'annotations/trimaps/{name}.png', 'role': 'ground_truth'}]
+    for asset in assets:
+        checksum = hashlib.sha256((root / asset['path']).read_bytes()).hexdigest()
+        digest.update(f"{asset['path']} {checksum}\n".encode())
+    rows.append({'sample_id': f'test:{name}', 'source_sample_id': name,
+                 'split': 'test', 'assets': assets, 'metadata': {}})
+assert digest.hexdigest() == '3076c6efe78e92ee4fbf3965c7c52723392d659e27e1a433a731c10785cac15a', '测试样本与项目数据不一致'
+by_id = {row['source_sample_id']: row for row in rows}
+rows = [by_id[name] for name in ids]
+sample_bytes = ''.join(json.dumps(row, ensure_ascii=False, separators=(',', ':')) + '\n' for row in rows).encode()
+(root / 'evaluation_samples.jsonl').write_bytes(sample_bytes)
+manifest = {'schema_version': 'evaluation-dataset/v1', 'dataset_id': 'Oxford-IIIT-Pet',
+            'sample_count': len(rows), 'splits': [{'split': 'test', 'sample_count': len(rows)}],
+            'sample_manifest_sha256': hashlib.sha256(sample_bytes).hexdigest()}
+(root / 'dataset_manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
+print('Oxford-IIIT-Pet test', len(rows), 'samples verified')
+PYPET
 ```
 
-安装后执行第 2 节的运行时自检，再运行单样本检查。后续会话复用新环境时，将 `ENV_DIR` 改为新环境的实际路径。
+校验成功后，若目标目录不存在，运行以下命令完成安装。已有数据可用后面的检查命令验证并复用。
+
+```bash
+test ! -e "$SEG_DATA_ROOT/Oxford-IIIT-Pet" &&
+  mv "$PET_STAGE/data" "$SEG_DATA_ROOT/Oxford-IIIT-Pet" &&
+  rm -rf "$PET_STAGE"
+```
+
+已有数据可运行以下检查，通过后跳过重复准备。
+
+```bash
+SEG_DATA_ROOT="$SEG_DATA_ROOT" python3 - <<'PYDATA'
+import hashlib, json, os, tarfile
+from pathlib import Path
+root = Path(os.environ['SEG_DATA_ROOT'])
+for name in ['Oxford-IIIT-Pet']:
+    directory = root / name
+    manifest = json.loads((directory / 'dataset_manifest.json').read_text())
+    sample_file = directory / 'evaluation_samples.jsonl'
+    sample_bytes = sample_file.read_bytes()
+    expected = manifest.get('sample_manifest_sha256')
+    if expected:
+        assert hashlib.sha256(sample_bytes).hexdigest() == expected, name
+    rows = [json.loads(line) for line in sample_bytes.decode().splitlines() if line.strip()]
+    assert len(rows) == manifest['sample_count'], name
+    missing = [asset['path'] for row in rows for asset in row['assets'] if not (directory / asset['path']).is_file()]
+    assert not missing, (name, missing[:10])
+    archives = {}
+    for row in rows:
+        for asset in row['assets']:
+            if asset.get('archive_member'):
+                archive_path = directory / asset['path']
+                if archive_path not in archives:
+                    with tarfile.open(archive_path) as archive:
+                        archives[archive_path] = set(archive.getnames())
+                assert asset['archive_member'] in archives[archive_path], asset
+    print(name, len(rows), 'samples, referenced files present')
+PYDATA
+```
+
+### 2. 创建或激活共享环境
+
+本模型使用 `seg-keras-cpu`，环境路径为 `$ENV_DIR`，共享范围为 共 7 个模型，见 [环境映射](../../environment/model_environment.csv)。记录的运行平台为 x86_64 Linux、Python 3.11、CANN 8.5.0 和 Ascend 910B。容器需预装 Python 3.11 和与驱动匹配的 CANN。
+
+若 `$ENV_DIR/bin/activate` 存在，先激活并检查。检查通过后直接复用。
+
+```bash
+source /usr/local/Ascend/cann-8.5.0/set_env.sh
+source "$ENV_DIR/bin/activate"
+python --version
+python -m pip check
+MODEL_DIR="$MODEL_DIR" python - <<'PYVERS'
+import os
+import sys
+from importlib.metadata import version
+from pathlib import Path
+assert sys.version_info[:2] == (3, 11)
+for line in (Path(os.environ["MODEL_DIR"]) / "requirements-npu.txt").read_text().splitlines():
+    line = line.strip()
+    if line and not line.startswith("#") and "==" in line:
+        name, expected = line.split("==", 1)
+        actual = version(name)
+        assert actual == expected, (name, actual, expected)
+        print(name, actual)
+PYVERS
+python -c 'import acl, numpy, PIL, onnx; print(numpy.__version__, PIL.__version__, onnx.__version__, "ACL import OK")'
+```
+
+首次创建时从 `910b/` 根目录执行以下命令，安装完成后执行上面的版本与设备检查。现有环境检查失败时，在移走旧环境后重建。
+
+```bash
+source /usr/local/Ascend/cann-8.5.0/set_env.sh
+python3.11 -m venv --copies "$ENV_DIR"
+source "$ENV_DIR/bin/activate"
+python -m pip install --index-url https://pypi.org/simple \
+  -r "$PWD/segmentation/qiuchuangxin/Model/Narsil__pet-segmentation/requirements-npu.txt" \
+  -r "$PWD/segmentation/qiuchuangxin/Model/onnx-community__BEN2-ONNX/requirements-npu.txt"
+python -m pip install --index-url https://pypi.org/simple tensorflow==2.21.0 tf-keras==2.21.0
+python -m pip check
+python -c 'import acl, numpy, PIL, onnx; print(numpy.__version__, PIL.__version__, onnx.__version__, "ACL import OK")'
+```
+
+上述安装依赖公开包源和模型依赖清单。目标容器需要能访问包源，并提供对应 CPU 架构的 wheel。
+
+### 3. 下载模型权重
+
+模型文件来自 [keras-io/semantic-segmentation](https://huggingface.co/keras-io/semantic-segmentation)，放在以下 `weights/` 相对路径。已有非空文件时直接复用，缺失时下载到临时文件，下载成功后再改名。
+
+- `weights/tf_model.h5`
+
+```bash
+WEIGHT="$MODEL_DIR/weights/weights/tf_model.h5"
+if test -s "$WEIGHT"; then
+  printf '复用已有权重 %s\n' "$WEIGHT"
+else
+  mkdir -p "$MODEL_DIR/weights/weights"
+  WEIGHT_TMP="$(mktemp "$MODEL_DIR/weights/weights/.tf_model.h5.XXXXXX")"
+  curl --fail --location --retry 3 'https://huggingface.co/keras-io/semantic-segmentation/resolve/main/tf_model.h5' --output "$WEIGHT_TMP" &&
+    test -s "$WEIGHT_TMP" && mv "$WEIGHT_TMP" "$WEIGHT"
+fi
+```
+
+Ascend 执行需要 `weights/weights/keras-pets.om`。已有 OM 文件时可直接复用。缺失时，加载 CANN 并激活环境后，从 `910b/` 根目录执行。ATC 需要可用的 CANN 编译依赖。
+
+```bash
+OM="$MODEL_DIR/weights/weights/keras-pets.om"
+if ! test -s "$OM"; then
+  BUILD_DIR="$(mktemp -d)"
+  CUDA_VISIBLE_DEVICES=-1 python "$MODEL_DIR/tools/export_frozen_graph.py" \
+    "$MODEL_DIR/weights/weights/tf_model.h5" "$BUILD_DIR" &&
+  atc --framework=3 --model="$BUILD_DIR/keras-pets.pb" --output="$BUILD_DIR/keras-pets" \
+    --soc_version=Ascend910B2C --precision_mode=force_fp32 &&
+  cp "$BUILD_DIR/keras-pets.om" "$OM"
+fi
+```
+
+```text
+weights/
+  model.json  (706 bytes)
+  runtime_dependencies.json  (420 bytes)
+  weights/keras-pets.om  (25425926 bytes)
+  weights/tf_model.h5  (63661584 bytes)
+```
+
+### 4. 运行推理和评分
+
+完成数据、环境和权重准备后，以下命令与本模型的 AFS 运行参数一致。单样本命令使用 `--limit 1`，全量命令省略限制。每次通过 `mktemp` 创建新的运行目录。`--stage full` 包含评分，推理成功后可用评分命令对当前评测包重算。
+
+```bash
+mkdir -p "$RESULT_ROOT"
+RUN_DIR="$(mktemp -d "$RESULT_ROOT/run_smoke_910b.XXXXXX")"
+python -B "$MODEL_DIR/inference.py" --stage full --device npu:0 --precision fp32 \
+  --dataset-root "$SEG_DATA_ROOT" --dataset Oxford-IIIT-Pet --split test \
+  --limit 1 --warmup 1 --threads 4 --seed 42 --result-dir "$RUN_DIR" &&
+python -B "$MODEL_DIR/evaluate.py" --environment current --bundle "$RUN_DIR/coco_bundle" \
+  --output "$RUN_DIR/evaluated_results.json" --stop-on-error
+```
+
+```bash
+mkdir -p "$RESULT_ROOT"
+RUN_DIR="$(mktemp -d "$RESULT_ROOT/run_full_910b.XXXXXX")"
+python -B "$MODEL_DIR/inference.py" --stage full --device npu:0 --precision fp32 \
+  --dataset-root "$SEG_DATA_ROOT" --dataset Oxford-IIIT-Pet --split test \
+  --warmup 1 --threads 4 --seed 42 --result-dir "$RUN_DIR" &&
+python -B "$MODEL_DIR/evaluate.py" --environment current --bundle "$RUN_DIR/coco_bundle" \
+  --output "$RUN_DIR/evaluated_results.json" --stop-on-error
+```
+
+运行产物包括 `$RUN_DIR/results.json`、`$RUN_DIR/timing.json`、`$RUN_DIR/environment.json` 和 `$RUN_DIR/coco_bundle/`，重算指标写入 `$RUN_DIR/evaluated_results.json`。各数据集分别运行时，`RUN_DIR` 指向最近一次运行。任务、提示和指标口径见上文与 [npu_fit.md](npu_fit.md)。

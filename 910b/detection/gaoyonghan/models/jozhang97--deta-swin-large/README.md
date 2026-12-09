@@ -1,29 +1,106 @@
-# jozhang97/deta-swin-large
+# DETA Swin-Large 昇腾 910B 适配记录
 
-From this model directory:
+## 复用 AFS 资产
 
-```bash
-python inference.py
-```
-
-The public entry calls the existing model-specific inference workflow and converts
-its outputs automatically. Default outputs are saved in `result/run_001/`, with
-`inference_output.json` recording the completed outputs and scoring bundles.
-`--output-root result/run_002` chooses another model-relative run directory.
-`--show-command` prints the preserved native command without executing it.
-`--prepare-only` converts an already completed native run without model inference.
-Native options and required weight variants remain those recorded in
-`inference/entrypoint.json` and the historical `provenance/` files.
-
-Run the common detector evaluator from the detection directory:
+在 910B 主机上按以下顺序执行：
 
 ```bash
+cd /data/lijianxu/detection/gaoyonghan/models/jozhang97--deta-swin-large
+source /usr/local/Ascend/cann-8.5.0/set_env.sh
+source "${MODEL_ENV_ROOT:-../../../../env/gaoyonghan/detection/npu-detection-cann850-py311-torch271}/bin/activate"
+python inference.py --phase full --output-root result/run_910b_001
 cd /data/lijianxu/detection
 python evaluate.py --run-dir gaoyonghan/models/jozhang97--deta-swin-large/result/run_910b_001
 ```
 
-Weights remain under `weights/`; shared datasets remain at `../../../../dataset/`
-relative to this model directory. Existing results are retained under `result/`.
-This reorganization preserves model computation, sample selection and scoring
-rules. Environment consolidation is handled separately; no new full inference
-pass is implied by this layout.
+全量评测完成后，`result/run_910b_001/inference_output.json`、`detection_export_full.json`、`unified_scoring.json` 和各自 bundle 内的 `predictions.json`、`metrics.json`、`status.json` 是本次独立结果文件。
+
+## 无 AFS 的 Ascend 910B 推理复现
+
+以下步骤从用户本地检出的 GitHub `910b/` 顶层目录执行。`/path/to/GPU-adaptation/910b` 表示用户本地检出仓库中的 `910b/` 路径。
+
+```bash
+cd /path/to/GPU-adaptation/910b
+```
+
+### 1. 下载 COCO 2017 val 数据集
+
+入口使用 COCO 2017 val2017 的 5,000 张图和 `instances_val2017.json`。所有使用 COCO val 的模型共用 `910b/dataset/COCO2017/`。已有有效 ZIP 会复用，下载中断的 `.part` 文件可删除后重试。
+
+```bash
+d="$PWD/dataset/COCO2017"; mkdir -p "$d"
+for item in "val2017.zip|https://images.cocodataset.org/zips/val2017.zip" "annotations_trainval2017.zip|https://images.cocodataset.org/annotations/annotations_trainval2017.zip"; do
+  file=${item%%|*}; url=${item#*|}
+  if [[ ! -s "$d/$file" ]] || ! unzip -tq "$d/$file" >/dev/null; then
+    curl -fL --retry 3 "$url" -o "$d/$file.part"
+    unzip -tq "$d/$file.part"
+    mv "$d/$file.part" "$d/$file"
+  fi
+done
+unzip -Z1 "$d/val2017.zip" | grep -q '^val2017/000000000139.jpg$'
+unzip -Z1 "$d/annotations_trainval2017.zip" | grep -q '^annotations/instances_val2017.json$'
+```
+
+```text
+910b/dataset/COCO2017/{val2017.zip,annotations_trainval2017.zip}
+```
+
+### 2. 创建或激活共享环境
+
+该模型映射到 `npu-detection-cann850-py311-torch271`，环境目录为 `910b/env/gaoyonghan/detection/npu-detection-cann850-py311-torch271/`。硬件条件为 Ascend 910B/910B2C、CANN 8.5.0、x86_64，Python 3.11.17。该共享目录按 `detection/gaoyonghan/environment/model_environment.csv` 与同一环境组模型共用。以下命令在同一个 Bash 会话执行。
+
+```bash
+env_dir="$PWD/env/gaoyonghan/detection/npu-detection-cann850-py311-torch271"
+base_requirements="$PWD/detection/gaoyonghan/environment/npu-detection-cann850-py311-torch271.txt"
+model_requirements="$PWD/detection/gaoyonghan/models/jozhang97--deta-swin-large/requirements.txt"
+source "${CANN_ENV:-/usr/local/Ascend/cann-8.5.0/set_env.sh}"
+if [[ ! -x "$env_dir/bin/python" ]]; then
+  python3.11 -c 'import sys; assert sys.version_info[:3] == (3, 11, 17), sys.version'
+  python3.11 -m venv "$env_dir"
+fi
+source "$env_dir/bin/activate"
+python -m pip install --index-url https://pypi.org/simple --extra-index-url https://download.pytorch.org/whl/cpu -r "$base_requirements"
+python -m pip install --index-url https://pypi.org/simple --extra-index-url https://download.pytorch.org/whl/cpu -r "$model_requirements"
+python -m pip check
+python -c 'import torch, torch_npu; assert torch.npu.is_available(); print(torch.__version__, torch_npu.__version__)'
+```
+
+### 3. 下载模型权重
+
+公开模型仓库为 [jozhang97/deta-swin-large](https://huggingface.co/jozhang97/deta-swin-large)，使用模型仓库的 `main` 分支。目标目录为 `detection/gaoyonghan/models/jozhang97--deta-swin-large/weights/jozhang97/deta-swin-large/`，Hub 客户端按仓库文件路径保留子目录和大小写。
+
+```bash
+weights="$PWD/detection/gaoyonghan/models/jozhang97--deta-swin-large/weights/jozhang97/deta-swin-large"
+mkdir -p "$weights"
+python -m pip install --index-url https://pypi.org/simple huggingface_hub
+python -c 'from huggingface_hub import snapshot_download; import sys; snapshot_download(repo_id=sys.argv[1], revision=sys.argv[2], local_dir=sys.argv[3])' jozhang97/deta-swin-large main "$weights"
+find "$weights" -type f -printf '%P\n' | sort | head -80
+```
+
+```text
+910b/detection/gaoyonghan/models/jozhang97--deta-swin-large/weights/jozhang97/deta-swin-large/
+├── config.json
+├── model.safetensors
+├── preprocessor_config.json
+├── pytorch_model.bin
+```
+
+### 4. 运行推理和评测
+
+下列命令在同一已激活的 Bash 会话中执行。冒烟使用 10 张图像，全量使用入口定义的完整数据划分。每次复跑请同时更换推理和评测命令中的运行目录。
+
+```bash
+cd "$PWD/detection/gaoyonghan/models/jozhang97--deta-swin-large"
+export MODEL_DATASET_ROOT="$PWD/../../../../dataset"
+python inference.py --phase smoke --output-root result/run_no_afs_smoke
+python ../../evaluate.py --run-dir "$PWD/result/run_no_afs_smoke"
+python inference.py --phase full --output-root result/run_no_afs_full
+python ../../evaluate.py --run-dir "$PWD/result/run_no_afs_full"
+```
+
+推理输出、状态文件和评测摘要保存在 `detection/gaoyonghan/models/jozhang97--deta-swin-large/result/run_no_afs_smoke/` 与 `result/run_no_afs_full/`。
+
+## 推理入口
+
+- `--show-command` 打印当前模型保留的原生命令，不启动推理。
+- `--prepare-only` 转换已有原生运行结果，不执行模型推理。

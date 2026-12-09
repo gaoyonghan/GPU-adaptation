@@ -2,11 +2,14 @@
 
 [模型索引](../../README.md) · [共享环境说明](../../environment/README.md) · [任务说明](../../../README.md)
 
-## 1. 填写路径
+## 复用 AFS 资产
 
-在同一个 Bash 会话中执行以下命令。项目整体换挂载时修改 PROJECT_ROOT。数据、权重、共享环境分别挂载时，修改 DATA_ROOT、WEIGHTS 或 ENV_ROOT。CONDA_SH 和 CANN_ENV 按当前容器中的实际安装位置修改。结果默认写入模型的 result/，也可把 RESULT_ROOT 改为其他可写目录。
+### 1. 配置路径
+
+在同一个 Bash 会话中执行以下命令，使用现有路径和共享环境。
 
 ```bash
+cd /data/lijianxu/image-feature-extraction/zehong/models/bioptimus--H-optimus-0
 PROJECT_ROOT="/data/lijianxu"
 DATA_ROOT="$PROJECT_ROOT/dataset"
 ENV_ROOT="$PROJECT_ROOT/env/shared"
@@ -37,7 +40,7 @@ RESULT_ROOT="$MODEL_DIR/result"
 
 默认输入包包含 1,000 个样本。复现时沿用包内清单与原始文件，并把同一份输入包提供给两端。
 
-## 2. 激活已有共享环境
+### 激活已有共享环境
 
 模型使用 npu-m05-feature4。在可见 910B 的容器中直接激活共享环境。
 
@@ -49,7 +52,16 @@ source "$CONDA_SH" &&
 
 在独立环境中安装依赖的步骤和对应清单见[共享环境说明](../../environment/README.md#3-安装依赖)。
 
-## 3. 推理
+### 冒烟推理
+
+```bash
+mkdir -p "$RESULT_ROOT"
+SMOKE_BASE="$(mktemp -d "$RESULT_ROOT/smoke_XXXXXX")"
+python -B inference.py --weights "$WEIGHTS" --bundle "$BUNDLE" --max-samples 1 --output-root "$SMOKE_BASE/inference"
+cat "$SMOKE_BASE/inference/summary.json"
+```
+
+### 全量特征提取
 
 下面的命令运行完整评测范围。做单样本检查时，在推理命令末尾添加 --max-samples 1。
 
@@ -62,14 +74,14 @@ mkdir -p "$RESULT_ROOT" &&
     --output-root "$RUN_DIR"
 ```
 
-## 4. 评分
+### 评分
 
-跨设备评分需要两份独立生成的特征结果，使用相同权重、样本和特征输出定义。A100 结果放在第一个位置，本次 910B 的 RUN_DIR 放在第二个位置。将 A100 的完整结果复制或挂载到评分机，再把 BASELINE_RUN 指向实际目录。有 inference/ 子目录时，路径填到直接包含 summary.json、evaluation_config.json、input_manifest.jsonl、feature_index.jsonl 和 features/ 的那一层。
+跨设备评分需要两份独立生成的特征结果，使用相同权重、样本和特征输出定义。A100 结果放在第一个位置，本次 910B 的 RUN_DIR 放在第二个位置。将 A100 的完整结果复制到模型 result/a100_baseline/inference。有 inference/ 子目录时，路径填到直接包含 summary.json、evaluation_config.json、input_manifest.jsonl、feature_index.jsonl 和 features/ 的那一层。
 
 评分器按样本 ID 配对。原示例的 --strict-inputs 保留，用于核对有效预处理配置。
 
 ```bash
-BASELINE_RUN="/path/to/a100-results/bioptimus--H-optimus-0/result/run_001/inference"
+BASELINE_RUN="$RESULT_ROOT/a100_baseline/inference"
 python -B "$TASK_DIR/evaluate.py" "$BASELINE_RUN" "$RUN_DIR" \
   --strict-inputs --output-root "$RUN_BASE/comparison"
 ```
@@ -83,7 +95,7 @@ python -B "$TASK_DIR/evaluate.py" "$RUN_DIR" "$RUN_DIR" \
   --strict-inputs --output-root "$RUN_BASE/comparison_self_check"
 ```
 
-## 5. 验收结果
+### 验收结果
 
 跨设备报告位于本次运行的 comparison/comparison_summary.json。
 
@@ -95,3 +107,104 @@ python -B "$TASK_DIR/evaluate.py" "$RUN_DIR" "$RUN_DIR" \
 | L2 误差 | 比较目录的 `comparison_summary.json` → `metrics.l2_error.mean` |
 | 相对 L2 误差 | 比较目录的 `comparison_summary.json` → `metrics.relative_l2.mean` |
 | 平均前向耗时（ms/图） | 两端各自运行目录的 `summary.json` → `performance.forward_mean_ms_per_image` |
+
+## 无 AFS 的 Ascend 910B 特征提取复现
+
+以下命令均从本地检出的仓库 `910b/` 根目录执行，并在同一个 Bash 会话中执行。先在终端进入本地仓库的 `910b/` 目录，例如从检出的仓库根目录执行 `cd 910b`。
+
+```bash
+ROOT="$PWD"
+test -d "$ROOT/image-feature-extraction/zehong/models/bioptimus--H-optimus-0"
+TASK_DIR="$ROOT/image-feature-extraction"
+MODEL_DIR="$TASK_DIR/zehong/models/bioptimus--H-optimus-0"
+WEIGHTS="$MODEL_DIR/weights"
+ENV_DIR="$ROOT/env/shared/npu-m05-feature4"
+RESULT_ROOT="$MODEL_DIR/result"
+BUNDLE="$ROOT/dataset/crc_val_he_7k_bundle"
+```
+
+### 创建或激活共享环境
+
+环境 ID 为 `npu-m05-feature4`，Python 3.11.16，CANN 8.5.0，设备为 Ascend 910B。相同环境 ID 的模型共用该环境。CPU 架构通过 `uname -m` 检查，安装与本机架构及 CANN 兼容的 Python、驱动和 wheel。映射中同组模型见 [model_environment.csv](../../environment/model_environment.csv)。
+
+首次安装前，准备 Python 3.11.16 和 CANN，然后执行。
+
+```bash
+uname -m
+python3.11 --version
+mkdir -p "$ROOT/env/shared"
+test ! -e "$ENV_DIR"
+python3.11 -m venv "$ENV_DIR"
+source /usr/local/Ascend/ascend-toolkit/set_env.sh
+source "$ENV_DIR/bin/activate"
+python -m pip install --upgrade pip
+python -m pip install -r "$ROOT/image-feature-extraction/zehong/environment/shared/npu-m05-feature4/requirements-install.txt"
+python -m pip check
+```
+
+复用已有环境时执行以下检查。映射指定 torch 2.7.1 和 torch-npu 2.7.1.post2。
+
+```bash
+source /usr/local/Ascend/ascend-toolkit/set_env.sh
+source "$ENV_DIR/bin/activate"
+python --version
+python -m pip check
+python -c 'import platform, torch, torch_npu, torchvision, transformers; print(platform.machine(), torch.__version__, torch_npu.__version__, torchvision.__version__, transformers.__version__); print("NPU available:", torch.npu.is_available())'
+```
+
+安装清单由既有环境生成，干净安装和目标架构 wheel 的可用性尚需验证。
+
+### 准备输入数据
+
+从 [CRC-VAL-HE-7K 病理图像](https://zenodo.org/records/1214456) 下载数据，按数据提供方的许可、注册或授权要求获取并解压。将待抽样的文件放入 `910b/dataset/crc_val_he_7k/`。 使用共享的图片脚本递归读取图像，按文件内容 SHA256 和相对路径排序选取样本。
+
+输出目录必须尚不存在，且位于源目录之外。`--count 1000` 生成 1000 个样本，需确保源目录有足够的有效文件。
+
+```bash
+python "$TASK_DIR/zehong/models/apple--aimv2-3B-patch14-448/prepare_inputs.py" \
+  --source "$ROOT/dataset/crc_val_he_7k" \
+  --output "$BUNDLE" --count 1000
+wc -l "$BUNDLE/input_manifest.jsonl"
+sha256sum "$BUNDLE/input_manifest.jsonl"
+```
+
+该脚本生成 `input_manifest.jsonl` 和复制后的原始文件。两端使用同一份完整输出包。生成样本取决于源文件及其相对路径，原项目包的清单 SHA256 为 `c42975e0b34a7ac145ac58e5b47bba2bc88892320f73bd535d472c5afde7ba26`，可据此核对是否与原包一致。已有同一输入包时，核对清单与文件后可复用。
+
+### 下载权重和运行资产
+
+模型来源为 [bioptimus/H-optimus-0](https://huggingface.co/bioptimus/H-optimus-0)。权重保存到本模型的 `weights/` 目录。本地资产记录的上游 revision 为 `b145cc1e6c6b30d3251aa8b1f844e6974188a743`。该模型仓库需要先在模型页面申请并获得访问权限，再执行 `huggingface-cli login` 登录已获授权的账号。文件已存在时跳过下载。
+
+```bash
+mkdir -p "$WEIGHTS"
+if [ -s "$WEIGHTS/pytorch_model.bin" ]; then
+  echo "pytorch_model.bin 已存在，跳过下载"
+else
+  huggingface-cli download 'bioptimus/H-optimus-0' 'pytorch_model.bin' --revision b145cc1e6c6b30d3251aa8b1f844e6974188a743 --local-dir "$WEIGHTS"
+fi
+```
+
+### 冒烟、全量提取和评分
+
+本模型提取 `image_features`。实际预处理、形状、数据类型和保存协议以输出的 `evaluation_config.json` 和模型实现为准。两端使用同一份权重和输入。每次运行使用新的结果目录。
+
+```bash
+mkdir -p "$RESULT_ROOT"
+SMOKE_BASE="$(mktemp -d "$RESULT_ROOT/smoke_XXXXXX")"
+python -B "$MODEL_DIR/inference.py" --weights "$WEIGHTS" --bundle "$BUNDLE" --max-samples 1 --output-root "$SMOKE_BASE/inference"
+cat "$SMOKE_BASE/inference/summary.json"
+
+RUN_BASE="$(mktemp -d "$RESULT_ROOT/run_XXXXXX")"
+RUN_DIR="$RUN_BASE/inference"
+python -B "$MODEL_DIR/inference.py" --weights "$WEIGHTS" --bundle "$BUNDLE" --output-root "$RUN_DIR"
+cat "$RUN_DIR/summary.json"
+```
+
+保留完整输出目录，包括 `summary.json`、`evaluation_config.json`、`input_manifest.jsonl`、`feature_index.jsonl`、`features/` 和模型生成的其他文件。将 A100 完整输出放入 `result/a100_baseline/inference/`，使用相同样本 ID、权重和预处理协议。
+
+```bash
+BASELINE_RUN="$RESULT_ROOT/a100_baseline/inference"
+python -B "$TASK_DIR/evaluate.py" "$BASELINE_RUN" "$RUN_DIR" --strict-inputs --output-root "$RUN_BASE/comparison"
+cat "$RUN_BASE/comparison/comparison_summary.json"
+```
+
+评分器离线比较配对特征。检查 `matched_images`、`invalid_images`、`status`、`metrics.cosine.mean`、`metrics.l2_error.mean` 和 `metrics.relative_l2.mean`，并在各自 `summary.json` 中查看 `performance.forward_mean_ms_per_image`。缺少 A100 结果时，可使用同一结果目录作自比检查评分流程。样本不匹配、无效特征或输入协议不一致时先检查清单及配置。特征一致性报告不计算论文下游任务精度。
