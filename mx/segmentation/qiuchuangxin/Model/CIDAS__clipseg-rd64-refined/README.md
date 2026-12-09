@@ -77,7 +77,7 @@ printf '容器: %s\n结果目录: %s\n' "$CONTAINER" "$RESULT"
 使用镜像里的 `e07` Python，按下方所列的评测范围运行推理。
 
 ```bash
-sudo docker exec "$CONTAINER" /opt/model-envs/e07/bin/python -B inference.py --environment current --device cuda:0 --result-dir "/out/run" --skip-evaluation
+sudo docker exec "$CONTAINER" /opt/model-envs/e07/bin/python -B inference.py --environment current --device cuda:0 --result-dir "/project/$MODEL/result/run" --skip-evaluation
 ```
 
 ### 6. 运行统一评测
@@ -85,7 +85,7 @@ sudo docker exec "$CONTAINER" /opt/model-envs/e07/bin/python -B inference.py --e
 对上一步生成的预测计算指标。
 
 ```bash
-sudo docker exec "$CONTAINER" /opt/model-envs/e07/bin/python -B /project/segmentation/qiuchuangxin/evaluate.py --model CIDAS__clipseg-rd64-refined --force --bundle "/out/run/coco_bundle" --output "/out/run/results.json"
+sudo docker exec "$CONTAINER" /opt/model-envs/e07/bin/python -B /project/segmentation/qiuchuangxin/evaluate.py --model CIDAS__clipseg-rd64-refined --force --bundle "/project/$MODEL/result/run/coco_bundle" --output "/project/$MODEL/result/run/results.json"
 ```
 
 ### 7. 查看结果并关闭容器
