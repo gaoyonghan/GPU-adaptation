@@ -27,30 +27,6 @@ docker pull swr.cn-south-1.myhuaweicloud.com/ascendhub/cann:8.5.0-910b-ubuntu22.
 
 项目实例AFS的挂载目录为/data，使用 `/data/lijianxu` 作为共享工作根。若挂载位置不同，按实际位置填写模型文档的项目根、数据根和环境根变量。当前 GitHub 代码根为仓库中的 `910b/`。共享环境和评测资产可以独立挂载。
 
-## 复用或安装模型环境
-
-在模型页确认环境名称，再查负责人目录的映射表和安装说明。复用已部署的环境时，先加载当前容器的 CANN，再按映射表选择解释器。以下以深度估计的 `npu-m03-depth` 为例。
-
-```bash
-PROJECT_ASSETS=/data/lijianxu
-CANN_ENV=/usr/local/Ascend/cann-8.5.0/set_env.sh
-MODEL_ENV="$PROJECT_ASSETS/env/shared/npu-m03-depth"
-
-npu-smi info
-source "$CANN_ENV"
-"$MODEL_ENV/bin/python" -c 'import torch, torch_npu; print(torch.__version__, torch_npu.__version__); print(torch.ones(1, device="npu:0").item())'
-```
-
-使用其他模型时，将 `MODEL_ENV` 换成对应环境。若负责人环境说明要求先激活、初始化路径或挂载其基础环境，按该说明执行。已有环境的版本可用来核对选中的解释器。
-
-| 已核对的环境 | Python | PyTorch | torch-npu |
-| --- | --- | --- | --- |
-| `npu-m07-classification` | 3.10.22 | 2.6.0+cpu | 2.6.0.post5 |
-| `npu-m03-depth`、`npu-m05-feature4` | 3.11.16 | 2.7.1+cpu | 2.7.1.post2 |
-| `npu-detection-cann850-py311-torch271` | 3.11.17 | 2.7.1+cpu | 2.7.1.post2 |
-| `seg-pytorch-npu`、`mask-pytorch-npu` | 3.11.16 | 2.7.1+cpu | 2.7.1.post2 |
-
-从基础镜像新装时，按模型映射选 Python 和安装清单，用说明中指定的方式创建隔离环境。安装清单需要离线 wheel 时，先按声明准备与 CPU 架构、Python、PyTorch 和 CANN 兼容的 wheel，再执行该环境页给出的安装命令。PyTorch 模型可用上面的张量检查确认 NPU 后端。ONNX 或 ACL 模型沿用该模型文档的运行时检查。
 
 ## 目录和评测入口
 
