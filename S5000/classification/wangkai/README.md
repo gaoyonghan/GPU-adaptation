@@ -17,6 +17,8 @@ IMAGE_DIR="$PROJECT/classification/zhangqiao/environment"
 
 已导入 zhangqiao-classification-s5000-unified:1.0 时可跳过校验导入。Docker 需具备 mthreads runtime，当前用户需要 docker 权限或 sudo docker 权限。
 
+从 GitHub 部署时，将本目录放到项目根目录下的 `classification/wk/`，按各模型的权重说明准备 `weights/`，并按环境说明补齐模型依赖。
+
 ## 2. 小样本推理
 
 ```bash
