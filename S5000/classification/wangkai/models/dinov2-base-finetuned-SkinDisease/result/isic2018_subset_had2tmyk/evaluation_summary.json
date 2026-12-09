@@ -1,0 +1,154 @@
+{
+  "state": "completed",
+  "task": "classification",
+  "results": [
+    {
+      "bundle": "/mnt/data/model inference for GPU adaptation/classification/wk/models/dinov2-base-finetuned-SkinDisease/result/isic2018_subset_had2tmyk/standardized_classification",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "image_classification",
+        "protocol": "model-eval/score-classification/v1",
+        "model": "Jayanth2002/dinov2-base-finetuned-SkinDisease",
+        "dataset": {
+          "id": "ISIC2018 Task3",
+          "split": "official test; five named categories; AKIEC/BKL excluded",
+          "sources": [
+            {
+              "file": "ISIC2018_Task3_Test_Input.zip",
+              "bytes": 420586171,
+              "mtime_ns": 1796217592972319986,
+              "sha256": "aa90bd5308259bf5fdcc6048b09dd70416d527d1200e5148aef8ae94f8678b60"
+            },
+            {
+              "file": "ISIC2018_Task3_Test_GroundTruth.zip",
+              "bytes": 12202,
+              "mtime_ns": 1796203916125752731,
+              "sha256": "461561de4d490b9f44bd6f2efd87046cd91ac7ee430ef8e97443c7c33b2912ce"
+            }
+          ],
+          "label_mapping": {
+            "MEL": 12,
+            "NV": 26,
+            "BCC": 0,
+            "DF": 25,
+            "VASC": 30
+          },
+          "source_class_names": {
+            "MEL": "Melanoma",
+            "NV": "nevus",
+            "BCC": "Basal Cell Carcinoma",
+            "DF": "dermatofibroma",
+            "VASC": "vascular lesion"
+          },
+          "source_rows": 1512,
+          "eligible_rows": 1252,
+          "excluded_counts": {
+            "AKIEC": 43,
+            "BKL": 217
+          }
+        },
+        "metric_unit": "fraction",
+        "metrics": {
+          "accuracy": 0.23961661341853036,
+          "top1_accuracy": 0.23961661341853036,
+          "top5_accuracy": 0.7899361022364217,
+          "balanced_accuracy": 0.398211662543892,
+          "macro_precision_over_evaluated_target_classes": 0.7867598513668336,
+          "macro_recall_over_evaluated_target_classes": 0.398211662543892,
+          "macro_f1_over_evaluated_target_classes": 0.3376856422518629,
+          "weighted_f1": 0.33041383019409715
+        },
+        "metric_status": {
+          "top5_accuracy": "computed"
+        },
+        "per_class": [
+          {
+            "category_id": 0,
+            "support": 93,
+            "precision": 1.0,
+            "recall": 0.010752688172043012,
+            "f1": 0.02127659574468085
+          },
+          {
+            "category_id": 12,
+            "support": 171,
+            "precision": 1.0,
+            "recall": 0.011695906432748537,
+            "f1": 0.023121387283236993
+          },
+          {
+            "category_id": 25,
+            "support": 44,
+            "precision": 0.6938775510204082,
+            "recall": 0.7727272727272727,
+            "f1": 0.7311827956989247
+          },
+          {
+            "category_id": 26,
+            "support": 909,
+            "precision": 0.8812260536398467,
+            "recall": 0.253025302530253,
+            "f1": 0.39316239316239315
+          },
+          {
+            "category_id": 30,
+            "support": 35,
+            "precision": 0.358695652173913,
+            "recall": 0.9428571428571428,
+            "f1": 0.5196850393700787
+          }
+        ],
+        "scope": {
+          "images": 1252,
+          "completed_images": 1252,
+          "categories": 31
+        },
+        "evaluation": {
+          "task": "single_label_classification",
+          "top_k": [
+            1,
+            5
+          ],
+          "top5_when_classes_below_five": "not_applicable",
+          "top5_when_ranking_missing": "unavailable",
+          "ranking": "preserve_native_order_no_new_tie_break",
+          "macro_labels": "observed_ground_truth_classes",
+          "zero_division": 0,
+          "unit": "fraction",
+          "sample_weight": "uniform"
+        },
+        "qualification": "Five-category local test subset; all 31 prediction classes retained.",
+        "native_execution": [
+          {
+            "entry_point": "/mnt/data/model inference for GPU adaptation/classification/wk/models/dinov2-base-finetuned-SkinDisease/inference.py",
+            "device": "musa:0",
+            "precision": "float32",
+            "visible_gpu_count": 1,
+            "checkpoint_revision": "96253b3322eb2ef178270bb22bf7bfb71354e312"
+          }
+        ],
+        "limitations": [
+          "Only MEL/NV/BCC/DF/VASC are evaluated; AKIEC and BKL combine multiple diagnoses and are excluded; no clinical utility claim.",
+          "Overlap with model training images has not been audited."
+        ],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.7.2",
+          "functions": [
+            "accuracy_score",
+            "precision_recall_fscore_support"
+          ],
+          "top5": "accuracy_score of GT membership in native ordered top5",
+          "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+          "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        },
+        "input_sha256": {
+          "annotations.json": "0a5ee35ece5a7d1045b13a78bf051c7249eb52b0a262281831705723a1904270",
+          "predictions.json": "6cb5e9036100138af7a608efe2699d85433c6e06589681368f9f3b4edaf89656"
+        },
+        "protocol_sha256": "c6af7ac133261ed2c2f0cc68ac47d0c4f593f7cee2f0112a862ca78aebed9ebb",
+        "inference_executed": false
+      }
+    }
+  ]
+}

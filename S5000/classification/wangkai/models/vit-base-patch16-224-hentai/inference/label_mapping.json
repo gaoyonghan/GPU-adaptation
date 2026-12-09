@@ -1,0 +1,23 @@
+{
+  "schema": "wk/nsfw-label-projection/v1",
+  "source_labels": [
+    "anime drawing",
+    "hentai",
+    "neutral",
+    "porn",
+    "sexy"
+  ],
+  "model_labels": [
+    "safe",
+    "suggestive",
+    "explicit"
+  ],
+  "source_to_model": {
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "3": 2,
+    "4": 1
+  },
+  "qualification": "External content-safety evaluation with an approximate five-to-three label projection."
+}

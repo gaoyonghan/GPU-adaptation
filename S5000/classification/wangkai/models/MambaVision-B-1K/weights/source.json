@@ -1,0 +1,109 @@
+{
+  "_id": "66a09ceed2f86be9d1d68a5d",
+  "id": "nvidia/MambaVision-B-1K",
+  "private": false,
+  "pipeline_tag": "image-classification",
+  "library_name": "transformers",
+  "tags": [
+    "transformers",
+    "safetensors",
+    "mambavision",
+    "image-classification",
+    "custom_code",
+    "arxiv:2503.19794",
+    "license:apache-2.0",
+    "region:us"
+  ],
+  "downloads": 335,
+  "likes": 12,
+  "modelId": "nvidia/MambaVision-B-1K",
+  "author": "nvidia",
+  "sha": "0245cefe77658b997f2061d7f7bed0895fb22101",
+  "lastModified": "2025-03-27T18:40:07.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {
+    "architectures": [
+      "MambaVisionModelForImageClassification"
+    ],
+    "auto_map": {
+      "AutoConfig": "configuration_mambavision.MambaVisionConfig",
+      "AutoModel": "modeling_mambavision.MambaVisionModel",
+      "AutoModelForImageClassification": "modeling_mambavision.MambaVisionModelForImageClassification"
+    },
+    "model_type": "mambavision"
+  },
+  "cardData": {
+    "license": "apache-2.0",
+    "task_categories": [
+      "video-text-to-text"
+    ]
+  },
+  "transformersInfo": {
+    "auto_model": "AutoModelForImageClassification",
+    "custom_class": "modeling_mambavision.MambaVisionModelForImageClassification",
+    "pipeline_tag": "image-classification"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "LICENSE",
+      "blobId": "4c99f33d33506640f2c59bf213515bf63ebcb14f",
+      "size": 4139
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "0cd9d1eb701549168ec45eefcff8b2bc531b9e68",
+      "size": 803
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "8196e25b4835c849bda1ccc32c15924bb237453a",
+      "size": 36414
+    },
+    {
+      "rfilename": "configuration_mambavision.py",
+      "blobId": "b07ddbf3e82acf8843a4585e9735d550cc353fdb",
+      "size": 768
+    },
+    {
+      "rfilename": "mambavision_base_1k.pth.tar",
+      "blobId": "4cbc9d68b503dcdb1ab8bf67e5dc59bce9125b4b",
+      "size": 1172585070,
+      "lfs": {
+        "sha256": "8d41ac2875fe9da18dd7d5064099cbfe9ec5d49e358056e443040bc8030e91d5",
+        "size": 1172585070,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model.safetensors",
+      "blobId": "da9ba8d13a7ab108275a8e8bedcc39cd9fd22f0a",
+      "size": 390807536,
+      "lfs": {
+        "sha256": "ccb5ad877adfa27edfd3bc4d5d8f0b3fd9fdd9be1ec88fa25c1577471ce8201f",
+        "size": 390807536,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "modeling_mambavision.py",
+      "blobId": "527a280b21bb1af2e524afc27cdaf43cf32668a4",
+      "size": 28083
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2024-07-24T06:19:26.000Z",
+  "safetensors": {
+    "parameters": {
+      "F32": 97692328
+    },
+    "total": 97692328
+  },
+  "usedStorage": 1954200262
+}

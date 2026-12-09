@@ -1,0 +1,391 @@
+{
+  "_id": "67bb0096c5bec65900fe6cef",
+  "id": "buildborderless/CommunityForensics-DeepfakeDet-ViT",
+  "private": false,
+  "pipeline_tag": "image-classification",
+  "library_name": "transformers",
+  "tags": [
+    "transformers",
+    "onnx",
+    "safetensors",
+    "vit",
+    "image-classification",
+    "timm",
+    "detection",
+    "deepfake",
+    "forensics",
+    "deepfake_detection",
+    "community",
+    "opensight",
+    "arxiv:2411.04125",
+    "base_model:timm/vit_small_patch16_384.augreg_in21k_ft_in1k",
+    "base_model:quantized:timm/vit_small_patch16_384.augreg_in21k_ft_in1k",
+    "license:mit",
+    "endpoints_compatible",
+    "region:us"
+  ],
+  "downloads": 29413,
+  "likes": 20,
+  "modelId": "buildborderless/CommunityForensics-DeepfakeDet-ViT",
+  "author": "buildborderless",
+  "sha": "ac6ee457bea904a373065754107451793b56db00",
+  "lastModified": "2026-08-12T20:14:59.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {
+    "architectures": [
+      "ViTForImageClassification"
+    ],
+    "model_type": "vit"
+  },
+  "cardData": {
+    "base_model": [
+      "timm/vit_small_patch16_384.augreg_in21k_ft_in1k"
+    ],
+    "library_name": "transformers",
+    "license": "mit",
+    "pipeline_tag": "image-classification",
+    "tags": [
+      "image-classification",
+      "timm",
+      "transformers",
+      "detection",
+      "deepfake",
+      "forensics",
+      "deepfake_detection",
+      "community",
+      "opensight",
+      "onnx"
+    ]
+  },
+  "transformersInfo": {
+    "auto_model": "AutoModelForImageClassification",
+    "pipeline_tag": "image-classification",
+    "processor": "AutoImageProcessor"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": ".gitignore",
+      "blobId": "f9a66b18969d9d692fda6c4cd928f49e6b66ad20",
+      "size": 107
+    },
+    {
+      "rfilename": "AGENTS.md",
+      "blobId": "6ad32297f155f7a86c14bcd1e575afcdb68e7f08",
+      "size": 3567
+    },
+    {
+      "rfilename": "CHANGELOG.md",
+      "blobId": "b5acdddd939b79babf92b1d4dfdc4af662cb6415",
+      "size": 4752
+    },
+    {
+      "rfilename": "LICENSE",
+      "blobId": "63ead328f24dee795be4dcae3a98d3cf9a0baae6",
+      "size": 1292
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "7de00b1940e3e217f29667273334bd7c4cb9279c",
+      "size": 10089
+    },
+    {
+      "rfilename": "__init__.py",
+      "blobId": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "e0f009c0ff7bfba3ececfa28c73c66437fabc07e",
+      "size": 524
+    },
+    {
+      "rfilename": "logs/.gitkeep",
+      "blobId": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "rfilename": "logs/01-resampled_images.log",
+      "blobId": "d787cc8a6d7c5e9412497de7310a66ac6a3db556",
+      "size": 1018630
+    },
+    {
+      "rfilename": "logs/02-restructure.txt",
+      "blobId": "3ed9261b681d9969dc8f43f13c1e81d71a3a4f4c",
+      "size": 530
+    },
+    {
+      "rfilename": "logs/03-analysis.txt",
+      "blobId": "7690c8ab9cbe3bb6e4616b77d53c145b96f97cf0",
+      "size": 2517
+    },
+    {
+      "rfilename": "model.safetensors",
+      "blobId": "688963add6b1df898272f215535ad8b7c30ede01",
+      "size": 87270764,
+      "lfs": {
+        "sha256": "275ba982236ddd6afddf7131f8133e89f537574b964cf8fa5825b4956d741692",
+        "size": 87270764,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "model_fixed.safetensors",
+      "blobId": "688963add6b1df898272f215535ad8b7c30ede01",
+      "size": 87270764,
+      "lfs": {
+        "sha256": "275ba982236ddd6afddf7131f8133e89f537574b964cf8fa5825b4956d741692",
+        "size": 87270764,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "model_legacy.safetensors",
+      "blobId": "ef2202702be4c6716ce08ae4568ba2166e9c14d8",
+      "size": 143969256,
+      "lfs": {
+        "sha256": "91a3c4d1b7d453b4b74e377c8e079662a6cc2c97f8ca448daedda8864ec54605",
+        "size": 143969256,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "onnx/model.onnx",
+      "blobId": "be6b75f4b44f8193a81cdf403fdce5fabea35c6f",
+      "size": 87442080,
+      "lfs": {
+        "sha256": "a42c7d740fbb345ba9a26d469b22f301d73089ce3c6da993877ed2b6965a8ba1",
+        "size": 87442080,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "onnx/model_int8.onnx",
+      "blobId": "0c666e6fb9fb70ed25b72dc81afd4d260d123f45",
+      "size": 23028026,
+      "lfs": {
+        "sha256": "968f113f1107d58bfc73444b6e87020e2d541780ad43b7a1ac3e3b18b86c2bbd",
+        "size": 23028026,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "onnx/model_q4.onnx",
+      "blobId": "e1a4542a33ee90f98f93309443ed5f91577a4d8f",
+      "size": 15789307,
+      "lfs": {
+        "sha256": "e3091bf66b743559312b54e504d66a63bf5c6a5bc9a3ed0af933e12185d3d68a",
+        "size": 15789307,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "onnx/model_quantized.onnx",
+      "blobId": "0c666e6fb9fb70ed25b72dc81afd4d260d123f45",
+      "size": 23028026,
+      "lfs": {
+        "sha256": "968f113f1107d58bfc73444b6e87020e2d541780ad43b7a1ac3e3b18b86c2bbd",
+        "size": 23028026,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "onnx/model_uint8.onnx",
+      "blobId": "3269cd425e4fb702fe8bd20a89903153431478a3",
+      "size": 23028063,
+      "lfs": {
+        "sha256": "6ae66948569b0d98d97f8143c0aeff43db846ebf3eab92450c8f4907b73e1439",
+        "size": 23028063,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "onnx/quantize_config.json",
+      "blobId": "30d79c012c54028962758ab333868162c2f8f8be",
+      "size": 369
+    },
+    {
+      "rfilename": "onnx_legacy/model.onnx",
+      "blobId": "a27e83512e8cf58bdf5edd4b35088a44fa4e27da",
+      "size": 143786825,
+      "lfs": {
+        "sha256": "f7540dd30b019c4a5dffab9447598f2bdd2316a3d5b3230cf90618b9c9475130",
+        "size": 143786825,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "onnx_legacy/model_bnb4.onnx",
+      "blobId": "94d4bd8ea5d8a44b66573d4dbd1f7287fb2133c3",
+      "size": 22146828,
+      "lfs": {
+        "sha256": "3f7e39e7859913de13d2f9625720c5e180dba7700369dff9dfb451fc19dfc362",
+        "size": 22146828,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "onnx_legacy/model_fp16.onnx",
+      "blobId": "494d31cef350b1ba861c13903adc56dab1a2ec03",
+      "size": 71972090,
+      "lfs": {
+        "sha256": "f2a67eb38414b0ea4b7c3dbaf4f23eda94ab4a6159ed378359a9ad1be1fb75e2",
+        "size": 71972090,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "onnx_legacy/model_int8.onnx",
+      "blobId": "a9c119aed0a35e1113bc74eca957b4a4afb2d431",
+      "size": 37124981,
+      "lfs": {
+        "sha256": "97b418289121c7644199f0bd35de9d0c3d319289393e7ba63ba01cefe1e5127c",
+        "size": 37124981,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "onnx_legacy/model_q4.onnx",
+      "blobId": "ddd2fa8c9f6f256d05d143930eed6395e57f7b28",
+      "size": 24358188,
+      "lfs": {
+        "sha256": "693a2ff2e1b788ca01949bdf880d112c4aa7758cd1335fd7daa41c3f74ed1f99",
+        "size": 24358188,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "onnx_legacy/model_q4f16.onnx",
+      "blobId": "3b70ded743e3322619709b31ab8122d2d820062c",
+      "size": 21110397,
+      "lfs": {
+        "sha256": "602788a04a1de0d8ee7732219f97cece14a74f8a3bb5ca00207e38d70ece765d",
+        "size": 21110397,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "onnx_legacy/model_quantized.onnx",
+      "blobId": "968839969d3d256f943e24b93732984f53ded783",
+      "size": 37124981,
+      "lfs": {
+        "sha256": "09783d3e3e394838690eb8626741c7af5d72a1e3e9b88894ad01b007e94e14b9",
+        "size": 37124981,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "onnx_legacy/model_uint8.onnx",
+      "blobId": "968839969d3d256f943e24b93732984f53ded783",
+      "size": 37124981,
+      "lfs": {
+        "sha256": "09783d3e3e394838690eb8626741c7af5d72a1e3e9b88894ad01b007e94e14b9",
+        "size": 37124981,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "onnx_legacy/quantize_config.json",
+      "blobId": "cc312cee238f28e3c023c713ac2b09f90cc03ace",
+      "size": 310
+    },
+    {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "49a119857ac0ede470086a6deeab01f996f7e897",
+      "size": 306
+    },
+    {
+      "rfilename": "pretrained_weights/.gitkeep",
+      "blobId": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "rfilename": "pretrained_weights/model_v11_ViT_224_base_ckpt.pt",
+      "blobId": "bf8d9116a724779aedd370b04582a65fbca1d092",
+      "size": 260193218,
+      "lfs": {
+        "sha256": "c6f398c3a2569b888b9516017a1949cca1b1410baf4fcfa10c05361d8ac820a9",
+        "size": 260193218,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "pretrained_weights/model_v11_ViT_384_base_ckpt.pt",
+      "blobId": "8be3a67150d59d845123bbb90f24b46628f80e39",
+      "size": 261947930,
+      "lfs": {
+        "sha256": "d134f6f2c6185c9146ed54e7ea1c43e9f67ea42d98e9bdc88791d4163095dcde",
+        "size": 261947930,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "scripts/convert_to_pytorch.py",
+      "blobId": "c78e963676c85bb07b458bae7fe83c4eee9df402",
+      "size": 10283
+    },
+    {
+      "rfilename": "scripts/modeling_vit_classifier.py",
+      "blobId": "979dd60e718705495d05c96b98edbabad71cc088",
+      "size": 2727
+    },
+    {
+      "rfilename": "scripts/quick_analysis.py",
+      "blobId": "6613486330c88dc73dd1a83bfd1a13df3bfd3b8a",
+      "size": 3806
+    },
+    {
+      "rfilename": "scripts/resample_evalset.py",
+      "blobId": "19e3adcaf5bdd43a06bcb0b4c00998f8aefc9f1e",
+      "size": 2778
+    },
+    {
+      "rfilename": "scripts/restructure.py",
+      "blobId": "461aeea0c6df5889799f16d4b224c8f9f1e1b69f",
+      "size": 1938
+    }
+  ],
+  "spaces": [
+    "buildborderless/OpenSight-Deepfake-Detection-Models-Playground",
+    "Agents-MCP-Hackathon/mcp-deepfake-forensics",
+    "soiz1/mcp-deepfake-forensics",
+    "buildborderless/OpenSight-Community-Forensics-Preview",
+    "vinitsingare/ai-news-api",
+    "Agents-MCP-Hackathon/mcp-deepfake-forensics-ver.soiz1",
+    "LPX55/CommunityForensics-DeepfakeBenchmark-ONNX",
+    "LPX55/DeepfakeDetection-Explainability",
+    "LPX55/Deepfake-Detection-Leaderboard-v0",
+    "AnshVKapadia/guardianai-backend",
+    "Ayan515/deepfake",
+    "ShahanMalik/smart_guard_ai",
+    "LPX55/Deepfake-Detection-Playground-Dev",
+    "Jdp-08/deepseek",
+    "kamcio1989/mcp-deepfake-forensics-ver.soiz1",
+    "mohghareeb/deepfake-detector",
+    "Perido353522/mcp-deepfake-forensics",
+    "Amitendu/buildborderless-CommunityForensics-DeepfakeDet-ViT",
+    "ymo2017/opensight-deepfake-detection",
+    "noorullah1102/deepfakeguard",
+    "Pranithkumar7/deepfake_detection",
+    "Devraj1990/deepfake-moe",
+    "BADRzs/deepguard",
+    "Samarth043/Sam1",
+    "dffgreg/deepfake-tespit",
+    "snarmatha/verisight",
+    "wiltodelta/ai-image-detector-leaderboard"
+  ],
+  "createdAt": "2025-02-23T11:03:50.000Z",
+  "safetensors": {
+    "parameters": {
+      "F32": 21811969
+    },
+    "total": 21811969
+  },
+  "usedStorage": 1348152758
+}

@@ -1,0 +1,100 @@
+{
+  "schema": "model-eval/metrics/v1",
+  "task": "image_classification",
+  "protocol": "model-eval/score-classification/v1",
+  "model": "Qdrant/clip-ViT-B-32-vision",
+  "dataset": {
+    "id": "ILSVRC/imagenet-1k",
+    "split": "validation",
+    "ground_truth_manifest": "/mnt/data/model inference for GPU adaptation/dataset/imagenet-1k/hf_labels.csv"
+  },
+  "metric_unit": "fraction",
+  "metrics": {
+    "accuracy": 0.5,
+    "top1_accuracy": 0.5,
+    "top5_accuracy": 1.0,
+    "balanced_accuracy": 0.5,
+    "macro_precision_over_evaluated_target_classes": 0.5,
+    "macro_recall_over_evaluated_target_classes": 0.5,
+    "macro_f1_over_evaluated_target_classes": 0.5,
+    "weighted_f1": 0.5
+  },
+  "metric_status": {
+    "top5_accuracy": "computed"
+  },
+  "per_class": [
+    {
+      "category_id": 91,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "category_id": 171,
+      "support": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "category_id": 218,
+      "support": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "category_id": 980,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  ],
+  "scope": {
+    "images": 4,
+    "completed_images": 4,
+    "categories": 1000
+  },
+  "evaluation": {
+    "task": "single_label_classification",
+    "top_k": [
+      1,
+      5
+    ],
+    "top5_when_classes_below_five": "not_applicable",
+    "top5_when_ranking_missing": "unavailable",
+    "ranking": "preserve_native_order_no_new_tie_break",
+    "macro_labels": "observed_ground_truth_classes",
+    "zero_division": 0,
+    "unit": "fraction",
+    "sample_weight": "uniform"
+  },
+  "qualification": "Zero-shot ImageNet classification. Original Qdrant ONNX parameters mapped to PyTorch MUSA; matching CLIP text tower cached on CPU; one fixed template; no validation label fitting.",
+  "native_execution": [
+    {
+      "device": "cpu",
+      "purpose": "preparation check only; not GPU experiment",
+      "evaluation_protocol": "zero-shot single template"
+    }
+  ],
+  "limitations": [],
+  "evaluator": {
+    "name": "scikit-learn.metrics",
+    "version": "1.7.2",
+    "functions": [
+      "accuracy_score",
+      "precision_recall_fscore_support"
+    ],
+    "top5": "accuracy_score of GT membership in native ordered top5",
+    "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+    "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+  },
+  "input_sha256": {
+    "annotations.json": "5ace0f9f272fc2e394d791b410497d3dd1fc59fadc9d302ac633f779910e2c3d",
+    "predictions.json": "a3fedd39660522e0cf848dc6b6a72d08e8191b9530cfad3bb719787da6b1475d"
+  },
+  "protocol_sha256": "bfd16a571a8f371f7edc7a1662b8daca84bcf3f985140620ff2bbdcf6d0bf347",
+  "inference_executed": false
+}

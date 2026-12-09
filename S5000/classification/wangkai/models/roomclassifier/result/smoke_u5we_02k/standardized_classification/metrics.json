@@ -1,0 +1,98 @@
+{
+  "schema": "model-eval/metrics/v1",
+  "task": "image_classification",
+  "protocol": "model-eval/score-classification/v1",
+  "model": "lazyturtl/roomclassifier",
+  "dataset": {
+    "id": "house-rooms/House_Room_Dataset",
+    "split": "local labeled folders; no official split recorded",
+    "sources": [
+      {
+        "manifest": "/mnt/data/model inference for GPU adaptation/classification/wk/models/roomclassifier/inference/house_rooms_manifest.csv",
+        "sha256": "e3dd753773674b451ec87b7500efc05f2c65c3e88662a890c358aa62b69aee21",
+        "rows": 5250,
+        "selected_rows": 32
+      }
+    ],
+    "label_mapping": {
+      "Bathroom": 0,
+      "Bedroom": 1,
+      "Dinning": 2,
+      "Kitchen": 3,
+      "Livingroom": 5
+    }
+  },
+  "metric_unit": "fraction",
+  "metrics": {
+    "accuracy": 0.9375,
+    "top1_accuracy": 0.9375,
+    "top5_accuracy": 1.0,
+    "balanced_accuracy": 0.9375,
+    "macro_precision_over_evaluated_target_classes": 1.0,
+    "macro_recall_over_evaluated_target_classes": 0.9375,
+    "macro_f1_over_evaluated_target_classes": 0.967741935483871,
+    "weighted_f1": 0.967741935483871
+  },
+  "metric_status": {
+    "top5_accuracy": "computed"
+  },
+  "per_class": [
+    {
+      "category_id": 0,
+      "support": 32,
+      "precision": 1.0,
+      "recall": 0.9375,
+      "f1": 0.967741935483871
+    }
+  ],
+  "scope": {
+    "images": 32,
+    "completed_images": 32,
+    "categories": 6
+  },
+  "evaluation": {
+    "task": "single_label_classification",
+    "top_k": [
+      1,
+      5
+    ],
+    "top5_when_classes_below_five": "not_applicable",
+    "top5_when_ranking_missing": "unavailable",
+    "ranking": "preserve_native_order_no_new_tie_break",
+    "macro_labels": "observed_ground_truth_classes",
+    "zero_division": 0,
+    "unit": "fraction",
+    "sample_weight": "uniform"
+  },
+  "qualification": "Five ground-truth categories; all six model outputs retained.",
+  "native_execution": [
+    {
+      "entry_point": "/mnt/data/model inference for GPU adaptation/classification/wk/models/roomclassifier/inference.py",
+      "device": "musa:0",
+      "precision": "float32",
+      "visible_gpu_count": 1,
+      "checkpoint_revision": "9459b019773ca1279fe099c515762acf5e06b71e"
+    }
+  ],
+  "limitations": [
+    "Laundry room has no ground-truth examples.",
+    "Overlap with model training images has not been audited."
+  ],
+  "evaluator": {
+    "name": "scikit-learn.metrics",
+    "version": "1.7.2",
+    "functions": [
+      "accuracy_score",
+      "precision_recall_fscore_support"
+    ],
+    "top5": "accuracy_score of GT membership in native ordered top5",
+    "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+    "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+  },
+  "input_sha256": {
+    "annotations.json": "a756c3e94ecd6b3009b46aba75251d8e362aeff626fd088de4fb95212cb03beb",
+    "predictions.json": "2e9ad516a28826fd2d48aaa72f1991b64eb317955aa4592010f34ef17fbb5f94"
+  },
+  "protocol_sha256": "0d886ae50f3b28e3e89ac6a08dc76f3836179d2087d4a00cf0055f668fdf9227",
+  "inference_executed": false
+}

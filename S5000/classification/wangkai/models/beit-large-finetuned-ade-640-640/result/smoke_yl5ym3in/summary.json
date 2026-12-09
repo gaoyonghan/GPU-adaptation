@@ -1,0 +1,772 @@
+{
+  "model": "microsoft/beit-large-finetuned-ade-640-640",
+  "dataset": "ADE20K validation",
+  "images": 2,
+  "full_images": 2000,
+  "mean_iou": 0.5957556446280654,
+  "pixel_accuracy": 0.9542230566382734,
+  "per_class_iou": [
+    {
+      "id": 0,
+      "name": "wall",
+      "iou": 0.783157894736842
+    },
+    {
+      "id": 1,
+      "name": "building",
+      "iou": 0.9049428041633681
+    },
+    {
+      "id": 2,
+      "name": "sky",
+      "iou": 0.9835426728177035
+    },
+    {
+      "id": 3,
+      "name": "floor",
+      "iou": null
+    },
+    {
+      "id": 4,
+      "name": "tree",
+      "iou": 0.7398456603893423
+    },
+    {
+      "id": 5,
+      "name": "ceiling",
+      "iou": null
+    },
+    {
+      "id": 6,
+      "name": "road",
+      "iou": 0.8170940170940171
+    },
+    {
+      "id": 7,
+      "name": "bed ",
+      "iou": null
+    },
+    {
+      "id": 8,
+      "name": "windowpane",
+      "iou": null
+    },
+    {
+      "id": 9,
+      "name": "grass",
+      "iou": 0.9644501136930841
+    },
+    {
+      "id": 10,
+      "name": "cabinet",
+      "iou": null
+    },
+    {
+      "id": 11,
+      "name": "sidewalk",
+      "iou": null
+    },
+    {
+      "id": 12,
+      "name": "person",
+      "iou": null
+    },
+    {
+      "id": 13,
+      "name": "earth",
+      "iou": 0.0
+    },
+    {
+      "id": 14,
+      "name": "door",
+      "iou": null
+    },
+    {
+      "id": 15,
+      "name": "table",
+      "iou": null
+    },
+    {
+      "id": 16,
+      "name": "mountain",
+      "iou": null
+    },
+    {
+      "id": 17,
+      "name": "plant",
+      "iou": 0.16876763875823142
+    },
+    {
+      "id": 18,
+      "name": "curtain",
+      "iou": null
+    },
+    {
+      "id": 19,
+      "name": "chair",
+      "iou": null
+    },
+    {
+      "id": 20,
+      "name": "car",
+      "iou": null
+    },
+    {
+      "id": 21,
+      "name": "water",
+      "iou": null
+    },
+    {
+      "id": 22,
+      "name": "painting",
+      "iou": null
+    },
+    {
+      "id": 23,
+      "name": "sofa",
+      "iou": null
+    },
+    {
+      "id": 24,
+      "name": "shelf",
+      "iou": null
+    },
+    {
+      "id": 25,
+      "name": "house",
+      "iou": 0.0
+    },
+    {
+      "id": 26,
+      "name": "sea",
+      "iou": null
+    },
+    {
+      "id": 27,
+      "name": "mirror",
+      "iou": null
+    },
+    {
+      "id": 28,
+      "name": "rug",
+      "iou": null
+    },
+    {
+      "id": 29,
+      "name": "field",
+      "iou": null
+    },
+    {
+      "id": 30,
+      "name": "armchair",
+      "iou": null
+    },
+    {
+      "id": 31,
+      "name": "seat",
+      "iou": null
+    },
+    {
+      "id": 32,
+      "name": "fence",
+      "iou": null
+    },
+    {
+      "id": 33,
+      "name": "desk",
+      "iou": null
+    },
+    {
+      "id": 34,
+      "name": "rock",
+      "iou": null
+    },
+    {
+      "id": 35,
+      "name": "wardrobe",
+      "iou": null
+    },
+    {
+      "id": 36,
+      "name": "lamp",
+      "iou": null
+    },
+    {
+      "id": 37,
+      "name": "bathtub",
+      "iou": null
+    },
+    {
+      "id": 38,
+      "name": "railing",
+      "iou": null
+    },
+    {
+      "id": 39,
+      "name": "cushion",
+      "iou": null
+    },
+    {
+      "id": 40,
+      "name": "base",
+      "iou": null
+    },
+    {
+      "id": 41,
+      "name": "box",
+      "iou": null
+    },
+    {
+      "id": 42,
+      "name": "column",
+      "iou": null
+    },
+    {
+      "id": 43,
+      "name": "signboard",
+      "iou": null
+    },
+    {
+      "id": 44,
+      "name": "chest of drawers",
+      "iou": null
+    },
+    {
+      "id": 45,
+      "name": "counter",
+      "iou": null
+    },
+    {
+      "id": 46,
+      "name": "sand",
+      "iou": null
+    },
+    {
+      "id": 47,
+      "name": "sink",
+      "iou": null
+    },
+    {
+      "id": 48,
+      "name": "skyscraper",
+      "iou": null
+    },
+    {
+      "id": 49,
+      "name": "fireplace",
+      "iou": null
+    },
+    {
+      "id": 50,
+      "name": "refrigerator",
+      "iou": null
+    },
+    {
+      "id": 51,
+      "name": "grandstand",
+      "iou": null
+    },
+    {
+      "id": 52,
+      "name": "path",
+      "iou": null
+    },
+    {
+      "id": 53,
+      "name": "stairs",
+      "iou": null
+    },
+    {
+      "id": 54,
+      "name": "runway",
+      "iou": null
+    },
+    {
+      "id": 55,
+      "name": "case",
+      "iou": null
+    },
+    {
+      "id": 56,
+      "name": "pool table",
+      "iou": null
+    },
+    {
+      "id": 57,
+      "name": "pillow",
+      "iou": null
+    },
+    {
+      "id": 58,
+      "name": "screen door",
+      "iou": null
+    },
+    {
+      "id": 59,
+      "name": "stairway",
+      "iou": null
+    },
+    {
+      "id": 60,
+      "name": "river",
+      "iou": null
+    },
+    {
+      "id": 61,
+      "name": "bridge",
+      "iou": null
+    },
+    {
+      "id": 62,
+      "name": "bookcase",
+      "iou": null
+    },
+    {
+      "id": 63,
+      "name": "blind",
+      "iou": null
+    },
+    {
+      "id": 64,
+      "name": "coffee table",
+      "iou": null
+    },
+    {
+      "id": 65,
+      "name": "toilet",
+      "iou": null
+    },
+    {
+      "id": 66,
+      "name": "flower",
+      "iou": null
+    },
+    {
+      "id": 67,
+      "name": "book",
+      "iou": null
+    },
+    {
+      "id": 68,
+      "name": "hill",
+      "iou": null
+    },
+    {
+      "id": 69,
+      "name": "bench",
+      "iou": null
+    },
+    {
+      "id": 70,
+      "name": "countertop",
+      "iou": null
+    },
+    {
+      "id": 71,
+      "name": "stove",
+      "iou": null
+    },
+    {
+      "id": 72,
+      "name": "palm",
+      "iou": null
+    },
+    {
+      "id": 73,
+      "name": "kitchen island",
+      "iou": null
+    },
+    {
+      "id": 74,
+      "name": "computer",
+      "iou": null
+    },
+    {
+      "id": 75,
+      "name": "swivel chair",
+      "iou": null
+    },
+    {
+      "id": 76,
+      "name": "boat",
+      "iou": null
+    },
+    {
+      "id": 77,
+      "name": "bar",
+      "iou": null
+    },
+    {
+      "id": 78,
+      "name": "arcade machine",
+      "iou": null
+    },
+    {
+      "id": 79,
+      "name": "hovel",
+      "iou": null
+    },
+    {
+      "id": 80,
+      "name": "bus",
+      "iou": null
+    },
+    {
+      "id": 81,
+      "name": "towel",
+      "iou": null
+    },
+    {
+      "id": 82,
+      "name": "light",
+      "iou": null
+    },
+    {
+      "id": 83,
+      "name": "truck",
+      "iou": null
+    },
+    {
+      "id": 84,
+      "name": "tower",
+      "iou": null
+    },
+    {
+      "id": 85,
+      "name": "chandelier",
+      "iou": null
+    },
+    {
+      "id": 86,
+      "name": "awning",
+      "iou": null
+    },
+    {
+      "id": 87,
+      "name": "streetlight",
+      "iou": null
+    },
+    {
+      "id": 88,
+      "name": "booth",
+      "iou": null
+    },
+    {
+      "id": 89,
+      "name": "television receiver",
+      "iou": null
+    },
+    {
+      "id": 90,
+      "name": "airplane",
+      "iou": null
+    },
+    {
+      "id": 91,
+      "name": "dirt track",
+      "iou": null
+    },
+    {
+      "id": 92,
+      "name": "apparel",
+      "iou": null
+    },
+    {
+      "id": 93,
+      "name": "pole",
+      "iou": null
+    },
+    {
+      "id": 94,
+      "name": "land",
+      "iou": null
+    },
+    {
+      "id": 95,
+      "name": "bannister",
+      "iou": null
+    },
+    {
+      "id": 96,
+      "name": "escalator",
+      "iou": null
+    },
+    {
+      "id": 97,
+      "name": "ottoman",
+      "iou": null
+    },
+    {
+      "id": 98,
+      "name": "bottle",
+      "iou": null
+    },
+    {
+      "id": 99,
+      "name": "buffet",
+      "iou": null
+    },
+    {
+      "id": 100,
+      "name": "poster",
+      "iou": null
+    },
+    {
+      "id": 101,
+      "name": "stage",
+      "iou": null
+    },
+    {
+      "id": 102,
+      "name": "van",
+      "iou": null
+    },
+    {
+      "id": 103,
+      "name": "ship",
+      "iou": null
+    },
+    {
+      "id": 104,
+      "name": "fountain",
+      "iou": null
+    },
+    {
+      "id": 105,
+      "name": "conveyer belt",
+      "iou": null
+    },
+    {
+      "id": 106,
+      "name": "canopy",
+      "iou": null
+    },
+    {
+      "id": 107,
+      "name": "washer",
+      "iou": null
+    },
+    {
+      "id": 108,
+      "name": "plaything",
+      "iou": null
+    },
+    {
+      "id": 109,
+      "name": "swimming pool",
+      "iou": null
+    },
+    {
+      "id": 110,
+      "name": "stool",
+      "iou": null
+    },
+    {
+      "id": 111,
+      "name": "barrel",
+      "iou": null
+    },
+    {
+      "id": 112,
+      "name": "basket",
+      "iou": null
+    },
+    {
+      "id": 113,
+      "name": "waterfall",
+      "iou": null
+    },
+    {
+      "id": 114,
+      "name": "tent",
+      "iou": null
+    },
+    {
+      "id": 115,
+      "name": "bag",
+      "iou": null
+    },
+    {
+      "id": 116,
+      "name": "minibike",
+      "iou": null
+    },
+    {
+      "id": 117,
+      "name": "cradle",
+      "iou": null
+    },
+    {
+      "id": 118,
+      "name": "oven",
+      "iou": null
+    },
+    {
+      "id": 119,
+      "name": "ball",
+      "iou": null
+    },
+    {
+      "id": 120,
+      "name": "food",
+      "iou": null
+    },
+    {
+      "id": 121,
+      "name": "step",
+      "iou": null
+    },
+    {
+      "id": 122,
+      "name": "tank",
+      "iou": null
+    },
+    {
+      "id": 123,
+      "name": "trade name",
+      "iou": null
+    },
+    {
+      "id": 124,
+      "name": "microwave",
+      "iou": null
+    },
+    {
+      "id": 125,
+      "name": "pot",
+      "iou": null
+    },
+    {
+      "id": 126,
+      "name": "animal",
+      "iou": null
+    },
+    {
+      "id": 127,
+      "name": "bicycle",
+      "iou": null
+    },
+    {
+      "id": 128,
+      "name": "lake",
+      "iou": null
+    },
+    {
+      "id": 129,
+      "name": "dishwasher",
+      "iou": null
+    },
+    {
+      "id": 130,
+      "name": "screen",
+      "iou": null
+    },
+    {
+      "id": 131,
+      "name": "blanket",
+      "iou": null
+    },
+    {
+      "id": 132,
+      "name": "sculpture",
+      "iou": null
+    },
+    {
+      "id": 133,
+      "name": "hood",
+      "iou": null
+    },
+    {
+      "id": 134,
+      "name": "sconce",
+      "iou": null
+    },
+    {
+      "id": 135,
+      "name": "vase",
+      "iou": null
+    },
+    {
+      "id": 136,
+      "name": "traffic light",
+      "iou": null
+    },
+    {
+      "id": 137,
+      "name": "tray",
+      "iou": null
+    },
+    {
+      "id": 138,
+      "name": "ashcan",
+      "iou": null
+    },
+    {
+      "id": 139,
+      "name": "fan",
+      "iou": null
+    },
+    {
+      "id": 140,
+      "name": "pier",
+      "iou": null
+    },
+    {
+      "id": 141,
+      "name": "crt screen",
+      "iou": null
+    },
+    {
+      "id": 142,
+      "name": "plate",
+      "iou": null
+    },
+    {
+      "id": 143,
+      "name": "monitor",
+      "iou": null
+    },
+    {
+      "id": 144,
+      "name": "bulletin board",
+      "iou": null
+    },
+    {
+      "id": 145,
+      "name": "shower",
+      "iou": null
+    },
+    {
+      "id": 146,
+      "name": "radiator",
+      "iou": null
+    },
+    {
+      "id": 147,
+      "name": "glass",
+      "iou": null
+    },
+    {
+      "id": 148,
+      "name": "clock",
+      "iou": null
+    },
+    {
+      "id": 149,
+      "name": "flag",
+      "iou": null
+    }
+  ],
+  "ignore_label": 0,
+  "ground_truth_mapping": "ADE label 1..150 -> model IDs 0..149",
+  "postprocess": "bilinear logits resize to original mask resolution then argmax",
+  "precision": "float32",
+  "device": "musa:0",
+  "visible_gpu_count": 1,
+  "musa_visible_devices": "5",
+  "forward_seconds": 5.938042673282325,
+  "elapsed_seconds": 6.2032938757911325,
+  "peak_allocated_gib": 2.851130485534668,
+  "scoring": "model-local pixel confusion matrix; no public segmentation bundle",
+  "limitations": "mIoU only over classes with nonzero union"
+}

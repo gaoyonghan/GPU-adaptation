@@ -1,0 +1,314 @@
+{
+  "state": "completed",
+  "task": "classification",
+  "results": [
+    {
+      "bundle": "/home/ecs-user/model inference for GPU adaptation/classification/wk/models/resnet-152/result/smoke_arb48pcw/standardized_classification",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "image_classification",
+        "protocol": "model-eval/score-classification/v1",
+        "model": "microsoft/resnet-152",
+        "dataset": {
+          "id": "ILSVRC/imagenet-1k",
+          "split": "validation",
+          "ground_truth_manifest": "/home/ecs-user/model inference for GPU adaptation/dataset/imagenet-1k/hf_labels.csv"
+        },
+        "metric_unit": "fraction",
+        "metrics": {
+          "accuracy": 0.8181818181818182,
+          "top1_accuracy": 0.8181818181818182,
+          "top5_accuracy": 1.0,
+          "balanced_accuracy": 0.8181818181818182,
+          "macro_precision_over_evaluated_target_classes": 0.803030303030303,
+          "macro_recall_over_evaluated_target_classes": 0.8181818181818182,
+          "macro_f1_over_evaluated_target_classes": 0.808080808080808,
+          "weighted_f1": 0.808080808080808
+        },
+        "metric_status": {
+          "top5_accuracy": "computed"
+        },
+        "per_class": [
+          {
+            "category_id": 19,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 87,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 89,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 91,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 116,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 120,
+            "support": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "category_id": 124,
+            "support": 1,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666
+          },
+          {
+            "category_id": 171,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 218,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 267,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 305,
+            "support": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "category_id": 327,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 332,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 416,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 505,
+            "support": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "category_id": 541,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 549,
+            "support": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "category_id": 575,
+            "support": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "category_id": 642,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 658,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 712,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 793,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 800,
+            "support": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "category_id": 808,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 817,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 867,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 905,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 965,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 977,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 980,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 986,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 989,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 995,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        ],
+        "scope": {
+          "images": 33,
+          "completed_images": 33,
+          "categories": 1000
+        },
+        "evaluation": {
+          "task": "single_label_classification",
+          "top_k": [
+            1,
+            5
+          ],
+          "top5_when_classes_below_five": "not_applicable",
+          "top5_when_ranking_missing": "unavailable",
+          "ranking": "preserve_native_order_no_new_tie_break",
+          "macro_labels": "observed_ground_truth_classes",
+          "zero_division": 0,
+          "unit": "fraction",
+          "sample_weight": "uniform"
+        },
+        "qualification": "Pretrained ImageNet-1K classifier; native Top-5 ranking preserved.",
+        "native_execution": [
+          {
+            "entry_point": "/home/ecs-user/model inference for GPU adaptation/classification/wk/models/resnet-152/inference.py",
+            "device": "musa:0",
+            "precision": "float32",
+            "visible_gpu_count": 1,
+            "checkpoint_revision": "189229b1590873cc46c03813abc7d0a7cb8f02b2"
+          }
+        ],
+        "limitations": [],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.7.2",
+          "functions": [
+            "accuracy_score",
+            "precision_recall_fscore_support"
+          ],
+          "top5": "accuracy_score of GT membership in native ordered top5",
+          "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+          "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        },
+        "input_sha256": {
+          "annotations.json": "1364e5172f6e27c2c07baf6be1b296be3559ea0aeeae095754b9e1ac68be9bb1",
+          "predictions.json": "5af9883d526e84fe97fb933034f10ccd793677be3538251e33d400a76b4e4582"
+        },
+        "protocol_sha256": "47ef503c7615fdb50c447bf30d6cd4f6922d22138d960a3927b48b4de7749841",
+        "inference_executed": false
+      }
+    }
+  ]
+}

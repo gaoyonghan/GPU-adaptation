@@ -1,0 +1,54 @@
+{
+  "state": "preparation_passed",
+  "gpu_experiment_started": false,
+  "checkpoint_strict_load": true,
+  "source_rows": 20000,
+  "source_counts": {
+    "FAKE": 10000,
+    "REAL": 10000
+  },
+  "cpu_images": 4,
+  "single_logit_checked": true,
+  "threshold_boundary_checked": true,
+  "public_evaluator_passed": true,
+  "binary_metrics_passed": true,
+  "non_square_preprocessing_max_abs_error": 0.0,
+  "processor": {
+    "_processor_class": null,
+    "image_processor_type": "CLIPImageProcessor",
+    "do_resize": true,
+    "size": {
+      "shortest_edge": 440
+    },
+    "resample": 3,
+    "do_center_crop": true,
+    "crop_size": {
+      "height": 384,
+      "width": 384
+    },
+    "do_rescale": true,
+    "rescale_factor": 0.00392156862745098,
+    "do_normalize": true,
+    "image_mean": [
+      0.48145466,
+      0.4578275,
+      0.40821073
+    ],
+    "image_std": [
+      0.26862954,
+      0.26130258,
+      0.27577711
+    ],
+    "do_convert_rgb": true
+  },
+  "sources": [
+    {
+      "file": "test-00000-of-00001.parquet",
+      "bytes": 8406974,
+      "mtime_ns": 1795668502641882762,
+      "sha256": "7767d5285d009471175ac7985c60367d82a34088f29c67185da7af2c53b7975d",
+      "rows": 20000,
+      "selected_rows": 4
+    }
+  ]
+}

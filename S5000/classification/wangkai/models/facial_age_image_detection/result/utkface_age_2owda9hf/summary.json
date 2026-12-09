@@ -1,0 +1,78 @@
+{
+  "model": "dima806/facial_age_image_detection",
+  "checkpoint_revision": "ad35933da48272de7295530766f3d6c56702eba8",
+  "dataset": "UTKFace",
+  "split": "train as stored locally; no independent test claim",
+  "image_dir": "/mnt/data/model inference for GPU adaptation/dataset/utkface",
+  "manifest_images": 23704,
+  "metrics_detail": {
+    "accuracy": 0.41440263246709413,
+    "top1_accuracy": 0.41440263246709413,
+    "top5_accuracy": 0.9232197097536281,
+    "balanced_accuracy": 0.4765174546422353,
+    "macro_precision_over_evaluated_target_classes": 0.4666937299585669,
+    "macro_recall_over_evaluated_target_classes": 0.4765174546422353,
+    "macro_f1_over_evaluated_target_classes": 0.4426488623280201,
+    "weighted_f1": 0.3991792632672048
+  },
+  "qualification": "All 23704 local UTKFace ages mapped into 23 model bins using verified author boundaries; train snapshot; training overlap unknown.",
+  "device": "musa:0",
+  "device_name": "MTT S5000",
+  "musa_visible_devices": "5",
+  "visible_gpu_count": 1,
+  "precision": "float32",
+  "batch_size": 32,
+  "num_workers": 4,
+  "torch_version": "2.11.0.post2+musa5.2.0",
+  "torch_musa_version": "2.11.0.post2+musa5.2.0",
+  "transformers_version": "4.51.3",
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "image_processor": {
+    "_processor_class": null,
+    "image_processor_type": "ViTImageProcessor",
+    "do_resize": true,
+    "do_rescale": true,
+    "do_normalize": true,
+    "size": {
+      "height": 224,
+      "width": 224
+    },
+    "resample": 2,
+    "rescale_factor": 0.00392156862745098,
+    "image_mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "do_convert_rgb": null
+  },
+  "attention_implementation": "eager",
+  "images": 23704,
+  "top1_correct": 9823,
+  "top5_correct": 21884,
+  "top1_accuracy_pct": 41.440263246709414,
+  "top5_accuracy_pct": 92.32197097536282,
+  "warmup_batches": 2,
+  "elapsed_seconds": 71.549793924205,
+  "images_per_second": 331.2937564168306,
+  "forward_total_seconds": 48.65858560241759,
+  "mean_forward_ms_per_image": 2.052758420621734,
+  "timing_note": "GPU-synchronized forward timing excludes warmup; elapsed time includes warmup, data loading and output.",
+  "peak_allocated_gib": 0.5723462104797363,
+  "predictions": "predictions.jsonl",
+  "scoring_seconds": 1.5080974297598004,
+  "metrics": "standardized_classification/metrics.json",
+  "evaluation_summary": "evaluation_summary.json",
+  "log": "run.log",
+  "status": "status.json",
+  "run_record": "run_record.json"
+}

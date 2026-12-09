@@ -1,0 +1,41 @@
+{
+  "state": "preparation_passed",
+  "gpu_experiment_started": false,
+  "strict_checkpoint_load": true,
+  "model_classes": 1000,
+  "class_labels_match_reference": true,
+  "manifest_images": 50000,
+  "images_per_class": 50,
+  "all_image_paths_exist": true,
+  "cpu_images": 2,
+  "pixel_shape": [
+    3,
+    224,
+    224
+  ],
+  "finite_logits": true,
+  "public_evaluator_passed": true,
+  "scoring_matches_native": true,
+  "manifest_sha256": "f7736117da2825dc0c721dcd41b28d8ea0dccd045acf7b9eb85c0c510748d0b5",
+  "synsets_sha256": "70002b0ff5de60a3a17a82dbfcff291931f96225ddf941ad2e182fc39e183d15",
+  "processor": {
+    "input_size": [
+      3,
+      224,
+      224
+    ],
+    "interpolation": "bicubic",
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "crop_pct": 0.9,
+    "crop_mode": "center"
+  }
+}

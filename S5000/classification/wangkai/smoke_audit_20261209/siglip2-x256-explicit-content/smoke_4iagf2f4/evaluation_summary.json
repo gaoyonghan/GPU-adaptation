@@ -1,0 +1,160 @@
+{
+  "state": "completed",
+  "task": "classification",
+  "results": [
+    {
+      "bundle": "/workspace/classification/wk/models/siglip2-x256-explicit-content/result/smoke_4iagf2f4/standardized_classification",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "image_classification",
+        "protocol": "model-eval/score-classification/v1",
+        "model": "prithivMLmods/siglip2-x256-explicit-content",
+        "dataset": {
+          "id": "local/NSFW-MultiDomain-Classification",
+          "scope": "selected rows from the available local Parquet shards",
+          "sources": [
+            {
+              "file": "Nsfw_MultiDomain281%29.parquet",
+              "bytes": 503607308,
+              "mtime_ns": 1794929213850822789,
+              "sha256": "7fcc113a8230af4a69380549cfa8ad198474b2a6bd3b963ca185a1246a1dc259",
+              "rows": 7100,
+              "selected_rows": 32
+            },
+            {
+              "file": "Nsfw_MultiDomain282%29.parquet",
+              "bytes": 504315272,
+              "mtime_ns": 1794929216118738294,
+              "sha256": "1e20f2550f15de5a7f270e80e984e09fff278bfbc1bc84e2afc8d60602c25d00",
+              "rows": 6600,
+              "selected_rows": 0
+            },
+            {
+              "file": "Nsfw_MultiDomain283%29.parquet",
+              "bytes": 526556563,
+              "mtime_ns": 1794929218362654694,
+              "sha256": "44fc56c1937d75c9678d2074f88840fe77bfb4d2f851c9092fe986b615bc5eee",
+              "rows": 1300,
+              "selected_rows": 0
+            },
+            {
+              "file": "Nsfw_MultiDomain284%29.parquet",
+              "bytes": 500369989,
+              "mtime_ns": 1794929220426577800,
+              "sha256": "bf7aaa19b30419ce6a4fb96626aed75c6dcfa9b8ae63e0dc057b8bc178ce77d5",
+              "rows": 6400,
+              "selected_rows": 0
+            },
+            {
+              "file": "Nsfw_MultiDomain285%29.parquet",
+              "bytes": 302013016,
+              "mtime_ns": 1794929221650532200,
+              "sha256": "eba770c9579d247e627e12b313e167c64b5b365885af4211c139292e6dadd365",
+              "rows": 5083,
+              "selected_rows": 0
+            }
+          ],
+          "label_mapping": {
+            "schema": "wk/siglip-explicit-label-aliases/v1",
+            "source_labels": [
+              "anime drawing",
+              "hentai",
+              "neutral",
+              "porn",
+              "sexy"
+            ],
+            "model_labels": [
+              "Anime Picture",
+              "Hentai",
+              "Normal",
+              "Pornography",
+              "Enticing or Sensual"
+            ],
+            "source_to_model": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4
+            },
+            "qualification": "Five source categories mapped by name to all five model outputs. Model-card class counts match the local data; independence from the published evaluation and training overlap are unverified."
+          }
+        },
+        "metric_unit": "fraction",
+        "metrics": {
+          "accuracy": 0.875,
+          "top1_accuracy": 0.875,
+          "top5_accuracy": 1.0,
+          "balanced_accuracy": 0.875,
+          "macro_precision_over_evaluated_target_classes": 1.0,
+          "macro_recall_over_evaluated_target_classes": 0.875,
+          "macro_f1_over_evaluated_target_classes": 0.9333333333333333,
+          "weighted_f1": 0.9333333333333333
+        },
+        "metric_status": {
+          "top5_accuracy": "computed"
+        },
+        "per_class": [
+          {
+            "category_id": 0,
+            "support": 32,
+            "precision": 1.0,
+            "recall": 0.875,
+            "f1": 0.9333333333333333
+          }
+        ],
+        "scope": {
+          "images": 32,
+          "completed_images": 32,
+          "categories": 5
+        },
+        "evaluation": {
+          "task": "single_label_classification",
+          "top_k": [
+            1,
+            5
+          ],
+          "top5_when_classes_below_five": "not_applicable",
+          "top5_when_ranking_missing": "unavailable",
+          "ranking": "preserve_native_order_no_new_tie_break",
+          "macro_labels": "observed_ground_truth_classes",
+          "zero_division": 0,
+          "unit": "fraction",
+          "sample_weight": "uniform"
+        },
+        "qualification": "Five source categories mapped by name to all five model outputs. Model-card class counts match the local data; independence from the published evaluation and training overlap are unverified.",
+        "native_execution": [
+          {
+            "entry_point": "/workspace/classification/wk/models/siglip2-x256-explicit-content/inference.py",
+            "device": "musa:0",
+            "precision": "float32",
+            "visible_gpu_count": 1,
+            "checkpoint_revision": "143a4508c50d75299159a410d4649afe5b7e38fb"
+          }
+        ],
+        "limitations": [
+          "Five source labels map one-to-one by semantic name; no classes are dropped.",
+          "Local class counts exactly match the model-card evaluation; independent-test status is unverified.",
+          "Overlap with the checkpoint training data has not been independently audited."
+        ],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.6.1",
+          "functions": [
+            "accuracy_score",
+            "precision_recall_fscore_support"
+          ],
+          "top5": "accuracy_score of GT membership in native ordered top5",
+          "source_sha256": "b3c7a8397c0726ea38a361f7fd827c352fc6ea6d22a6f84e27ef12c993bdc4a5",
+          "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        },
+        "input_sha256": {
+          "annotations.json": "f91bcea9b10a9c77b388a06db20ecce74e1e79ece274e8216713d4e646f6d853",
+          "predictions.json": "100e88ba74125fe20487f9c2517cdd790139c558b5d99087b54b7b6d3e401396"
+        },
+        "protocol_sha256": "958c675470cd5f61c4f535d53f2b3ddd10f7b9de0287b1e4e8060a1f84398101",
+        "inference_executed": false
+      }
+    }
+  ]
+}

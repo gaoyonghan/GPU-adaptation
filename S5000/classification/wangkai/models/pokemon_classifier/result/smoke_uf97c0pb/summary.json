@@ -1,0 +1,71 @@
+{
+  "model": "imjeffhi/pokemon_classifier",
+  "checkpoint_revision": "a0320ae82f402f7caba6e988efd1d5e6d10f99cf",
+  "dataset": "JJMack/pokemon-classification-gen1-9",
+  "dataset_revision": "959ff557b102fc3b4f912d0ca769273be5b9ca7f",
+  "split": "test",
+  "image_dir": "/home/ecs-user/model inference for GPU adaptation/dataset/pokemon-classification-gen1-9",
+  "ground_truth_manifest": "/home/ecs-user/model inference for GPU adaptation/dataset/pokemon-classification-gen1-9/test_model_compatible.csv",
+  "manifest_sha256": "b8020293e322221911d8f81c04478e0c91b348d01abbf0743718454dee65dd71",
+  "manifest_images": 2321,
+  "class_count": 898,
+  "is_full_split": false,
+  "device": "musa:0",
+  "device_name": "MTT S5000",
+  "musa_visible_devices": "4",
+  "visible_gpu_count": 1,
+  "precision": "float32",
+  "batch_size": 32,
+  "num_workers": 0,
+  "torch_version": "2.11.0.post2+musa5.2.0",
+  "torch_musa_version": "2.11.0.post2+musa5.2.0",
+  "transformers_version": "4.51.3",
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "preprocessing": {
+    "_processor_class": null,
+    "do_resize": true,
+    "do_rescale": true,
+    "do_normalize": true,
+    "size": {
+      "height": 224,
+      "width": 224
+    },
+    "resample": 2,
+    "rescale_factor": 0.00392156862745098,
+    "image_mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "do_convert_rgb": null,
+    "image_processor_type": "ViTImageProcessor"
+  },
+  "images": 33,
+  "top1_correct": 29,
+  "top5_correct": 32,
+  "top1_accuracy_pct": 87.87878787878788,
+  "top5_accuracy_pct": 96.96969696969697,
+  "warmup_batches": 1,
+  "elapsed_seconds": 2.693656949326396,
+  "images_per_second": 12.251003234933952,
+  "forward_total_seconds": 0.07659448776394129,
+  "mean_forward_ms_per_image": 2.3210450837557968,
+  "timing_note": "GPU-synchronized forward timing excludes warmup; elapsed time includes warmup, data loading, image hash checks and prediction output. Scoring time is separate.",
+  "peak_allocated_gib": 0.5760183334350586,
+  "predictions": "predictions.jsonl",
+  "scoring_seconds": 0.4666376728564501,
+  "metrics": "standardized_classification/metrics.json",
+  "evaluation_summary": "evaluation_summary.json",
+  "log": "run.log",
+  "status": "status.json",
+  "run_record": "run_record.json"
+}

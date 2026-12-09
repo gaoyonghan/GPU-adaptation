@@ -1,0 +1,158 @@
+{
+  "state": "completed",
+  "task": "classification",
+  "results": [
+    {
+      "bundle": "/workspace/classification/wk/models/nsfwfilter/result/smoke_yxx5cho6/standardized_classification",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "image_classification",
+        "protocol": "model-eval/score-classification/v1",
+        "model": "sanali209/nsfwfilter",
+        "dataset": {
+          "id": "local/NSFW-MultiDomain-Classification",
+          "scope": "selected rows from the available local Parquet shards",
+          "sources": [
+            {
+              "file": "Nsfw_MultiDomain281%29.parquet",
+              "bytes": 503607308,
+              "mtime_ns": 1794929213850822789,
+              "sha256": "7fcc113a8230af4a69380549cfa8ad198474b2a6bd3b963ca185a1246a1dc259",
+              "rows": 7100,
+              "selected_rows": 32
+            },
+            {
+              "file": "Nsfw_MultiDomain282%29.parquet",
+              "bytes": 504315272,
+              "mtime_ns": 1794929216118738294,
+              "sha256": "1e20f2550f15de5a7f270e80e984e09fff278bfbc1bc84e2afc8d60602c25d00",
+              "rows": 6600,
+              "selected_rows": 0
+            },
+            {
+              "file": "Nsfw_MultiDomain283%29.parquet",
+              "bytes": 526556563,
+              "mtime_ns": 1794929218362654694,
+              "sha256": "44fc56c1937d75c9678d2074f88840fe77bfb4d2f851c9092fe986b615bc5eee",
+              "rows": 1300,
+              "selected_rows": 0
+            },
+            {
+              "file": "Nsfw_MultiDomain284%29.parquet",
+              "bytes": 500369989,
+              "mtime_ns": 1794929220426577800,
+              "sha256": "bf7aaa19b30419ce6a4fb96626aed75c6dcfa9b8ae63e0dc057b8bc178ce77d5",
+              "rows": 6400,
+              "selected_rows": 0
+            },
+            {
+              "file": "Nsfw_MultiDomain285%29.parquet",
+              "bytes": 302013016,
+              "mtime_ns": 1794929221650532200,
+              "sha256": "eba770c9579d247e627e12b313e167c64b5b365885af4211c139292e6dadd365",
+              "rows": 5083,
+              "selected_rows": 0
+            }
+          ],
+          "label_mapping": {
+            "schema": "wk/nsfwfilter-label-projection/v1",
+            "source_labels": [
+              "anime drawing",
+              "hentai",
+              "neutral",
+              "porn",
+              "sexy"
+            ],
+            "model_labels": [
+              "explicit",
+              "general",
+              "sensitive"
+            ],
+            "source_to_model": {
+              "0": 1,
+              "1": 0,
+              "2": 1,
+              "3": 0,
+              "4": 2
+            },
+            "qualification": "External NSFW evaluation with an approximate five-to-three label projection."
+          }
+        },
+        "metric_unit": "fraction",
+        "metrics": {
+          "accuracy": 0.875,
+          "top1_accuracy": 0.875,
+          "top5_accuracy": null,
+          "balanced_accuracy": 0.875,
+          "macro_precision_over_evaluated_target_classes": 1.0,
+          "macro_recall_over_evaluated_target_classes": 0.875,
+          "macro_f1_over_evaluated_target_classes": 0.9333333333333333,
+          "weighted_f1": 0.9333333333333333
+        },
+        "metric_status": {
+          "top5_accuracy": "not_applicable_fewer_than_five_classes"
+        },
+        "per_class": [
+          {
+            "category_id": 1,
+            "support": 32,
+            "precision": 1.0,
+            "recall": 0.875,
+            "f1": 0.9333333333333333
+          }
+        ],
+        "scope": {
+          "images": 32,
+          "completed_images": 32,
+          "categories": 3
+        },
+        "evaluation": {
+          "task": "single_label_classification",
+          "top_k": [
+            1,
+            5
+          ],
+          "top5_when_classes_below_five": "not_applicable",
+          "top5_when_ranking_missing": "unavailable",
+          "ranking": "preserve_native_order_no_new_tie_break",
+          "macro_labels": "observed_ground_truth_classes",
+          "zero_division": 0,
+          "unit": "fraction",
+          "sample_weight": "uniform"
+        },
+        "qualification": "External NSFW evaluation with an approximate five-to-three label projection.",
+        "native_execution": [
+          {
+            "entry_point": "/workspace/classification/wk/models/nsfwfilter/inference.py",
+            "device": "musa:0",
+            "precision": "float32",
+            "visible_gpu_count": 1,
+            "checkpoint_revision": "64a6c48f57721d3a9f28021fe24a9c0af7b9ce2b"
+          }
+        ],
+        "limitations": [
+          "Five source labels are approximately mapped to explicit, general and sensitive.",
+          "The external dataset mixes anime drawings and photographic images.",
+          "Overlap with the checkpoint training data has not been independently audited."
+        ],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.6.1",
+          "functions": [
+            "accuracy_score",
+            "precision_recall_fscore_support"
+          ],
+          "top5": "accuracy_score of GT membership in native ordered top5",
+          "source_sha256": "b3c7a8397c0726ea38a361f7fd827c352fc6ea6d22a6f84e27ef12c993bdc4a5",
+          "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        },
+        "input_sha256": {
+          "annotations.json": "9a1449ce37a32c7b861fdf927852aabc422156382564d1f0cefeea0cd5f3c4cd",
+          "predictions.json": "03876e86f51ec180a9da9fa2f1f505d6999ecda8acf268713260ea9ad0b0fbae"
+        },
+        "protocol_sha256": "64d1959c46c8df64d3028b34be440c86c37dbb311c295f2436ec598ff56389da",
+        "inference_executed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,1133 @@
+{
+  "state": "completed",
+  "task": "classification",
+  "results": [
+    {
+      "bundle": "/mnt/data/model inference for GPU adaptation/classification/wk/models/Food-101-93M/result/food101_validation_1njc32xo/standardized_classification",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "image_classification",
+        "protocol": "model-eval/score-classification/v1",
+        "model": "prithivMLmods/Food-101-93M",
+        "dataset": {
+          "id": "ethz/food101",
+          "scope": "selected rows from Food-101 validation Parquet shards",
+          "split": "validation",
+          "sources": [
+            {
+              "file": "validation-00000-of-00003.parquet",
+              "bytes": 422634283,
+              "mtime_ns": 1795672746324852451,
+              "sha256": "2815a26a09dc7cb1e587a83065ecb5691a76ae72796f9f49b6e9bd1b471b5f11",
+              "rows": 8417,
+              "selected_rows": 8417
+            },
+            {
+              "file": "validation-00001-of-00003.parquet",
+              "bytes": 413147844,
+              "mtime_ns": 1795672960632907113,
+              "sha256": "7ca90c6195f711b8884eff2c3035e18e7a18ba1fbb01f8ebdd8b0ee31c64bd8b",
+              "rows": 8417,
+              "selected_rows": 8417
+            },
+            {
+              "file": "validation-00002-of-00003.parquet",
+              "bytes": 425669186,
+              "mtime_ns": 1795673080580458968,
+              "sha256": "eb53efb57324418771304663cff8b7bbdf149dfd69996a7d15b3a94a04e62999",
+              "rows": 8416,
+              "selected_rows": 8416
+            }
+          ],
+          "label_mapping": {
+            "schema": "wk/food101-label-mapping/v1",
+            "source_labels": [
+              "apple_pie",
+              "baby_back_ribs",
+              "baklava",
+              "beef_carpaccio",
+              "beef_tartare",
+              "beet_salad",
+              "beignets",
+              "bibimbap",
+              "bread_pudding",
+              "breakfast_burrito",
+              "bruschetta",
+              "caesar_salad",
+              "cannoli",
+              "caprese_salad",
+              "carrot_cake",
+              "ceviche",
+              "cheesecake",
+              "cheese_plate",
+              "chicken_curry",
+              "chicken_quesadilla",
+              "chicken_wings",
+              "chocolate_cake",
+              "chocolate_mousse",
+              "churros",
+              "clam_chowder",
+              "club_sandwich",
+              "crab_cakes",
+              "creme_brulee",
+              "croque_madame",
+              "cup_cakes",
+              "deviled_eggs",
+              "donuts",
+              "dumplings",
+              "edamame",
+              "eggs_benedict",
+              "escargots",
+              "falafel",
+              "filet_mignon",
+              "fish_and_chips",
+              "foie_gras",
+              "french_fries",
+              "french_onion_soup",
+              "french_toast",
+              "fried_calamari",
+              "fried_rice",
+              "frozen_yogurt",
+              "garlic_bread",
+              "gnocchi",
+              "greek_salad",
+              "grilled_cheese_sandwich",
+              "grilled_salmon",
+              "guacamole",
+              "gyoza",
+              "hamburger",
+              "hot_and_sour_soup",
+              "hot_dog",
+              "huevos_rancheros",
+              "hummus",
+              "ice_cream",
+              "lasagna",
+              "lobster_bisque",
+              "lobster_roll_sandwich",
+              "macaroni_and_cheese",
+              "macarons",
+              "miso_soup",
+              "mussels",
+              "nachos",
+              "omelette",
+              "onion_rings",
+              "oysters",
+              "pad_thai",
+              "paella",
+              "pancakes",
+              "panna_cotta",
+              "peking_duck",
+              "pho",
+              "pizza",
+              "pork_chop",
+              "poutine",
+              "prime_rib",
+              "pulled_pork_sandwich",
+              "ramen",
+              "ravioli",
+              "red_velvet_cake",
+              "risotto",
+              "samosa",
+              "sashimi",
+              "scallops",
+              "seaweed_salad",
+              "shrimp_and_grits",
+              "spaghetti_bolognese",
+              "spaghetti_carbonara",
+              "spring_rolls",
+              "steak",
+              "strawberry_shortcake",
+              "sushi",
+              "tacos",
+              "takoyaki",
+              "tiramisu",
+              "tuna_tartare",
+              "waffles"
+            ],
+            "model_labels": [
+              "apple_pie",
+              "baby_back_ribs",
+              "baklava",
+              "beef_carpaccio",
+              "beef_tartare",
+              "beet_salad",
+              "beignets",
+              "bibimbap",
+              "bread_pudding",
+              "breakfast_burrito",
+              "bruschetta",
+              "caesar_salad",
+              "cannoli",
+              "caprese_salad",
+              "carrot_cake",
+              "ceviche",
+              "cheesecake",
+              "cheese_plate",
+              "chicken_curry",
+              "chicken_quesadilla",
+              "chicken_wings",
+              "chocolate_cake",
+              "chocolate_mousse",
+              "churros",
+              "clam_chowder",
+              "club_sandwich",
+              "crab_cakes",
+              "creme_brulee",
+              "croque_madame",
+              "cup_cakes",
+              "deviled_eggs",
+              "donuts",
+              "dumplings",
+              "edamame",
+              "eggs_benedict",
+              "escargots",
+              "falafel",
+              "filet_mignon",
+              "fish_and_chips",
+              "foie_gras",
+              "french_fries",
+              "french_onion_soup",
+              "french_toast",
+              "fried_calamari",
+              "fried_rice",
+              "frozen_yogurt",
+              "garlic_bread",
+              "gnocchi",
+              "greek_salad",
+              "grilled_cheese_sandwich",
+              "grilled_salmon",
+              "guacamole",
+              "gyoza",
+              "hamburger",
+              "hot_and_sour_soup",
+              "hot_dog",
+              "huevos_rancheros",
+              "hummus",
+              "ice_cream",
+              "lasagna",
+              "lobster_bisque",
+              "lobster_roll_sandwich",
+              "macaroni_and_cheese",
+              "macarons",
+              "miso_soup",
+              "mussels",
+              "nachos",
+              "omelette",
+              "onion_rings",
+              "oysters",
+              "pad_thai",
+              "paella",
+              "pancakes",
+              "panna_cotta",
+              "peking_duck",
+              "pho",
+              "pizza",
+              "pork_chop",
+              "poutine",
+              "prime_rib",
+              "pulled_pork_sandwich",
+              "ramen",
+              "ravioli",
+              "red_velvet_cake",
+              "risotto",
+              "samosa",
+              "sashimi",
+              "scallops",
+              "seaweed_salad",
+              "shrimp_and_grits",
+              "spaghetti_bolognese",
+              "spaghetti_carbonara",
+              "spring_rolls",
+              "steak",
+              "strawberry_shortcake",
+              "sushi",
+              "tacos",
+              "takoyaki",
+              "tiramisu",
+              "tuna_tartare",
+              "waffles"
+            ],
+            "source_to_model": {
+              "0": 0,
+              "1": 1,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9,
+              "10": 10,
+              "11": 11,
+              "12": 12,
+              "13": 13,
+              "14": 14,
+              "15": 15,
+              "16": 16,
+              "17": 17,
+              "18": 18,
+              "19": 19,
+              "20": 20,
+              "21": 21,
+              "22": 22,
+              "23": 23,
+              "24": 24,
+              "25": 25,
+              "26": 26,
+              "27": 27,
+              "28": 28,
+              "29": 29,
+              "30": 30,
+              "31": 31,
+              "32": 32,
+              "33": 33,
+              "34": 34,
+              "35": 35,
+              "36": 36,
+              "37": 37,
+              "38": 38,
+              "39": 39,
+              "40": 40,
+              "41": 41,
+              "42": 42,
+              "43": 43,
+              "44": 44,
+              "45": 45,
+              "46": 46,
+              "47": 47,
+              "48": 48,
+              "49": 49,
+              "50": 50,
+              "51": 51,
+              "52": 52,
+              "53": 53,
+              "54": 54,
+              "55": 55,
+              "56": 56,
+              "57": 57,
+              "58": 58,
+              "59": 59,
+              "60": 60,
+              "61": 61,
+              "62": 62,
+              "63": 63,
+              "64": 64,
+              "65": 65,
+              "66": 66,
+              "67": 67,
+              "68": 68,
+              "69": 69,
+              "70": 70,
+              "71": 71,
+              "72": 72,
+              "73": 73,
+              "74": 74,
+              "75": 75,
+              "76": 76,
+              "77": 77,
+              "78": 78,
+              "79": 79,
+              "80": 80,
+              "81": 81,
+              "82": 82,
+              "83": 83,
+              "84": 84,
+              "85": 85,
+              "86": 86,
+              "87": 87,
+              "88": 88,
+              "89": 89,
+              "90": 90,
+              "91": 91,
+              "92": 92,
+              "93": 93,
+              "94": 94,
+              "95": 95,
+              "96": 96,
+              "97": 97,
+              "98": 98,
+              "99": 99,
+              "100": 100
+            },
+            "qualification": "Food-101 validation split: 25250 images, 101 classes, 250 per class. All labels mapped by exact name. Model-card report shows 750 samples per class and is not the same evaluation scope. Training overlap is unverified."
+          }
+        },
+        "metric_unit": "fraction",
+        "metrics": {
+          "accuracy": 0.9145346534653466,
+          "top1_accuracy": 0.9145346534653466,
+          "top5_accuracy": 0.9854653465346535,
+          "balanced_accuracy": 0.9145346534653463,
+          "macro_precision_over_evaluated_target_classes": 0.9153085651403228,
+          "macro_recall_over_evaluated_target_classes": 0.9145346534653463,
+          "macro_f1_over_evaluated_target_classes": 0.9146083899757349,
+          "weighted_f1": 0.914608389975735
+        },
+        "metric_status": {
+          "top5_accuracy": "computed"
+        },
+        "per_class": [
+          {
+            "category_id": 0,
+            "support": 250,
+            "precision": 0.8333333333333334,
+            "recall": 0.84,
+            "f1": 0.8366533864541833
+          },
+          {
+            "category_id": 1,
+            "support": 250,
+            "precision": 0.9423868312757202,
+            "recall": 0.916,
+            "f1": 0.9290060851926978
+          },
+          {
+            "category_id": 2,
+            "support": 250,
+            "precision": 0.9477911646586346,
+            "recall": 0.944,
+            "f1": 0.9458917835671342
+          },
+          {
+            "category_id": 3,
+            "support": 250,
+            "precision": 0.9294117647058824,
+            "recall": 0.948,
+            "f1": 0.9386138613861386
+          },
+          {
+            "category_id": 4,
+            "support": 250,
+            "precision": 0.859375,
+            "recall": 0.88,
+            "f1": 0.8695652173913043
+          },
+          {
+            "category_id": 5,
+            "support": 250,
+            "precision": 0.8515625,
+            "recall": 0.872,
+            "f1": 0.8616600790513834
+          },
+          {
+            "category_id": 6,
+            "support": 250,
+            "precision": 0.9314516129032258,
+            "recall": 0.924,
+            "f1": 0.927710843373494
+          },
+          {
+            "category_id": 7,
+            "support": 250,
+            "precision": 0.948,
+            "recall": 0.948,
+            "f1": 0.948
+          },
+          {
+            "category_id": 8,
+            "support": 250,
+            "precision": 0.7952755905511811,
+            "recall": 0.808,
+            "f1": 0.8015873015873016
+          },
+          {
+            "category_id": 9,
+            "support": 250,
+            "precision": 0.89453125,
+            "recall": 0.916,
+            "f1": 0.9051383399209486
+          },
+          {
+            "category_id": 10,
+            "support": 250,
+            "precision": 0.9176954732510288,
+            "recall": 0.892,
+            "f1": 0.9046653144016227
+          },
+          {
+            "category_id": 11,
+            "support": 250,
+            "precision": 0.9411764705882353,
+            "recall": 0.96,
+            "f1": 0.9504950495049505
+          },
+          {
+            "category_id": 12,
+            "support": 250,
+            "precision": 0.94921875,
+            "recall": 0.972,
+            "f1": 0.9604743083003953
+          },
+          {
+            "category_id": 13,
+            "support": 250,
+            "precision": 0.9282868525896414,
+            "recall": 0.932,
+            "f1": 0.9301397205588823
+          },
+          {
+            "category_id": 14,
+            "support": 250,
+            "precision": 0.9439655172413793,
+            "recall": 0.876,
+            "f1": 0.9087136929460581
+          },
+          {
+            "category_id": 15,
+            "support": 250,
+            "precision": 0.8442622950819673,
+            "recall": 0.824,
+            "f1": 0.8340080971659919
+          },
+          {
+            "category_id": 16,
+            "support": 250,
+            "precision": 0.8961038961038961,
+            "recall": 0.828,
+            "f1": 0.8607068607068608
+          },
+          {
+            "category_id": 17,
+            "support": 250,
+            "precision": 0.9565217391304348,
+            "recall": 0.968,
+            "f1": 0.9622266401590457
+          },
+          {
+            "category_id": 18,
+            "support": 250,
+            "precision": 0.9004149377593361,
+            "recall": 0.868,
+            "f1": 0.8839103869653768
+          },
+          {
+            "category_id": 19,
+            "support": 250,
+            "precision": 0.9203187250996016,
+            "recall": 0.924,
+            "f1": 0.9221556886227545
+          },
+          {
+            "category_id": 20,
+            "support": 250,
+            "precision": 0.9635627530364372,
+            "recall": 0.952,
+            "f1": 0.9577464788732394
+          },
+          {
+            "category_id": 21,
+            "support": 250,
+            "precision": 0.8232931726907631,
+            "recall": 0.82,
+            "f1": 0.8216432865731463
+          },
+          {
+            "category_id": 22,
+            "support": 250,
+            "precision": 0.7536231884057971,
+            "recall": 0.832,
+            "f1": 0.7908745247148289
+          },
+          {
+            "category_id": 23,
+            "support": 250,
+            "precision": 0.9761904761904762,
+            "recall": 0.984,
+            "f1": 0.9800796812749004
+          },
+          {
+            "category_id": 24,
+            "support": 250,
+            "precision": 0.89453125,
+            "recall": 0.916,
+            "f1": 0.9051383399209486
+          },
+          {
+            "category_id": 25,
+            "support": 250,
+            "precision": 0.9435483870967742,
+            "recall": 0.936,
+            "f1": 0.9397590361445783
+          },
+          {
+            "category_id": 26,
+            "support": 250,
+            "precision": 0.9135802469135802,
+            "recall": 0.888,
+            "f1": 0.9006085192697769
+          },
+          {
+            "category_id": 27,
+            "support": 250,
+            "precision": 0.9362549800796812,
+            "recall": 0.94,
+            "f1": 0.93812375249501
+          },
+          {
+            "category_id": 28,
+            "support": 250,
+            "precision": 0.9051383399209486,
+            "recall": 0.916,
+            "f1": 0.9105367793240556
+          },
+          {
+            "category_id": 29,
+            "support": 250,
+            "precision": 0.9446640316205533,
+            "recall": 0.956,
+            "f1": 0.9502982107355865
+          },
+          {
+            "category_id": 30,
+            "support": 250,
+            "precision": 0.9642857142857143,
+            "recall": 0.972,
+            "f1": 0.9681274900398407
+          },
+          {
+            "category_id": 31,
+            "support": 250,
+            "precision": 0.9409448818897638,
+            "recall": 0.956,
+            "f1": 0.9484126984126984
+          },
+          {
+            "category_id": 32,
+            "support": 250,
+            "precision": 0.9173228346456693,
+            "recall": 0.932,
+            "f1": 0.9246031746031746
+          },
+          {
+            "category_id": 33,
+            "support": 250,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 34,
+            "support": 250,
+            "precision": 0.9153846153846154,
+            "recall": 0.952,
+            "f1": 0.9333333333333333
+          },
+          {
+            "category_id": 35,
+            "support": 250,
+            "precision": 0.8992248062015504,
+            "recall": 0.928,
+            "f1": 0.9133858267716536
+          },
+          {
+            "category_id": 36,
+            "support": 250,
+            "precision": 0.912,
+            "recall": 0.912,
+            "f1": 0.912
+          },
+          {
+            "category_id": 37,
+            "support": 250,
+            "precision": 0.7653846153846153,
+            "recall": 0.796,
+            "f1": 0.7803921568627451
+          },
+          {
+            "category_id": 38,
+            "support": 250,
+            "precision": 0.9603174603174603,
+            "recall": 0.968,
+            "f1": 0.9641434262948207
+          },
+          {
+            "category_id": 39,
+            "support": 250,
+            "precision": 0.7302158273381295,
+            "recall": 0.812,
+            "f1": 0.7689393939393939
+          },
+          {
+            "category_id": 40,
+            "support": 250,
+            "precision": 0.9681274900398407,
+            "recall": 0.972,
+            "f1": 0.9700598802395209
+          },
+          {
+            "category_id": 41,
+            "support": 250,
+            "precision": 0.8634686346863468,
+            "recall": 0.936,
+            "f1": 0.8982725527831094
+          },
+          {
+            "category_id": 42,
+            "support": 250,
+            "precision": 0.8983739837398373,
+            "recall": 0.884,
+            "f1": 0.8911290322580645
+          },
+          {
+            "category_id": 43,
+            "support": 250,
+            "precision": 0.9508196721311475,
+            "recall": 0.928,
+            "f1": 0.9392712550607287
+          },
+          {
+            "category_id": 44,
+            "support": 250,
+            "precision": 0.9288537549407114,
+            "recall": 0.94,
+            "f1": 0.9343936381709742
+          },
+          {
+            "category_id": 45,
+            "support": 250,
+            "precision": 0.9315589353612167,
+            "recall": 0.98,
+            "f1": 0.9551656920077972
+          },
+          {
+            "category_id": 46,
+            "support": 250,
+            "precision": 0.9527896995708155,
+            "recall": 0.888,
+            "f1": 0.9192546583850931
+          },
+          {
+            "category_id": 47,
+            "support": 250,
+            "precision": 0.876,
+            "recall": 0.876,
+            "f1": 0.876
+          },
+          {
+            "category_id": 48,
+            "support": 250,
+            "precision": 0.9471544715447154,
+            "recall": 0.932,
+            "f1": 0.9395161290322581
+          },
+          {
+            "category_id": 49,
+            "support": 250,
+            "precision": 0.8593155893536122,
+            "recall": 0.904,
+            "f1": 0.8810916179337231
+          },
+          {
+            "category_id": 50,
+            "support": 250,
+            "precision": 0.8608058608058609,
+            "recall": 0.94,
+            "f1": 0.8986615678776291
+          },
+          {
+            "category_id": 51,
+            "support": 250,
+            "precision": 0.9795081967213115,
+            "recall": 0.956,
+            "f1": 0.9676113360323887
+          },
+          {
+            "category_id": 52,
+            "support": 250,
+            "precision": 0.91015625,
+            "recall": 0.932,
+            "f1": 0.9209486166007905
+          },
+          {
+            "category_id": 53,
+            "support": 250,
+            "precision": 0.9098039215686274,
+            "recall": 0.928,
+            "f1": 0.9188118811881189
+          },
+          {
+            "category_id": 54,
+            "support": 250,
+            "precision": 0.964,
+            "recall": 0.964,
+            "f1": 0.964
+          },
+          {
+            "category_id": 55,
+            "support": 250,
+            "precision": 0.9641434262948207,
+            "recall": 0.968,
+            "f1": 0.9660678642714571
+          },
+          {
+            "category_id": 56,
+            "support": 250,
+            "precision": 0.8947368421052632,
+            "recall": 0.816,
+            "f1": 0.8535564853556485
+          },
+          {
+            "category_id": 57,
+            "support": 250,
+            "precision": 0.951417004048583,
+            "recall": 0.94,
+            "f1": 0.9456740442655935
+          },
+          {
+            "category_id": 58,
+            "support": 250,
+            "precision": 0.9504504504504504,
+            "recall": 0.844,
+            "f1": 0.8940677966101694
+          },
+          {
+            "category_id": 59,
+            "support": 250,
+            "precision": 0.905982905982906,
+            "recall": 0.848,
+            "f1": 0.8760330578512396
+          },
+          {
+            "category_id": 60,
+            "support": 250,
+            "precision": 0.8953488372093024,
+            "recall": 0.924,
+            "f1": 0.9094488188976378
+          },
+          {
+            "category_id": 61,
+            "support": 250,
+            "precision": 0.9718875502008032,
+            "recall": 0.968,
+            "f1": 0.969939879759519
+          },
+          {
+            "category_id": 62,
+            "support": 250,
+            "precision": 0.900398406374502,
+            "recall": 0.904,
+            "f1": 0.9021956087824351
+          },
+          {
+            "category_id": 63,
+            "support": 250,
+            "precision": 0.9879518072289156,
+            "recall": 0.984,
+            "f1": 0.9859719438877755
+          },
+          {
+            "category_id": 64,
+            "support": 250,
+            "precision": 0.9752066115702479,
+            "recall": 0.944,
+            "f1": 0.959349593495935
+          },
+          {
+            "category_id": 65,
+            "support": 250,
+            "precision": 0.9678714859437751,
+            "recall": 0.964,
+            "f1": 0.9659318637274549
+          },
+          {
+            "category_id": 66,
+            "support": 250,
+            "precision": 0.9224806201550387,
+            "recall": 0.952,
+            "f1": 0.937007874015748
+          },
+          {
+            "category_id": 67,
+            "support": 250,
+            "precision": 0.8755020080321285,
+            "recall": 0.872,
+            "f1": 0.87374749498998
+          },
+          {
+            "category_id": 68,
+            "support": 250,
+            "precision": 0.9590163934426229,
+            "recall": 0.936,
+            "f1": 0.9473684210526315
+          },
+          {
+            "category_id": 69,
+            "support": 250,
+            "precision": 0.9838056680161943,
+            "recall": 0.972,
+            "f1": 0.9778672032193159
+          },
+          {
+            "category_id": 70,
+            "support": 250,
+            "precision": 0.953125,
+            "recall": 0.976,
+            "f1": 0.9644268774703557
+          },
+          {
+            "category_id": 71,
+            "support": 250,
+            "precision": 0.9367088607594937,
+            "recall": 0.888,
+            "f1": 0.9117043121149897
+          },
+          {
+            "category_id": 72,
+            "support": 250,
+            "precision": 0.948,
+            "recall": 0.948,
+            "f1": 0.948
+          },
+          {
+            "category_id": 73,
+            "support": 250,
+            "precision": 0.8438661710037175,
+            "recall": 0.908,
+            "f1": 0.8747591522157996
+          },
+          {
+            "category_id": 74,
+            "support": 250,
+            "precision": 0.9327731092436975,
+            "recall": 0.888,
+            "f1": 0.9098360655737705
+          },
+          {
+            "category_id": 75,
+            "support": 250,
+            "precision": 0.963855421686747,
+            "recall": 0.96,
+            "f1": 0.9619238476953907
+          },
+          {
+            "category_id": 76,
+            "support": 250,
+            "precision": 0.9682539682539683,
+            "recall": 0.976,
+            "f1": 0.9721115537848606
+          },
+          {
+            "category_id": 77,
+            "support": 250,
+            "precision": 0.7844827586206896,
+            "recall": 0.728,
+            "f1": 0.7551867219917012
+          },
+          {
+            "category_id": 78,
+            "support": 250,
+            "precision": 0.9471544715447154,
+            "recall": 0.932,
+            "f1": 0.9395161290322581
+          },
+          {
+            "category_id": 79,
+            "support": 250,
+            "precision": 0.8987341772151899,
+            "recall": 0.852,
+            "f1": 0.8747433264887063
+          },
+          {
+            "category_id": 80,
+            "support": 250,
+            "precision": 0.9051383399209486,
+            "recall": 0.916,
+            "f1": 0.9105367793240556
+          },
+          {
+            "category_id": 81,
+            "support": 250,
+            "precision": 0.9038461538461539,
+            "recall": 0.94,
+            "f1": 0.9215686274509803
+          },
+          {
+            "category_id": 82,
+            "support": 250,
+            "precision": 0.8775510204081632,
+            "recall": 0.86,
+            "f1": 0.8686868686868687
+          },
+          {
+            "category_id": 83,
+            "support": 250,
+            "precision": 0.9140625,
+            "recall": 0.936,
+            "f1": 0.924901185770751
+          },
+          {
+            "category_id": 84,
+            "support": 250,
+            "precision": 0.8744769874476988,
+            "recall": 0.836,
+            "f1": 0.8548057259713702
+          },
+          {
+            "category_id": 85,
+            "support": 250,
+            "precision": 0.959349593495935,
+            "recall": 0.944,
+            "f1": 0.9516129032258065
+          },
+          {
+            "category_id": 86,
+            "support": 250,
+            "precision": 0.9598393574297188,
+            "recall": 0.956,
+            "f1": 0.9579158316633266
+          },
+          {
+            "category_id": 87,
+            "support": 250,
+            "precision": 0.8650793650793651,
+            "recall": 0.872,
+            "f1": 0.8685258964143426
+          },
+          {
+            "category_id": 88,
+            "support": 250,
+            "precision": 0.9795081967213115,
+            "recall": 0.956,
+            "f1": 0.9676113360323887
+          },
+          {
+            "category_id": 89,
+            "support": 250,
+            "precision": 0.8943396226415095,
+            "recall": 0.948,
+            "f1": 0.920388349514563
+          },
+          {
+            "category_id": 90,
+            "support": 250,
+            "precision": 0.9721115537848606,
+            "recall": 0.976,
+            "f1": 0.9740518962075848
+          },
+          {
+            "category_id": 91,
+            "support": 250,
+            "precision": 0.9606299212598425,
+            "recall": 0.976,
+            "f1": 0.9682539682539683
+          },
+          {
+            "category_id": 92,
+            "support": 250,
+            "precision": 0.9482071713147411,
+            "recall": 0.952,
+            "f1": 0.9500998003992016
+          },
+          {
+            "category_id": 93,
+            "support": 250,
+            "precision": 0.6964980544747081,
+            "recall": 0.716,
+            "f1": 0.7061143984220908
+          },
+          {
+            "category_id": 94,
+            "support": 250,
+            "precision": 0.9399141630901288,
+            "recall": 0.876,
+            "f1": 0.906832298136646
+          },
+          {
+            "category_id": 95,
+            "support": 250,
+            "precision": 0.9625,
+            "recall": 0.924,
+            "f1": 0.9428571428571428
+          },
+          {
+            "category_id": 96,
+            "support": 250,
+            "precision": 0.9330543933054394,
+            "recall": 0.892,
+            "f1": 0.9120654396728016
+          },
+          {
+            "category_id": 97,
+            "support": 250,
+            "precision": 0.9525691699604744,
+            "recall": 0.964,
+            "f1": 0.9582504970178927
+          },
+          {
+            "category_id": 98,
+            "support": 250,
+            "precision": 0.9135802469135802,
+            "recall": 0.888,
+            "f1": 0.9006085192697769
+          },
+          {
+            "category_id": 99,
+            "support": 250,
+            "precision": 0.8070866141732284,
+            "recall": 0.82,
+            "f1": 0.8134920634920635
+          },
+          {
+            "category_id": 100,
+            "support": 250,
+            "precision": 0.9523809523809523,
+            "recall": 0.96,
+            "f1": 0.9561752988047809
+          }
+        ],
+        "scope": {
+          "images": 25250,
+          "completed_images": 25250,
+          "categories": 101
+        },
+        "evaluation": {
+          "task": "single_label_classification",
+          "top_k": [
+            1,
+            5
+          ],
+          "top5_when_classes_below_five": "not_applicable",
+          "top5_when_ranking_missing": "unavailable",
+          "ranking": "preserve_native_order_no_new_tie_break",
+          "macro_labels": "observed_ground_truth_classes",
+          "zero_division": 0,
+          "unit": "fraction",
+          "sample_weight": "uniform"
+        },
+        "qualification": "Food-101 validation split: 25250 images, 101 classes, 250 per class. All labels mapped by exact name. Model-card report shows 750 samples per class and is not the same evaluation scope. Training overlap is unverified.",
+        "native_execution": [
+          {
+            "entry_point": "/mnt/data/model inference for GPU adaptation/classification/wk/models/Food-101-93M/inference.py",
+            "device": "musa:0",
+            "precision": "float32",
+            "visible_gpu_count": 1,
+            "checkpoint_revision": "addcbf20006b2ec0eb1bdff313ef732cd8634f11"
+          }
+        ],
+        "limitations": [
+          "All 101 source labels map by exact class name; all model classes retained.",
+          "Validation contains 250 samples per class, while the model-card report lists 750 per class; protocols differ.",
+          "Overlap with the checkpoint training data has not been independently audited."
+        ],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.7.2",
+          "functions": [
+            "accuracy_score",
+            "precision_recall_fscore_support"
+          ],
+          "top5": "accuracy_score of GT membership in native ordered top5",
+          "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+          "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        },
+        "input_sha256": {
+          "annotations.json": "0f63fc6eec0163a56af33f0103afcac2d02224ba2894b24d7faa32d385a84d05",
+          "predictions.json": "5b7d3ba8c164dbf2c2f3ce99ee58c4ee5f87effede7af288a2a59eeae242a910"
+        },
+        "protocol_sha256": "41eeafe70004f0217d8ddeafe99c9c4cc11cf8092f75dc42ab836a9926e13ee8",
+        "inference_executed": false
+      }
+    }
+  ]
+}

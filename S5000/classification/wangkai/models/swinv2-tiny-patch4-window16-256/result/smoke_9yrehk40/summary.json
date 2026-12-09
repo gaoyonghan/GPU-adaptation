@@ -1,0 +1,67 @@
+{
+  "model": "microsoft/swinv2-tiny-patch4-window16-256",
+  "checkpoint_revision": "f4d3075206f2ad5eda586c30d6b4d0500f312421",
+  "dataset": "ILSVRC/imagenet-1k",
+  "split": "validation",
+  "image_dir": "/mnt/data/model inference for GPU adaptation/dataset/imagenet-1k/val",
+  "manifest_images": 50000,
+  "device": "musa:0",
+  "device_name": "MTT S5000",
+  "musa_visible_devices": "5",
+  "visible_gpu_count": 1,
+  "precision": "float32",
+  "batch_size": 32,
+  "num_workers": 0,
+  "torch_version": "2.11.0.post2+musa5.2.0",
+  "torch_musa_version": "2.11.0.post2+musa5.2.0",
+  "transformers_version": "4.51.3",
+  "input_size": [
+    3,
+    256,
+    256
+  ],
+  "preprocessing": {
+    "_processor_class": null,
+    "do_resize": true,
+    "do_rescale": true,
+    "do_normalize": true,
+    "size": {
+      "height": 256,
+      "width": 256
+    },
+    "resample": 3,
+    "rescale_factor": 0.00392156862745098,
+    "image_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "image_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "do_convert_rgb": null,
+    "image_processor_type": "ViTImageProcessor"
+  },
+  "preprocessing_policy": "Use pinned repository preprocessor_config.json through AutoImageProcessor",
+  "images": 33,
+  "top1_correct": 29,
+  "top5_correct": 33,
+  "top1_accuracy_pct": 87.87878787878788,
+  "top5_accuracy_pct": 100.0,
+  "warmup_batches": 1,
+  "elapsed_seconds": 3.344487768597901,
+  "images_per_second": 9.866981817019617,
+  "forward_total_seconds": 0.0672813430428505,
+  "mean_forward_ms_per_image": 2.0388285770560755,
+  "timing_note": "GPU-synchronized forward timing excludes warmup; elapsed time includes warmup, data loading and output.",
+  "peak_allocated_gib": 1.3583292961120605,
+  "predictions": "predictions.jsonl",
+  "scoring_seconds": 0.4786537801846862,
+  "metrics": "standardized_classification/metrics.json",
+  "evaluation_summary": "evaluation_summary.json",
+  "log": "run.log",
+  "status": "status.json",
+  "run_record": "run_record.json"
+}

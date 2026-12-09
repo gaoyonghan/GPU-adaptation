@@ -1,0 +1,94 @@
+{
+  "schema": "model-eval/metrics/v1",
+  "task": "image_classification",
+  "protocol": "model-eval/score-classification/v1",
+  "model": "haywoodsloan/ai-image-detector-deploy",
+  "dataset": {
+    "id": "dragonintelligence/CIFAKE-image-dataset",
+    "revision": "6eebd6090fe3c0d9d44f899a25f0a34e3c2dad31",
+    "split": "test",
+    "ground_truth_manifest": "/home/ecs-user/model inference for GPU adaptation/dataset/CIFAKE/test-00000-of-00001.parquet",
+    "manifest_sha256": "7767d5285d009471175ac7985c60367d82a34088f29c67185da7af2c53b7975d"
+  },
+  "metric_unit": "fraction",
+  "metrics": {
+    "accuracy": 0.5348,
+    "top1_accuracy": 0.5348,
+    "top5_accuracy": null,
+    "balanced_accuracy": 0.5348,
+    "macro_precision_over_evaluated_target_classes": 0.6587221661525529,
+    "macro_recall_over_evaluated_target_classes": 0.5348,
+    "macro_f1_over_evaluated_target_classes": 0.4219773553292072,
+    "weighted_f1": 0.4219773553292072
+  },
+  "metric_status": {
+    "top5_accuracy": "not_applicable_fewer_than_five_classes"
+  },
+  "per_class": [
+    {
+      "category_id": 0,
+      "support": 10000,
+      "precision": 0.7989690721649485,
+      "recall": 0.093,
+      "f1": 0.16660695091365102
+    },
+    {
+      "category_id": 1,
+      "support": 10000,
+      "precision": 0.5184752601401571,
+      "recall": 0.9766,
+      "f1": 0.6773477597447635
+    }
+  ],
+  "scope": {
+    "images": 20000,
+    "completed_images": 20000,
+    "categories": 2
+  },
+  "evaluation": {
+    "task": "single_label_classification",
+    "top_k": [
+      1,
+      5
+    ],
+    "top5_when_classes_below_five": "not_applicable",
+    "top5_when_ranking_missing": "unavailable",
+    "ranking": "preserve_native_order_no_new_tie_break",
+    "macro_labels": "observed_ground_truth_classes",
+    "zero_division": 0,
+    "unit": "fraction",
+    "sample_weight": "uniform"
+  },
+  "qualification": "CIFAKE FAKE=0 maps to artificial, REAL=1 maps to real. Native ranking preserved; top-5 not applicable.",
+  "native_execution": [
+    {
+      "entry_point": "/home/ecs-user/model inference for GPU adaptation/classification/wk/models/ai-image-detector-deploy/inference.py",
+      "device": "musa:0",
+      "precision": "float32",
+      "visible_gpu_count": 1,
+      "checkpoint_revision": "4ae1822603cb1ec980c217cfde1ef1b8e0477a16",
+      "native_logits_shape": [
+        null,
+        2
+      ]
+    }
+  ],
+  "limitations": [],
+  "evaluator": {
+    "name": "scikit-learn.metrics",
+    "version": "1.7.2",
+    "functions": [
+      "accuracy_score",
+      "precision_recall_fscore_support"
+    ],
+    "top5": "accuracy_score of GT membership in native ordered top5",
+    "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+    "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+  },
+  "input_sha256": {
+    "annotations.json": "c592cf53ec7203ca8e5e4c6866d7b16017b7680f399b664a6fc8966fbe9af3d0",
+    "predictions.json": "a4e4416a1ff58c3b5204cde2a42e84fd8b1709e1208078e8fe35d53a8f478d97"
+  },
+  "protocol_sha256": "7b6a65c7e02c1eb0405c0be8de3f6284c169f755a322445bc9d16b0c808321ad",
+  "inference_executed": false
+}

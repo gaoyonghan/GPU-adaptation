@@ -1,0 +1,197 @@
+{
+  "_id": "6509d5ba11afda55cad86b48",
+  "id": "Jayanth2002/dinov2-base-finetuned-SkinDisease",
+  "private": false,
+  "pipeline_tag": "image-classification",
+  "library_name": "transformers",
+  "tags": [
+    "transformers",
+    "pytorch",
+    "dinov2",
+    "image-classification",
+    "arxiv:2407.14757",
+    "base_model:facebook/dinov2-base",
+    "base_model:finetune:facebook/dinov2-base",
+    "license:apache-2.0",
+    "model-index",
+    "endpoints_compatible",
+    "region:us"
+  ],
+  "downloads": 344,
+  "likes": 13,
+  "modelId": "Jayanth2002/dinov2-base-finetuned-SkinDisease",
+  "author": "Jayanth2002",
+  "sha": "96253b3322eb2ef178270bb22bf7bfb71354e312",
+  "lastModified": "2024-10-23T22:19:08.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": [
+    {
+      "name": "dinov2-base-finetuned-SkinDisease",
+      "results": [
+        {
+          "task": {
+            "name": "Image Classification",
+            "type": "Skin_Disease-classification"
+          },
+          "dataset": {
+            "name": "ISIC 2018+Atlas Dermatology",
+            "type": "Local",
+            "config": "default",
+            "split": "train",
+            "args": "default"
+          },
+          "metrics": [
+            {
+              "name": "Accuracy",
+              "type": "accuracy",
+              "value": 0.9556772908366534,
+              "verified": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "config": {
+    "architectures": [
+      "Dinov2ForImageClassification"
+    ],
+    "model_type": "dinov2"
+  },
+  "cardData": {
+    "license": "apache-2.0",
+    "base_model": "facebook/dinov2-base",
+    "metrics": [
+      "accuracy"
+    ],
+    "model-index": [
+      {
+        "name": "dinov2-base-finetuned-SkinDisease",
+        "results": [
+          {
+            "task": {
+              "name": "Image Classification",
+              "type": "Skin_Disease-classification"
+            },
+            "dataset": {
+              "name": "ISIC 2018+Atlas Dermatology",
+              "type": "Local",
+              "config": "default",
+              "split": "train",
+              "args": "default"
+            },
+            "metrics": [
+              {
+                "name": "Accuracy",
+                "type": "accuracy",
+                "value": 0.9556772908366534,
+                "verified": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "transformersInfo": {
+    "auto_model": "AutoModelForImageClassification",
+    "pipeline_tag": "image-classification",
+    "processor": "AutoImageProcessor"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "4fb86b521bdbcf5ab99b1b85d7c0de113bee2778",
+      "size": 4902
+    },
+    {
+      "rfilename": "all_results.json",
+      "blobId": "fd89089284387197040a2d746d19d1d2ca3d5790",
+      "size": 395
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "518af2bfdea7d4bb9ff5c3a6e39f934a4465c751",
+      "size": 2926
+    },
+    {
+      "rfilename": "eval_results.json",
+      "blobId": "eda4341cf22e801f7c1f414da1776ee59e937e0d",
+      "size": 204
+    },
+    {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "ff5b47c2edcd1d3556d63c01a65d93b58b9efce1",
+      "size": 436
+    },
+    {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "1e743cbd92ced5ae8b13cc7211bf9d4f9ef9e51c",
+      "size": 346588561,
+      "lfs": {
+        "sha256": "9107f296e77604842ee0edf9d42a2c7b403f0465ac3b02e4d32564abab9f692d",
+        "size": 346588561,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "train_results.json",
+      "blobId": "89c0d22b81d471d60f33b7c39c0a20adaa296006",
+      "size": 212
+    },
+    {
+      "rfilename": "trainer_state.json",
+      "blobId": "acc51aef36a5d6d34d7bdb0b5ab49f5df9be306d",
+      "size": 37233
+    },
+    {
+      "rfilename": "training_args.bin",
+      "blobId": "8a22fea3eba6b71c9ed827f122acd7bae903149f",
+      "size": 4091,
+      "lfs": {
+        "sha256": "0b2b484fa89a3cead3687159d82cc4592d990c2cb1f158afbd72898da2c04491",
+        "size": 4091,
+        "pointerSize": 129
+      }
+    }
+  ],
+  "spaces": [
+    "Hassam001/Skin_Disease_Detection",
+    "osamasaud/skin_disease",
+    "Azshv/skin-disease-detector",
+    "asimniaz007/DermaVision",
+    "Adnanilyas/Generative-AI",
+    "amasood/skin_Disease",
+    "amasood/DermaBot",
+    "Inquisiter/Dermatrix",
+    "aman123-hgf/skin-disease-pred",
+    "Azshv/skindetector",
+    "hafez1082/skinwise-pytorch",
+    "inbalkadmanmd/skin-bot3",
+    "Raushan2709/Disease-Detection",
+    "ipsita877777/Jayanth2002-dinov2-base-finetuned-SkinDisease",
+    "Aryansh0007/medical",
+    "om440/deetction-of-skin-disease",
+    "Ninjamarshadow/twacha-scan",
+    "Adilmar/Skin_Disease_Detection",
+    "Dewanios/Skin_Disease_Detection",
+    "Dewanios/dermabot-api",
+    "mohammadnafia/Skin_Disease_Detection",
+    "KusumC/skin-disease-website",
+    "conan17970/skin-cancer-detection",
+    "conan17970/skin-cancer-scanner-v2",
+    "WilfredAyine/DermaDetect",
+    "astrogurldev/skin-disease-k8s",
+    "hmm183/skin-disease-detection",
+    "Fahadsrk/dermacarevision-inference",
+    "Aarushi12/MediSense-AI"
+  ],
+  "createdAt": "2023-09-19T17:09:14.000Z",
+  "usedStorage": 3812427929
+}

@@ -1,0 +1,137 @@
+{
+  "schema": "model-eval/metrics/v1",
+  "task": "image_classification",
+  "protocol": "model-eval/score-classification/v1",
+  "model": "nvidia/MambaVision-L2-1K",
+  "dataset": {
+    "id": "ILSVRC/imagenet-1k",
+    "split": "validation",
+    "ground_truth_manifest": "/mnt/data/model inference for GPU adaptation/dataset/imagenet-1k/hf_labels.csv"
+  },
+  "metric_unit": "fraction",
+  "metrics": {
+    "accuracy": 0.8888888888888888,
+    "top1_accuracy": 0.8888888888888888,
+    "top5_accuracy": 1.0,
+    "balanced_accuracy": 0.8888888888888888,
+    "macro_precision_over_evaluated_target_classes": 0.8888888888888888,
+    "macro_recall_over_evaluated_target_classes": 0.8888888888888888,
+    "macro_f1_over_evaluated_target_classes": 0.8888888888888888,
+    "weighted_f1": 0.8888888888888888
+  },
+  "metric_status": {
+    "top5_accuracy": "computed"
+  },
+  "per_class": [
+    {
+      "category_id": 19,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "category_id": 91,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "category_id": 171,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "category_id": 218,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "category_id": 305,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "category_id": 549,
+      "support": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "category_id": 658,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "category_id": 808,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "category_id": 980,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  ],
+  "scope": {
+    "images": 9,
+    "completed_images": 9,
+    "categories": 1000
+  },
+  "evaluation": {
+    "task": "single_label_classification",
+    "top_k": [
+      1,
+      5
+    ],
+    "top5_when_classes_below_five": "not_applicable",
+    "top5_when_ranking_missing": "unavailable",
+    "ranking": "preserve_native_order_no_new_tie_break",
+    "macro_labels": "observed_ground_truth_classes",
+    "zero_division": 0,
+    "unit": "fraction",
+    "sample_weight": "uniform"
+  },
+  "qualification": "Pretrained ImageNet-1K classifier; native Top-5 ranking preserved.",
+  "native_execution": [
+    {
+      "entry_point": "/mnt/data/model inference for GPU adaptation/classification/wk/models/MambaVision-L2-1K/inference.py",
+      "device": "musa:0",
+      "precision": "float32",
+      "visible_gpu_count": 1,
+      "checkpoint_revision": "b6667624e1d7454247613993aff4c196faae258c"
+    }
+  ],
+  "limitations": [],
+  "evaluator": {
+    "name": "scikit-learn.metrics",
+    "version": "1.7.2",
+    "functions": [
+      "accuracy_score",
+      "precision_recall_fscore_support"
+    ],
+    "top5": "accuracy_score of GT membership in native ordered top5",
+    "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+    "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+  },
+  "input_sha256": {
+    "annotations.json": "53aa2742d40b13fc86c73cd9103723b89aabe2b638353bd6abd992bb3cba2e1f",
+    "predictions.json": "e65c97ee70311186e0d6ac8912b4978938136498d52fcabc00df29ea7bf76984"
+  },
+  "protocol_sha256": "c059f689b8dd735d006ec59cddde39dcebc9b05bee6e8ac6710445e38a2067cd",
+  "inference_executed": false
+}

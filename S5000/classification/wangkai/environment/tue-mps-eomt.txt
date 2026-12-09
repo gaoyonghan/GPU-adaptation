@@ -1,0 +1,23 @@
+# Model-specific runtime notes
+
+# Isolated Hugging Face EoMT runtime layered over shared MUSA venv
+# Base Python: /home/ecs-user/.venvs/wk-musa-s5000/bin/python (Python 3.10)
+# Base accelerator: torch 2.11.0.post2+musa5.2.0; torch_musa same; torchvision 0.26.0.post2+musa5.2.0
+# Model-local target packages: classification/wk/environment/tue-mps-eomt/site-packages
+# transformers 4.57.6; tokenizers 0.22.2; huggingface_hub 0.36.2; pycocotools 2.0.11
+# Installed with pip --no-deps to preserve the vendor MUSA torch build.
+# Run with: MUSA_VISIBLE_DEVICES=5 LD_LIBRARY_PATH=/home/ecs-user/.venvs/wk-musa-s5000/lib:/usr/local/musa/lib:$LD_LIBRARY_PATH
+# Model checkpoint: tue-mps/coco_panoptic_eomt_large_640 revision dcd130bed9b1ebda7041fd660fddb16f905b9c3b
+
+
+# tue-mps/coco_panoptic_eomt_large_640
+
+- Task: COCO panoptic model; evaluation uses official COCO val2017 instance annotations for Mask AP.
+- Dataset: `/home/ecs-user/model inference for GPU adaptation/dataset/COCO` (5,000 validation images).
+- Checkpoint pinned to Hugging Face revision `dcd130bed9b1ebda7041fd660fddb16f905b9c3b`, stored under `weights/`.
+- Entrypoint: `inference.py`; all inference and evaluation is launched through this file.
+- Runtime: isolated Transformers 4.57.6 target packages plus shared MUSA S5000 Python runtime; see `classification/wk/environment/tue-mps-eomt.txt`.
+- Single visible accelerator: physical MUSA GPU 5 exposed as `musa:0`.
+- Results: `result/metrics.json`, `result/inference_time_*.json`, predictions/cache JSON.
+- Mask AP is COCO instance segmentation AP averaged over IoU 0.50:0.95; model COCO “thing” labels are matched to official instance categories by name.
+

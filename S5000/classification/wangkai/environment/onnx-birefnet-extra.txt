@@ -1,0 +1,7 @@
+# Local model inference/vendor packages
+onnx==1.17.0
+onnx2torch==1.5.15
+onnxruntime==1.20.1
+protobuf==5.29.5
+pycocotools==2.0.10
+# Model-local onnx2torch Split, Add and Clip implementations are patched; see model README. ONNX Runtime is CPU-only for validation.

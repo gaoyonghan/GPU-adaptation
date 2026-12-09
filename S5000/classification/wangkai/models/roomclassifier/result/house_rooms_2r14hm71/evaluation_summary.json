@@ -1,0 +1,135 @@
+{
+  "state": "completed",
+  "task": "classification",
+  "results": [
+    {
+      "bundle": "/mnt/data/model inference for GPU adaptation/classification/wk/models/roomclassifier/result/house_rooms_2r14hm71/standardized_classification",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "image_classification",
+        "protocol": "model-eval/score-classification/v1",
+        "model": "lazyturtl/roomclassifier",
+        "dataset": {
+          "id": "house-rooms/House_Room_Dataset",
+          "split": "local labeled folders; no official split recorded",
+          "sources": [
+            {
+              "manifest": "/mnt/data/model inference for GPU adaptation/classification/wk/models/roomclassifier/inference/house_rooms_manifest.csv",
+              "sha256": "e3dd753773674b451ec87b7500efc05f2c65c3e88662a890c358aa62b69aee21",
+              "rows": 5250,
+              "selected_rows": 5250
+            }
+          ],
+          "label_mapping": {
+            "Bathroom": 0,
+            "Bedroom": 1,
+            "Dinning": 2,
+            "Kitchen": 3,
+            "Livingroom": 5
+          }
+        },
+        "metric_unit": "fraction",
+        "metrics": {
+          "accuracy": 0.88,
+          "top1_accuracy": 0.88,
+          "top5_accuracy": 0.9979047619047619,
+          "balanced_accuracy": 0.8861572436085575,
+          "macro_precision_over_evaluated_target_classes": 0.8986268706401217,
+          "macro_recall_over_evaluated_target_classes": 0.8861572436085575,
+          "macro_f1_over_evaluated_target_classes": 0.8919378941683078,
+          "weighted_f1": 0.8869437468097732
+        },
+        "metric_status": {
+          "top5_accuracy": "computed"
+        },
+        "per_class": [
+          {
+            "category_id": 0,
+            "support": 606,
+            "precision": 0.9378980891719745,
+            "recall": 0.971947194719472,
+            "f1": 0.9546191247974068
+          },
+          {
+            "category_id": 1,
+            "support": 1248,
+            "precision": 0.9499596448748991,
+            "recall": 0.9431089743589743,
+            "f1": 0.9465219139525533
+          },
+          {
+            "category_id": 2,
+            "support": 1158,
+            "precision": 0.8689275893675527,
+            "recall": 0.8186528497409327,
+            "f1": 0.8430413517118719
+          },
+          {
+            "category_id": 3,
+            "support": 965,
+            "precision": 0.8865406006674083,
+            "recall": 0.8259067357512954,
+            "f1": 0.8551502145922747
+          },
+          {
+            "category_id": 5,
+            "support": 1273,
+            "precision": 0.849808429118774,
+            "recall": 0.8711704634721131,
+            "f1": 0.8603568657874321
+          }
+        ],
+        "scope": {
+          "images": 5250,
+          "completed_images": 5250,
+          "categories": 6
+        },
+        "evaluation": {
+          "task": "single_label_classification",
+          "top_k": [
+            1,
+            5
+          ],
+          "top5_when_classes_below_five": "not_applicable",
+          "top5_when_ranking_missing": "unavailable",
+          "ranking": "preserve_native_order_no_new_tie_break",
+          "macro_labels": "observed_ground_truth_classes",
+          "zero_division": 0,
+          "unit": "fraction",
+          "sample_weight": "uniform"
+        },
+        "qualification": "Five ground-truth categories; all six model outputs retained.",
+        "native_execution": [
+          {
+            "entry_point": "/mnt/data/model inference for GPU adaptation/classification/wk/models/roomclassifier/inference.py",
+            "device": "musa:0",
+            "precision": "float32",
+            "visible_gpu_count": 1,
+            "checkpoint_revision": "9459b019773ca1279fe099c515762acf5e06b71e"
+          }
+        ],
+        "limitations": [
+          "Laundry room has no ground-truth examples.",
+          "Overlap with model training images has not been audited."
+        ],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.7.2",
+          "functions": [
+            "accuracy_score",
+            "precision_recall_fscore_support"
+          ],
+          "top5": "accuracy_score of GT membership in native ordered top5",
+          "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+          "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        },
+        "input_sha256": {
+          "annotations.json": "799331d010dd703c5ad82fba2b935428ec7766b32eba2a889ea48a9065e12b8d",
+          "predictions.json": "62a48fc85c640aac333a0a18e5943dd8b55bce48f22fdcb4dbd86ed80b36294d"
+        },
+        "protocol_sha256": "8dc1f02055d04b37806a22b84eb555ae87a003c8040f7bb33fd414318fe3c6b8",
+        "inference_executed": false
+      }
+    }
+  ]
+}

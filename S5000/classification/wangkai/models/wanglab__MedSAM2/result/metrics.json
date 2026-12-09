@@ -1,0 +1,11 @@
+{
+  "dataset": "CVC-ClinicDB test",
+  "images": 61,
+  "metric": "COCO Mask AP IoU 0.50:0.95",
+  "mask_ap_percent": 79.24765239873653,
+  "total_seconds": 4.892716475762427,
+  "prompt": "ground-truth bounding box",
+  "device": "musa:0",
+  "precision": "float32",
+  "checkpoint": "MedSAM2_latest.pt"
+}

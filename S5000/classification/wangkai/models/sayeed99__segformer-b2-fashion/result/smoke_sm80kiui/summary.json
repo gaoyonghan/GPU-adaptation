@@ -1,0 +1,13 @@
+{
+  "model": "sayeed99/segformer-b2-fashion",
+  "dataset": "ATR author_seed42_holdout",
+  "images": 2,
+  "metric": "partial class-region Mask AP",
+  "mask_ap": 0.37508250825082506,
+  "ap50": 0.5833333333333334,
+  "mean_forward_ms_per_image": 14.121742453426123,
+  "forward_seconds": 0.028243484906852245,
+  "gt_regions": 7,
+  "prediction_regions": 6,
+  "notes": "Nine mapped categories; unsupported GT pixels ignored; fixed prediction score 1.0. External proxy, not full model or official Fashion AP."
+}

@@ -1,0 +1,94 @@
+{
+  "schema": "model-eval/metrics/v1",
+  "task": "image_classification",
+  "protocol": "model-eval/score-classification/v1",
+  "model": "Nahrawy/AIorNot",
+  "dataset": {
+    "id": "dragonintelligence/CIFAKE-image-dataset",
+    "revision": "6eebd6090fe3c0d9d44f899a25f0a34e3c2dad31",
+    "split": "test",
+    "ground_truth_manifest": "/mnt/data/model inference for GPU adaptation/dataset/CIFAKE/test-00000-of-00001.parquet",
+    "manifest_sha256": "7767d5285d009471175ac7985c60367d82a34088f29c67185da7af2c53b7975d"
+  },
+  "metric_unit": "fraction",
+  "metrics": {
+    "accuracy": 0.7054,
+    "top1_accuracy": 0.7054,
+    "top5_accuracy": null,
+    "balanced_accuracy": 0.7054,
+    "macro_precision_over_evaluated_target_classes": 0.7498525821108762,
+    "macro_recall_over_evaluated_target_classes": 0.7054,
+    "macro_f1_over_evaluated_target_classes": 0.6916865862493327,
+    "weighted_f1": 0.6916865862493327
+  },
+  "metric_status": {
+    "top5_accuracy": "not_applicable_fewer_than_five_classes"
+  },
+  "per_class": [
+    {
+      "category_id": 0,
+      "support": 10000,
+      "precision": 0.6444647629765087,
+      "recall": 0.9163,
+      "f1": 0.7567098852093485
+    },
+    {
+      "category_id": 1,
+      "support": 10000,
+      "precision": 0.8552404012452438,
+      "recall": 0.4945,
+      "f1": 0.626663287289317
+    }
+  ],
+  "scope": {
+    "images": 20000,
+    "completed_images": 20000,
+    "categories": 2
+  },
+  "evaluation": {
+    "task": "single_label_classification",
+    "top_k": [
+      1,
+      5
+    ],
+    "top5_when_classes_below_five": "not_applicable",
+    "top5_when_ranking_missing": "unavailable",
+    "ranking": "preserve_native_order_no_new_tie_break",
+    "macro_labels": "observed_ground_truth_classes",
+    "zero_division": 0,
+    "unit": "fraction",
+    "sample_weight": "uniform"
+  },
+  "qualification": "CIFAKE FAKE=0 maps to AI=1, REAL=1 maps to Real=0. Native ranking preserved; top-5 not applicable.",
+  "native_execution": [
+    {
+      "entry_point": "/mnt/data/model inference for GPU adaptation/classification/wk/models/AIorNot/inference.py",
+      "device": "musa:0",
+      "precision": "float32",
+      "visible_gpu_count": 1,
+      "checkpoint_revision": "569e9f0798e4b20f10c3ec408e32c2316b9fa0bb",
+      "native_logits_shape": [
+        null,
+        2
+      ]
+    }
+  ],
+  "limitations": [],
+  "evaluator": {
+    "name": "scikit-learn.metrics",
+    "version": "1.7.2",
+    "functions": [
+      "accuracy_score",
+      "precision_recall_fscore_support"
+    ],
+    "top5": "accuracy_score of GT membership in native ordered top5",
+    "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+    "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+  },
+  "input_sha256": {
+    "annotations.json": "6cbd4ae65381e697a57214e2d7a561d79acc4e2566a4ae2a8a8fd02275c428a8",
+    "predictions.json": "5952a628ed29c8cbb2d33f3e662995abc9c66fe5b6734b09683b904c0e1f5537"
+  },
+  "protocol_sha256": "b23b6f813cbd4fff06b894135c565594800c069c1a7bd202d2fbdce05b72ea6b",
+  "inference_executed": false
+}

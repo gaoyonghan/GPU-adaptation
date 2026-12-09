@@ -1,0 +1,163 @@
+{
+  "_id": "63d32d8fbc3d3186232bfe00",
+  "id": "keremberke/yolov8m-scene-classification",
+  "private": false,
+  "pipeline_tag": "image-classification",
+  "library_name": "ultralytics",
+  "tags": [
+    "ultralytics",
+    "tensorboard",
+    "v8",
+    "ultralyticsplus",
+    "yolov8",
+    "yolo",
+    "vision",
+    "image-classification",
+    "pytorch",
+    "awesome-yolov8-models",
+    "dataset:keremberke/indoor-scene-classification",
+    "model-index",
+    "region:us"
+  ],
+  "downloads": 25,
+  "likes": 14,
+  "modelId": "keremberke/yolov8m-scene-classification",
+  "author": "keremberke",
+  "sha": "0384a0c2da66dc64b698762aa1d93a8827595c72",
+  "lastModified": "2023-02-22T12:59:54.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": [
+    {
+      "name": "keremberke/yolov8m-scene-classification",
+      "results": [
+        {
+          "task": {
+            "type": "image-classification"
+          },
+          "dataset": {
+            "type": "keremberke/indoor-scene-classification",
+            "name": "indoor-scene-classification",
+            "split": "validation"
+          },
+          "metrics": [
+            {
+              "type": "accuracy",
+              "value": 0.02439,
+              "name": "top1 accuracy",
+              "verified": false
+            },
+            {
+              "type": "accuracy",
+              "value": 0.08216,
+              "name": "top5 accuracy",
+              "verified": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "config": {
+    "model_type": "v8"
+  },
+  "cardData": {
+    "tags": [
+      "ultralyticsplus",
+      "yolov8",
+      "ultralytics",
+      "yolo",
+      "vision",
+      "image-classification",
+      "pytorch",
+      "awesome-yolov8-models"
+    ],
+    "library_name": "ultralytics",
+    "library_version": "8.0.20",
+    "inference": false,
+    "datasets": [
+      "keremberke/indoor-scene-classification"
+    ],
+    "model-index": [
+      {
+        "name": "keremberke/yolov8m-scene-classification",
+        "results": [
+          {
+            "task": {
+              "type": "image-classification"
+            },
+            "dataset": {
+              "type": "keremberke/indoor-scene-classification",
+              "name": "indoor-scene-classification",
+              "split": "validation"
+            },
+            "metrics": [
+              {
+                "type": "accuracy",
+                "value": 0.02439,
+                "name": "top1 accuracy",
+                "verified": false
+              },
+              {
+                "type": "accuracy",
+                "value": 0.08216,
+                "name": "top5 accuracy",
+                "verified": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "03ae7f6114230928a640d140385323219722cbc9",
+      "size": 1527
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "a9680a5037c0484913c19aa75faa634ef94c0210",
+      "size": 2613
+    },
+    {
+      "rfilename": "best.pt",
+      "blobId": "5de45e0919b510e81979b85d74e282726a200713",
+      "size": 31860285,
+      "lfs": {
+        "sha256": "f01a8e3acea31df6849306558eb29f580b2617d0f22940db83d8bdc42bb01e21",
+        "size": 31860285,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "7c9ec1b4a5d8ec5f0722742f669f52cbae3bf81a",
+      "size": 195
+    },
+    {
+      "rfilename": "events.out.tfevents.1674783752.ovyeman.14924.9",
+      "blobId": "7bd614e61008c8b7e60045d9e0d1b8026d337c36",
+      "size": 40,
+      "lfs": {
+        "sha256": "7fa0be87aa2116e020abad21cb31f540b177ece141a17012a899c7b9bbe85d60",
+        "size": 40,
+        "pointerSize": 127
+      }
+    },
+    {
+      "rfilename": "thumbnail.jpg",
+      "blobId": "c703663ccbcdae71822e447a73d6d83c0e342bdf",
+      "size": 1319585,
+      "lfs": {
+        "sha256": "0e073d23c5a58a54999a06705d943e50eec36edd3bbda69621f270dffa8c610f",
+        "size": 1319585,
+        "pointerSize": 132
+      }
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2023-01-27T01:49:03.000Z",
+  "usedStorage": 33179910
+}

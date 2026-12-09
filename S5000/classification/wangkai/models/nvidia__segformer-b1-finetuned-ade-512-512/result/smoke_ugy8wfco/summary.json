@@ -1,0 +1,15 @@
+{
+  "task": "semantic segmentation",
+  "dataset": "ADE20K validation",
+  "images": 2,
+  "classes": 150,
+  "mean_iou": 0.42151299877875165,
+  "pixel_accuracy": 0.8607447489540978,
+  "elapsed_seconds": 3.832093298435211,
+  "forward_seconds": 0.014405402354896069,
+  "mean_forward_ms_per_image": 7.202701177448034,
+  "timing_note": "MUSA synchronized forward only; excludes warmup, loading and resize",
+  "ignore_label": "original ADE20K label 0 ignored; labels 1..150 mapped to 0..149",
+  "prediction_masks": "masks/*.png, IDs 0..149",
+  "confusion_matrix": "confusion_matrix.npy"
+}

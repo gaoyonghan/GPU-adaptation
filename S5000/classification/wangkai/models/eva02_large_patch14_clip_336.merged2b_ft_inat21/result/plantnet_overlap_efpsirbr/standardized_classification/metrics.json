@@ -1,0 +1,236 @@
+{
+  "schema": "model-eval/metrics/v1",
+  "task": "image_classification",
+  "protocol": "model-eval/score-classification/v1",
+  "model": "timm/eva02_large_patch14_clip_336.merged2b_ft_inat21",
+  "dataset": {
+    "id": "bioclip_meta_album/plantnet",
+    "revision": "local_sha256_snapshot",
+    "split": "local_plantnet_22_species_overlap",
+    "ground_truth_manifest": "/mnt/data/model inference for GPU adaptation/classification/wk/models/eva02_large_patch14_clip_336.merged2b_ft_inat21/result/plantnet_overlap_efpsirbr/ground_truth_manifest.json",
+    "manifest_sha256": "12a9c0ba10a5c233633f39264c13b554b6e55a7caf7de2e840db56de921d7062"
+  },
+  "metric_unit": "fraction",
+  "metrics": {
+    "accuracy": 0.7931818181818182,
+    "top1_accuracy": 0.7931818181818182,
+    "top5_accuracy": 0.928409090909091,
+    "balanced_accuracy": 0.7931818181818183,
+    "macro_precision_over_evaluated_target_classes": 0.9926647249809015,
+    "macro_recall_over_evaluated_target_classes": 0.7931818181818183,
+    "macro_f1_over_evaluated_target_classes": 0.877591606225818,
+    "weighted_f1": 0.8775916062258179
+  },
+  "metric_status": {
+    "top5_accuracy": "computed"
+  },
+  "per_class": [
+    {
+      "category_id": 6479,
+      "support": 40,
+      "precision": 1.0,
+      "recall": 0.775,
+      "f1": 0.8732394366197183
+    },
+    {
+      "category_id": 6501,
+      "support": 40,
+      "precision": 1.0,
+      "recall": 0.7,
+      "f1": 0.8235294117647058
+    },
+    {
+      "category_id": 6666,
+      "support": 40,
+      "precision": 1.0,
+      "recall": 0.775,
+      "f1": 0.8732394366197183
+    },
+    {
+      "category_id": 6704,
+      "support": 40,
+      "precision": 1.0,
+      "recall": 0.825,
+      "f1": 0.9041095890410958
+    },
+    {
+      "category_id": 6718,
+      "support": 40,
+      "precision": 1.0,
+      "recall": 0.65,
+      "f1": 0.7878787878787878
+    },
+    {
+      "category_id": 6863,
+      "support": 40,
+      "precision": 0.96,
+      "recall": 0.6,
+      "f1": 0.7384615384615385
+    },
+    {
+      "category_id": 6865,
+      "support": 40,
+      "precision": 1.0,
+      "recall": 0.775,
+      "f1": 0.8732394366197183
+    },
+    {
+      "category_id": 7213,
+      "support": 40,
+      "precision": 1.0,
+      "recall": 0.925,
+      "f1": 0.961038961038961
+    },
+    {
+      "category_id": 7634,
+      "support": 40,
+      "precision": 1.0,
+      "recall": 0.9,
+      "f1": 0.9473684210526315
+    },
+    {
+      "category_id": 8098,
+      "support": 40,
+      "precision": 0.9642857142857143,
+      "recall": 0.675,
+      "f1": 0.7941176470588235
+    },
+    {
+      "category_id": 8099,
+      "support": 40,
+      "precision": 0.96875,
+      "recall": 0.775,
+      "f1": 0.8611111111111112
+    },
+    {
+      "category_id": 8447,
+      "support": 40,
+      "precision": 1.0,
+      "recall": 0.95,
+      "f1": 0.9743589743589743
+    },
+    {
+      "category_id": 8449,
+      "support": 40,
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1": 0.9333333333333333
+    },
+    {
+      "category_id": 8641,
+      "support": 40,
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1": 0.9333333333333333
+    },
+    {
+      "category_id": 8834,
+      "support": 40,
+      "precision": 1.0,
+      "recall": 0.775,
+      "f1": 0.8732394366197183
+    },
+    {
+      "category_id": 8932,
+      "support": 40,
+      "precision": 0.9705882352941176,
+      "recall": 0.825,
+      "f1": 0.8918918918918919
+    },
+    {
+      "category_id": 9003,
+      "support": 40,
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1": 0.9333333333333333
+    },
+    {
+      "category_id": 9186,
+      "support": 40,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8888888888888888
+    },
+    {
+      "category_id": 9187,
+      "support": 40,
+      "precision": 0.975,
+      "recall": 0.975,
+      "f1": 0.975
+    },
+    {
+      "category_id": 9385,
+      "support": 40,
+      "precision": 1.0,
+      "recall": 0.525,
+      "f1": 0.6885245901639344
+    },
+    {
+      "category_id": 9437,
+      "support": 40,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8888888888888888
+    },
+    {
+      "category_id": 9613,
+      "support": 40,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8888888888888888
+    }
+  ],
+  "scope": {
+    "images": 880,
+    "completed_images": 880,
+    "categories": 10000
+  },
+  "evaluation": {
+    "task": "single_label_classification",
+    "top_k": [
+      1,
+      5
+    ],
+    "top5_when_classes_below_five": "not_applicable",
+    "top5_when_ranking_missing": "unavailable",
+    "ranking": "preserve_native_order_no_new_tie_break",
+    "macro_labels": "observed_ground_truth_classes",
+    "zero_division": 0,
+    "unit": "fraction",
+    "sample_weight": "uniform"
+  },
+  "qualification": "PlantNet Meta-Album exact-scientific-name overlap subset: 22 species, 880 images, not the official iNaturalist 2021 validation split. Original 10000-class logits and ranking preserved. Predictions outside the 22 ground-truth species remain eligible and count as errors. Three unmatched source classes excluded; no synonym guessing. Source images are 128x128. Training-data overlap is unknown; not comparable to model-card iNaturalist validation scores.",
+  "native_execution": [
+    {
+      "entry_point": "/mnt/data/model inference for GPU adaptation/classification/wk/models/eva02_large_patch14_clip_336.merged2b_ft_inat21/inference.py",
+      "device": "musa:0",
+      "precision": "float32",
+      "visible_gpu_count": 1,
+      "tf32_enabled": false,
+      "attention_implementation": "eager",
+      "checkpoint_revision": "e3840d8ba7d93092d9c23dfb02b5df5d30917f79",
+      "native_logits_shape": [
+        null,
+        10000
+      ]
+    }
+  ],
+  "limitations": [],
+  "evaluator": {
+    "name": "scikit-learn.metrics",
+    "version": "1.7.2",
+    "functions": [
+      "accuracy_score",
+      "precision_recall_fscore_support"
+    ],
+    "top5": "accuracy_score of GT membership in native ordered top5",
+    "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+    "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+  },
+  "input_sha256": {
+    "annotations.json": "2c7d734a96c105b08b8920ca1b55c13b62db3523a6b71e2926bad131ca56cf88",
+    "predictions.json": "f5e410d901d62ed0509374411e6f54582b48a2ade8840544bd2edfefc4c58e44"
+  },
+  "protocol_sha256": "05105a245eb498e40f5ded94ecf3be2e3744a6ea16af24bc82d088f0d6aee0a7",
+  "inference_executed": false
+}

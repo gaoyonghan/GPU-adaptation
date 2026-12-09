@@ -1,0 +1,92 @@
+{
+  "_id": "642664934c529bd1d2031073",
+  "id": "timm/eva02_large_patch14_448.mim_m38m_ft_in1k",
+  "private": false,
+  "pipeline_tag": "image-classification",
+  "library_name": "timm",
+  "tags": [
+    "timm",
+    "pytorch",
+    "safetensors",
+    "image-classification",
+    "transformers",
+    "dataset:imagenet-1k",
+    "dataset:imagenet-22k",
+    "arxiv:2303.11331",
+    "arxiv:2303.15389",
+    "license:mit",
+    "region:us"
+  ],
+  "downloads": 880,
+  "likes": 14,
+  "modelId": "timm/eva02_large_patch14_448.mim_m38m_ft_in1k",
+  "author": "timm",
+  "sha": "ea94e94e83f0cd7b85ea088645765f3009627e6f",
+  "lastModified": "2025-01-21T21:37:19.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "mit",
+    "library_name": "timm",
+    "tags": [
+      "image-classification",
+      "timm",
+      "transformers"
+    ],
+    "datasets": [
+      "imagenet-1k",
+      "imagenet-22k"
+    ]
+  },
+  "transformersInfo": {
+    "auto_model": "AutoModel"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "c7d9f3332a950355d5a77d85000f05e6f45435ea",
+      "size": 1477
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "614d883572ea7bdc4ec22c24ebf33a46d1cd3618",
+      "size": 5494
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "905132369c9039a33574f71194590bf7138a3ea6",
+      "size": 648
+    },
+    {
+      "rfilename": "model.safetensors",
+      "blobId": "7cdb7d8d2b6b99adf968ab9b02b2ed92d3a1b829",
+      "size": 1220365908,
+      "lfs": {
+        "sha256": "b9c3383c9c36765fd2a1cca4ace182b3c7ca219b2b32d0e94953353796be4b30",
+        "size": 1220365908,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "32cd858a88bb88aaecbd4bb4fa46b3cd64718159",
+      "size": 1220481421,
+      "lfs": {
+        "sha256": "b1d505cecead0e85996ecf8a734bc54731e867ed4ee94fe59d69a288094ecb15",
+        "size": 1220481421,
+        "pointerSize": 135
+      }
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2023-03-31T04:41:55.000Z",
+  "safetensors": {
+    "parameters": {
+      "F32": 305080232
+    },
+    "total": 305080232
+  },
+  "usedStorage": 2440847329
+}

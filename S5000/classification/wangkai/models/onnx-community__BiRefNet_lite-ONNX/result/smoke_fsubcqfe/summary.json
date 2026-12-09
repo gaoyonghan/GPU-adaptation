@@ -1,0 +1,15 @@
+{
+  "metric": "derived_class_region_mask_ap",
+  "dataset": "DIS5K DIS-VD",
+  "sample_count": 2,
+  "mask_ap": 0.6039603960396039,
+  "ap50": 1.0,
+  "ap75": 0.5049504950495048,
+  "score_policy": "constant 1.0",
+  "sort": "lexicographic sample_id",
+  "mean_forward_ms_per_image": 896.0935287177563,
+  "forward_seconds": 1.7921870574355125,
+  "elapsed_seconds": 8.1509665902704,
+  "adaptation": "ONNX graph converted to PyTorch MUSA; A100 used ONNX Runtime CUDA",
+  "note": "class-region proxy; GPU forward time excludes preprocessing, input transfer and output transfer"
+}

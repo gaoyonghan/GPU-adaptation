@@ -1,0 +1,245 @@
+{
+  "state": "completed",
+  "task": "classification",
+  "results": [
+    {
+      "bundle": "/mnt/data/model inference for GPU adaptation/classification/wk/models/eva02_large_patch14_clip_336.merged2b_ft_inat21/result/smoke_7d5tn0fm/standardized_classification",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "image_classification",
+        "protocol": "model-eval/score-classification/v1",
+        "model": "timm/eva02_large_patch14_clip_336.merged2b_ft_inat21",
+        "dataset": {
+          "id": "bioclip_meta_album/plantnet",
+          "revision": "local_sha256_snapshot",
+          "split": "local_plantnet_22_species_overlap",
+          "ground_truth_manifest": "/mnt/data/model inference for GPU adaptation/classification/wk/models/eva02_large_patch14_clip_336.merged2b_ft_inat21/result/smoke_7d5tn0fm/ground_truth_manifest.json",
+          "manifest_sha256": "f811011c95fd3c0e0720372b0359ec20cf1e37b3bfcdec30dbf154761688a5e8"
+        },
+        "metric_unit": "fraction",
+        "metrics": {
+          "accuracy": 0.7391304347826086,
+          "top1_accuracy": 0.7391304347826086,
+          "top5_accuracy": 0.9130434782608695,
+          "balanced_accuracy": 0.7727272727272727,
+          "macro_precision_over_evaluated_target_classes": 0.7727272727272727,
+          "macro_recall_over_evaluated_target_classes": 0.7727272727272727,
+          "macro_f1_over_evaluated_target_classes": 0.7727272727272727,
+          "weighted_f1": 0.7391304347826086
+        },
+        "metric_status": {
+          "top5_accuracy": "computed"
+        },
+        "per_class": [
+          {
+            "category_id": 6479,
+            "support": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "category_id": 6501,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 6666,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 6704,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 6718,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 6863,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 6865,
+            "support": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "category_id": 7213,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 7634,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 8098,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 8099,
+            "support": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "category_id": 8447,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 8449,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 8641,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 8834,
+            "support": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "category_id": 8932,
+            "support": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "category_id": 9003,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 9186,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 9187,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 9385,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 9437,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 9613,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        ],
+        "scope": {
+          "images": 23,
+          "completed_images": 23,
+          "categories": 10000
+        },
+        "evaluation": {
+          "task": "single_label_classification",
+          "top_k": [
+            1,
+            5
+          ],
+          "top5_when_classes_below_five": "not_applicable",
+          "top5_when_ranking_missing": "unavailable",
+          "ranking": "preserve_native_order_no_new_tie_break",
+          "macro_labels": "observed_ground_truth_classes",
+          "zero_division": 0,
+          "unit": "fraction",
+          "sample_weight": "uniform"
+        },
+        "qualification": "PlantNet Meta-Album exact-scientific-name overlap subset: 22 species, 880 images, not the official iNaturalist 2021 validation split. Original 10000-class logits and ranking preserved. Predictions outside the 22 ground-truth species remain eligible and count as errors. Three unmatched source classes excluded; no synonym guessing. Source images are 128x128. Training-data overlap is unknown; not comparable to model-card iNaturalist validation scores.",
+        "native_execution": [
+          {
+            "entry_point": "/mnt/data/model inference for GPU adaptation/classification/wk/models/eva02_large_patch14_clip_336.merged2b_ft_inat21/inference.py",
+            "device": "musa:0",
+            "precision": "float32",
+            "visible_gpu_count": 1,
+            "tf32_enabled": false,
+            "attention_implementation": "eager",
+            "checkpoint_revision": "e3840d8ba7d93092d9c23dfb02b5df5d30917f79",
+            "native_logits_shape": [
+              null,
+              10000
+            ]
+          }
+        ],
+        "limitations": [],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.7.2",
+          "functions": [
+            "accuracy_score",
+            "precision_recall_fscore_support"
+          ],
+          "top5": "accuracy_score of GT membership in native ordered top5",
+          "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+          "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        },
+        "input_sha256": {
+          "annotations.json": "248d3c3857a9ca986dd12442bab89be2df4f2df467a41cd42b9df36b13e2b0a6",
+          "predictions.json": "f59e17a68cdbe54fd9ddca4d8a18a3858ec0797f0dd91945a23b32d118411f13"
+        },
+        "protocol_sha256": "c037a0b1bb733b35d49d6e682856cb284261c69942a3aa7576e1a28fefb17ec7",
+        "inference_executed": false
+      }
+    }
+  ]
+}

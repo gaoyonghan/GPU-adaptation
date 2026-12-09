@@ -1,0 +1,94 @@
+{
+  "state": "completed",
+  "task": "classification",
+  "results": [
+    {
+      "bundle": "/mnt/data/model inference for GPU adaptation/classification/wk/models/eva02_large_patch14_448.mim_m38m_ft_in1k/result/preparation/cpu_interface_check/standardized_classification",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "image_classification",
+        "protocol": "model-eval/score-classification/v1",
+        "model": "timm/eva02_large_patch14_448.mim_m38m_ft_in1k",
+        "dataset": {
+          "id": "ILSVRC/imagenet-1k",
+          "split": "validation",
+          "ground_truth_manifest": "/mnt/data/model inference for GPU adaptation/dataset/imagenet-1k/hf_labels.csv"
+        },
+        "metric_unit": "fraction",
+        "metrics": {
+          "accuracy": 1.0,
+          "top1_accuracy": 1.0,
+          "top5_accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_precision_over_evaluated_target_classes": 1.0,
+          "macro_recall_over_evaluated_target_classes": 1.0,
+          "macro_f1_over_evaluated_target_classes": 1.0,
+          "weighted_f1": 1.0
+        },
+        "metric_status": {
+          "top5_accuracy": "computed"
+        },
+        "per_class": [
+          {
+            "category_id": 91,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "category_id": 171,
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        ],
+        "scope": {
+          "images": 2,
+          "completed_images": 2,
+          "categories": 1000
+        },
+        "evaluation": {
+          "task": "single_label_classification",
+          "top_k": [
+            1,
+            5
+          ],
+          "top5_when_classes_below_five": "not_applicable",
+          "top5_when_ranking_missing": "unavailable",
+          "ranking": "preserve_native_order_no_new_tie_break",
+          "macro_labels": "observed_ground_truth_classes",
+          "zero_division": 0,
+          "unit": "fraction",
+          "sample_weight": "uniform"
+        },
+        "qualification": "Pretrained ImageNet-1K classifier; native Top-5 ranking preserved.",
+        "native_execution": [
+          {
+            "device": "cpu",
+            "purpose": "preparation only, not GPU experiment"
+          }
+        ],
+        "limitations": [],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.7.2",
+          "functions": [
+            "accuracy_score",
+            "precision_recall_fscore_support"
+          ],
+          "top5": "accuracy_score of GT membership in native ordered top5",
+          "source_sha256": "1f7be1029f426e7fbb26e4c6a334be3301a83a511c7757c72a63f4a2ad19d946",
+          "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        },
+        "input_sha256": {
+          "annotations.json": "e4a865479baa87a0d30a321d6435afdfe0d3ac2369c9a1ff931a63398417b088",
+          "predictions.json": "ed713154baa05b5e7b7858b178ded2f21da98bbdc9a59d3edfffb1955a236eae"
+        },
+        "protocol_sha256": "5fd7d4f614c7b167b36b016dd81c5e841fffcaeb3814e154a28129b055457c15",
+        "inference_executed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "metric": "derived_class_region_mask_ap",
+  "dataset": "ADE20K validation",
+  "sample_count": 32,
+  "mask_ap": 0.27754846448491716,
+  "ap50": 0.3946384530693793,
+  "ap75": 0.3010566450646262,
+  "score_policy": "constant 1.0",
+  "sort": "lexicographic sample_id",
+  "ground_truth_regions": 216,
+  "prediction_regions": 282,
+  "elapsed_seconds": 0.6167041100561619,
+  "note": "COCO segmentation AP on per-image class-union masks with ignored pixels removed; not native instance AP"
+}

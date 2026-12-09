@@ -1,0 +1,14 @@
+{
+  "metric": "derived_class_region_mask_ap",
+  "dataset": "Cityscapes val",
+  "sample_count": 32,
+  "mask_ap": 0.37270759003475273,
+  "ap50": 0.6068760970897475,
+  "ap75": 0.3662589876734113,
+  "score_policy": "constant 1.0",
+  "sort": "lexicographic sample_id",
+  "ground_truth_regions": 402,
+  "prediction_regions": 413,
+  "elapsed_seconds": 7.933495759963989,
+  "note": "Class-region proxy, not native instance AP"
+}

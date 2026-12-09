@@ -1,0 +1,87 @@
+{
+  "model": "Jayanth2002/dinov2-base-finetuned-SkinDisease",
+  "checkpoint_revision": "96253b3322eb2ef178270bb22bf7bfb71354e312",
+  "dataset": "ISIC2018 Task3 five-class subset",
+  "split": "official test subset",
+  "image_dir": "/mnt/data/model inference for GPU adaptation/dataset/ISIC2018",
+  "manifest_images": 1252,
+  "metrics_detail": {
+    "accuracy": 0.21875,
+    "top1_accuracy": 0.21875,
+    "top5_accuracy": 0.84375,
+    "balanced_accuracy": 0.3,
+    "macro_precision_over_evaluated_target_classes": 0.5,
+    "macro_recall_over_evaluated_target_classes": 0.3,
+    "macro_f1_over_evaluated_target_classes": 0.3333333333333333,
+    "weighted_f1": 0.32291666666666663
+  },
+  "qualification": "1252 ISIC2018 test images from MEL/NV/BCC/DF/VASC; all 31 model outputs retained; AKIEC/BKL excluded; training overlap unknown.",
+  "device": "musa:0",
+  "device_name": "MTT S5000",
+  "musa_visible_devices": "7",
+  "visible_gpu_count": 1,
+  "precision": "float32",
+  "batch_size": 16,
+  "num_workers": 4,
+  "torch_version": "2.11.0.post2+musa5.2.0",
+  "torch_musa_version": "2.11.0.post2+musa5.2.0",
+  "transformers_version": "4.51.3",
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "image_processor": {
+    "_processor_class": null,
+    "image_processor_type": "BitImageProcessor",
+    "do_resize": true,
+    "size": {
+      "shortest_edge": 256
+    },
+    "resample": 3,
+    "do_center_crop": true,
+    "crop_size": {
+      "height": 224,
+      "width": 224
+    },
+    "do_rescale": true,
+    "rescale_factor": 0.00392156862745098,
+    "do_normalize": true,
+    "image_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "image_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "do_convert_rgb": true
+  },
+  "attention_implementation": "eager",
+  "source_rows": 1512,
+  "excluded_counts": {
+    "AKIEC": 43,
+    "BKL": 217
+  },
+  "images": 32,
+  "top1_correct": 7,
+  "top5_correct": 27,
+  "top1_accuracy_pct": 21.875,
+  "top5_accuracy_pct": 84.375,
+  "warmup_batches": 2,
+  "elapsed_seconds": 19.086420885287225,
+  "images_per_second": 1.6765846353449751,
+  "forward_total_seconds": 0.09052081126719713,
+  "mean_forward_ms_per_image": 2.8287753520999104,
+  "timing_note": "GPU-synchronized forward timing excludes warmup; elapsed time includes warmup, data loading and output.",
+  "peak_allocated_gib": 0.49750471115112305,
+  "predictions": "predictions.jsonl",
+  "scoring_seconds": 0.46405342407524586,
+  "metrics": "standardized_classification/metrics.json",
+  "evaluation_summary": "evaluation_summary.json",
+  "log": "run.log",
+  "status": "status.json",
+  "run_record": "run_record.json"
+}

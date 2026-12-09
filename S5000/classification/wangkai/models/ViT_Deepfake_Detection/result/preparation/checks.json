@@ -1,0 +1,62 @@
+{
+  "state": "preparation_passed",
+  "gpu_experiment_started": false,
+  "strict_checkpoint_load": true,
+  "native_labels": {
+    "0": "Real",
+    "1": "Fake"
+  },
+  "source_rows": 20000,
+  "class_counts": {
+    "real": 10000,
+    "fake": 10000
+  },
+  "label_generator_consistency_all_rows": true,
+  "cpu_images": 4,
+  "finite_logits": true,
+  "public_evaluator_passed": true,
+  "binary_metrics_passed": true,
+  "scoring_matches_native": true,
+  "image_processor": {
+    "_processor_class": null,
+    "image_processor_type": "ViTImageProcessor",
+    "do_resize": true,
+    "do_rescale": true,
+    "do_normalize": true,
+    "size": {
+      "height": 224,
+      "width": 224
+    },
+    "resample": 2,
+    "rescale_factor": 0.00392156862745098,
+    "image_mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "do_convert_rgb": null
+  },
+  "sources": [
+    {
+      "file": "test-00000-of-00002.parquet",
+      "bytes": 287361642,
+      "mtime_ns": 1796199880170525954,
+      "sha256": "0a967c715aad66a5d46cea3f498e0ffd8e2d7ba6316e774b19815556dba76537",
+      "rows": 10000,
+      "selected_rows": 4
+    },
+    {
+      "file": "test-00001-of-00002.parquet",
+      "bytes": 286681104,
+      "mtime_ns": 1796199906101571788,
+      "sha256": "919716bbf3ad227edc5231f22521154495785ebf573fc259ff2d6188b258f8c3",
+      "rows": 10000,
+      "selected_rows": 0
+    }
+  ]
+}

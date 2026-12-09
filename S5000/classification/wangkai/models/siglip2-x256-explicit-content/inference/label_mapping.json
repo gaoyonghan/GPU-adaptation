@@ -1,0 +1,25 @@
+{
+  "schema": "wk/siglip-explicit-label-aliases/v1",
+  "source_labels": [
+    "anime drawing",
+    "hentai",
+    "neutral",
+    "porn",
+    "sexy"
+  ],
+  "model_labels": [
+    "Anime Picture",
+    "Hentai",
+    "Normal",
+    "Pornography",
+    "Enticing or Sensual"
+  ],
+  "source_to_model": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4
+  },
+  "qualification": "Five source categories mapped by name to all five model outputs. Model-card class counts match the local data; independence from the published evaluation and training overlap are unverified."
+}

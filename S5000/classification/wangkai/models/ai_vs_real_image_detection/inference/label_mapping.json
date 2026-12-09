@@ -1,0 +1,16 @@
+{
+  "schema": "wk/cifake-label-mapping/v1",
+  "source_labels": [
+    "FAKE",
+    "REAL"
+  ],
+  "model_labels": [
+    "REAL",
+    "FAKE"
+  ],
+  "source_to_model": {
+    "0": 1,
+    "1": 0
+  },
+  "qualification": "CIFAKE test labels mapped by class name into the model's binary label order."
+}

@@ -1,0 +1,14 @@
+{
+  "model_repo": "nvidia/MambaVision-L2-1K",
+  "model_revision": "b6667624e1d7454247613993aff4c196faae258c",
+  "model_url": "https://huggingface.co/nvidia/MambaVision-L2-1K",
+  "reference_url": "https://raw.githubusercontent.com/state-spaces/mamba/v2.2.4/mamba_ssm/ops/selective_scan_interface.py",
+  "source_sha256": {
+    "selective_scan_interface_v2.2.4.py": "c79f4432536402fe4d6c1026ccf8d5fc0aaa62b790e9a622295aee14ac45dbcc",
+    "mamba_vision.py": "f2e2a9ffc210c9db9b34ef194fcfe2da6f1c0a499c6fa22acb0881c544252d98",
+    "configuration_mambavision.py": "ba75c17ad5c4722cf201a49811a706a777cc5bd0ccd5af150bda01a58d1ce88c",
+    "LICENSE": "c8306c14f0382497fd3e1067df0f2ae4808d1614250907a5e68dbdc6b0c01bd6",
+    "modeling_mambavision.py": "7ce8c4831ceb4f72df727d8bf31b3d918d901cc214d36eebad2edff19319e03e"
+  },
+  "adaptation": "Replace only selective_scan_fn import in memory with local FP32 affine-prefix scan; unchanged original source and strict original safetensors parameters."
+}

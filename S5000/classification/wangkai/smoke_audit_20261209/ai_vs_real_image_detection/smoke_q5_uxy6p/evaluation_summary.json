@@ -1,0 +1,119 @@
+{
+  "state": "completed",
+  "task": "classification",
+  "results": [
+    {
+      "bundle": "/workspace/classification/wk/models/ai_vs_real_image_detection/result/smoke_q5_uxy6p/standardized_classification",
+      "metrics": {
+        "schema": "model-eval/metrics/v1",
+        "task": "image_classification",
+        "protocol": "model-eval/score-classification/v1",
+        "model": "dima806/ai_vs_real_image_detection",
+        "dataset": {
+          "id": "CIFAKE",
+          "scope": "selected rows from CIFAKE test parquet",
+          "sources": [
+            {
+              "file": "test-00000-of-00001.parquet",
+              "bytes": 8406974,
+              "mtime_ns": 1795668502641882762,
+              "sha256": "7767d5285d009471175ac7985c60367d82a34088f29c67185da7af2c53b7975d",
+              "rows": 20000,
+              "selected_rows": 32
+            }
+          ],
+          "label_mapping": {
+            "schema": "wk/cifake-label-mapping/v1",
+            "source_labels": [
+              "FAKE",
+              "REAL"
+            ],
+            "model_labels": [
+              "REAL",
+              "FAKE"
+            ],
+            "source_to_model": {
+              "0": 1,
+              "1": 0
+            },
+            "qualification": "CIFAKE test labels mapped by class name into the model's binary label order."
+          }
+        },
+        "metric_unit": "fraction",
+        "metrics": {
+          "accuracy": 1.0,
+          "top1_accuracy": 1.0,
+          "top5_accuracy": null,
+          "balanced_accuracy": 1.0,
+          "macro_precision_over_evaluated_target_classes": 1.0,
+          "macro_recall_over_evaluated_target_classes": 1.0,
+          "macro_f1_over_evaluated_target_classes": 1.0,
+          "weighted_f1": 1.0
+        },
+        "metric_status": {
+          "top5_accuracy": "not_applicable_fewer_than_five_classes"
+        },
+        "per_class": [
+          {
+            "category_id": 1,
+            "support": 32,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        ],
+        "scope": {
+          "images": 32,
+          "completed_images": 32,
+          "categories": 2
+        },
+        "evaluation": {
+          "task": "single_label_classification",
+          "top_k": [
+            1,
+            5
+          ],
+          "top5_when_classes_below_five": "not_applicable",
+          "top5_when_ranking_missing": "unavailable",
+          "ranking": "preserve_native_order_no_new_tie_break",
+          "macro_labels": "observed_ground_truth_classes",
+          "zero_division": 0,
+          "unit": "fraction",
+          "sample_weight": "uniform"
+        },
+        "qualification": "CIFAKE test labels mapped by class name into the model's binary label order.",
+        "native_execution": [
+          {
+            "entry_point": "/workspace/classification/wk/models/ai_vs_real_image_detection/inference.py",
+            "device": "musa:0",
+            "precision": "float32",
+            "visible_gpu_count": 1,
+            "checkpoint_revision": "5d647683672ffd0080441f4e8b4345934c44cc61"
+          }
+        ],
+        "limitations": [
+          "Dataset labels mapped by class name to the model binary label order.",
+          "CIFAKE images are 32x32 and do not represent every generator or image domain.",
+          "Overlap between the model training data and this CIFAKE test split has not been audited."
+        ],
+        "evaluator": {
+          "name": "scikit-learn.metrics",
+          "version": "1.6.1",
+          "functions": [
+            "accuracy_score",
+            "precision_recall_fscore_support"
+          ],
+          "top5": "accuracy_score of GT membership in native ordered top5",
+          "source_sha256": "b3c7a8397c0726ea38a361f7fd827c352fc6ea6d22a6f84e27ef12c993bdc4a5",
+          "reference": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        },
+        "input_sha256": {
+          "annotations.json": "d29d58c06540fbe07edf10e0d034412966b1aa50b825aca17e89071f7dd767bf",
+          "predictions.json": "af5b362fa0eb8468a03039a35b464a32a6d86eee79b5ae2d97bdb88c5856f94d"
+        },
+        "protocol_sha256": "c0e879d0b0fb11c93916dfe59834aeeb4b60b6c23cce703896a116b13dae9142",
+        "inference_executed": false
+      }
+    }
+  ]
+}
