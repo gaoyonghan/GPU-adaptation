@@ -50,11 +50,11 @@ docker pull swr.cn-south-1.myhuaweicloud.com/ascendhub/cann:8.5.0-910b-ubuntu22.
 
 ### 1.基于本地AFS上现有的工作区
 
-这部分示例基于项目实例AFS的挂载目录为/data，使用 `/data/lijianxu` 作为共享工作根。可以进入/data/lijianxu下，基于其中已有的环境、数据集、模型权重等资产，直接运行对应的bash指令即可跑通运行。
+这部分示例基于项目实例AFS的挂载目录为/data，使用 `/data/lijianxu` 作为共享工作根，若挂载路径变化也需要改变对应的路径声明。可以进入/data/lijianxu下，基于其中已有的环境、数据集、模型权重等资产，直接运行对应的bash指令即可跑通运行。
 
-### 2.基于干净的容器环境复现
+### 2.无AFS的容器环境复现
 
-本部分需要从零搭建环境、准备数据集和权重，先从下载本仓库开始：
+本部分示例则面向无AFS现成工作区，需要从零搭建环境、准备数据集和权重的容器环境，先从下载本仓库开始：
 ```bash
 git clone -b xu-group-910b-models --single-branch https://github.com/gaoyonghan/GPU-adaptation.git
 ```
