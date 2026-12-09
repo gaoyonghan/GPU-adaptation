@@ -55,6 +55,12 @@ docker pull swr.cn-south-1.myhuaweicloud.com/ascendhub/cann:8.5.0-910b-ubuntu22.
 ### 2.基于干净的新环境复现
 
 本部分需要从下载本仓库开始：
-
+```bash
+git clone -b xu-group-910b-models --single-branch https://github.com/gaoyonghan/GPU-adaptation.git
+```
+进入'/910b'工作根
+```bash
+cd GPU-adaptation/910b
+```
 要求先根据README中的说明准备环境、权重、数据集和对应划分，再用所选 Python 运行模型入口。之后即可根据对应的bash指令跑通运行。
 
