@@ -34,6 +34,7 @@ docker pull swr.cn-south-1.myhuaweicloud.com/ascendhub/cann:8.5.0-910b-ubuntu22.
 910b/
 ├── README.md
 ├── dataset/               # 评测数据，按模型说明准备
+├── env/               # 环境，按模型说明准备
 └── <任务>/
     ├── README.md             # 若任务有独立首页
     ├── evaluate.py           # 若任务有公共评分器
