@@ -11,7 +11,7 @@
 ```bash
 PROJECT=$(pwd -P)
 MODEL=detection/gaoyonghan/models/foduucom--table-detection-and-extraction
-sudo ls "$PROJECT/$MODEL/inference.py" "$PROJECT/runs/mx-validation/detection61_20261205/framework/run_inference.py" "$PROJECT/runs/mx-validation/detection61_20261205/framework/evaluate.py"
+sudo ls "$PROJECT/$MODEL/inference.py" "$PROJECT/detection/evaluate.py"
 ```
 
 将同版本的模型权重和配置放入本模型的 `weights/`，并按下列路径准备评测输入。路径以项目根目录为起点。
@@ -54,13 +54,12 @@ sudo mx-smi --show-process -i "$GPU"
 
 ### 4. 启动临时容器
 
-把上一步选好的 GPU 和项目目录交给 Docker。项目在容器内挂载到 `/project`，本次结果写入宿主机模型目录下带时间戳的 `result/` 子目录。检测框架运行时使用独立的 OverlayFS 可写层保存临时工作文件。作业目录以只读方式挂载到原配置使用的容器路径。
+把上一步选好的 GPU 和项目目录交给 Docker。项目在容器内挂载到 `/project`，本次结果写入宿主机模型目录下带时间戳的 `result/` 子目录。模型脚本运行时使用独立的 OverlayFS 可写层保存临时工作文件。
 
 ```bash
 GPU_PCI=$(sudo mx-smi -L | awk -v gpu="GPU#$GPU" '$1 == gpu {print $3}')
 GPU_CARD=$(readlink -e "/dev/dri/by-path/pci-$GPU_PCI-card")
 GPU_RENDER=$(readlink -e "/dev/dri/by-path/pci-$GPU_PCI-render")
-JOB_CONFIGS=/project/mx-validation/detection61_20261205/jobs
 RESULT="$PROJECT/$MODEL/result/$(date -u +mx-full_%Y%m%dT%H%M%S_%NZ)"
 sudo mkdir -p "$RESULT" &&
 SCRATCH=$(mktemp -d /tmp/mx-model.XXXXXXXX) &&
@@ -72,9 +71,8 @@ CONTAINER=$(sudo docker run -d --rm --pull never --network none --shm-size 16g \
   -e CUDA_VISIBLE_DEVICES=0 -e MACA_VISIBLE_DEVICES=0 \
   -e PYTHONDONTWRITEBYTECODE=1 -e HF_HUB_OFFLINE=1 -e TRANSFORMERS_OFFLINE=1 -e HF_DATASETS_OFFLINE=1 \
   -e MODEL="$MODEL" -v "$SCRATCH/view:/project" \
-  -v "$PROJECT/runs/mx-validation/detection61_20261205/jobs:$JOB_CONFIGS:ro" \
   -v "$RESULT:$RESULT" -v "$RESULT:/out" \
-  -w "/project/runs/mx-validation/detection61_20261205/framework" --entrypoint /bin/sleep "$IMAGE" infinity) &&
+  -w "/project/$MODEL" --entrypoint /bin/sleep "$IMAGE" infinity) &&
 printf '容器: %s\n结果目录: %s\n' "$CONTAINER" "$RESULT"
 ```
 
@@ -82,24 +80,20 @@ printf '容器: %s\n结果目录: %s\n' "$CONTAINER" "$RESULT"
 
 ### 5. 跑全量推理
 
-使用镜像里的 `e26` Python，按原评测配置运行推理。
+使用镜像里的 `e26` Python，运行模型目录中的推理入口。
 
 ```bash
-sudo docker exec "$CONTAINER" /opt/model-envs/e26/bin/python -B run_inference.py \
-  --config "$JOB_CONFIGS/12-1/infer.json" --output /out/12-1/predictions.jsonl &&
-sudo docker exec "$CONTAINER" /opt/model-envs/e26/bin/python -B run_inference.py \
-  --config "$JOB_CONFIGS/12-2/infer.json" --output /out/12-2/predictions.jsonl
+sudo docker exec "$CONTAINER" /opt/model-envs/e26/bin/python -B \
+"/project/detection/gaoyonghan/models/foduucom--table-detection-and-extraction/inference.py" --phase full --output-root /out
 ```
 
 ### 6. 运行统一评测
 
-用原评测配置给这次的预测打分。
+使用检测任务的评测脚本给这次推理结果打分。
 
 ```bash
-sudo docker exec "$CONTAINER" /opt/model-envs/e26/bin/python -B evaluate.py \
-  --config "$JOB_CONFIGS/12-1/eval.json" --predictions /out/12-1/predictions.jsonl --output /out/12-1/metrics.json &&
-sudo docker exec "$CONTAINER" /opt/model-envs/e26/bin/python -B evaluate.py \
-  --config "$JOB_CONFIGS/12-2/eval.json" --predictions /out/12-2/predictions.jsonl --output /out/12-2/metrics.json
+sudo docker exec "$CONTAINER" /opt/model-envs/e26/bin/python -B \
+  /project/detection/evaluate.py --run-dir /out
 ```
 
 ### 7. 查看结果并关闭容器

@@ -11,7 +11,7 @@
 ```bash
 PROJECT=$(pwd -P)
 MODEL=classification/zhangqiao/models/timm--vit_base_patch16_224.augreg_in21k
-sudo ls "$PROJECT/$MODEL/inference/run_pipeline.py" "$PROJECT/classification/evaluate.py"
+sudo ls "$PROJECT/$MODEL/inference.py" "$PROJECT/classification/evaluate.py"
 ```
 
 将同版本的模型权重和配置放入本模型的 `weights/`，并按下列路径准备评测输入。路径以项目根目录为起点。
@@ -73,8 +73,8 @@ printf '容器: %s\n结果目录: %s\n' "$CONTAINER" "$RESULT"
 在容器内直接运行模型的推理流程。`--limit 0` 会处理全部可映射的验证样本，预测结果写入 `result/run/`。
 
 ```bash
-sudo docker exec "$CONTAINER" /opt/model-envs/e07/bin/python -B inference/run_pipeline.py \
-  --model-dir weights --dataset /project/dataset/ImageNet2012 \
+sudo docker exec "$CONTAINER" /opt/model-envs/e07/bin/python -B inference.py \
+  --weights weights --dataset /project/dataset/ImageNet2012 \
   --device cuda:0 --limit 0 --output "/project/$MODEL/result/run"
 ```
 
