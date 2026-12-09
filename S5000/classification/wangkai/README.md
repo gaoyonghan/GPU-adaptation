@@ -1,7 +1,5 @@
 # WK 模型统一运行说明（S5000）
 
-参照 classification/zhangqiao/README.md 编写。统一镜像、单卡执行、先小样本后全量。当前目录共有 72 个模型，2026-12-09 小样本核查中 69 个直接通过、SuSy 补充依赖后通过，另 2 个阻塞。本文命令适用于已通过的 70 个入口；不能凭 README 解决缺失真实权重或 NATTEN 后端。
-
 ## 1. 准备与导入镜像
 
 在 Bash 中执行。需要保留 models 下的原生 inference 代码、weights、environment 下所有模型专属依赖和共享 dataset。启动器保留原脚本的路径别名，并把本次结果单独挂载到模型 result 的新目录，避免覆盖原结果。
